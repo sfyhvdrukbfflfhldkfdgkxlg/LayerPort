@@ -31,6 +31,10 @@ public final class LegacyFeatures {
     public static void features(WritableRegistry<MapCodec<? extends Feature>> target) {
         Registry.register(target,Identifier.parse("layerport:patch"),Patch.FORMAT);
         Registry.register(target,Identifier.parse("layerport:nether_vegetation"),Nether.FORMAT);
+        Registry.register(target,Identifier.parse("layerport:twisting_vines"),NetherFeatures.Vines.FORMAT);
+        Registry.register(target,Identifier.parse("layerport:weeping_vines"),NetherFeatures.Weeping.FORMAT);
+        Registry.register(target,Identifier.parse("layerport:glowstone_blob"),NetherFeatures.Glowstone.FORMAT);
+        Registry.register(target,Identifier.parse("layerport:basalt_columns"),NetherFeatures.Columns.FORMAT);
     }
     public static void modifiers(WritableRegistry<MapCodec<? extends PlacementModifier>> target) {
         Registry.register(target,Identifier.parse("layerport:carved"),Carved.FORMAT);

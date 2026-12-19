@@ -65,7 +65,7 @@ final class AccessRules implements Opcodes {
             if (m.aw != null) {
                 byte[] raw = IO.entry(jar, m.aw, IO.META_LIMIT);
                 String ns = ClassTweakerReader.readHeader(raw).getNamespace();
-                String expected = symbols.fabric ? "intermediary" : (symbols.source.equals("26.4") ? "official" : "named");
+                String expected = symbols.fabric ? "intermediary" : (Game.named26(symbols.source) ? "official" : "named");
                 if (!expected.equals(ns)) throw new IOException("AccessWidener 需要 " + expected + "，实际 " + ns);
                 ClassTweakerVisitor checked = new ClassTweakerVisitor() {
                     public void visitHeader(String namespace) { widener.visitHeader(namespace); }

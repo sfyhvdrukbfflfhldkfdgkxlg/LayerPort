@@ -24,7 +24,7 @@ def info(root):
     if meta["loader_sha256"]!=server.sha(loader):
         raise AssertionError("Installed loader changed")
     for key,folder in (("-client",version),("",root/"server")):
-        if meta["pack"].startswith("expedition-"): key=""
+        if meta["pack"].startswith("expedition-") and meta["pack"]+key not in matrix.CASES: key=""
         expected={matrix.MODS[k]["filename"]:matrix.MODS[k]["sha256"]
                   for k in matrix.CASES[meta["pack"]+key]["mods"]}
         found={p.name:server.sha(p) for p in (folder/"mods").glob("*.jar")}
@@ -62,21 +62,22 @@ def demo(root,machine=False):
     args=[json.loads(line) for line in (version/"demo.args").read_text().splitlines()]
     cp=[(version/p).resolve() for p in args[args.index("-cp")+1].split(";")]
     target=json.loads((root/"Gearwork.json").read_bytes())["target"]
-    if target=="26.4":
+    if target in ("26.1.2","26.4"):
         import explore
         if (not cp[0].samefile(loader) or not all(p.is_file() for p in cp) or
                 not {"--demo","--disableMultiplayer","--disableChat","--offlineDeveloperMode",
                      "-Dlayerport.offline=true","-Dlayerport.cache=../../../cache"}<=set(args)):
             raise ValueError("Invalid expedition demo command")
         mods=list(sorted((version/"mods").glob("*.jar")))
-        helper=explore.fixture(version,loader,cp[1:])
+        helper=explore.fixture(version,loader,cp[1:],target)
         shutil.copyfile(helper,version/"mods"/helper.name)
         with (version/"options.txt").open("a",encoding="utf-8") as options:
             options.write("\nsoundCategory_master:0.0\npauseOnLostFocus:false\nguiScale:2\n")
         flags=["-Dlayerport.exploreTrial=true","-Djava.awt.headless=true","-Dstdout.encoding=UTF-8",
                "-Dstderr.encoding=UTF-8","-Duser.language=en","-XX:ActiveProcessorCount=2"]
+        flags+=explore.render_flags(version,mods,False)
         return explore.evaluate(version,loader,mods,helper,["cmd.exe","/d","/c","2-Demo.cmd","--no-pause"],
-                                root,{"JDK_JAVA_OPTIONS":" ".join(flags)})
+                                root,{"JDK_JAVA_OPTIONS":" ".join(flags)},target=target)
     if (not cp[0].samefile(loader) or not all(p.is_file() for p in cp) or
             not {"--demo","--disableMultiplayer","--disableChat","--layerportPortable"}<=set(args)):
         raise ValueError("Invalid demo command")
@@ -123,14 +124,14 @@ def dedicated(root,accept):
     target=json.loads((root/"Gearwork.json").read_bytes())["target"]
     # No players join this private console test. Modern dedicated servers otherwise
     # pause generation after 60s, including forceloaded chunks and Chunky jobs.
-    if target=="26.4":
+    if target in ("26.1.2","26.4"):
         config+="\npause-when-empty-seconds=-1\n"
     (folder/"server.properties").write_text(config+"\nlevel-seed=314159265\nmax-tick-time=120000\n",encoding="ascii")
     (folder/"eula.txt").write_text("eula=true\n",encoding="ascii")
     probe=gearwork.probe
-    if target=="26.4":
+    if target in ("26.1.2","26.4"):
         import combined
-        probe=combined.voyager
+        probe=combined.cross if target=="26.1.2" else combined.voyager
     row={"runtime":"layerport121" if target=="1.21.1" else "layerport","target":target,
          "probe":probe.__module__+"."+probe.__name__,"natural":True,
          "loader_sha256":server.sha(loader),"mods":{p.name:server.sha(p)for p in (folder/"mods").glob("*.jar")},

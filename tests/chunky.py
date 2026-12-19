@@ -57,7 +57,7 @@ def probe(s,version,boot):
             raise AssertionError("Pre-generation test region already exists")
     else:
         square(world)
-    if version=="26.4":
+    if version in ("26.1.2","26.4"):
         for cmd in ("world minecraft:overworld","shape square","center 2648 2392","radius 32","selection","start"):
             s.command("chunky "+cmd)
         s.await_line(r"Task finished .*Processed: 25 chunks \(100[.,]00%",300)
@@ -70,7 +70,7 @@ def probe(s,version,boot):
     status.check(s,version,boot)
     s.command("save-all flush","Saved the game",150)
     result=square(world)
-    if version!="26.4":
+    if version not in ("26.1.2","26.4"):
         result.update(generated=0 if boot else 25,existing=25 if boot else 0)
     (s.path/f"chunky-{boot}.json").write_text(json.dumps(result,indent=2))
     s.command("say LP_PREGEN_CHECKED",r"\[Server\].*LP_PREGEN_CHECKED")

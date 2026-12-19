@@ -61,7 +61,7 @@ namespace Gearwork {
                 data.CopyTo(memory);
                 var parser = new JavaScriptSerializer {MaxJsonLength = 16*1024*1024};
                 var plan = parser.Deserialize<Plan>(Encoding.UTF8.GetString(memory.ToArray()));
-                if (plan.Expedition && plan.Game!="26.4") throw new InvalidDataException("未知探索包版本");
+                if (plan.Expedition && plan.Game!="26.4" && plan.Game!="26.1.2") throw new InvalidDataException("未知探索包版本");
                 memory.Position = 0;
                 plan.Digest = Hash(memory);
                 if (plan.files.Select(e => e.path).Distinct(StringComparer.OrdinalIgnoreCase).Count()!=plan.files.Length)

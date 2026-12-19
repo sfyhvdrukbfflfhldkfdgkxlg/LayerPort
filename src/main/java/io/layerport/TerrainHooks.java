@@ -20,11 +20,40 @@ final class TerrainHooks implements GameLoader.Pass,Opcodes {
 
     static void install(GameLoader loader) throws IOException {
         TerrainHooks hooks=new TerrainHooks();
-        for (String name:Arrays.asList(FEATURES,MODIFIERS,CARVERS,BUILDER,GENERATOR)) {
+        register(loader,hooks,Arrays.asList(FEATURES,MODIFIERS,CARVERS,BUILDER,GENERATOR));
+    }
+
+    static void installEarly(GameLoader loader) throws IOException {
+        Map<String,String> types=new LinkedHashMap<>();
+        types.put(GEN+"feature.Feature","features");
+        types.put(GEN+"placement.PlacementModifierType","modifiers");
+        types.put(GEN+"carver.WorldCarver","carvers");
+        register(loader,(name,bytes)->{
+            String function=types.get(name);
+            if (function==null) return bytes;
+            ClassNode type=new ClassNode();
+            new ClassReader(bytes).accept(type,0);
+            int sites=0;
+            for (MethodNode m:type.methods) if (m.name.equals("<clinit>") && m.desc.equals("()V")) {
+                for (AbstractInsnNode n:m.instructions.toArray()) if (n.getOpcode()==RETURN) {
+                    m.instructions.insertBefore(n,new MethodInsnNode(INVOKESTATIC,
+                            EngineAdapters.TERRAIN.replace('.','/'),function,"()V",false));
+                    sites++;
+                }
+            }
+            if (sites!=1) throw new IllegalStateException("26.1.2 registry "+name+" sites="+sites);
+            ClassWriter writer=new ClassWriter(0);
+            type.accept(writer);
+            return writer.toByteArray();
+        },types.keySet());
+    }
+
+    private static void register(GameLoader loader,GameLoader.Pass hooks,Collection<String> names) throws IOException {
+        for (String name:names) {
             if (loader.loaded(name)) throw new IOException("错过注册窗口 "+name);
             try {
                 hooks.apply(name,loader.read(name));
-            } catch (ClassNotFoundException ex) { throw new IOException(ex); }
+            } catch (Exception ex) { throw new IOException("Cannot validate worldgen injection for "+name,ex); }
             loader.transform.add(name);
         }
         loader.passes.add(hooks);

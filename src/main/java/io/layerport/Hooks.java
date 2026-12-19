@@ -11,12 +11,16 @@ import org.objectweb.asm.tree.*;
 /** Small versioned host surface. Fail if a selector stops matching exactly one host routine. */
 final class Hooks implements GameLoader.Pass, Opcodes {
     private final String bootstrap, init, folder, load, commands;
-    private final String server;
+    private final String server, client;
+    private final boolean staticCommands;
     private final boolean orderedLogging;
     private static final String TARGET = "io/layerport/RuntimeHost";
 
     Hooks(Game game, GameLoader loader) {
-        server="26.4".equals(game.version) ? "net.minecraft.server.MinecraftServer" : null;
+        server=game.named26() ? "net.minecraft.server.MinecraftServer" : null;
+        client=game.client && "26.1.2".equals(game.version) ? "net.minecraft.client.Minecraft" : null;
+        if (client!=null) loader.transform.add(client);
+        staticCommands="26.4".equals(game.version);
         if (server!=null) loader.transform.add(server);
         orderedLogging = game.version.equals("1.7.10") && !game.client;
         if (orderedLogging) loader.transform.add("li");
@@ -29,6 +33,7 @@ final class Hooks implements GameLoader.Pass, Opcodes {
         case "1.19.2": names = new String[]{"abd", "a", "ahv", "a", "ds"}; break;
         case "1.20.1": names = new String[]{"acs", "a", "akf", "a", "dt"}; break;
         case "1.21.1": names = new String[]{"akt", "a", "atk", "loadPacks", "eu"}; break;
+        case "26.1.2":
         case "26.4": names = new String[]{"net.minecraft.server.Bootstrap", "bootStrap",
             "net.minecraft.server.packs.repository.FolderRepositorySource", "loadPacks", "net.minecraft.commands.Commands"}; break;
         default: throw new IllegalArgumentException("Unbound target " + game.version);
@@ -43,9 +48,40 @@ final class Hooks implements GameLoader.Pass, Opcodes {
         return new MethodInsnNode(INVOKESTATIC, TARGET, name, descriptor, false);
     }
 
+    boolean clientConstructor() { return client!=null; }
+
+    // The static bootstrap runs before the user, game directory and the
+    // client singleton exist. Client configuration must run before Options.
+    static void clientEntry(MethodNode method,String owner) {
+        boolean published=false,user=false;
+        FieldInsnNode thread=null;
+        int windows=0;
+        for (AbstractInsnNode insn:method.instructions.toArray()) {
+            if (insn instanceof FieldInsnNode) {
+                FieldInsnNode field=(FieldInsnNode)insn;
+                if (!field.owner.equals(owner)) continue;
+                if (field.getOpcode()==PUTSTATIC && field.name.equals("instance") && field.desc.equals("L"+owner+";"))
+                    published=true;
+                if (field.getOpcode()!=PUTFIELD) continue;
+                if (field.name.equals("user") && field.desc.equals("Lnet/minecraft/client/User;")) user=true;
+                if (field.name.equals("gameThread") && field.desc.equals("Ljava/lang/Thread;")) {
+                    if (!published || !user || thread!=null)
+                        throw new IllegalStateException("Out-of-order client initialization");
+                    thread=field;
+                }
+            } else if (insn.getOpcode()==NEW && ((TypeInsnNode)insn).desc.equals("net/minecraft/client/Options")) {
+                if (thread==null) throw new IllegalStateException("Options preceding client initialization");
+                windows++;
+            }
+        }
+        if (windows!=1) throw new IllegalStateException("Expected one client Options constructor, found "+windows);
+        method.instructions.insert(thread,call("clientStarting","()V"));
+    }
+
     @Override public byte[] apply(String name, byte[] bytes) {
         boolean shutdown = orderedLogging && name.equals("li");
-        if (!shutdown && !name.equals(bootstrap) && !name.equals(folder) && !name.equals(commands) && !name.equals(server)) return bytes;
+        if (!shutdown && !name.equals(bootstrap) && !name.equals(folder) && !name.equals(commands)
+                && !name.equals(server) && !name.equals(client)) return bytes;
         ClassNode node = new ClassNode();
         new ClassReader(bytes).accept(node, 0);
         int matched = 0;
@@ -54,6 +90,11 @@ final class Hooks implements GameLoader.Pass, Opcodes {
         boolean classic=name.equals(server) && RuntimeHost.instance!=null && RuntimeHost.instance.classicWires;
         boolean discover=name.equals(server) && RuntimeHost.instance!=null && RuntimeHost.instance.archivePacks;
         for (MethodNode m : node.methods) {
+            if (name.equals(client) && m.name.equals("<init>") &&
+                    m.desc.equals("(Lnet/minecraft/client/main/GameConfig;)V")) {
+                clientEntry(m,node.name);
+                matched++;
+            }
             if (classic && m.name.equals("loadLevel") && m.desc.equals("()V") && (m.access&ACC_STATIC)==0) {
                 String data="net/minecraft/world/level/storage/WorldData";
                 String flags="net/minecraft/world/flag/FeatureFlag";
@@ -125,7 +166,7 @@ final class Hooks implements GameLoader.Pass, Opcodes {
                 m.instructions.insert(list);
                 matched++;
             }
-            boolean registration = commands.equals("net.minecraft.commands.Commands") ?
+            boolean registration = staticCommands ?
                     m.name.equals("registerVanillaCommands") && m.desc.startsWith("(Lcom/mojang/brigadier/CommandDispatcher;") :
                     m.name.equals("<init>");
             if (name.equals(commands) && registration && (m.access & ACC_PUBLIC) != 0) {

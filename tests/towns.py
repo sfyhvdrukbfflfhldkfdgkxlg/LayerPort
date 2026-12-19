@@ -95,7 +95,13 @@ def frames(world):
     for entity in region.entities(world,4,4):
         if entity["id"]!="minecraft:item_frame" or not 214<=entity["Pos"][1]<246:
             continue
-        x,y,z=anchor=[entity["Tile"+k] for k in "XYZ"]
+        if "block_pos" in entity:
+            import struct
+            raw=entity["block_pos"]
+            anchor=list(struct.unpack(">iii",raw)) if isinstance(raw,bytes) else list(raw)
+        else:
+            anchor=[entity["Tile"+k] for k in "XYZ"]
+        x,y,z=anchor
         if anchor!=[math.floor(n) for n in entity["Pos"]]:
             raise AssertionError((anchor,entity["Pos"]))
         facing=entity["Facing"]
@@ -122,7 +128,7 @@ def exercise(s,boot,changed=False):
     if not boot:
         s.command("forceload add 64 64")
     terrain.loaded(s,{"town_house":dict(dimension="overworld",x=64,z=64)})
-    if any("structure attachment anchors use post-processor positions (1.21.1)" in l for l in s.lines):
+    if any("structure attachment anchors use" in l for l in s.lines):
         anchors(s,boot)
     if not boot:
         s.command("place template "+FIXED+" 66 251 66","(?:Placed|Loaded) template",60)

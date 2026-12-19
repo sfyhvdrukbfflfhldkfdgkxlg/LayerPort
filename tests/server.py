@@ -50,7 +50,7 @@ def make_world(path, version, mods, accept, natural=False):
              "enable-query=false", "enable-rcon=false", "enable-status=true",
              "motd=LayerPort integration", "level-name=world", "level-seed=314159265",
              "view-distance=3", "simulation-distance=3", "spawn-protection=0", "max-players=2",
-             "max-tick-time=120000", "level-type=" + ("minecraft:flat" if version in ("1.19.2","1.20.1","1.21.1","26.4") else "flat")]
+             "max-tick-time=120000", "level-type=" + ("minecraft:flat" if version in ("1.19.2","1.20.1","1.21.1","26.1.2","26.4") else "flat")]
     if natural:
         props.pop()
     elif version in ("1.16.5", "1.18.2"):
@@ -63,9 +63,9 @@ def make_world(path, version, mods, accept, natural=False):
         props.append("generator-settings=" + json.dumps(settings, separators=(",", ":")))
     # 26.4 pauses game logic after 60s without players by default. These
     # loopback-only simulation worlds deliberately run without logged-in users.
-    if version=="26.4":
+    if version in ("26.1.2","26.4"):
         props.append("pause-when-empty-seconds=-1")
-    if os.name=="nt" and version=="26.4":
+    if os.name=="nt" and version in ("26.1.2","26.4"):
         props.append("use-native-transport=false")
     (path / "server.properties").write_text("\n".join(props) + "\n", encoding="ascii")
     for jar in mods:
@@ -178,7 +178,7 @@ def write_marker(server, version, boot, *, loaded=False):
     else:
         if not boot:
             if not loaded:
-                server.command("forceload add 0 0", "Marked|forced|force loaded|already.*loaded")
+                server.command("forceload add 0 0", "Marked|forced|force loaded|already.*loaded",90)
                 time.sleep(1)
             server.command("setblock 0 70 0 minecraft:gold_block", r"Changed the block|Successfully filled")
         server.command("execute if block 0 70 0 minecraft:gold_block run say LP_PERSISTED", r"\[Server\].*LP_PERSISTED")
@@ -192,7 +192,7 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
     if native is None:
         port = make_world(path, version, mods, accept, natural)
         command = launch(version, loader, cache)
-        if probe.__module__ in ("gearwork","inferno") or (version=="26.4" and (len(mods)>=9 or
+        if probe.__module__ in ("gearwork","inferno") or (version in ("26.1.2","26.4") and (len(mods)>=9 or
                 any("AdditionalStructures" in p.name for p in mods))):
             command[command.index("-Xmx1300m")]="-Xmx2150m"
         if probe.__module__=="endurance" and probe.__name__ in ("pack","transfer"):
@@ -243,6 +243,9 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
             if probe.__module__=="extrusion" and probe.__name__!="packets":
                 import extrusion
                 extrusion.stored(path,version,i)
+            if probe.__module__=="crafts":
+                import crafts
+                crafts.stored(path,version,i)
             observation = path/f"orbs-{i}.json"
             if observation.is_file() and version not in ("1.7.10","1.12.2","1.16.5"):
                 import orbs

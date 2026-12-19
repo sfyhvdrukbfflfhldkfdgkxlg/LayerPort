@@ -330,7 +330,7 @@ public interface LoaderView {
         public String getCurrentRuntimeNamespace() { return "official"; }
         private synchronized Symbols table(String ns) {
             if (ns.equals("official")) return null;
-            if (!ns.equals("intermediary") || host.game.version.equals("26.4"))
+            if (!ns.equals("intermediary") || host.game.named26())
                 throw new IllegalArgumentException("该目标没有运行时映射命名空间 " + ns);
             if (symbols == null) {
                 try {

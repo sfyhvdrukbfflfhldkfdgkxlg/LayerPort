@@ -126,13 +126,13 @@ final class ApiLinker extends Remapper implements Opcodes {
         this.mod = mod;
         legacy = mod.kind == Mod.Kind.LEGACY;
         archives=runtime!=null && runtime.game!=null && mod.kind==Mod.Kind.NEOFORGE &&
-                "26.4".equals(mod.source) && "26.4".equals(runtime.game.version);
+                runtime.game.named26() && runtime.game.version.equals(mod.source);
     }
 
     @Override public String map(String name) {
         if (archives && FILES.containsKey(name)) return FILES.get(name);
         if (legacy && OLD.containsKey(name)) return OLD.get(name);
-        if ((runtime.game.api!=null || runtime.game.version.equals("26.4"))
+        if ((runtime.game.api!=null || runtime.game.named26())
                 && name.equals("net/minecraftforge/event/server/ServerStartingEvent"))
             return B+"$ServerStarting";
         return TYPES.getOrDefault(name, name);
@@ -345,7 +345,7 @@ final class ApiLinker extends Remapper implements Opcodes {
                 else if (symbols != null && injections == null) symbols.hierarchy(new ClassReader(raw));
                 byte[] linked = convert(raw);
                 if (symbols != null) linked = eras.migrate(linked,symbols,injections);
-                if (runtime.game.version.equals("26.4") && !mod.source.equals(runtime.game.version) &&
+                if (runtime.game.named26() && !mod.source.equals(runtime.game.version) &&
                         new String(linked,java.nio.charset.StandardCharsets.ISO_8859_1)
                                 .contains(EngineAdapters.DENIED.replace('.','/')))
                     EngineAdapters.denied(runtime,mod);

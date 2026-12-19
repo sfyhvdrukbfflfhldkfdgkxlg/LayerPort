@@ -76,7 +76,7 @@ final class Discovery {
                 mod.notes.add("按库分发的候选包，要求唯一内嵌模块提供逐字节相同的 NeoForge 描述");
             }
             if (fabric && (forge || neo)) mod.notes.add("同一 JAR 含多生态描述，只激活一个入口");
-            boolean wantNeo = game.version.equals("1.21.1") || game.version.equals("26.4");
+            boolean wantNeo = game.version.equals("1.21.1") || game.named26();
             if (forge && neo && name.matches(".*1\\.(16|18|19|20)(\\.|[x_-]).*") && !name.contains("1.21")) wantNeo = false;
             if (fabric && (!forge && !neo || hasExecutableFabric(jar))) fabric(mod, jar, mf);
             else if (neo && (wantNeo || !forge)) fml(mod, jar, mf, true);
@@ -189,6 +189,7 @@ final class Discovery {
                     case 10: preferred = "1.19.2"; break;
                     case 15: preferred = "1.20.1"; break;
                     case 48: preferred = "1.21.1"; break;
+                    case 101: preferred = "26.1.2"; break;
                     case 129: preferred = "26.4"; break;
                     }
                 }
@@ -198,7 +199,7 @@ final class Discovery {
             if (mod.source == null && matrix) mod.source = game.version;
             // 1.21.0 named NeoForge JARs have a distinct, verifiable build line. A
             // 26.4 host does not inherit the 1.21.1 FML version-support exception.
-            if (mod.source==null && "26.4".equals(game.version) && mod.kind==Mod.Kind.NEOFORGE &&
+            if (mod.source==null && game.named26() && mod.kind==Mod.Kind.NEOFORGE &&
                     Versions.accepts("1.21",mod.minecraft) && !Versions.accepts("1.21.1",mod.minecraft) &&
                     (mod.sourceHint==null || "1.21".equals(mod.sourceHint))) mod.source="1.21";
             if (mod.source == null || !(matrix || Versions.accepts(mod.source, mod.minecraft)))
@@ -214,7 +215,7 @@ final class Discovery {
             NeoProfile.selectAdapter(mod);
             ForgeUpgrade.select(mod);
             EngineAdapters.select(mod,game.version);
-            NeoBackport.select(mod,parent);
+            NeoBackport.select(mod,parent,game.version);
             if (mod.source!=null && !mod.source.equals(game.version) && !NeoProfile.worker(mod) && mod.backport==null)
                 mod.require(Versions.compare(mod.source, game.version) < 0, "尚未支持向低版本移植");
             if (mod.bytecode > 44 + (NeoProfile.worker(mod) || NeoBackport.bytecode(mod)?25:game.java))

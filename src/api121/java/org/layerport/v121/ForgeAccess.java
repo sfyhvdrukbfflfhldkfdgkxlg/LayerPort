@@ -5,6 +5,11 @@ import com.electronwill.nightconfig.core.file.FileConfig;
 import com.google.gson.JsonObject;
 import com.mojang.serialization.JsonOps;
 import java.util.Objects;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
+import java.util.function.Consumer;
+import java.util.function.Function;
 import java.util.function.Supplier;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -69,6 +74,36 @@ public final class ForgeAccess {
         return serializer;
     }
 
+    /** A Forge 47 serializer registered during mod construction must defer
+     * registry insertion until the 21.1 condition registry event. */
+    public static <C extends ICondition> ConditionSerializer<C> fluidCondition(ConditionSerializer<C> serializer,
+                                                                              IEventBus bus) {
+        var id=serializer.getID();
+        var codec=ResourceLocation.CODEC.fieldOf("fluidTag").xmap(key -> {
+            JsonObject row=new JsonObject();
+            row.addProperty("fluidTag",key.toString());
+            C value=Objects.requireNonNull(serializer.read(row));
+            if (!(value instanceof Condition original) || !id.equals(original.getID()))
+                throw new IllegalArgumentException("Invalid Forge tag condition "+id);
+            return value;
+        },value -> {
+            JsonObject row=new JsonObject();
+            serializer.write(row,value);
+            if (row.size()!=1) throw new IllegalArgumentException("Invalid Forge tag condition "+row);
+            return ResourceLocation.parse(row.get("fluidTag").getAsString());
+        });
+        bus.addListener(net.neoforged.neoforge.registries.RegisterEvent.class,event ->
+                event.register(net.neoforged.neoforge.registries.NeoForgeRegistries.Keys.CONDITION_CODECS,id,()->codec));
+        return serializer;
+    }
+
+    public static boolean processConditions(JsonObject row,String name,ICondition.IContext context) {
+        if (!row.has(name)) return true;
+        for (var entry:row.getAsJsonArray(name))
+            if (!ICondition.CODEC.parse(JsonOps.INSTANCE,entry).getOrThrow().test(context)) return false;
+        return true;
+    }
+
     public static void loadConfig(ModConfigSpec spec, CommentedConfig input) {
         if (!(input instanceof FileConfig file))
             throw new IllegalArgumentException("Expected a writable Forge configuration file");
@@ -129,6 +164,11 @@ public final class ForgeAccess {
         return (FlowingFluid)block.defaultBlockState().getFluidState().getType();
     }
 
+    public static int getBurnTime(net.minecraft.world.item.ItemStack stack,
+                                  net.minecraft.world.item.crafting.RecipeType<?> kind) {
+        return stack.getBurnTime(kind);
+    }
+
     public static net.minecraft.resources.ResourceKey<net.minecraft.world.item.CreativeModeTab> searchTab() {
         return net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.CREATIVE_MODE_TAB,
                 ResourceLocation.withDefaultNamespace("search"));
@@ -151,9 +191,11 @@ public final class ForgeAccess {
         Lazy<?> getCapability(BlockCapability<?, ?> cap, Direction side);
     }
 
-    public static final class Lazy<T> {
+    public static final class Lazy<T> implements ICapabilityInvalidationListener {
         private Supplier<? extends T> initializer;
         private T value;
+        private List<Consumer<? super Lazy<T>>> listeners;
+        private List<java.lang.ref.WeakReference<BlockEntity>> providers;
 
         private Lazy(Supplier<? extends T> initializer) { this.initializer = initializer; }
         public static <T> Lazy<T> of(Supplier<T> init) { return new Lazy<>(Objects.requireNonNull(init)); }
@@ -161,9 +203,52 @@ public final class ForgeAccess {
         @SuppressWarnings("unchecked")
         public <R> Lazy<R> cast() { return (Lazy<R>)this; }
 
-        public synchronized void invalidate() {
-            initializer = null;
-            value = null;
+        public synchronized boolean isPresent() { return initializer!=null || value!=null; }
+        public T orElse(T other) {
+            T t=resolve();
+            return t==null ? other : t;
+        }
+        public <R> Optional<R> map(Function<? super T,? extends R> fn) {
+            return Optional.ofNullable(resolve()).map(fn);
+        }
+        public void addListener(Consumer<? super Lazy<T>> fn) {
+            Objects.requireNonNull(fn);
+            synchronized (this) {
+                if (isPresent()) {
+                    if (listeners==null) listeners=new ArrayList<>();
+                    listeners.add(fn);
+                    return;
+                }
+            }
+            fn.accept(this);
+        }
+        synchronized void provider(BlockEntity entity) {
+            if (!isPresent()) return;
+            if (providers==null) providers=new ArrayList<>();
+            providers.removeIf(r -> r.get()==null);
+            for (var ref:providers) if (ref.get()==entity) return;
+            providers.add(new java.lang.ref.WeakReference<>(entity));
+        }
+        public boolean onInvalidate() {
+            invalidate();
+            // A Forge optional is single-use. The consumer must re-query.
+            return false;
+        }
+        public void invalidate() {
+            List<Consumer<? super Lazy<T>>> callbacks;
+            List<java.lang.ref.WeakReference<BlockEntity>> owners;
+            synchronized (this) {
+                if (!isPresent()) return;
+                initializer=null;
+                value=null;
+                callbacks=listeners;listeners=null;
+                owners=providers;providers=null;
+            }
+            if (owners!=null) for (var ref:owners) {
+                var entity=ref.get();
+                if (entity!=null && entity.hasLevel()) entity.invalidateCapabilities();
+            }
+            if (callbacks!=null) for (var fn:callbacks) fn.accept(this);
         }
 
         public synchronized T resolve() {
@@ -202,12 +287,13 @@ public final class ForgeAccess {
         register(bus,name,Capabilities.FluidHandler.BLOCK,net.neoforged.neoforge.fluids.capability.IFluidHandler.class);
     }
 
-    private static <T> void register(IEventBus bus,ResourceLocation name,BlockCapability<T,Direction> capability,Class<T> target) {
+    static <T> void register(IEventBus bus,ResourceLocation name,BlockCapability<T,Direction> capability,Class<T> target) {
         bus.addListener(RegisterCapabilitiesEvent.class, event -> {
             var type = BuiltInRegistries.BLOCK_ENTITY_TYPE.getOptional(name).orElseThrow(
                 () -> new IllegalStateException("Missing migrated block entity " + name));
             event.registerBlockEntity(capability, type, (entity, direction) -> {
                 Lazy<?> handler = ((Source)entity).getCapability(capability, direction);
+                handler.provider(entity);
                 return target.cast(handler.resolve());
             });
             System.err.println("[LayerPort/121] Forge capability registered " + name + " " + target.getSimpleName());

@@ -7,6 +7,14 @@ import wires
 
 
 def voyager(s,version,boot):
+    expedition(s,version,boot,False)
+
+
+def cross(s,version,boot):
+    expedition(s,version,boot,True)
+
+
+def expedition(s,version,boot,legacy_only):
     import chunky
     import fabric_rules
     import terrain_versions as terrain
@@ -15,10 +23,14 @@ def voyager(s,version,boot):
     terrain.loaded(s,{"lab":{"dimension":"overworld","x":0,"z":0}})
     if not boot:
         s.command("fill 0 65 0 15 139 15 tinted_glass hollow",r"Successfully filled",90)
-    fabric_rules.exercise(s,version,boot)
+    if not legacy_only:
+        fabric_rules.exercise(s,version,boot)
     orbs.check(s,version,boot)
     s.command("reload","Reloading")
     s.await_line(r"Loaded \d+ advancements",90)
+    if version=="26.1.2" and (s.path/"mods/dungeons-and-taverns-v4.4.4.jar").is_file():
+        import tavern
+        tavern.loot(s,boot)
     if any((s.path/"mods").glob("worldedit-forge-*.jar")):
         import editor
         editor.run(s,version,boot)
@@ -39,7 +51,11 @@ def voyager(s,version,boot):
         terrain.probe(s,version,boot)
     else:
         terrain.voyager(s,version,boot)
-    chunky.probe(s,version,boot)
+    if legacy_only:
+        status.check(s,version,boot)
+        s.command("save-all flush","Saved the game",150)
+    else:
+        chunky.probe(s,version,boot)
     if version=="26.4" and any((s.path/"mods").glob("*AdditionalStructures*.jar")):
         import json
         data=chunky.thermal(s.path/"world")

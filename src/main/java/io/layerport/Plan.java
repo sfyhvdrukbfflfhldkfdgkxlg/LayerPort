@@ -47,6 +47,7 @@ final class Plan {
                     if (baseline == null) m.errors.add("该源版本未收录 " + m.kind + " 的 API 基线 " + m.source);
                     else {
                         String lang = m.kind == Mod.Kind.NEOFORGE ? (m.source.equals("26.4") ? "13.0.0" :
+                                m.source.equals("26.1.2") ? "11.0.15" :
                                 m.source.equals("1.21") ? "4.0.23" : "4.0.45") : baseline;
                         if ("kotlinforforge".equals(m.loader)) {
                             Mod language = byId.get("kotlinforforge");
@@ -90,8 +91,33 @@ final class Plan {
         if (prev != null && prev != mod) errors.add("重复模组 ID " + key + " 属于 " + prev.file + " 和 " + mod.file);
     }
 
-    // Nested jars can be recompressed by a downstream build. Require every original
-    // file (including signatures, metadata and resources) to be byte-for-byte identical.
+    // Loom emits this set in different traversal orders even for the same release.
+    // Compare the set only for unsigned nested Fabric jars. Keep all other bytes,
+    // including line endings, named sections, classes and resources, significant.
+    private static String loomManifest(java.util.jar.JarFile jar, byte[] bytes) {
+        if (bytes.length > 65536 || jar.stream().anyMatch(e -> {
+            String path = e.getName().toUpperCase(Locale.ROOT);
+            return path.startsWith("META-INF/") && (path.endsWith(".SF") || path.endsWith(".RSA")
+                    || path.endsWith(".DSA") || path.endsWith(".EC") || path.startsWith("META-INF/SIG-"));
+        })) return null;
+        String raw = new String(bytes, java.nio.charset.StandardCharsets.ISO_8859_1);
+        String field = "\r\nFabric-Loom-Client-Only-Entries: ";
+        int pos = raw.indexOf(field);
+        int section = raw.indexOf("\r\n\r\n");
+        if (pos < 0 || pos >= section || raw.toLowerCase(Locale.ROOT).lastIndexOf(
+                "\r\nfabric-loom-client-only-entries:") != pos) return null;
+        int start = pos + field.length(), end = raw.indexOf("\r\n", start);
+        while (end >= 0 && raw.startsWith("\r\n ", end)) end = raw.indexOf("\r\n", end + 3);
+        if (end < 0 || end > section) return null;
+        SortedSet<String> paths = new TreeSet<>();
+        for (String path : raw.substring(start,end).replace("\r\n ","").split(";",-1)) {
+            if (path.isEmpty() || !paths.add(path) || jar.getEntry(path) == null || jar.getEntry(path).isDirectory())
+                return null;
+        }
+        return raw.substring(0,start) + String.join(";",paths) + raw.substring(end);
+    }
+
+    // Nested jars can also be recompressed without changing any uncompressed files.
     private static boolean sameContent(Mod a, Mod b) {
         if (a.sha256.equals(b.sha256)) return true;
         if (!Objects.equals(a.version,b.version) || a.kind != b.kind) return false;
@@ -105,8 +131,13 @@ final class Plan {
                 if (file.isDirectory()) continue;
                 String name = file.getName();
                 if (y.getEntry(name) == null || file.getSize() != y.getEntry(name).getSize() ||
-                    (total += file.getSize()) > IO.NESTED_LIMIT ||
-                    !Arrays.equals(IO.entry(x,name,IO.NESTED_LIMIT),IO.entry(y,name,IO.NESTED_LIMIT))) return false;
+                    (total += file.getSize()) > IO.NESTED_LIMIT) return false;
+                byte[] left = IO.entry(x,name,IO.NESTED_LIMIT), right = IO.entry(y,name,IO.NESTED_LIMIT);
+                if (Arrays.equals(left,right)) continue;
+                if (a.kind != Mod.Kind.FABRIC || a.parent == null || b.parent == null ||
+                        !Objects.equals(a.source,b.source) || !name.equals("META-INF/MANIFEST.MF")) return false;
+                String normalized = loomManifest(x,left);
+                if (normalized == null || !normalized.equals(loomManifest(y,right))) return false;
             }
             return true;
         } catch (IOException e) {
@@ -118,7 +149,7 @@ final class Plan {
     static String fml(String v, boolean neo) {
         if (v == null) return null;
         if (neo) return v.equals("1.21.1") ? "21.1.268" : v.equals("26.4") ? "26.4.0.33-beta" :
-                v.equals("1.21") ? "21.0.166" : null;
+                v.equals("26.1.2") ? "26.1.2.128" : v.equals("1.21") ? "21.0.166" : null;
         switch (v) {
             case "1.20.1": return "47.4.29";
             case "1.19.2": return "43.5.2";

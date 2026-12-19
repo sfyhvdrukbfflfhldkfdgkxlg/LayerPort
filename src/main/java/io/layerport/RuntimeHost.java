@@ -31,6 +31,7 @@ public final class RuntimeHost {
     boolean archivePacks;
     boolean classicWires;
     private boolean contentStarted;
+    private boolean clientStarted;
 
     RuntimeHost(Game game, Plan plan) throws Exception {
         this.game = game;
@@ -60,7 +61,7 @@ public final class RuntimeHost {
             legacy.put(m, new Legacy.Context(m, packs));
         }
         loader = new GameLoader(cp);
-        if (game.client && (game.version.equals("1.21.1") || game.version.equals("26.4")))
+        if (game.client && (game.version.equals("1.21.1") || game.named26()))
             loader.passes.add(new BufferRules(this));
         registry = new RegistryHost(this);
         if (game.api != null) {
@@ -119,6 +120,12 @@ public final class RuntimeHost {
             }
         }
         if (structures!=null) EngineAdapters.bindStructures(this,structures,scattered,jigsaw);
+        if ("26.1.2".equals(game.version)) for (Mod m:translated) {
+            if (!m.templates) continue;
+            EngineAdapters.bindAnchor(this,m);
+            AnchorRules.installEarly(loader);
+            break;
+        }
         for (Mod m : translated) {
             if ("kotlinforforge".equals(m.loader)) {
                 m.errors.add("Kotlin for Forge 入口需要 1.21.1 的 --neo-api auto 运行环境");
@@ -281,7 +288,9 @@ public final class RuntimeHost {
         // Fabric config discovery may enumerate every archive in main().
         // Publish fully upgraded roots after the item registry has its entries.
         packs.beforeEntrypoints(loader);
-        for (String p : Arrays.asList("main","FMLInitializationEvent",game.client ? "client" : "server")) phase(p);
+        phase("main");
+        phase("FMLInitializationEvent");
+        if (!hooks.clientConstructor()) phase(game.client ? "client" : "server");
     }
 
     private synchronized void start() throws Exception {
@@ -317,10 +326,21 @@ public final class RuntimeHost {
 
     private boolean knownSource(Mod m) {
         return m.source!=null && (Game.INDEX.has(m.source) || ("1.21".equals(m.source) &&
-                m.kind==Mod.Kind.NEOFORGE && "26.4".equals(game.version)));
+                m.kind==Mod.Kind.NEOFORGE && game.named26()));
     }
 
     public static void initialize() throws Exception { instance.start(); }
+
+    public static void clientStarting() throws Exception {
+        RuntimeHost host=instance;
+        synchronized (host) {
+            if (!host.hooks.clientConstructor() || !host.ready || host.clientStarted)
+                throw new IllegalStateException("Invalid client entrypoint phase");
+            host.clientStarted=true;
+            host.phase("client");
+            Main.log("Client entrypoints complete before Options on %s",Thread.currentThread().getName());
+        }
+    }
 
     public static void requireClassicWires(boolean experimental) {
         if (experimental) throw new UnsupportedOperationException(

@@ -2,7 +2,7 @@
 from html import escape
 
 ORIGINS={"we7":"1.7.10","rex12":"1.12.2","arise16":"1.16.5","ctov18":"1.18.2",
-         "null19":"1.19.2","terralith":"1.20.1","cl21":"1.21.1","mvs":"1.21.1"}
+         "null19":"1.19.2","terralith":"1.20.1","cl21":"1.21.1","mvs":"1.21.1","dnt":"1.21.1","incend21":"1.21.1","tt26":"26.4"}
 ROUTES=(
     ("水井","小型高塔水井","/locate structure mvs:small_tower_well"),
     ("村庄","寻找一座小村落","/locate structure #ctov:small_village"),
@@ -12,7 +12,12 @@ ROUTES=(
     ("地牢","前往铸造厂前请准备装备","/locate structure dungeons_arise:foundry"),
     ("末地","切换到末地坐标系定位","/execute in minecraft:the_end run locate biome #nullscape:all_nullscape_biomes"),
 )
-def make_guide(target,version,ids,mods):
+def make_guide(target,version,ids,mods,server):
+    shared=set(server)
+    counts="客户端 "+str(len(ids))+" 个模组　·　服务端 "+str(len(shared))+" 个模组"
+    if target=="26.1.2":
+        cross=sum(target not in mods[k]["game_versions"] for k in ids)
+        counts+=f"　·　其中 {cross} 个原包未标注支持 {target}"
     origins={k:ORIGINS.get(k,target) for k in ids}
     for key in ids:
         if origins[key] not in mods[key]["game_versions"]: raise ValueError((key,origins[key]))
@@ -20,10 +25,15 @@ def make_guide(target,version,ids,mods):
         item=mods[key]
         return ('<li><span>'+escape(origins[key])+'</span><div><a href="https://modrinth.com/project/'+
             escape(item["project_id"])+'/version/'+escape(item["release"])+'" target="_blank" rel="noopener noreferrer">'+
-            escape(item["name"])+'</a><small>'+escape(item["filename"])+'</small></div></li>')
+            escape(item["name"])+'</a>'+(' · 仅客户端' if key not in shared else ' · 运行依赖' if key in {"crl612","msl612","api612"} else '')+'<small>'+escape(item["filename"])+'</small></div></li>')
     rows="".join(map(mod,sorted(ids,key=lambda k:tuple(map(int,origins[k].split("."))))))
     routes="".join('<article><h3>'+escape(name)+'</h3><div><p>'+escape(hint)+'</p><code>'+escape(command)+
                    '</code></div><button type="button">复制</button></article>' for name,hint,command in ROUTES)
+    notes=""
+    if "dnt" in ids:
+        notes+='<p>酒馆模组使用 1.21.1 的 4.4.4 版。原包缺少流浪商人的奖励函数，不能保证该地图奖励。旧版结构的个别装饰池也可能缺失。</p>'
+    if "sodium612" in ids:
+        notes+='<p>客户端包含 Sodium 和 Iris，默认关闭光影。未附带光影包，服务器不加载这两个客户端模组。</p>'
     return '''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>八代远行 · 探索手册</title>
 <style>
@@ -42,7 +52,7 @@ button:hover,button:focus{background:#dcebdd}ul{padding:0}aside{background:#e8ea
 @media(max-width:670px){svg{display:none}article,li{gap:9px}h3{flex-basis:40px}li span{flex-basis:58px}button{padding:8px 9px}}
 </style>
 <header><div><small>LAYERPORT &nbsp; / &nbsp; EXPEDITION</small><h1>八代远行</h1>
-Minecraft '''+escape(target)+'''　·　'''+str(len(ids))+''' 个模组　·　Java 25
+Minecraft '''+escape(target)+'''　·　'''+counts+'''　·　Java 25
 <nav><a href="#start">第一次启动</a><a href="#route">探索路线</a><a href="#files">原包清单</a></nav>
 <svg viewBox="0 0 400 240" aria-hidden="true"><circle cx="266" cy="94" r="52" fill="#ffc85c"/>
 <path fill="#467e6d" d="M0 240V182H33V156H70V133H94V108H113V84H139V60H167V83H188V107H214V132H235V158H260V180H400V240Z"/>
@@ -53,7 +63,7 @@ Minecraft '''+escape(target)+'''　·　'''+str(len(ids))+''' 个模组　·　J
 <main><h2 id="start">第一次启动</h2>
 <p>运行 <b>1-HMCL.cmd</b>，登录正版账号并选择 '''+escape(target)+''' 的 LayerPort 版本。开启版本隔离，使用安装目录内的 <code>runtime\\25\\bin\\javaw.exe</code> 运行游戏。</p>
 <p>运行 <b>2-Demo.cmd</b> 可进入原版限时试玩。独立服务端入口为 <b>3-Server.cmd</b>，默认仅限本机连接。请先阅读并自行确认 <a href="https://www.minecraft.net/zh-hans/eula">Minecraft EULA</a>。</p>
-<aside>请创建新世界，保留原存档备份。此包侧重地形和结构。机械动力请使用独立的 1.21.1 八代工坊。</aside>
+<aside>请创建新世界，保留原存档备份。此包侧重地形和结构。机械动力请使用独立的 1.21.1 八代工坊。'''+notes+'''</aside>
 <h2 id="route">探索路线</h2><p>以下指令供开启命令权限的新世界使用。坐标随种子变化，远处结构请逐一定位，等区块生成后再继续。试玩世界可能没有命令权限。</p>
 '''+routes+'''<h2 id="files">原包清单</h2><p>左侧为本次测试采用的来源版本。点击名称可查看上游发行记录。部分原包适用多个游戏版本。</p>
 <ul>'''+rows+'''</ul><small>LayerPort '''+escape(version)+''' · 详细文件摘要见 mods.lock.json</small>

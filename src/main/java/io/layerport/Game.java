@@ -36,6 +36,11 @@ final class Game {
         this.java = INDEX.getAsJsonObject(version).get("java").getAsInt();
     }
 
+    /** These two releases ship with readable names on both sides. Class and data
+     * schemas still differ, so this is deliberately not a version comparison. */
+    static boolean named26(String id) { return "26.1.2".equals(id) || "26.4".equals(id); }
+    boolean named26() { return named26(version); }
+
     static int javaMajor() {
         String value = System.getProperty("java.specification.version");
         return Integer.parseInt(value.startsWith("1.") ? value.substring(2) : value);

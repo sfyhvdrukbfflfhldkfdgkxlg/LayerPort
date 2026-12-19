@@ -203,7 +203,7 @@ if __name__=="__main__":
     cli.add_argument("--mods",type=Path,default=server.ROOT/".build/originals")
     cli.add_argument("--cache",type=Path,default=server.ROOT/".build/game-cache")
     cli.add_argument("--case",default="create-client",
-                      choices=("create-client","create-jei-client","extruder-20-client","extruder-20-jei-client","transmission-20-client","gearwork-33-client","factory-client","factory-client-24",
+                      choices=("create-client","create-jei-client","extruder-20-client","extruder-20-jei-client","transmission-20-client","gearwork-33-client","crafts-20-client","factory-client","factory-client-24",
                               "create-sodium-client","create-iris-client","create-iris-beta-client",
                               "gearwork-base-client","gearwork-terrain-client","gearwork-28-client",
                               "gearwork-29-client","gearwork-30-client","gearwork-32-client"))

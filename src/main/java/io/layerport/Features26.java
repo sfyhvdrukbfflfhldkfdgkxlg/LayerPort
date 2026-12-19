@@ -152,6 +152,8 @@ final class Features26 {
                     return o.get("state");
                 case "weighted_state_provider": case "randomized_int_state_provider": case "rule_based_state_provider":
                     o.addProperty("type","minecraft:"+type.replace("_state_provider",""));break;
+                case "rotated_block_provider":
+                    o.addProperty("type","minecraft:rotated");break;
                 case "noise_provider": case "dual_noise_provider": case "noise_threshold_provider":
                     o.addProperty("type","minecraft:"+type.replace("_provider",""));break;
                 case "random_offset":
@@ -169,6 +171,10 @@ final class Features26 {
                     codecs=true;o.addProperty("type","layerport:patch");break;
                 case "nether_forest_vegetation":
                     codecs=true;o.addProperty("type","layerport:nether_vegetation");break;
+                case "basalt_columns": case "glowstone_blob": case "twisting_vines": case "weeping_vines":
+                    // The origin test and random scatter are part of the old
+                    // feature, even when an inline placement list is empty.
+                    codecs=true;o.addProperty("type","layerport:"+type);break;
                 case "tree":tree(o);break;
                 case "root_system":
                     if (!o.has("level_test_distance")) o.addProperty("level_test_distance",0);

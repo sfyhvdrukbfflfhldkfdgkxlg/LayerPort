@@ -1,5 +1,19 @@
 # 资料、适用版本和实现依据
 
+## 26.1.2 的数据与客户端边界
+
+### 铸造厂的装饰池
+
+按 Modrinth 的 SHA-512 检查 [1.16.5 锁定版本](../tests/mods.lock.json) 与 [1.18.2](https://modrinth.com/mod/when-dungeons-arise/version/THcw6Yap)、[1.20.1](https://modrinth.com/mod/when-dungeons-arise/version/6hQpx5Tc)、[1.21.1](https://modrinth.com/mod/when-dungeons-arise/version/XIRJSFQ0) 发行文件。解压各自的 `foundry/foundry_corridor_crossing_2.nbt` 后，四份模板都引用 `foundry_corridor_gears` 两次、`foundry_corridor_deco` 七次。四个文件中都找不到前者的拼接池 JSON。1.16.5 的后一个池按权重混合齿轮、悬链和基座，直接替换会改变作者原有的抽取范围。保留原引用，记录两个拼接点的装饰可能缺失。26.1.2 安装版首次生成时记录到四条该池的警告。这个计数与世界种子和走廊分布有关。
+
+### 物品和客户端生命周期
+
+- [26.1.2 发行公告](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-1-2) 与 [26.1 的数据包变更](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-1) 用来定位格式 101.1。时间条件需要明确的世界时钟。旧日夜条件补入主世界时钟，同时保留原周期、区间及已显式指定的时钟。实际代码和数据以锁定的目标游戏为准。
+- [1.21.2 的附魔效果](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-2) 解释了物品损伤与负值修复语义。校验涉及游戏中装备的昼夜对照。此转换让负值在目标版本生效，未复刻旧版负值修复失效的问题。
+- [1.21.4 物品模型](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-4) 改用阈值选择模型。[1.21.5 数据组件](https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-5) 改变了属性修饰符与文本等表示。物品转换使用目标游戏的 DataFixer，模型只接受单一自定义模型数值条件。重叠规则保留最后匹配优先的语义。不能推断的多条件覆盖会明确报错。
+- [Fabric Loader 客户端挂接逻辑](https://github.com/FabricMC/fabric-loader/blob/master/minecraft/src/main/java/net/fabricmc/loader/impl/game/minecraft/patch/EntrypointPatch.java) 用于核对初始化时机。独立加载器按 26.1.2 自身的字段描述符和构造顺序定位，在单例、用户和游戏线程就绪后、选项对象构造前调用客户端入口。未引入另一套启动器。
+- [酒馆 4.4.4 的 NeoForge 发行件](https://modrinth.com/mod/dungeons-and-taverns/version/BYUUUeZA) 为本次原始输入。另核对 [4.6.3](https://modrinth.com/mod/dungeons-and-taverns/version/pdZA8oTu) 的任务商人父节点。后者只提供参照。没有把它的资源替换进 4.4.4，也没有自行添加原包缺失的流浪商人奖励。
+
 本文记录实现用到的上游接口、交叉检查与保守取舍。网页会持续修订，运行可重复性由 [游戏输入](../src/main/resources/games.json)、[第三方库](../libraries.lock.json)、[API 清单](../src/main/resources/neo-api-1.21.1.json) 和 [测试模组锁](../tests/mods.lock.json) 固定。源码分支与文档用于理解行为，发行件中的元数据和实际类签名决定能否链接。许可证与发布范围见 [第三方声明](../THIRD-PARTY-NOTICES.md)。
 
 ## 版本、映射与类加载

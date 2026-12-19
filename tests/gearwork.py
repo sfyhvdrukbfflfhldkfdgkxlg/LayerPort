@@ -24,7 +24,7 @@ def prepare_rooms(s):
 
 
 def attribute_prefix(version):
-    return {"1.21.1":"minecraft:generic.","26.4":"minecraft:"}[version]
+    return {"1.21.1":"minecraft:generic.","26.4":"minecraft:","26.1.2":"minecraft:"}[version]
 
 
 def old_mob(s,boot,version="1.21.1"):

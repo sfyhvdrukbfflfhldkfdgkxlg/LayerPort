@@ -25,7 +25,7 @@ final class EraRules implements Opcodes {
         this.loader = host.loader;
         this.mod = mod;
         this.target = host.game.version;
-        this.modern = target.equals("26.4");
+        this.modern = host.game.named26();
     }
 
     private String singleConstructor(String owner) {
@@ -211,9 +211,9 @@ final class EraRules implements Opcodes {
         boolean commands = owner.equals(symbols.hostClass(COMMANDS+"Commands"));
         boolean changed = MendingRules.adapt(node,owner,symbols);
         if (modern && ValueRules.adapt(node,owner)) changed=true;
-        if (modern && CommandRules.predicates(node)) changed=true;
-        if (modern && Registration26.suggestions(node)) changed=true;
-        if (modern && (commands || owner.equals(WireRules.WIRE))) {
+        if (target.equals("26.4") && CommandRules.predicates(node)) changed=true;
+        if (target.equals("26.4") && Registration26.suggestions(node)) changed=true;
+        if (target.equals("26.4") && (commands || owner.equals(WireRules.WIRE))) {
             Map<String,String> refs=injections==null ? Collections.emptyMap() :
                     injections.selectors.getOrDefault(node.name,Collections.emptyMap());
             if (commands && Registration26.adapt(node,refs)) changed=true;
@@ -224,8 +224,8 @@ final class EraRules implements Opcodes {
             if ((target.equals("1.21.1") || modern) && calls121(m,symbols)) changed = true;
             // HeightRules introduces the old exclusive-height calls. Lower them next.
             if (mod.source.equals("1.16.5") && HeightRules.adapt(m,symbols)) changed = true;
-            if (modern && CommandRules.adapt(m)) changed=true;
-            if (modern && wires.calls(m)) changed=true;
+            if (modern && CommandRules.adapt(m,target.equals("26.4"))) changed=true;
+            if (target.equals("26.4") && wires.calls(m)) changed=true;
             if (invocationKinds(m)) changed = true;
         }
         if (wires.classic) runtime.classicWires=true;

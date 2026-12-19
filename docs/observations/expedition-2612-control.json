@@ -1,0 +1,2085 @@
+{
+  "id": "expedition-2612-control",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.5.116",
+      "detected_id": "chunky",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.1",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "1.5.116",
+      "key": "chunk612",
+      "name": "Chunky-Fabric-1.5.116.jar",
+      "project": "Chunky",
+      "release": "4TTPJJVn",
+      "role": "original",
+      "sha256": "defe9b02f3ec5040f5cdc5bb39fb5332564313585073f58e8a81e55b27f20e3e"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "4.1.1-fabric-26.1.2",
+      "detected_id": "moogs_structures",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.1.0 <26.2.0",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "4.1.1+fabric",
+      "key": "msl612",
+      "name": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "wUVoyhvX",
+      "role": "original",
+      "sha256": "39f28461f2e8abd3c916c012074780f61b063ebf61cccda1025bfeb9df84ccd6"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.1.2-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.1,)",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "3.1.13",
+      "key": "crl612",
+      "name": "cristellib-neoforge-26.1.2-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "WWbbl4Rn",
+      "role": "original",
+      "sha256": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf"
+    },
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "5.2.0+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "5.2.0",
+      "key": "tav612",
+      "name": "dungeons-and-taverns-5.2.0.jar",
+      "project": "Dungeons and Taverns",
+      "release": "Su1qplQ7",
+      "role": "original",
+      "sha256": "d15dc2d153140b94d82d4b4bab2cfba8a511aecb490e84a7a5e10424bf0020ae"
+    },
+    {
+      "catalog_games": [
+        "26.1.2",
+        "26.1.1",
+        "26.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.155.5+26.1.2",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.1-",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "0.155.5+26.1.2",
+      "key": "api612",
+      "name": "fabric-api-0.155.5+26.1.2.jar",
+      "project": "Fabric API",
+      "release": "eWibLX0f",
+      "role": "original",
+      "sha256": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "26.1",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">26.0",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "26.1+v260402",
+      "key": "carpet612",
+      "name": "fabric-carpet-26.1+v260402.jar",
+      "project": "Carpet",
+      "release": "ygtmLbO3",
+      "role": "original",
+      "sha256": "59bd225d12423a7d7a635ca0c94fa786f97ccebb116922b16d76072da4ee67e7"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 25,
+  "limitations": "早期构建，非安装器清单。未覆盖全部群系和结构。",
+  "loader_sha256": "1e2def0e3e2a44f0aadefc72a1ebfd7766cb65ab16cb616d927cedb479bb5b9e",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        18062,
+        19835,
+        6947,
+        3049,
+        20051,
+        31947,
+        52632,
+        81899
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 1059,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_ANCHORS_VERIFIED": 1,
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_CTOV_LOOT_VERIFIED": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_HIVE_11_5": 1,
+        "LP_HIVE_11_7": 1,
+        "LP_HIVE_11_9": 1,
+        "LP_HIVE_5_5": 1,
+        "LP_HIVE_5_7": 1,
+        "LP_HIVE_5_9": 1,
+        "LP_HIVE_7_5": 1,
+        "LP_HIVE_9_5": 1,
+        "LP_LOOPBACK_775": 3,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_PREGEN_CHECKED": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WE6_PROTECTED": 1,
+        "LP_WE6_REDO": 1,
+        "LP_WE6_REPLACE": 1,
+        "LP_WE6_SHAPE": 1,
+        "LP_WE6_UNDO": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "a3cb31d9eb3a27ef632baf51f0a030c9c20f5d16b06c356e7ccc2d4003a20e02",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 750 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=60 active=53 scan=1269 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=60 active=53 scan=1269 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 18552 ms",
+        "[LayerPort] exit after 585393 ms, inspected=6434 modified=1579 transform=4934.20 ms",
+        "[LayerPort] mixin audit applications=479 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:47:04] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:49:41] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 18062ms or 361 ticks behind",
+        "[02:50:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 19835ms or 396 ticks behind",
+        "[02:50:43] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6947ms or 138 ticks behind"
+      ],
+      "warnings": 14
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        2254
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 1088,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_ANCHORS_VERIFIED": 1,
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_CTOV_LOOT_VERIFIED": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_LOOPBACK_775": 3,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_PREGEN_CHECKED": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WE6_NEW_UNDO": 1,
+        "LP_WE6_PERSISTED": 1,
+        "LP_WE6_REOPEN": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "9e9b19ae3ed26d42c2d35fc41fab1607cac011298b6cbd659da2a07606fad08c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 1073 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=60 active=53 scan=1877 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=60 active=53 scan=1877 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 24347 ms",
+        "[LayerPort] exit after 197452 ms, inspected=6264 modified=1571 transform=6091.32 ms",
+        "[LayerPort] mixin audit applications=474 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:56:57] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:59:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2254ms or 45 ticks behind"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {
+    "anchors-0": [
+      {
+        "anchor": [
+          73,
+          217,
+          74
+        ],
+        "facing": 2,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          68,
+          225,
+          73
+        ],
+        "facing": 5,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          69,
+          233,
+          68
+        ],
+        "facing": 3,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          74,
+          241,
+          69
+        ],
+        "facing": 4,
+        "item": "minecraft:clock"
+      }
+    ],
+    "anchors-1": [
+      {
+        "anchor": [
+          73,
+          217,
+          74
+        ],
+        "facing": 2,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          68,
+          225,
+          73
+        ],
+        "facing": 5,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          69,
+          233,
+          68
+        ],
+        "facing": 3,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          74,
+          241,
+          69
+        ],
+        "facing": 4,
+        "item": "minecraft:clock"
+      }
+    ],
+    "anchors-disk": [
+      {
+        "anchor": [
+          73,
+          217,
+          74
+        ],
+        "facing": 2,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          68,
+          225,
+          73
+        ],
+        "facing": 5,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          69,
+          233,
+          68
+        ],
+        "facing": 3,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          74,
+          241,
+          69
+        ],
+        "facing": 4,
+        "item": "minecraft:clock"
+      }
+    ],
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "editor-0": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "excavation-0": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:ancient_debris",
+          1
+        ],
+        [
+          "minecraft:crying_obsidian",
+          3
+        ],
+        [
+          "minecraft:diamond_chestplate",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:gold_block",
+          4
+        ],
+        [
+          "minecraft:gold_ingot",
+          29
+        ],
+        [
+          "minecraft:netherite_ingot",
+          1
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:quartz",
+          16
+        ]
+      ]
+    },
+    "excavation-1": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:ancient_debris",
+          1
+        ],
+        [
+          "minecraft:crying_obsidian",
+          3
+        ],
+        [
+          "minecraft:diamond_chestplate",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:gold_block",
+          4
+        ],
+        [
+          "minecraft:gold_ingot",
+          29
+        ],
+        [
+          "minecraft:netherite_ingot",
+          1
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:quartz",
+          16
+        ]
+      ]
+    },
+    "hives-0": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-1": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-disk": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      }
+    },
+    "illusioner-0": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-1": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-disk": {
+      "minecraft:gravity": 0.08,
+      "minecraft:movement_speed": 0.5
+    },
+    "locations-0": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 6,
+              "materials": [
+                "minecraft:jungle_log"
+              ]
+            },
+            "bounds": [
+              8,
+              72,
+              -62,
+              8,
+              72,
+              -57
+            ],
+            "first": "additionalstructures:jungle_log",
+            "layout_sha256": "d217de236bf1de8b063d325e16e5b00c8bff66107abceb859dd282c2f52830f9",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": -64
+      },
+      "ctov": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#ctov:small_village",
+        "starts": {
+          "ctov:small/village_swamp": {
+            "blocks": {
+              "matched": 456,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:crimson_planks",
+                "minecraft:crimson_stairs",
+                "minecraft:dark_oak_planks",
+                "minecraft:dark_oak_stairs",
+                "minecraft:lantern",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_log",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_stairs",
+                "minecraft:stone_bricks"
+              ]
+            },
+            "bounds": [
+              4,
+              70,
+              400,
+              16,
+              83,
+              412
+            ],
+            "expanded": [
+              [
+                1,
+                17,
+                2
+              ],
+              [
+                4,
+                17,
+                2
+              ],
+              [
+                17,
+                17,
+                2
+              ],
+              [
+                21,
+                17,
+                2
+              ],
+              [
+                22,
+                5,
+                3
+              ],
+              [
+                42,
+                5,
+                3
+              ],
+              [
+                44,
+                5,
+                3
+              ],
+              [
+                47,
+                5,
+                3
+              ],
+              [
+                48,
+                17,
+                2
+              ],
+              [
+                59,
+                17,
+                2
+              ],
+              [
+                61,
+                17,
+                2
+              ]
+            ],
+            "first": "ctov:village/swamp/town_center",
+            "layout_sha256": "818740fc377e879b72a51e4f8e52afcac0aa7267ff7737d68e33d47927975066",
+            "pieces": 132
+          }
+        },
+        "status": "minecraft:full",
+        "x": 16,
+        "y": null,
+        "z": 400
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      },
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              110,
+              -595,
+              -543,
+              116,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "d25a0f95d0909ee7a7b66fa50686cad4b54b1d83c6faf6d18990413ff2c3ecdd",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      },
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_acacia": {
+            "blocks": {
+              "matched": 1203,
+              "materials": [
+                "minecraft:acacia_door",
+                "minecraft:acacia_fence",
+                "minecraft:acacia_log",
+                "minecraft:acacia_planks",
+                "minecraft:acacia_slab",
+                "minecraft:acacia_stairs",
+                "minecraft:acacia_wood",
+                "minecraft:bell",
+                "minecraft:brown_wall_banner",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:melon",
+                "minecraft:orange_candle",
+                "minecraft:orange_terracotta",
+                "minecraft:red_bed",
+                "minecraft:red_terracotta",
+                "minecraft:smoker",
+                "minecraft:stripped_acacia_log",
+                "minecraft:terracotta",
+                "minecraft:torch",
+                "minecraft:wall_torch",
+                "minecraft:yellow_terracotta"
+              ]
+            },
+            "bounds": [
+              112,
+              78,
+              128,
+              128,
+              92,
+              146
+            ],
+            "first": "nova_structures:tavern/tavern_house_acacia",
+            "layout_sha256": "2035e6a9255149867071dde27f2a9fd7b9eb5f9bdace9218c010c31751ce8dd8",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      },
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      },
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      },
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:exclusives/village_mediterranean": {
+            "blocks": {
+              "matched": 987,
+              "materials": [
+                "minecraft:andesite",
+                "minecraft:bell",
+                "minecraft:birch_stairs",
+                "minecraft:brewing_stand",
+                "minecraft:brick_slab",
+                "minecraft:brick_stairs",
+                "minecraft:bricks",
+                "minecraft:cake",
+                "minecraft:chest",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:dark_oak_fence",
+                "minecraft:dark_oak_planks",
+                "minecraft:diorite_wall",
+                "minecraft:flower_pot",
+                "minecraft:flowering_azalea_leaves",
+                "minecraft:grass_block",
+                "minecraft:hopper",
+                "minecraft:lantern",
+                "minecraft:oak_wall_sign",
+                "minecraft:orange_wool",
+                "minecraft:polished_andesite",
+                "minecraft:polished_andesite_stairs",
+                "minecraft:polished_diorite",
+                "minecraft:polished_diorite_stairs",
+                "minecraft:potted_azalea_bush",
+                "minecraft:quartz_block",
+                "minecraft:quartz_bricks",
+                "minecraft:quartz_pillar",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:red_carpet",
+                "minecraft:smooth_quartz",
+                "minecraft:spruce_door",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:white_stained_glass_pane",
+                "minecraft:white_wool"
+              ]
+            },
+            "bounds": [
+              -304,
+              95,
+              272,
+              -280,
+              111,
+              294
+            ],
+            "expanded": [
+              [
+                5,
+                6,
+                2
+              ],
+              [
+                18,
+                6,
+                2
+              ],
+              [
+                22,
+                6,
+                2
+              ],
+              [
+                23,
+                6,
+                2
+              ],
+              [
+                37,
+                6,
+                2
+              ],
+              [
+                45,
+                10,
+                2
+              ],
+              [
+                60,
+                6,
+                2
+              ],
+              [
+                62,
+                6,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/exclusives/mediterranean/town_centers/med_meeting_point_1",
+            "layout_sha256": "d5b1dc31c22b82fe14c4d11c7406297d8c54dfb8b720484c0c72e054c65ca91a",
+            "pieces": 74
+          }
+        },
+        "status": "minecraft:full",
+        "x": -304,
+        "y": null,
+        "z": 272
+      }
+    },
+    "locations-1": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 6,
+              "materials": [
+                "minecraft:jungle_log"
+              ]
+            },
+            "bounds": [
+              8,
+              72,
+              -62,
+              8,
+              72,
+              -57
+            ],
+            "first": "additionalstructures:jungle_log",
+            "layout_sha256": "d217de236bf1de8b063d325e16e5b00c8bff66107abceb859dd282c2f52830f9",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": -64
+      },
+      "ctov": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#ctov:small_village",
+        "starts": {
+          "ctov:small/village_swamp": {
+            "blocks": {
+              "matched": 456,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:crimson_planks",
+                "minecraft:crimson_stairs",
+                "minecraft:dark_oak_planks",
+                "minecraft:dark_oak_stairs",
+                "minecraft:lantern",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_log",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_stairs",
+                "minecraft:stone_bricks"
+              ]
+            },
+            "bounds": [
+              4,
+              70,
+              400,
+              16,
+              83,
+              412
+            ],
+            "expanded": [],
+            "first": "ctov:village/swamp/town_center",
+            "layout_sha256": "818740fc377e879b72a51e4f8e52afcac0aa7267ff7737d68e33d47927975066",
+            "pieces": 132
+          }
+        },
+        "status": "minecraft:full",
+        "x": 16,
+        "y": null,
+        "z": 400
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      },
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              110,
+              -595,
+              -543,
+              116,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "d25a0f95d0909ee7a7b66fa50686cad4b54b1d83c6faf6d18990413ff2c3ecdd",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      },
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_acacia": {
+            "blocks": {
+              "matched": 1203,
+              "materials": [
+                "minecraft:acacia_door",
+                "minecraft:acacia_fence",
+                "minecraft:acacia_log",
+                "minecraft:acacia_planks",
+                "minecraft:acacia_slab",
+                "minecraft:acacia_stairs",
+                "minecraft:acacia_wood",
+                "minecraft:bell",
+                "minecraft:brown_wall_banner",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:melon",
+                "minecraft:orange_candle",
+                "minecraft:orange_terracotta",
+                "minecraft:red_bed",
+                "minecraft:red_terracotta",
+                "minecraft:smoker",
+                "minecraft:stripped_acacia_log",
+                "minecraft:terracotta",
+                "minecraft:torch",
+                "minecraft:wall_torch",
+                "minecraft:yellow_terracotta"
+              ]
+            },
+            "bounds": [
+              112,
+              78,
+              128,
+              128,
+              92,
+              146
+            ],
+            "first": "nova_structures:tavern/tavern_house_acacia",
+            "layout_sha256": "2035e6a9255149867071dde27f2a9fd7b9eb5f9bdace9218c010c31751ce8dd8",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      },
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      },
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      },
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:exclusives/village_mediterranean": {
+            "blocks": {
+              "matched": 987,
+              "materials": [
+                "minecraft:andesite",
+                "minecraft:bell",
+                "minecraft:birch_stairs",
+                "minecraft:brewing_stand",
+                "minecraft:brick_slab",
+                "minecraft:brick_stairs",
+                "minecraft:bricks",
+                "minecraft:cake",
+                "minecraft:chest",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:dark_oak_fence",
+                "minecraft:dark_oak_planks",
+                "minecraft:diorite_wall",
+                "minecraft:flower_pot",
+                "minecraft:flowering_azalea_leaves",
+                "minecraft:grass_block",
+                "minecraft:hopper",
+                "minecraft:lantern",
+                "minecraft:oak_wall_sign",
+                "minecraft:orange_wool",
+                "minecraft:polished_andesite",
+                "minecraft:polished_andesite_stairs",
+                "minecraft:polished_diorite",
+                "minecraft:polished_diorite_stairs",
+                "minecraft:potted_azalea_bush",
+                "minecraft:quartz_block",
+                "minecraft:quartz_bricks",
+                "minecraft:quartz_pillar",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:red_carpet",
+                "minecraft:smooth_quartz",
+                "minecraft:spruce_door",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:white_stained_glass_pane",
+                "minecraft:white_wool"
+              ]
+            },
+            "bounds": [
+              -304,
+              95,
+              272,
+              -280,
+              111,
+              294
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/exclusives/mediterranean/town_centers/med_meeting_point_1",
+            "layout_sha256": "d5b1dc31c22b82fe14c4d11c7406297d8c54dfb8b720484c0c72e054c65ca91a",
+            "pieces": 74
+          }
+        },
+        "status": "minecraft:full",
+        "x": -304,
+        "y": null,
+        "z": 272
+      }
+    },
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "cd3888e37fd1c7b394cb979974a67bc111f503c38696e0f9408e4660da773952",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "24b179e066f165c61289fc015e251159e09dfce60f7a543caf04def1022720ae",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "scarpet-0": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "scarpet-1": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "status-0": {
+      "ping_ms": 0.978,
+      "players": 0,
+      "version": {
+        "name": "26.1.2",
+        "protocol": 775
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.626,
+      "players": 0,
+      "version": {
+        "name": "26.1.2",
+        "protocol": 775
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            20
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            18
+          ],
+          [
+            "minecraft:salmon",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-1": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            20
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            18
+          ],
+          [
+            "minecraft:salmon",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-disk": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            20
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            18
+          ],
+          [
+            "minecraft:salmon",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            8
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ]
+      ],
+      "table": "minecraft:chests/village/village_plains_house"
+    },
+    "treasure-0": {
+      "minecraft:arrow": 35,
+      "minecraft:bow": 2,
+      "minecraft:crossbow": 2,
+      "minecraft:iron_sword": 2
+    },
+    "treasure-1": {
+      "minecraft:arrow": 35,
+      "minecraft:bow": 2,
+      "minecraft:crossbow": 2,
+      "minecraft:iron_sword": 2
+    }
+  },
+  "plan": {
+    "archives": 60,
+    "backports": {
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures2612",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 26.1.2，原约束 [26.3,)",
+          "原包 26.4 → 26.1.2，保留 837 个模板，迁移结构、处理器、战利品和草丛分布至 101.1",
+          "26.4 -> 26.1.2 t_and_t convertedJson=71 originalTemplates=837",
+          "使用 Fabric Resource Loader 挂载此模组的目标版本资源"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "b5a48c06ce6fccc602a6c5e647e0208d2bdb4f998b33167f830470fe872bdc1a",
+    "discoveryMs": 1877,
+    "errors": [],
+    "order": [
+      "additionalstructures",
+      "carpet",
+      "clumps",
+      "cristellib",
+      "ctov",
+      "dungeons_arise",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "fabric-api",
+      "chunky",
+      "fabric-api-base",
+      "fabric-biome-api-v1",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-debug-api-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-content-registries-v0",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "mixinextras",
+      "moogs_structures",
+      "mr_dungeons_andtaverns",
+      "mvs",
+      "nullscape",
+      "t_and_t",
+      "terralith",
+      "worldedit"
+    ],
+    "sha256": "5cd2ce2894081fa8e660840ab20ab5bfe8ead66ec0941d28e57d20c7b67c403b",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "combined.voyager",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9c54ef45c21b0f1d845c9add2e1548dacc356193338af1a42c644d0fa7e63759",
+      "ready_s": 143.578,
+      "total_s": 587.375
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "aa9bfeb2f25308c4e26ac54ba932a36c90b955c9e26f5bf1f0cec188807cc4c1",
+      "ready_s": 164.125,
+      "total_s": 199.265
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "15 个原包的早期对照，使用目标版酒馆、Carpet 与 Chunky，核对八处地形和结构、预生成与重启。",
+  "source_trial_sha256": "87cbc7f14cb2920360960aac4e71ace0dae9f93b55cd0f909873c0ca7d9329b9",
+  "status": "passed",
+  "target": "26.1.2"
+}

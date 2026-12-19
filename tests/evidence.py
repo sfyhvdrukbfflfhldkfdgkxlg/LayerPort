@@ -16,7 +16,7 @@ LOCKS = {mod["sha256"]:key for key,mod in LOCK.items()}
 HASH = re.compile("[0-9a-f]{64}")
 GOOD = {"passed", "verified-types", "verified-registries", "verified-graphics-probe", "verified-menus",
         "verified-ponder", "verified-live", "verified-exploration"}
-MEASUREMENTS = re.compile(r"(?:kinetics|industry|extensions|digital|status|terrain|endurance|factory|network|storage|materials|orbs|mending|transmission|editor|locations|chunky|excavation|scarpet|illusioner|hives|towns|inferno|treasure|anchors|thermal)-\d+\.json|gametests\.json")
+MEASUREMENTS = re.compile(r"(?:kinetics|industry|extensions|digital|status|terrain|endurance|factory|network|storage|materials|orbs|mending|transmission|editor|locations|chunky|excavation|scarpet|illusioner|hives|towns|inferno|treasure|anchors|thermal|keys|sunlight)-\d+\.json|gametests\.json")
 ERROR = re.compile(r"/(?:ERROR|FATAL)\]|^\d{4}-\d\d-\d\d .* ERROR |^Exception in thread |Failed to reload|An unexpected error occurred trying to execute")
 MARKER = re.compile(r"(?<!\w)LP_[A-Z][A-Z_0-9]{2,}\b")
 STATS = re.compile(r"\[LayerPort\] (?:exit after|mixin audit|launch |verified \d|LayerPort named host|metadata-resolved|linked |converted )")
@@ -158,6 +158,8 @@ def export_trial(base, name, scope, limitations, runtime=None, probe=None):
         saved=region.chunk(world,x,z)
         require(saved.get("status",saved.get("Status"))==info["status"],name+" changed demo spawn")
         public["observations"]["demo26"]=info
+        if "rendering" in original:
+            public["observations"]["rendering"]=scrub(original["rendering"])
         if "towns" in original:
             import towns
             config=original["towns"]
@@ -182,6 +184,10 @@ def export_trial(base, name, scope, limitations, runtime=None, probe=None):
     if public.get("runs") and public["status"]=="passed":
         last=len(public["runs"])-1
         final=public["observations"]
+        if "keys-0" in final:
+            import tavern
+            final["keys-disk"]=tavern.chest(base/"world")
+            require(final["keys-disk"]==final[f"keys-{last}"],name+" changed vault keys after shutdown")
         if "towns-0" in final:
             import towns
             final["towns-disk"]=towns.stored(base/"world")
@@ -267,6 +273,17 @@ def validate(record):
     require(not any(log["errors"] for log in record["logs"].values()),name+" unreviewed log errors")
     if status=="passed":
         require(record.get("runs"),name+" missing runs")
+        if record["target"]=="26.1.2" and any(i["key"]=="dnt" for i in record["inputs"]) and \
+                record.get("probe") in ("tavern.probe","combined.cross"):
+            import tavern
+            obs=record["observations"]
+            require(len(record["runs"])==2 and obs["keys-0"]==obs["keys-1"]==obs["keys-disk"],name+" missing vault keys after restart")
+            tavern.check(obs["keys-0"])
+            if record["probe"]=="tavern.probe":
+                lighting=obs["sunlight-0"]
+                markers=record["logs"]["boot-0.log"]["markers"]
+                require(lighting["night"]==100 and 0<lighting["day"]<100 and lighting["ticks"]>=0 and
+                        markers["LP_GUARDIAN_GEAR"]==1 and markers["LP_SUN_REPAIRED"]==1,name+" missing enchantment evidence")
         for i,run in enumerate(record["runs"]):
             logfile=record["logs"][f"boot-{i}.log"]
             require(run["exit"]==0 and not run["errors"] and logfile["shutdown"] and
@@ -309,12 +326,24 @@ def validate(record):
                         summary in record["events"] and HASH.fullmatch(entry["settings_sha256"]) and
                         (forest or "cristellib:runtime_pack" in packs and
                          packs.index(static)<packs.index("cristellib:runtime_pack")),name+" town registry changed")
-            require(record["target"]=="26.4" and world["data_version"]==5136 and
+            client_keys={row["key"] for row in record["inputs"]}
+            if "sodium612" in client_keys:
+                info=record["observations"]["rendering"]
+                samples=[re.fullmatch(r"RENDER (world|later) chunks=(\d+) iris=(true|false) shader=(true|false) marks=(\d+)",s)
+                         for s in record["events"] if s.startswith("RENDER ")]
+                require(all(samples) and [s[1] for s in samples]==["world","later"] and
+                        info["visible"]==[int(s[2]) for s in samples] and info["visible"][-1]>0 and
+                        info["markers"]==[int(s[5]) for s in samples] and
+                        all((s[3]=="true")==info["iris"]==("iris612" in client_keys) and
+                            (s[4]=="true")==info["shaders"]==(int(s[5])>=185) and 0<=int(s[5])<=192
+                            for s in samples),name+" invalid world renderer samples")
+            require(record["target"] in ("26.1.2","26.4") and
+                    world["data_version"]=={"26.1.2":4790,"26.4":5136}[record["target"]] and
                     not world["commands"] and world["status"]=="minecraft:full" and
                     HASH.fullmatch(world["level_sha256"]) and world["end"]-world["start"]>=100 and
                     world["time"]>=world["start"]+100 and "WINDOW hidden" in record["events"] and
                     "CLICK menu.playdemo" in record["events"] and record["logs"]["verify.log"]["shutdown"],
-                    name+" incomplete 26.4 demo session")
+                    name+" incomplete 26.x demo session")
             frames=[re.fullmatch(r"FRAME (\w+) (\d+)x(\d+) colors=(\d+) sha256=([a-f0-9]{64})",s)
                     for s in record["events"] if s.startswith("FRAME ")]
             require(all(frames) and [x[1] for x in frames]==["title","world","later"] and
@@ -333,7 +362,7 @@ def validate(record):
                         and all(int(stats[k])>0 for k in ("textures","pixels","colors","delta")),
                         name+" missing GPU measurements")
     if record.get("probe","").startswith(("terrain_versions.","towns.")) or record.get("probe") in (
-            "gearwork.probe","gearwork.dungeons","gearwork.excavation","combined.voyager","inferno.probe"):
+            "gearwork.probe","gearwork.dungeons","gearwork.excavation","combined.voyager","combined.cross","inferno.probe"):
         validate_terrain(record)
     if record.get("probe")=="extrusion.probe":
         import extrusion
@@ -491,7 +520,7 @@ def validate_terrain(record):
     probe=record["probe"]
     keys={x["key"] for x in record["inputs"]}
     targets={"terrain_versions.probe":terrain.GROUP,"terrain_versions.legacy":(terrain.REX,),
-             "gearwork.dungeons":(terrain.FOUNDRY,),"combined.voyager":(terrain.MVS,),
+             "gearwork.dungeons":(terrain.FOUNDRY,),"combined.voyager":(terrain.MVS,),"combined.cross":(terrain.MVS,),
              "gearwork.excavation":(terrain.REX,terrain.FOUNDRY),
              "terrain_versions.village":(terrain.GROUP[1],),"terrain_versions.end":(terrain.GROUP[3],),
              "terrain_versions.skylands":(terrain.GROUP[2],),"terrain_versions.tavern":(terrain.TAVERN,),
@@ -499,14 +528,14 @@ def validate_terrain(record):
              "inferno.probe":(terrain.TOWER,),
              "terrain_versions.dungeons":(terrain.FOUNDRY,),"terrain_versions.voyager":(terrain.MVS,),
              "gearwork.probe":terrain.GROUP+(terrain.REX,terrain.FOUNDRY)}[probe]
-    if probe=="combined.voyager":
+    if probe in ("combined.voyager","combined.cross"):
         if "rex12" in keys:
             targets=terrain.GROUP+(terrain.REX,terrain.FOUNDRY,terrain.TAVERN)
         elif "tav26" in keys:
             targets=(terrain.MVS,terrain.GROUP[1],terrain.TAVERN)
         elif "ctov18" in keys and "null19" in keys:
             targets=terrain.GROUP
-    if probe in ("gearwork.probe","combined.voyager") and "tt26" in keys:
+    if probe in ("gearwork.probe","combined.voyager","combined.cross") and "tt26" in keys:
         targets+=(terrain.TOWN,)
     if probe=="gearwork.probe" and "incend21" in keys:
         targets+=(terrain.TOWER,)
@@ -528,12 +557,12 @@ def validate_terrain(record):
                     require(structure.startswith(key+":") and p["pieces"]>0 and
                             HASH.fullmatch(p["layout_sha256"]),name+" structure "+structure)
                     if key in ("mvs","ctov","dungeons_arise","nova_structures","towns_and_towers","incendium") or (
-                            key=="additionalstructures" and record["target"]=="26.4"):
+                            key=="additionalstructures" and record["target"] in ("26.1.2","26.4")):
                         require(p["blocks"]["matched"]>0 and p["blocks"]["materials"],name+" no matching blocks")
                     if key in ("ctov","dungeons_arise"):
                         require(p["pieces"]>1,name+" missing attached pieces")
     terrain.compare(copy.deepcopy(obs["locations-0"]),obs["locations-1"])
-    if "towns-0" in obs or (probe in ("gearwork.probe","combined.voyager") and "tt26" in keys) or probe.startswith("towns."):
+    if "towns-0" in obs or (probe in ("gearwork.probe","combined.voyager","combined.cross") and "tt26" in keys) or probe.startswith("towns."):
         import towns
         fresh=obs["towns-0"]
         changed=probe=="towns.changed"
@@ -551,7 +580,12 @@ def validate_terrain(record):
             require({"tt26","crl26"}<=keys and adapters["cristellib"]["bytecode"]==69 and
                     adapters["t_and_t"]["source"]=="26.4" and adapters["cristellib"]["source"]=="26.4",
                     name+" missing original 26.4 pair")
-            if "anchors-0" in obs or probe=="gearwork.probe":
+        if record["target"]=="26.1.2" and "tt26" in keys:
+            port=record["plan"]["backports"]["t_and_t"]
+            require(port["source"]=="26.4" and port["method"]=="structures2612" and "crl612" in keys,
+                    name+" missing structure conversion")
+        if record["target"] in ("26.1.2","1.21.1"):
+            if "anchors-0" in obs or probe=="gearwork.probe" or record["target"]=="26.1.2":
                 require(obs["anchors-0"]==obs["anchors-1"]==obs["anchors-disk"]==towns.expected_frames(),
                         name+" misplaced clock frame")
                 for i in range(2):
@@ -563,7 +597,7 @@ def validate_terrain(record):
                 {k:v for k,v in loot.items() if k!="minecraft:arrow"}==
                 {"minecraft:bow":2,"minecraft:crossbow":2,"minecraft:iron_sword":2},name+" invalid village loot")
     if "illusioner-0" in obs or probe=="gearwork.dungeons":
-        prefix={"1.21.1":"minecraft:generic.","26.4":"minecraft:"}[record["target"]]
+        prefix={"1.21.1":"minecraft:generic.","26.1.2":"minecraft:","26.4":"minecraft:"}[record["target"]]
         require(obs["illusioner-0"]==obs["illusioner-1"] and
                 obs["illusioner-0"]["original"]=={"forge:entity_gravity":.08,"minecraft:generic.movement_speed":.5} and
                 obs["illusioner-disk"]==obs["illusioner-0"]["target"]==

@@ -34,6 +34,9 @@ public final class ForgeNetwork {
         private boolean handled;
         private Context(IPayloadContext payload) { this.payload=payload; }
         public void setPacketHandled(boolean success) { handled=success; }
+        public java.util.concurrent.CompletableFuture<Void> enqueueWork(Runnable task) {
+            return payload.enqueueWork(task);
+        }
         public ServerPlayer getSender() {
             if (!(payload.player() instanceof ServerPlayer player))
                 throw new IllegalStateException("Expected a server-bound play payload");
@@ -51,6 +54,12 @@ public final class ForgeNetwork {
             return true;
         }
     }
+
+    public interface LegacyPayload extends CustomPacketPayload {
+        @Override default Type<? extends CustomPacketPayload> type() { return typeOf(this); }
+    }
+    public interface Serverbound extends LegacyPayload {}
+    public interface Clientbound extends LegacyPayload {}
 
     public static CustomPacketPayload.Type<? extends CustomPacketPayload> typeOf(CustomPacketPayload payload) {
         Message<?> binding=MESSAGES.get(payload.getClass());
@@ -93,6 +102,20 @@ public final class ForgeNetwork {
             return new MessageBuilder<>(this,type,index,Objects.requireNonNull(flow));
         }
 
+        // The old overload omits direction. Only accept classes whose actual
+        // send sites were checked and marked when upgrading the Forge jar.
+        public <T extends LegacyPayload> MessageBuilder<T> registerMessage(int index,Class<T> type,
+                BiConsumer<T,FriendlyByteBuf> encoder,Function<FriendlyByteBuf,T> decoder,
+                BiConsumer<T,Supplier<Context>> handler) {
+            boolean toServer=Serverbound.class.isAssignableFrom(type);
+            if (toServer==Clientbound.class.isAssignableFrom(type))
+                throw new IllegalArgumentException("Unresolved play direction "+type);
+            MessageBuilder<T> binding=messageBuilder(type,index,toServer?Direction.PLAY_TO_SERVER:Direction.PLAY_TO_CLIENT)
+                    .encoder(encoder).decoder(decoder).consumerMainThread(handler);
+            binding.add();
+            return binding;
+        }
+
         void register(RegisterPayloadHandlersEvent event) {
             if (messages.isEmpty() || sealed) throw new IllegalStateException("Invalid channel state "+id);
             sealed=true;
@@ -114,6 +137,10 @@ public final class ForgeNetwork {
 
         public void send(Distributor.PacketTarget target,Object value) {
             var packet=check(value,Direction.PLAY_TO_CLIENT);
+            if (target.player!=null) {
+                net.neoforged.neoforge.network.PacketDistributor.sendToPlayer(target.player,packet);
+                return;
+            }
             var point=target.point;
             var world=Objects.requireNonNull(ServerLifecycleHooks.getCurrentServer().getLevel(point.world));
             net.neoforged.neoforge.network.PacketDistributor.sendToPlayersNear(world,null,point.x,point.y,point.z,
@@ -163,15 +190,21 @@ public final class ForgeNetwork {
 
     public static final class Distributor {
         public static final Distributor NEAR=new Distributor();
+        public static final Distributor PLAYER=new Distributor();
         private Distributor() {}
         public record TargetPoint(double x,double y,double z,double distance,ResourceKey<Level> world) {
             public static Supplier<TargetPoint> p(double x,double y,double z,double distance,ResourceKey<Level> world) {
                 return () -> new TargetPoint(x,y,z,distance,world);
             }
         }
-        public record PacketTarget(TargetPoint point) {}
-        public PacketTarget with(Supplier<TargetPoint> location) {
-            return new PacketTarget(Objects.requireNonNull(location.get()));
+        public record PacketTarget(TargetPoint point,ServerPlayer player) {
+            public PacketTarget {
+                if ((point==null)==(player==null)) throw new IllegalArgumentException("Expected a single distribution target");
+            }
+        }
+        public PacketTarget with(Supplier<?> location) {
+            Object value=Objects.requireNonNull(location.get());
+            return this==PLAYER?new PacketTarget(null,(ServerPlayer)value):new PacketTarget((TargetPoint)value,null);
         }
     }
 }

@@ -2,9 +2,13 @@
 
 目标为 Windows x64、.NET Framework 4.8。完整的安装包需要联网获取上游内容，首次下载与本机生成 API 都会花时间。与安装器放在一起的 `Gearwork33` 目录若具有相同清单摘要，图形界面会提供复用选项。复制的是清单列明的二进制和资源。用户的世界、游戏配置、安装时的同意标志和账号都不属于输入。
 
+## 26.1.2 八代远行
+
+Windows x64 可使用 `Expedition-26.1.2-Setup.jar` 或同名 EXE。安装到独立的空目录，使用随附的 Java 25 运行游戏。客户端包含 Sodium 和 Iris。独立服务端不加载这两个渲染模组。使用方法、实测范围和限制见[远行 26.1.2](Expedition-26.1.2.md)。
+
 ## JAR 安装器
 
-`Gearwork33-Setup.jar`、`Gearwork32-Setup.jar`、`Expedition-26.4-Setup.jar` 是独立的 Java 安装器，双击或用下方命令启动中文界面。需要能够运行 Swing 的 Java 8 或更高版本。建议使用 64 位 Java 21。该安装器本身不调用 EXE 安装器。游戏、HMCL 和依赖的安装目标仍为 Windows x64。另一种 EXE 安装器使用 .NET Framework 4.8，两种格式使用同一份锁定清单。
+`Expedition-26.1.2-Setup.jar`、`Gearwork33-Setup.jar`、`Gearwork32-Setup.jar`、`Expedition-26.4-Setup.jar` 是独立的 Java 安装器，双击或用下方命令启动中文界面。需要能够运行 Swing 的 Java 8 或更高版本。建议使用 64 位 Java 21。该安装器本身不调用 EXE 安装器。游戏、HMCL 和依赖的安装目标仍为 Windows x64。另一种 EXE 安装器使用 .NET Framework 4.8，两种格式使用同一份锁定清单。
 
 ```powershell
 java -jar .\Gearwork33-Setup.jar
@@ -42,7 +46,7 @@ if ($LASTEXITCODE -ne 0) { throw '安装未完成' }
 python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/layerport-0.1.0-alpha.3.jar --out dist/Gearwork33-Setup.jar
 ```
 
-工坊 32 使用 alpha.2 加载器。远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于全新源码副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。日常重建直接使用当前源码。
+上面的工坊 33 示例使用[上一版源码](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/gearwork-33-expedition-26)。工坊 32 使用 alpha.2，工坊 33 与远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于上一版源码的全新副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。26.1.2 使用 alpha.4，完整命令见[远行 26.1.2](Expedition-26.1.2.md)。
 
 ## 文件组成与来源
 
@@ -56,6 +60,14 @@ python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/la
 ## 重建和测试
 
 使用完整源码发行包内的 `dist` 加载器，或先按 [项目说明](../README.md) 从源代码完成带 API 的构建。需要 Windows 自带 .NET Framework 4.8 编译工具、JDK 25、Python 3.11 或以上。以下命令从项目根目录执行，仅读取清单中已锁定的输入。
+
+```powershell
+python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --check
+python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --jar
+python tests/installation.py dist/layerport-0.1.0-alpha.4.jar
+```
+
+复核上一版的安装包时，请在对应版本的源码和实例上执行下面的命令。
 
 ```powershell
 python installer/build.py --instance 'D:\Games\Gearwork33' --check

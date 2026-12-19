@@ -79,10 +79,10 @@ def source(world,location):
     key={"ctov":"ctov18","mvs":"mvs","dungeons_arise":"arise16","additionalstructures":"rex12",
          "nova_structures":"tav26","incendium":"incend21","kaisyn":"tt26"}[namespace]
     lock=json.loads(Path(__file__).with_name("mods.lock.json").read_bytes())
-    if key=="tt26" and not (world.parent/"mods"/lock[key]["filename"]).is_file():
-        key="tt21"
+    candidates={"tt26":("tt26","tt612","tt21"),"tav26":("tav26","tav612","dnt")}.get(key,(key,))
+    key,=(k for k in candidates if k in lock and (world.parent/"mods"/lock[k]["filename"]).is_file())
     release=lock[key]
-    prefix=("assets/" if key=="rex12" else "data/")+namespace+("/structure/" if key in ("mvs","tav26","incend21","tt26","tt21") else "/structures/")
+    prefix=("assets/" if key=="rex12" else "data/")+namespace+("/structure/" if key in ("mvs","tav26","tav612","dnt","incend21","tt26","tt612","tt21") else "/structures/")
     with zipfile.ZipFile(world.parent/"mods"/release["filename"]) as jar:
         return region.template(jar.read(prefix+name+".nbt"))
 
@@ -298,7 +298,7 @@ def skylands(s,version,boot):
 
 
 def probe(s,version,boot):
-    if version=="26.4":
+    if version in ("26.1.2","26.4"):
         treasure(s,boot)
     check(s,version,boot,GROUP)
 

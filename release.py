@@ -37,8 +37,8 @@ def validate_artifact(artifact):
             if digest(outer.read("lib/"+name))!=sha:
                 raise ValueError("Bad inner jar "+name)
         with zipfile.ZipFile(io.BytesIO(outer.read("lib/layerport-core.jar"))) as core:
-            if not {"layerport-api121.jar","layerport-api26.jar"}<=set(core.namelist()):
-                raise ValueError("Use the full --neo-api and --game26 build")
+            if not {"layerport-api121.jar","layerport-api26.jar","layerport-api2612.jar"}<=set(core.namelist()):
+                raise ValueError("Use the full --neo-api, --game26 and --game2612 build")
             for path in core.namelist():
                 if path.endswith(".class") and not path.startswith("io/layerport/"):
                     raise ValueError(path)
@@ -49,10 +49,13 @@ def validate_artifact(artifact):
                 if not all(name.startswith("org/layerport/v121/") and name.endswith(".class")
                            for name in adapter.namelist()):
                     raise ValueError("Unexpected third-party adapter content")
-            with zipfile.ZipFile(io.BytesIO(core.read("layerport-api26.jar"))) as adapter:
-                if not all(name.startswith(("org/layerport/v121/","org/layerport/v26/")) and name.endswith(".class")
-                           for name in adapter.namelist()):
-                    raise ValueError("Unexpected content in 26.4 adapter")
+            for archive in ("layerport-api26.jar","layerport-api2612.jar"):
+                with zipfile.ZipFile(io.BytesIO(core.read(archive))) as adapter:
+                    if not all(name.startswith(("org/layerport/v121/","org/layerport/v26/")) and name.endswith(".class")
+                               for name in adapter.namelist()):
+                        raise ValueError("Unexpected content in "+archive)
+                    if "org/layerport/v26/LegacyFeatures.class" not in adapter.namelist():
+                        raise ValueError("Missing terrain implementation from "+archive)
             version=core.read("layerport.version").decode("ascii")
             if version!=evidence.server.VERSION:
                 raise ValueError("Binary does not match the project VERSION")
@@ -65,11 +68,12 @@ def package(binary,out):
     commit=git("rev-parse","HEAD").decode("ascii").strip()
     evidence.verify(ROOT/"docs")
     subprocess.run([sys.executable,"tests/receipt.py"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"tests/expedition_receipt.py"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/dashboard.py","--check"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/perfreport.py","--check"],cwd=ROOT,check=True)
     artifact=binary.read_bytes()
     version=validate_artifact(artifact)
-    if digest(artifact)!=json.loads((ROOT/"docs/installation.json").read_bytes())["instance"]["loader_sha256"]:
+    if digest(artifact)!=json.loads((ROOT/"docs/installation-2612.json").read_bytes())["instance"]["loader_sha256"]:
         raise ValueError("Selected JAR is not the measured installer build")
     base="LayerPort-"+version
     if binary.name!="layerport-"+version+".jar":

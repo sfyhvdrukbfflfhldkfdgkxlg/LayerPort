@@ -16,6 +16,23 @@
       }
     }
   },
+  "26.1.2": {
+    "java": 25,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/cce4910c7b796db5ec8e8cb5a3835c2cc2707a91/26.1.2.json",
+    "released": "2026-04-09T10:12:23+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51/server.jar",
+        "sha256": "cd47e7c38328f64768fd17af8fcd8b22496b40b63d4ffee81e71ae059fedcb42",
+        "size": 60417480
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/4e618f09a0c649dde3fdf829df443ce0b8831e65/client.jar",
+        "sha256": "b1b3158572666445eff01e82fad8c7de2e4953db6d354f311730d77a8359d0b0",
+        "size": 38113927
+      }
+    }
+  },
   "1.21.1": {
     "java": 21,
     "manifest": "https://piston-meta.mojang.com/v1/packages/0614beae96a61922fc396c3f51a5f9b46895ba6c/1.21.1.json",

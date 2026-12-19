@@ -46,7 +46,7 @@ final class Recipes {
     Recipes(String target) {
         this.target = target;
         singular = Versions.compare(target, "1.21") >= 0;
-        modern = target.equals("26.4");
+        modern = Game.named26(target);
         old = target.startsWith("1.12") || target.equals("1.7.10");
     }
 

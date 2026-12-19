@@ -15,22 +15,28 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def package():
+def packages():
     selected=re.findall(r'^PACK = "(gearwork-\d+)"$',(ROOT/"installer/build.py").read_text(encoding="utf-8"),re.M)
-    name,=selected
+    gearwork,=selected
     cases=read(HERE/"cases.json")
-    client=cases[name+"-client"]["mods"]
-    server=cases[name]["mods"]
-    if not set(server)<=set(client) or len(client)!=len(set(client)) or len(server)!=len(set(server)):
-        raise ValueError("Invalid pack inputs")
-    return dict(name=name,client=client,server=server)
+    result=[]
+    for name,label in (("expedition-2612-cross","远行"),(gearwork,"工坊"),("expedition-26-towns","远行")):
+        client_case=cases.get(name+"-client",cases[name])
+        client=client_case["mods"]
+        server=cases[name]["mods"]
+        target=cases[name]["target"]
+        if (client_case["target"]!=target or not set(server)<=set(client)
+                or len(client)!=len(set(client)) or len(server)!=len(set(server))):
+            raise ValueError("Invalid pack inputs "+name)
+        result.append(dict(name=name,label=label+" "+target,target=target,client=client,server=server))
+    return result
 
 
 def assemble():
     lock=read(HERE/"mods.lock.json")
-    pack=package()
+    packs=packages()
     rows=read(DOCS/"compatibility.json")
-    known=set(pack["client"])
+    known={key for pack in packs for key in pack["client"]}
     for row in rows:
         path=DOCS/row["file"]
         if (not re.fullmatch(r"[a-z0-9._+-]+",row["id"]) or
@@ -63,11 +69,23 @@ def assemble():
             metrics.append("Create GameTest 通过 "+str(len(obs["gametests"]))+" 项")
         if row["status"]=="verified-exploration":
             scene=obs["demo26"]
-            metrics.append(f'26.4 试玩进入世界 · 观察 {scene["end"]-scene["start"]} 刻 · 落盘状态 {scene["status"]}')
+            metrics.append(f'{row["target"]} 试玩进入世界 · 观察 {scene["end"]-scene["start"]} 刻 · 落盘状态 {scene["status"]}')
+            if "rendering" in obs:
+                rendering=obs["rendering"]
+                metrics.append("Sodium 后一帧可见区块 "+str(rendering["visible"][-1])+
+                               (" · Iris 已加载" if rendering["iris"] else ""))
+                if rendering["shaders"]:
+                    metrics.append("测试光影标记 "+ " / ".join(map(str,rendering["markers"])))
             if "towns-demo" in obs:
                 towns=obs["towns-demo"]
                 forest="开启" if towns["forest"] else "关闭"
                 metrics.append(f'村庄间距 {towns["placement"]["spacing"]} · 最小间隔 {towns["placement"]["separation"]} · 森林村庄{forest}')
+        if row["status"]=="passed" and "keys-disk" in obs:
+            keys=obs["keys-disk"]
+            metrics.append(f'重启后读取 {len(keys)} 把钥匙 · 其中 {sum(k["model"]!=0 for k in keys)} 把使用自定义模型')
+            if "sunlight-0" in obs:
+                light=obs["sunlight-0"]
+                metrics.append(f'光合作用附魔 · 夜间损伤 {light["night"]} · 白天损伤 {light["day"]}')
         if row["status"]=="verified-live":
             machine=obs["machine"]
             metrics.append(f'压床 {machine["press_rpm"]:g} RPM · 齿轮 {machine["gear_rpm"]:g} RPM · 存档中有 {machine["sheet"]["count"]} 张铁板')
@@ -145,7 +163,7 @@ def assemble():
         row["metrics"]=metrics
     mods={k:{field:lock[k][field] for field in ("name","version","filename","game_versions","loaders",
                        "license","release","slug","sha256")} for k in sorted(known)}
-    return dict(pack=pack,records=rows,mods=mods)
+    return dict(packs=packs,records=rows,mods=mods)
 
 
 def render():

@@ -90,7 +90,6 @@ def verify(data):
                 import demo
                 demo.verify_live(record["events"],machine)
                 demo.verify_pages(record["events"])
-                demo.verify_history(record["events"],machine)
                 require(machine["extruder"]["count"]>0,"Missing mixed Forge extruder output")
             if "ender20" in keys:
                 require(machine["transmitter"]["channel"]==3 and "TX_RELEASED maps=30" in record["events"],

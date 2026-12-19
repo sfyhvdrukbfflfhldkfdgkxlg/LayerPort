@@ -43,7 +43,18 @@ public final class Suite {
     }
 
     private static void versions() throws Exception {
-        equal(8,Game.INDEX.size());
+        equal(9,Game.INDEX.size());
+        equal("26.1.2",Versions.train("26.1",">=26.1 <26.2"));
+        equal(null,Versions.train("26.1","[26.1,26.1.1)"));
+        equal("26.4",Versions.infer("26.1.2",">=26.4",null,"test.jar",null));
+        equal("26.1.2",Versions.infer("26.4","~26.1",null,"test.jar",null));
+        equal("net/minecraft/world/level/block/RedStoneWireBlock",
+              Symbols.modernClass("net/minecraft/world/level/block/RedStoneWireBlock","26.1.2"));
+        equal("net/minecraft/world/level/block/RedstoneWireBlock",
+              Symbols.modernClass("net/minecraft/world/level/block/RedStoneWireBlock","26.4"));
+        is(PackSet.covers(obj("pack",obj("min_format",101,"max_format",101)),101,1),"major covers minors");
+        is(!PackSet.covers(obj("pack",obj("min_format",101,"max_format",list(101,0))),101,1),"minor excluded");
+        is(PackSet.covers(obj("pack",obj("min_format",list(101,1),"max_format",list(101,1))),101,1),"exact pair");
         for (String id : Game.versions()) {
             Game g = new Game(id,root,false);
             for (String key : Arrays.asList("client.jar","server.jar")) {
@@ -86,7 +97,41 @@ public final class Suite {
         return m;
     }
 
+    private static Mod loomModule(String entries, String marker, int data, boolean signature) throws Exception {
+        String manifest = "Manifest-Version: 1.0\r\nFabric-Loom-Client-Only-Entries: " + entries
+                + "\r\nImplementation-Title: " + marker + "\r\n\r\n";
+        Map<String,byte[]> items = new HashMap<>();
+        items.put("META-INF/MANIFEST.MF",manifest.getBytes(StandardCharsets.UTF_8));
+        items.put("a",new byte[]{(byte)data});
+        items.put("b",new byte[]{1});
+        items.put("c",new byte[]{2});
+        if (signature) items.put("META-INF/test.SF",new byte[]{0});
+        byte[] bytes = jar(null,items);
+        Path file = Files.write(Files.createTempFile(root,"loom",".jar"),bytes);
+        Mod mod = new Mod(file,IO.hash(bytes),file.getFileName().toString());
+        mod.kind=Mod.Kind.FABRIC;
+        mod.id="module";
+        mod.parent=mod.file;
+        mod.source=game.version;
+        mod.version="1.0";
+        return mod;
+    }
+
     private static void plan() throws Exception {
+        Mod first = loomModule("a;\r\n b","api",1,false);
+        Mod other = loomModule("b;\r\n a","api",1,false);
+        Plan shared = new Plan(game,Arrays.asList(first,other));
+        is(!shared.blocked() && shared.active.size()==1 && other.skipped,"Loom order treated as a conflict");
+        for (Mod conflict : Arrays.asList(loomModule("b;\r\n c","api",1,false),
+                loomModule("b;\r\n a","app",1,false), loomModule("b;\r\n a","api",0,false),
+                loomModule("b;\r\n b","api",1,false))) {
+            is(new Plan(game,Arrays.asList(first,conflict)).blocked(),"Different module was discarded");
+        }
+        is(new Plan(game,Arrays.asList(loomModule("a;b","api",1,true),
+                loomModule("b;a","api",1,true))).blocked(),"Signature-bearing duplicates were merged");
+        other.skipped=false;
+        other.parent=null;
+        is(new Plan(game,Arrays.asList(first,other)).blocked(),"Top-level manifest mismatch ignored");
         LoaderView.Record sample=new LoaderView.Record("sample","sample","1.0",null);
         sample.archive=new Mod(null,"","sample");
         String[] edges={"required","recommended","optional","warning","incompatible"};
@@ -556,9 +601,28 @@ public final class Suite {
         fails(IllegalArgumentException.class,()->p.register("x","z:recipe",source));
         fails(IllegalArgumentException.class,()->p.register("z","../bad",source));
         String key = "assets/test/models/item/charcoal.json";
+        is(AssetRules.migrate("assets/test/textures/item/desktop.ini",new byte[0],true).isEmpty(),"OS metadata not mounted");
+        fails(IOException.class,()->AssetRules.migrate("assets/test/textures/item/other.ini",new byte[0],true));
         Map<String,byte[]> converted = AssetRules.migrate(key,"{\"parent\":\"item/generated\"}".getBytes(StandardCharsets.UTF_8),true);
         is(IO.utf8(converted.get("assets/test/items/charcoal.json")).contains("test:item/charcoal"),"Missing item definition");
         fails(IOException.class,()->AssetRules.migrate(key,"{\"overrides\":[]}".getBytes(StandardCharsets.UTF_8),true));
+        JsonObject legacyModel=obj("parent","item/generated","overrides",list(
+                obj("predicate",obj("custom_model_data",710),"model","test:item/original"),
+                obj("predicate",obj("custom_model_data",715),"model","test:item/hidden"),
+                obj("predicate",obj("custom_model_data",712),"model","test:item/second"),
+                obj("predicate",obj("custom_model_data",712),"model","test:item/latest")));
+        Map<String,byte[]> migratedModel=AssetRules.migrate(key,Data26.encode(legacyModel),true);
+        JsonObject dispatch=JsonParser.parseString(IO.utf8(migratedModel.get("assets/test/items/charcoal.json")))
+                .getAsJsonObject().getAsJsonObject("model");
+        equal("minecraft:range_dispatch",dispatch.get("type").getAsString());
+        equal("test:item/charcoal",dispatch.getAsJsonObject("fallback").get("model").getAsString());
+        equal(2,dispatch.getAsJsonArray("entries").size());
+        equal("test:item/latest",dispatch.getAsJsonArray("entries").get(1).getAsJsonObject()
+                .getAsJsonObject("model").get("model").getAsString());
+        equal(obj("parent","item/generated"),JsonParser.parseString(IO.utf8(migratedModel.get(key))));
+        fails(IOException.class,()->AssetRules.migrate(key,Data26.encode(legacyModel),false));
+        legacyModel.getAsJsonArray("overrides").get(0).getAsJsonObject().getAsJsonObject("predicate").addProperty("pull",1);
+        fails(IOException.class,()->AssetRules.migrate(key,Data26.encode(legacyModel),true));
         equal("{\"a\":\"%1$s\"}", IO.utf8(AssetRules.migrate("assets/test/lang/en_US.lang",
             "a=%1$d".getBytes(StandardCharsets.UTF_8),true).get("assets/test/lang/en_us.json")));
         equal(Type.INT_TYPE, MixinArrays.component("I","[I"));
@@ -721,6 +785,24 @@ public final class Suite {
         fails(UnsupportedOperationException.class,()->WireRules.callbacks(escaped,none));
         RuntimeHost.requireClassicWires(false);
         fails(UnsupportedOperationException.class,()->RuntimeHost.requireClassicWires(true));
+        String clientOwner="net/minecraft/client/Minecraft";
+        MethodNode constructor=new MethodNode();
+        constructor.instructions.add(new FieldInsnNode(PUTSTATIC,clientOwner,"instance","L"+clientOwner+";"));
+        FieldInsnNode user=new FieldInsnNode(PUTFIELD,clientOwner,"user","Lnet/minecraft/client/User;");
+        FieldInsnNode thread=new FieldInsnNode(PUTFIELD,clientOwner,"gameThread","Ljava/lang/Thread;");
+        TypeInsnNode options=new TypeInsnNode(NEW,"net/minecraft/client/Options");
+        constructor.instructions.add(thread);
+        constructor.instructions.add(options);
+        fails(IllegalStateException.class,()->Hooks.clientEntry(constructor,clientOwner));
+        constructor.instructions.insertBefore(thread,user);
+        constructor.instructions.add(new TypeInsnNode(NEW,"net/minecraft/client/Options"));
+        fails(IllegalStateException.class,()->Hooks.clientEntry(constructor,clientOwner));
+        constructor.instructions.remove(constructor.instructions.getLast());
+        Hooks.clientEntry(constructor,clientOwner);
+        equal("clientStarting",((MethodInsnNode)thread.getNext()).name);
+        is(thread.getNext().getNext()==options,"Client phase before Options");
+        constructor.instructions.remove(thread);
+        fails(IllegalStateException.class,()->Hooks.clientEntry(constructor,clientOwner));
         WireRules rules=new WireRules();
         for (int bit=0;bit<=1;bit++) {
             MethodNode dirty=new MethodNode(ACC_PRIVATE,"save","()V",null,null);
@@ -823,6 +905,37 @@ public final class Suite {
         equal(1,features.retainedColumns);
         JsonObject spawn=obj("type","minecraft:witch","minCount",2,"maxCount",4,"weight",3);
         Data26.world(spawn);
+        JsonObject oldClock=obj("condition","minecraft:time_check","period",24000,"value",obj("min",0,"max",12000));
+        JsonObject customClock=obj("condition","time_check","clock","example:moon");
+        JsonObject repair=obj("type","damage_item","amount",-1);
+        JsonObject speed=obj("type","minecraft:attribute","attribute","minecraft:generic.movement_speed",
+                "operation","add_value","amount",0.2);
+        JsonObject customEffect=obj("type","example:damage_item","amount",2);
+        JsonObject customAttribute=obj("attribute","example:generic.value","operation","add_value","amount",4);
+        JsonObject opaque=obj("type","minecraft:damage_item","amount",1);
+        JsonObject effects=obj("minecraft:tick",list(obj("effect",obj("type","minecraft:all_of",
+                "effects",list(repair,speed,customAttribute,customEffect)),
+                "requirements",list(oldClock,customClock),"components",opaque)));
+        Data2612.effects(effects,true);
+        equal(obj("type","minecraft:change_item_damage","amount",-1),repair);
+        equal("minecraft:movement_speed",speed.get("attribute").getAsString());
+        equal("example:generic.value",customAttribute.get("attribute").getAsString());
+        equal("example:damage_item",customEffect.get("type").getAsString());
+        equal("minecraft:damage_item",opaque.get("type").getAsString());
+        equal(obj("condition","minecraft:time_check","period",24000,"value",obj("min",0,"max",12000),
+                "clock","minecraft:overworld"),oldClock);
+        equal("example:moon",customClock.get("clock").getAsString());
+        JsonObject unchanged=effects.deepCopy();
+        Data2612.effects(effects,true);
+        equal(unchanged,effects);
+        String copySlot="data modify entity @s Offers.Recipes[0].sell merge from entity @s ";
+        equal(copySlot+"equipment.mainhand\r\n",Data2612.function(copySlot+"HandItems[0]\r\n",null));
+        equal(copySlot+"equipment.head.id",Data2612.function(copySlot+"ArmorItems[3].id",null));
+        equal("# HandItems[0]",Data2612.function("# HandItems[0]",null));
+        fails(IOException.class,()->Data2612.function(copySlot+"HandItems[3]",null));
+        fails(IOException.class,()->Data2612.function("data modify entity @s ArmorItems set value []",null));
+        fails(IOException.class,()->new Data121().queueComponentPatches("data/test/loot_table/example.json",
+                Data26.encode(obj("functions",list(obj("function","minecraft:set_components","components",obj("x:y",1)))))));
         FeatureOrder order=new FeatureOrder();
         order.collect(list(list("minecraft:pumpkin","minecraft:sugar_cane")));
         JsonArray reversed=list(list("sugar_cane","minecraft:pumpkin","example:decoration"));
@@ -921,6 +1034,17 @@ public final class Suite {
         invalid.getAsJsonArray("placement").get(2).getAsJsonObject().getAsJsonObject("x").addProperty("plateau",3);
         String path="data/test/worldgen/placed_feature/patch_tall_grass.json";
         fails(IOException.class,()->DownData.convert(path,invalid));
+        JsonObject early=patch.deepCopy();
+        DownData.convert(path,early,true);
+        equal("minecraft:tall_grass",early.get("feature").getAsString());
+        equal(4,early.getAsJsonArray("placement").size());
+        equal(obj("type","minecraft:random_offset","xz_spread",horizontal,"y_spread",vertical),
+                early.getAsJsonArray("placement").get(2));
+        JsonObject chain=obj("name","minecraft:iron_chain","modifier",obj("type","minecraft:set_count","count",2));
+        DownData.convert("data/test/loot_table/chain.json",chain,true);
+        equal("minecraft:iron_chain",chain.get("name").getAsString());
+        equal(list(obj("function","minecraft:set_count","count",2)),chain.get("functions"));
+        fails(IOException.class,()->DownData.convert(path,invalid,true));
         DownData.convert(path,patch);
         equal(list(obj("type","minecraft:count","count",10)),patch.get("placement"));
         JsonObject config=patch.getAsJsonObject("feature").getAsJsonObject("config");
@@ -937,8 +1061,12 @@ public final class Suite {
         unverified.classCount=96;
         unverified.source="26.4";
         unverified.mixins.addAll(Arrays.asList("a","b"));
-        NeoBackport.select(unverified,null);
+        NeoBackport.select(unverified,null,"1.21.1");
         is(unverified.backport==null,"No downlevel route from version/name alone");
+        unverified.named121=false;
+        unverified.data=1203;
+        NeoBackport.select(unverified,null,"26.1.2");
+        is(unverified.backport==null,"No 101.1 downlevel route from file count alone");
     }
 
     private static void archives() throws Exception {

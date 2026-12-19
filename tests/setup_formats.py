@@ -4,21 +4,30 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import sys
 import zipfile
 
 
-def run(cmd, *args, expected_error=None):
-    raw=subprocess.run([*cmd,*args],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,stdin=subprocess.DEVNULL)
+def decode(message):
     try:
-        log=raw.stdout.decode("utf-8").strip()
+        return message.decode("utf-8").strip()
     except UnicodeDecodeError:
-        log=raw.stdout.decode("gb18030","replace").strip()
+        return message.decode("gb18030","replace").strip()
+
+
+def run(cmd, *args, expected_error=None):
+    raw=subprocess.run([*cmd,*args],stdout=subprocess.PIPE,stderr=subprocess.PIPE,stdin=subprocess.DEVNULL)
+    output,diagnostic=decode(raw.stdout),decode(raw.stderr)
+    log="\n".join([output,diagnostic]).strip()
     if expected_error is None:
         if raw.returncode:
             raise RuntimeError(log[-580:])
+        if diagnostic:
+            print(diagnostic,file=sys.stderr)
     elif not raw.returncode or expected_error not in log:
         raise AssertionError((expected_error,raw.returncode,log[-580:]))
-    return log
+    # A launcher may print e.g. JAVA_TOOL_OPTIONS to stderr before reporting the catalog on stdout.
+    return output
 
 
 def check(args):
@@ -69,6 +78,19 @@ def check(args):
     finally:
         demo.write_bytes(original)
     run(jar,"--verify",root)
+    run(exe,"--verify",root)
+    report={
+        "instance":meta,
+        "jar_sha256":hashlib.sha256(args.jar.read_bytes()).hexdigest(),
+        "exe_sha256":hashlib.sha256(args.exe.read_bytes()).hexdigest(),
+        "catalog_sha256":hashlib.sha256(payload).hexdigest(),
+        "files":len(catalog["files"]),
+        "bytes":sum(f["size"] for f in catalog["files"]),
+        "verified":["jar","exe"],
+        "rejected":["overwrite","extra-mod","altered-demo-args"],
+        "source":"offline" if args.source else "download"
+    }
+    (lab/"format-result.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     print("Both formats verified. Altered args, extra mod and overwrite rejected.",flush=True)
 
 

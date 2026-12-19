@@ -17,6 +17,19 @@ final class Biome26 {
     }
 
     static void biome(JsonObject o,Features26 features) throws IOException {
+        atmosphere(o);
+        JsonObject attrs=o.getAsJsonObject("attributes");
+        if (o.has("creature_spawn_probability"))
+            attrs.add("minecraft:gameplay/creature_world_gen_spawn_probability",o.remove("creature_spawn_probability"));
+        if (!o.has("spawners") || !o.has("spawn_costs")) throw new IOException("旧生物群系缺少刷怪信息");
+        JsonObject spawns=o.remove("spawners").getAsJsonObject();
+        spawns.entrySet().removeIf(entry -> entry.getValue().getAsJsonArray().size()==0);
+        attrs.add("minecraft:gameplay/natural_mob_spawns",obj("modifier","overlay",
+                "argument",obj("spawns_by_category",spawns,"spawn_costs",o.remove("spawn_costs"))));
+        carvers(o,features);
+    }
+
+    static void atmosphere(JsonObject o) throws IOException {
         if (o.has("attributes")) throw new IOException("旧生物群系混用了环境属性");
         JsonObject attrs=new JsonObject();
         o.add("attributes",attrs);
@@ -36,18 +49,14 @@ final class Biome26 {
         if (effects.has("additions_sound")) ambient.add("additions",effects.remove("additions_sound"));
         if (ambient.size()>0) attrs.add("minecraft:audio/ambient_sounds",ambient);
         if (effects.has("music")) attrs.add("minecraft:audio/background_music",obj("default",effects.remove("music")));
-        if (o.has("creature_spawn_probability"))
-            attrs.add("minecraft:gameplay/creature_world_gen_spawn_probability",o.remove("creature_spawn_probability"));
-        if (!o.has("spawners") || !o.has("spawn_costs")) throw new IOException("旧生物群系缺少刷怪信息");
-        JsonObject spawns=o.remove("spawners").getAsJsonObject();
-        // Empty MobCategory lists were emitted even for MISC, which is not a natural spawn group.
-        spawns.entrySet().removeIf(entry -> entry.getValue().getAsJsonArray().size()==0);
-        attrs.add("minecraft:gameplay/natural_mob_spawns",obj("modifier","overlay",
-                "argument",obj("spawns_by_category",spawns,"spawn_costs",o.remove("spawn_costs"))));
+    }
+
+    static void carvers(JsonObject o,Features26 features) throws IOException {
         if (o.get("carvers").isJsonObject()) {
             JsonObject carvers=o.remove("carvers").getAsJsonObject();
             JsonElement air=carvers.has("air") ? carvers.get("air") : new JsonArray();
             if (carvers.has("liquid") && carvers.getAsJsonArray("liquid").size()>0) {
+                if (features==null) throw new IOException("需要独立的液体雕刻阶段");
                 if (!air.isJsonArray()) throw new IOException("无法合并标签与独立雕刻器");
                 for (JsonElement source:carvers.getAsJsonArray("liquid"))
                     air.getAsJsonArray().add(features.liquid(source));

@@ -10,7 +10,7 @@ import org.objectweb.asm.*;
 import org.objectweb.asm.commons.*;
 import org.objectweb.asm.tree.*;
 
-/** A narrow, content-bound 26.4 -> 1.21.1 profile. A declared lower version
+/** Content-bound 26.4 -> 1.21.1 and 26.4 -> 26.1.2 profiles. A declared lower version
  * alone never selects it. Original metadata remains authoritative, including
  * the dependency on Cristel Lib 3.1.13. Only the local class/resource view
  * contains any translated bytes.
@@ -30,8 +30,16 @@ final class NeoBackport implements Opcodes {
 
     private NeoBackport() {}
 
-    static void select(Mod m,Mod parent) {
-        if (!m.named121 || !"26.4".equals(m.source) || !m.errors.isEmpty()) return;
+    static void select(Mod m,Mod parent,String target) {
+        if (!"26.4".equals(m.source) || !m.errors.isEmpty()) return;
+        if ("26.1.2".equals(target) && m.kind==Mod.Kind.NEOFORGE && parent==null
+                && "t_and_t".equals(m.id) && PACK.equals(m.sha256)
+                && !m.hasCode() && m.data==1203 && m.assets==0) {
+            m.backport="structures2612";
+            m.notes.add("原包 26.4 → 26.1.2，保留 837 个模板，迁移结构、处理器、战利品和草丛分布至 101.1");
+            return;
+        }
+        if (!m.named121) return;
         if (m.kind==Mod.Kind.NEOFORGE && parent==null && "cristellib".equals(m.id) && LIB.equals(m.sha256)
                 && m.bytecode==69 && m.classCount==96 && m.mixins.size()==2) {
             m.backport=CODE;

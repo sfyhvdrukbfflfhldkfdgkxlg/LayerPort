@@ -1,0 +1,79 @@
+{
+  "id": "tavern-2612-equipment-failure",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "v4.4.4+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1-v4.4.4",
+      "key": "dnt",
+      "name": "dungeons-and-taverns-v4.4.4.jar",
+      "project": "Dungeons and Taverns",
+      "release": "BYUUUeZA",
+      "role": "original",
+      "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05"
+    }
+  ],
+  "java": 25,
+  "limitations": "游戏迁移后同时保留新装备和旧列表。",
+  "loader_sha256": "24d5a1df5babeb213239ef08f0a4c172166ec11b2bf66ad001faf3676e3ca4e8",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: Equipment conversion failed in data/nova_structures/function/spawn_guardian_minion.mcfunction",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: java.lang.IllegalStateException: Unable to migrate summoned entity equipment for minecraft:guardian"
+      ],
+      "error_samples": [
+        "[03:45:59] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 49,
+      "markers": {},
+      "sha256": "63198ea541e4c19a3725bfe3f30cd48287c35e89e86f8b49867ed45407873398",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 822 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=1 active=1 scan=351 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=1 active=1 scan=351 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3484 ms",
+        "[LayerPort] exit after 17860 ms, inspected=1 modified=1 transform=1.81 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "361b6de552e80ae0b5133f6cd8fe81f3f97210a8f7d1d296717c3cf05abe37f3",
+    "discoveryMs": 351,
+    "errors": [],
+    "order": [
+      "mr_dungeons_andtaverns"
+    ],
+    "sha256": "cff6988ec6bcf8c74aca137436dbe26c2a3e6465707a643fb30a239aaebe2645",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "tavern.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | Caused by: java.lang.reflect.InvocationTargetException\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)\n\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)\n\tat io.layerport.Data2612.function(Data2612.java:32)\n\tat io.layerport.Data121.finish(Data121.java:378)\n\t... 13 more\nCaused by: java.l",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "旧式召唤命令的装备升级检查拦截了首次启动。",
+  "source_trial_sha256": "de56cf4b6d22f3225bdbc1dbc58544f793a9aa795567bbba1d99541eb47a01d4",
+  "status": "failed",
+  "target": "26.1.2"
+}

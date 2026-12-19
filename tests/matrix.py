@@ -15,6 +15,7 @@ import behavior
 import client
 import chunky
 import combined
+import crafts
 import digital
 import editor
 import fabric_rules
@@ -37,20 +38,23 @@ import wires
 HERE = Path(__file__).parent.resolve()
 MODS = json.loads((HERE/"mods.lock.json").read_bytes())
 CASES = json.loads((HERE/"cases.json").read_bytes())
+import tavern
 PROBES = {"save": server.write_marker, "status":status.probe, "mixed":combined.probe, "editor":editor.probe,
+          "vault-keys":tavern.probe,
           "landscape":terrain_versions.probe, "voyager":terrain_versions.voyager, "landmarks":terrain_versions.legacy,
           "village":terrain_versions.village, "end":terrain_versions.end, "skylands":terrain_versions.skylands,
           "tavern":terrain_versions.tavern,
           "town":terrain_versions.town,
           "town-loot":towns.probe, "town-custom":towns.changed,
           "dungeons":terrain_versions.dungeons, "hives":gearwork.dungeons, "excavation":gearwork.excavation, "inferno":inferno.probe,
-          "chunky":chunky.probe, "voyager-combined":combined.voyager,
+          "chunky":chunky.probe, "voyager-combined":combined.voyager,"cross-expedition":combined.cross,
           "carpet":fabric_rules.probe,"carpet-create":fabric_rules.coupled,
           "full-pack":gearwork.probe,
           "soak":endurance.probe, "continuous":endurance.continuous, "pack-hour":endurance.pack,
           "pack-transfer":endurance.transfer,
           "extensions":extensions.probe, "expanded":extensions.expanded,
           "extrusion":extrusion.probe, "extrusion-packets":extrusion.packets,
+          "crafts":crafts.probe,
           "transmission-chunks":transmission.chunks,
           "digital":digital.probe, "digital-expanded":digital.expanded, "gearwork":transmission.gearwork,
           "create":kinetics.probe,"industry":industry.probe, "industry-mixed":industry.mixed,
@@ -168,11 +172,11 @@ def main():
             case=CASES[key]
             if a.forge_control:
                 official=a.forge_control/"libraries/net/minecraftforge/forge/1.20.1-47.4.29"
-                if a.native or case["target"]!="1.20.1" or case["probe"] not in {"wire-volatile","extrusion","transmission","transmission-chunks"} or \
+                if a.native or case["target"]!="1.20.1" or case["probe"] not in {"wire-volatile","extrusion","crafts","transmission","transmission-chunks"} or \
                    not (official/"forge-1.20.1-47.4.29-universal.jar").is_file() or \
                    any("forge" not in MODS[n]["loaders"] or "1.20.1" not in MODS[n]["game_versions"] for n in case["mods"]):
                     cli.error("Use a Forge 47.4.29 server with the pinned 1.20.1 control cases")
-            if case["probe"] in {"wire-volatile","extrusion","extrusion-packets","wire-order","transmission","transmission-chunks"} and a.boots!=2:
+            if case["probe"] in {"vault-keys","wire-volatile","extrusion","extrusion-packets","crafts","wire-order","transmission","transmission-chunks"} and a.boots!=2:
                 cli.error("Use two boots to check persistence for "+key)
             if a.native:
                 target=case["target"]
@@ -188,7 +192,7 @@ def main():
                                          for k in case.get("mods",[])):
                     cli.error(f"No native {target} comparison for {key}")
                 if not artifact.is_file(): cli.error(f"Missing native profile for {target}, expected {artifact.name}")
-            if CASES[key]["probe"] in ("digital","digital-expanded","gearwork","full-pack","pack-hour","pack-transfer","hives","excavation","voyager-combined","village","skylands","end","tavern","landmarks","dungeons","inferno","town","town-loot","town-custom") and a.boots!=2:
+            if CASES[key]["probe"] in ("digital","digital-expanded","gearwork","full-pack","pack-hour","pack-transfer","hives","excavation","voyager-combined","cross-expedition","village","skylands","end","tavern","landmarks","dungeons","inferno","town","town-loot","town-custom") and a.boots!=2:
                 cli.error(f"{key} needs exactly two boots to verify its saved world")
             if case["probe"]=="mending" and a.boots!=2:
                 cli.error("Mending pickup must run on the second boot")
@@ -232,7 +236,7 @@ def main():
                                      1200,PROBES[probe],native=a.forge_control.resolve())
         else:
             reports[name]=server.trial(path,target,artifact,cache,inputs,a.accept_eula,a.boots,
-                1200,PROBES[probe],natural=probe in {"terrain","landscape","voyager","landmarks","dungeons","hives","excavation","full-pack","voyager-combined","pack-hour","pack-transfer","village","end","skylands","tavern","inferno","town","town-loot","town-custom"},
+                1200,PROBES[probe],natural=probe in {"terrain","landscape","voyager","landmarks","dungeons","hives","excavation","full-pack","voyager-combined","cross-expedition","pack-hour","pack-transfer","village","end","skylands","tavern","inferno","town","town-loot","town-custom"},
                 neo_api=case.get("neo",False),offline=a.offline)
             if a.native:
                 key=name+"-native"

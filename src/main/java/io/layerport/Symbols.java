@@ -26,10 +26,10 @@ final class Symbols extends Remapper {
         Pool(Game game,ClassLoader namedLookup) { this.game=game; this.namedLookup=namedLookup; }
 
         MemoryMappingTree vanilla(String v) throws IOException {
-            if (v.equals("26.4")) return null;
+            if (Game.named26(v)) return null;
             MemoryMappingTree table = official.get(v);
             if (table != null) return table;
-            // Source-only mappings. This is intentionally not an installable ninth target.
+            // 1.21.0 supplies source-only mappings.
             Path file="1.21".equals(v) ? IO.download(game.root.resolve("game/1.21/client_mappings.txt"),
                     "127485d79248d4ae2955a7d061c3626d38853ecb054c4d008707732264b0aac1",
                     "https://piston-data.mojang.com/v1/objects/0530a206839eb1e9b35ec86acbbe394b07a2d9fb/client.txt",9597156L) :
@@ -89,7 +89,7 @@ final class Symbols extends Remapper {
         source = mod.source;
         loader = pool.namedLookup!=null ? pool.namedLookup : RuntimeHost.instance.loader;
         same = source.equals(game.version);
-        fabric = mod.kind == Mod.Kind.FABRIC && !source.equals("26.4");
+        fabric = mod.kind == Mod.Kind.FABRIC && !Game.named26(source);
         srg = mod.kind == Mod.Kind.FORGE;
         rawClass = fabric || (srg && source.equals("1.16.5"));
         // The API image and a stock server have the same version but different namespaces.
@@ -151,11 +151,20 @@ final class Symbols extends Remapper {
     }
 
     private String update(String original) {
-        if (!same && (game.version.equals("1.21.1") || game.version.equals("26.4")) &&
+        if (!same && (game.version.equals("1.21.1") || game.named26()) &&
                 (original.equals(CHUNK + "ChunkStatus") || original.startsWith(CHUNK + "ChunkStatus$")))
             return CHUNK + "status/" + original.substring(CHUNK.length());
-        if (!game.version.equals("26.4") || same) return original;
-        return modernClass(original);
+        if (!game.named26() || same) return original;
+        return modernClass(original,game.version);
+    }
+
+    static String modernClass(String name,String version) {
+        if ("26.1.2".equals(version)) {
+            String owner=name.indexOf('$')<0 ? name : name.substring(0,name.indexOf('$'));
+            if (owner.equals(BLOCKS+"RedStoneWireBlock") || owner.equals(BLOCKS+"SoundType")
+                    || owner.equals("net/minecraft/commands/SharedSuggestionProvider")) return name;
+        }
+        return modernClass(name);
     }
 
     static String modernClass(String original) {
@@ -293,7 +302,7 @@ final class Symbols extends Remapper {
         }
         if (game.version.equals("26.4") && !same && namedOwner.equals(BLOCKS + "FarmBlock")
                 && named.equals("turnToDirt")) named = "turnToBaseBlock";
-        if ((game.version.equals("1.21.1") || game.version.equals("26.4")) && !same &&
+        if ((game.version.equals("1.21.1") || game.named26()) && !same &&
                 namedOwner.equals(BLOCKS + "state/BlockBehaviour$Properties") && named.equals("copy"))
             named = "ofFullCopy";
         if (!same && !field && !rawClass && desc != null && desc.startsWith("(") &&
@@ -346,7 +355,7 @@ final class Symbols extends Remapper {
     /** Mixin method, field and @At target descriptors, including owner-less selector strings. */
     String selector(String value, String defaultOwner) {
         String out=MendingRules.selector(this,sourceSelector(value,defaultOwner));
-        return !same && game.version.equals("26.4") ? ValueRules.selector(out) : out;
+        return !same && game.named26() ? ValueRules.selector(out) : out;
     }
 
     private String sourceSelector(String value, String defaultOwner) {

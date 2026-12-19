@@ -52,7 +52,7 @@ def text(value):
 
 def catalog(seed, binary, instance=False, expedition=None):
     target=expedition or TARGET
-    package={"26.4":"expedition-26-towns"}[target] if expedition else PACK
+    package={"26.4":"expedition-26-towns","26.1.2":"expedition-2612-cross"}[target] if expedition else PACK
     base_version=f".minecraft/versions/{target}/{target}"
     identifier=f"{target}-LayerPort-{VERSION}" if expedition else ID
     home=".minecraft/versions/"+identifier
@@ -92,6 +92,10 @@ def catalog(seed, binary, instance=False, expedition=None):
         with zipfile.ZipFile(io.BytesIO(jar.read("lib/layerport-core.jar"))) as core:
             if "layerport-api121.jar" not in core.namelist():
                 raise ValueError("Build the API121 variant first")
+            if expedition:
+                adapter="layerport-api2612.jar" if target=="26.1.2" else "layerport-api26.jar"
+                if adapter not in core.namelist():
+                    raise ValueError(f"Missing game adapter for {target}")
             for name in ("neo-api-1.21.1.json","neo-client-1.21.1.json","games.json"):
                 if json.loads(core.read(name)) != read(RES/name):
                     raise ValueError("Binary and sources differ at "+name)
@@ -148,8 +152,10 @@ def catalog(seed, binary, instance=False, expedition=None):
     mods=read(ROOT/"tests/mods.lock.json")
     if cases[package]["target"]!=target: raise ValueError(package)
     common=cases[package]["mods"]
-    ids=common if expedition else cases[package+"-client"]["mods"]
-    if not expedition and (not set(common)<set(ids) or set(ids)-set(common)!={"sodiumI","irisN"}):
+    renderer={"26.4":set(),"26.1.2":{"sodium612","iris612"},"1.21.1":{"sodiumI","irisN"}}[target]
+    ids=cases[package+"-client"]["mods"] if renderer else common
+    if (len(set(ids))!=len(ids) or len(set(common))!=len(common) or not set(common)<=set(ids) or
+            set(ids)-set(common)!=renderer or (renderer and cases[package+"-client"]["target"]!=target)):
         raise ValueError("Recheck client-only and server-only dependencies")
     packmods=[]
     for key in ids:
@@ -164,7 +170,7 @@ def catalog(seed, binary, instance=False, expedition=None):
     generated("mods.lock.json",modlist.encode("utf-8"))
     if expedition:
         from expedition import make_guide
-        generated("0-探索手册.html",text(make_guide(target,VERSION,ids,mods)))
+        generated("0-探索手册.html",text(make_guide(target,VERSION,ids,mods,common)))
     else:
         from packguide import make_guide
         generated("0-工坊手册.html",text(make_guide(HERE,VERSION,ids,common,mods)))
@@ -257,6 +263,9 @@ def catalog(seed, binary, instance=False, expedition=None):
               "view-distance=6\nsimulation-distance=5\nuse-native-transport=false\n"),True)
     guide=(HERE/("Expedition.txt" if expedition else "Guide.txt")).read_text(encoding="utf-8")
     guide=guide.replace("@ID@",identifier).replace("@CLIENT@",str(len(ids))).replace("@SERVER@",str(len(common)))
+    if target=="26.1.2":
+        guide+="\n客户端额外加载 Sodium 与 Iris。未附带光影包。独立服务端不加载渲染模组。\n"
+        guide+="酒馆 4.4.4 原包缺少流浪商人奖励函数。旧结构的个别装饰池可能缺失，详见探索手册。\n"
     generated("0-使用说明.txt",b"\xef\xbb\xbf"+text(guide))
     generated("Gearwork.json",(json.dumps(dict(pack=package,id=identifier,target=target,
               loader_sha256=binary_hash,client=len(ids),server=len(common)),indent=2)+"\n").encode())
@@ -271,7 +280,7 @@ def main():
     mode.add_argument("--instance",type=Path,help="Reconstruct from the catalogued game inputs of a completed Gearwork install")
     parser.add_argument("--check",action="store_true",help="Validate the input catalog and existing instance fingerprint, without building an EXE")
     parser.add_argument("--loader",type=Path,default=ROOT/"dist"/LOADER)
-    parser.add_argument("--expedition",choices=["26.4"])
+    parser.add_argument("--expedition",choices=["26.4","26.1.2"])
     parser.add_argument("--jar",action="store_true",help="Build a Java 8+ setup JAR with the same locked instance")
     parser.add_argument("--out",type=Path)
     a=parser.parse_args()

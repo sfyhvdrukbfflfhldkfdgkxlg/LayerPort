@@ -27,7 +27,7 @@ final class RegistryHost {
 
     RegistryHost(RuntimeHost runtime) {
         this.runtime = runtime;
-        current = runtime.game.version.equals("26.4");
+        current = runtime.game.named26();
         twenty = runtime.game.version.equals("1.20.1");
     }
 

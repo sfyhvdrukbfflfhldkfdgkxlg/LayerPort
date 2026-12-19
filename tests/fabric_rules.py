@@ -15,7 +15,7 @@ def adhesion(s,version):
            ("false","slime_block","honey_block",False),
            ("false","honey_block","slime_block",False)]
     for i,(rule,center,side,joined) in enumerate(pairs):
-        if version=="26.4" and center.startswith("chain["):
+        if version in ("26.1.2","26.4") and center.startswith("chain["):
             center="iron_"+center
         s.command("carpet chainStone "+rule,r"chainStone.*"+rule)
         s.command("fill 3 136 7 7 136 8 air")

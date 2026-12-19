@@ -33,6 +33,21 @@ final class ForgeMethods implements Opcodes {
         names.put("common/ForgeConfigSpec",CONFIG);
         names.put("common/MinecraftForge",NEO+"neoforge/common/NeoForge");
         names.put("common/util/NonNullSupplier","java/util/function/Supplier");
+        names.put("common/util/NonNullFunction","java/util/function/Function");
+        names.put("common/util/NonNullConsumer","java/util/function/Consumer");
+        names.put("common/capabilities/ForgeCapabilities","org/layerport/v121/ForgePower");
+        names.put("common/ForgeHooks",ADAPTER);
+        names.put("common/IForgeShearable",NEO+"neoforge/common/IShearable");
+        names.put("common/util/ForgeSoundType",NEO+"neoforge/common/util/DeferredSoundType");
+        names.put("fluids/ForgeFlowingFluid",NEO+"neoforge/fluids/BaseFlowingFluid");
+        names.put("event/entity/player/PlayerInteractEvent",NEO+"neoforge/event/entity/player/PlayerInteractEvent");
+        names.put("event/TickEvent$LevelTickEvent",NEO+"neoforge/event/tick/LevelTickEvent");
+        names.put("event/TickEvent$ServerTickEvent",NEO+"neoforge/event/tick/ServerTickEvent");
+        names.put("event/TickEvent$ClientTickEvent",NEO+"neoforge/client/event/ClientTickEvent");
+        names.put("event/RegisterCommandsEvent",NEO+"neoforge/event/RegisterCommandsEvent");
+        names.put("event/AddPackFindersEvent",NEO+"neoforge/event/AddPackFindersEvent");
+        names.put("client/event/RegisterClientReloadListenersEvent",NEO+"neoforge/client/event/RegisterClientReloadListenersEvent");
+        names.put("client/extensions/common/IClientItemExtensions",NEO+"neoforge/client/extensions/common/IClientItemExtensions");
         names.put("common/util/LazyOptional",ADAPTER+"$Lazy");
         names.put("common/capabilities/Capability",NEO+"neoforge/capabilities/BlockCapability");
         names.put("registries/RegistryObject",NEO+"neoforge/registries/DeferredHolder");
@@ -45,6 +60,7 @@ final class ForgeMethods implements Opcodes {
         names.put("common/extensions/IForgeBlockEntity",NEO+"neoforge/common/extensions/IBlockEntityExtension");
         names.put("common/crafting/conditions/IConditionSerializer",ADAPTER+"$ConditionSerializer");
         names.put("network/simple/SimpleChannel",NETWORK+"$Channel");
+        names.put("network/simple/IndexedMessageCodec$MessageHandler",NETWORK+"$Channel$MessageBuilder");
         names.put("network/NetworkDirection",NETWORK+"$Direction");
         names.put("network/NetworkRegistry$ChannelBuilder",NETWORK+"$ChannelBuilder");
         names.put("network/NetworkEvent$Context",NETWORK+"$Context");
@@ -62,7 +78,12 @@ final class ForgeMethods implements Opcodes {
         if (raw.equals("mezz/jei/api/forge/ForgeTypes")) return "mezz/jei/api/neoforge/NeoForgeTypes";
         if (raw.equals(CREATE+"foundation/networking/SimplePacketBase")) return NETWORK+"$Configuration";
         if (raw.equals(CREATE+"foundation/fluid/FluidIngredient")) return RECIPES+"$FluidIngredient";
+        String processing=CREATE+"content/processing/recipe/";
+        if (raw.equals(processing+"ProcessingRecipeBuilder$ProcessingRecipeParams")) return processing+"ProcessingRecipeParams";
+        if (raw.equals(processing+"ProcessingRecipeBuilder$ProcessingRecipeFactory")) return processing+"ProcessingRecipe$Factory";
+        if (raw.equals(processing+"ProcessingRecipeSerializer")) return RECIPES+"$RollingBase";
         if (raw.equals(MC+"data/recipes/FinishedRecipe")) return RECIPES+"$Export";
+        if (raw.equals(MC+"data/worldgen/BootstapContext")) return MC+"data/worldgen/BootstrapContext";
         if (!raw.startsWith(FORGE)) return raw;
         String suffix=raw.substring(FORGE.length());
         for (String parent=suffix;!parent.isEmpty();) {
@@ -74,13 +95,54 @@ final class ForgeMethods implements Opcodes {
         }
         if (suffix.startsWith("api/distmarker/") || suffix.startsWith("fml/")) return NEO+suffix;
         if (suffix.startsWith("eventbus/api/")) return NEO+"bus/"+suffix.substring(9);
-        if (suffix.startsWith("client/model/generators/") || suffix.startsWith("items/") || suffix.startsWith("fluids/") || suffix.startsWith("common/") ||
+        if (suffix.startsWith("client/model/generators/") || suffix.startsWith("energy/") || suffix.startsWith("items/") || suffix.startsWith("fluids/") || suffix.startsWith("common/") ||
                 suffix.startsWith("registries/")) return NEO+"neoforge/"+suffix;
         return raw;
     }
 
+    /** Forge's RegistryObject<T> describes the registered value. Its new
+     * representation is DeferredHolder<R,T>, where R may equal T. An old
+     * block Capability<T> also requires the queried side as generic context.
+     * Parse the complete nested argument (including RecipeSerializer<T>). */
+    private static String generic(String signature,String owner,String second) {
+        String prefix="L"+owner+"<";
+        int at=0;
+        while ((at=signature.indexOf(prefix,at))>=0) {
+            int start=at+prefix.length();
+            int end=start,depth=1;
+            while (depth>0 && end<signature.length()) {
+                char ch=signature.charAt(end++);
+                if (ch=='<') depth++;
+                if (ch=='>') depth--;
+            }
+            if (depth!=0) throw new IllegalArgumentException("Unbalanced Forge signature "+signature);
+            String argument=signature.substring(start,end-1);
+            String addition=second==null?argument:second;
+            signature=signature.substring(0,end-1)+addition+signature.substring(end-1);
+            at=end+addition.length();
+        }
+        return signature;
+    }
+
     private static final Remapper PLATFORM=new Remapper(ASM9) {
         @Override public String map(String n) { return target(n); }
+        @Override public String mapSignature(String raw,boolean typeSignature) {
+            String mapped=super.mapSignature(raw,typeSignature);
+            if (mapped==null) return null;
+            if (raw.contains("L"+FORGE+"registries/RegistryObject<"))
+                mapped=generic(mapped,NEO+"neoforge/registries/DeferredHolder",null);
+            if (raw.contains("L"+FORGE+"common/capabilities/Capability<"))
+                mapped=generic(mapped,NEO+"neoforge/capabilities/BlockCapability",ref(MC+"core/Direction"));
+            if (raw.contains("ProcessingRecipeBuilder$ProcessingRecipeFactory<")) {
+                String base=CREATE+"content/processing/recipe/ProcessingRecipe";
+                mapped=mapped.replace("L"+base+"$Factory<","L"+base+"$Factory<"+ref(base+"Params"));
+            }
+            if (raw.contains("Lcom/tterrag/registrate/util/entry/RegistryEntry<Lcom/mrh0/createaddition/blocks/")) {
+                String base="Lcom/tterrag/registrate/util/entry/RegistryEntry<";
+                mapped=mapped.replace(base,base+ref(CREATE+"api/behaviour/display/DisplaySource"));
+            }
+            return mapped;
+        }
         @Override public Object mapValue(Object value) {
             Object mapped=super.mapValue(value);
             if (mapped instanceof Handle) {
@@ -92,8 +154,9 @@ final class ForgeMethods implements Opcodes {
         }
         @Override public String mapFieldName(String owner,String name,String desc) {
             if ((owner.equals(FORGE+"registries/ForgeRegistries") || owner.equals(FORGE+"registries/ForgeRegistries$Keys"))
-                    && name.equals("RECIPE_SERIALIZERS"))
-                return "RECIPE_SERIALIZER";
+                    && Arrays.asList("RECIPE_SERIALIZERS","RECIPE_TYPES","MOB_EFFECTS","SOUND_EVENTS","FLUIDS",
+                            "BLOCKS","ITEMS","ENTITY_TYPES","BLOCK_ENTITY_TYPES").contains(name))
+                return name.substring(0,name.length()-1);
             if (owner.equals(FORGE+"common/Tags$Items") && name.equals("GLASS")) return "GLASS_BLOCKS";
             return name;
         }
@@ -151,12 +214,17 @@ final class ForgeMethods implements Opcodes {
             if (!(n instanceof MethodInsnNode)) continue;
             MethodInsnNode c=(MethodInsnNode)n;
             boolean swap;
-            if (c.owner.startsWith(CREATE) && c.name.equals(m.name) && c.desc.equals("("+TAG+"Z)V")) {
+            if ((c.owner.startsWith(CREATE) || c.owner.startsWith("com/mrh0/createaddition/")) &&
+                    c.name.equals(m.name) && c.desc.equals("("+TAG+"Z)V")) {
                 c.desc=m.desc;
                 swap=true;
             } else if (c.owner.equals(NEO+"neoforge/items/ItemStackHandler") &&
                     (c.name.equals("serializeNBT") || c.name.equals("deserializeNBT"))) {
                 swap=c.name.equals("deserializeNBT");
+                c.desc="("+ref(PROVIDER)+c.desc.substring(1);
+            } else if (c.owner.equals(NEO+"neoforge/fluids/capability/templates/FluidTank") &&
+                    (c.name.equals("writeToNBT") || c.name.equals("readFromNBT"))) {
+                swap=true;
                 c.desc="("+ref(PROVIDER)+c.desc.substring(1);
             } else continue;
             m.instructions.insertBefore(n,new VarInsnNode(ALOAD,2));
@@ -193,7 +261,7 @@ final class ForgeMethods implements Opcodes {
                 .replace(ref(MC+"world/Container"),ref(INPUT));
     }
 
-    private static void recipe(ClassNode node) {
+    static void recipe(ClassNode node) {
         node.interfaces.add(RECIPES+"$Identified");
         if (node.signature!=null)
             node.signature=node.signature.replace(ref(CONTAINER),ref(INPUT))+ref(RECIPES+"$Identified");
@@ -260,34 +328,57 @@ final class ForgeMethods implements Opcodes {
     }
 
     private static final String EXTRUDER_JEI="com/oierbravo/createmechanicalextruder/compat/jei/CreateMechanicalExtruderJEI";
+    private static final String CRAFTS_JEI="com/mrh0/createaddition/compat/jei/CreateAdditionJEI";
 
     // Modern Create categories own the erased Object -> RecipeHolder bridges.
     // Their typed callbacks operate on Recipe. Retarget the compiler-generated
     // casts of the old subclass, preserving its actual drawing and slot methods.
     private static void recipeCategory(ClassNode node) throws IOException {
-        if (node.superName.equals(CREATE+"compat/jei/category/CreateRecipeCategory")) {
+        if (node.superName.equals(CREATE+"compat/jei/category/CreateRecipeCategory") ||
+                node.superName.equals("com/mrh0/createaddition/compat/jei/CARecipeCategory")) {
             int count=0;
             for (MethodNode m:node.methods) if ((m.access&ACC_BRIDGE)!=0 &&
                     (m.name.equals("draw") || m.name.equals("setRecipe")) && m.desc.contains("Ljava/lang/Object;")) {
                 m.desc=m.desc.replace("Ljava/lang/Object;",ref(CRAFT+"Recipe"));
                 count++;
             }
-            if (count!=2) throw new IOException("Unexpected legacy Create category callbacks "+node.name);
+            if (count!=2 && !(count==0 && (node.access&ACC_ABSTRACT)!=0))
+                throw new IOException("Unexpected legacy Create category callbacks "+node.name);
         }
-        if (node.name.equals(EXTRUDER_JEI)) {
+        if (node.name.equals(EXTRUDER_JEI) || node.name.equals(CRAFTS_JEI)) {
+            boolean crafts=node.name.equals(CRAFTS_JEI);
             int count=0;
             for (MethodNode m:node.methods) for (AbstractInsnNode n:m.instructions.toArray()) {
                 if (!(n instanceof MethodInsnNode)) continue;
                 MethodInsnNode c=(MethodInsnNode)n;
-                if (!c.owner.equals(EXTRUDER_JEI) || !c.name.equals("builder")) continue;
+                if (!c.owner.equals(node.name) || !c.name.equals("builder")) continue;
                 if (!(c.getPrevious() instanceof LdcInsnNode)) throw new IOException("Unexpected category builder");
                 LdcInsnNode recipe=(LdcInsnNode)c.getPrevious();
-                if (!(recipe.cst instanceof Type) || !((Type)recipe.cst).getInternalName().endsWith("/ExtrudingRecipe"))
-                    throw new IOException("Unexpected extruding recipe class");
+                if (!(recipe.cst instanceof Type)) throw new IOException("Unknown JEI recipe class");
+                String name=((Type)recipe.cst).getInternalName();
+                if (crafts?!CraftsRecipes.isRecipe(name):!name.equals(LEGACY))
+                    throw new IOException("Unexpected JEI recipe class "+name);
                 recipe.cst=Type.getObjectType(CRAFT+"RecipeHolder");
                 count++;
             }
-            if (count!=1) throw new IOException("Expected one extruder category builder");
+            if (count!=(crafts?3:1)) throw new IOException("Unexpected JEI category count for "+node.name);
+        }
+        if (node.name.equals(CRAFTS_JEI+"$CategoryBuilder")) {
+            // CreateJEI.consumeTypedRecipes now supplies holders. A raw List
+            // accepts them, but the original metafactory inserts a Recipe cast.
+            int changed=0;
+            for (MethodNode m:node.methods) for (AbstractInsnNode n:m.instructions.toArray()) {
+                if (!(n instanceof InvokeDynamicInsnNode) || !m.name.startsWith("lambda$addTypedRecipes$")) continue;
+                InvokeDynamicInsnNode op=(InvokeDynamicInsnNode)n;
+                if (!op.name.equals("accept") || op.bsmArgs.length!=3 ||
+                        !(op.bsmArgs[1] instanceof Handle)) continue;
+                Handle handle=(Handle)op.bsmArgs[1];
+                if (!handle.getOwner().equals("java/util/List") || !handle.getName().equals("add") ||
+                        !Type.getMethodType("("+ref(CRAFT+"Recipe")+")V").equals(op.bsmArgs[2])) continue;
+                op.bsmArgs[2]=Type.getMethodType("("+ref(CRAFT+"RecipeHolder")+")V");
+                changed++;
+            }
+            if (changed!=1) throw new IOException("Unknown JEI list consumer");
         }
     }
 
@@ -297,6 +388,7 @@ final class ForgeMethods implements Opcodes {
         callbacks(node);
         recipeCategory(node);
         if (node.name.startsWith("com/forsteri/createendertransmission/")) TransmissionUpgrade.apply(node);
+        if (node.name.startsWith("com/mrh0/createaddition/")) CraftsUpgrade.apply(node);
         for (MethodNode m:node.methods) for (AbstractInsnNode n:m.instructions.toArray()) {
             if (!(n instanceof MethodInsnNode)) continue;
             MethodInsnNode c=(MethodInsnNode)n;
@@ -314,9 +406,10 @@ final class ForgeMethods implements Opcodes {
                 m.instructions.insert(c,ins);
             } else if (c.owner.equals(MC+"resources/ResourceLocation") && c.name.equals("<init>")) {
                 resourceLocation(m,c);
-            } else if (c.owner.equals(LEGACY) && c.name.matches("assemble|getResultItem|matches")) {
+            } else if ((c.owner.equals(LEGACY) || CraftsRecipes.isRecipe(c.owner)) && c.name.matches("assemble|getResultItem|matches")) {
                 c.desc=recipeArgs(c.desc);
-            } else if (c.owner.equals(OUT) && c.name.equals("rollOutput") && c.desc.startsWith("()")) {
+            } else if (((c.owner.equals(OUT) && c.name.equals("rollOutput")) ||
+                    (CraftsRecipes.isRecipe(c.owner) && c.name.equals("rollResults"))) && c.desc.startsWith("()")) {
                 m.instructions.insertBefore(c,new FieldInsnNode(GETSTATIC,RECIPES,"PROCESSING_RANDOM",ref(RND)));
                 c.desc="("+ref(RND)+c.desc.substring(1);
             } else if (c.owner.equals(OUT) && c.name.matches("serialize|deserialize|read|write")) {
@@ -326,7 +419,7 @@ final class ForgeMethods implements Opcodes {
                     m.instructions.insert(c,call(RECIPES,"values","(Ljava/util/List;)Ljava/util/List;"));
             } else if ((c.owner.equals(CRAFT+"Ingredient") && c.name.matches("fromJson|toJson|fromNetwork|toNetwork")) ||
                     (c.owner.equals(CRAFT+"ShapedRecipe") && c.name.equals("itemStackFromJson")) ||
-                    (c.owner.equals(MC+"network/FriendlyByteBuf") && c.name.matches("readItem|writeItemStack"))) {
+                    (c.owner.equals(MC+"network/FriendlyByteBuf") && c.name.matches("readItem|writeItemStack|writeItem"))) {
                 redirect(c,RECIPES,c.name,c.owner);
             } else if (c.owner.equals(MC+"world/level/block/LiquidBlock") && c.name.equals("getFluid")) {
                 redirect(c,ADAPTER,c.name,c.owner);

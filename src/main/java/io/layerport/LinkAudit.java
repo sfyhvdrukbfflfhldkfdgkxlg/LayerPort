@@ -85,6 +85,16 @@ final class LinkAudit implements Opcodes {
         return definition == null ? null : definition.isInterface;
     }
 
+    private boolean missingClientAncestor(String name) {
+        Set<String> seen=new HashSet<>();
+        while (name!=null && name.startsWith("net/minecraft/client/") && seen.add(name)) {
+            Shape found=shape(name);
+            if (found==null) return true;
+            name=found.parents.isEmpty()?null:found.parents.get(0);
+        }
+        return false;
+    }
+
     boolean publicMember(String owner, String selector, boolean isStatic) {
         Shape definition=shape(owner);
         if (definition==null) return false;
@@ -178,7 +188,7 @@ final class LinkAudit implements Opcodes {
             private void inspect(String site, String owner, String selector, boolean isStatic) {
                 if (target!=null && owner.equals(origin) && selector!=null && !target.declared.contains(selector))
                     owner=target.owner;
-                boolean core = owner.startsWith(CORE) || owner.startsWith("org/layerport/v26/ArchivePacks$") || required(owner);
+                boolean core = owner.startsWith(CORE) || owner.startsWith("org/layerport/v26/") || required(owner);
                 if (forgeUpgrade && !client && (owner.startsWith("net/minecraft/client/") ||
                         owner.startsWith("net/neoforged/neoforge/client/") || owner.startsWith("com/mojang/blaze3d/"))) return;
                 boolean api=forgeUpgrade && (owner.startsWith("net/minecraftforge/") ||
@@ -189,6 +199,17 @@ final class LinkAudit implements Opcodes {
                         mod.classes.contains(owner.replace('/','.')));
                 if (!core && (lowering || !full || (!api && !gameType(owner)))) return;
                 String why = resolve(owner, selector, isStatic);
+                // A reference to this.inheritedField on a direct RenderType
+                // or sound subclass cannot be resolved from a dedicated jar.
+                // Keep it visible to the user. The client must resolve it.
+                String parent=cls.getSuperName();
+                if (forgeUpgrade && !client && why!=null && why.startsWith("缺成员 ") && owner.equals(origin)
+                        && missingClientAncestor(parent)
+                        && selector!=null && !selector.startsWith("<init>") && mod.classes.contains(origin.replace('/','.'))) {
+                    String note="仅客户端继承检查 "+parent+" ← "+origin+"."+selector;
+                    if (!mod.notes.contains(note)) mod.notes.add(note);
+                    return;
+                }
                 if (why==null && forgeUpgrade && selector!=null && !mod.classes.contains(owner.replace('/','.'))) {
                     Integer access=shape(owner).members.get(selector);
                     if (access!=null && (access&ACC_PRIVATE)!=0)

@@ -29,14 +29,25 @@ def verify(artifact, root, java):
             require(hashlib.sha256(jar.read("lib/"+library)).hexdigest() == sha, library)
         with zipfile.ZipFile(io.BytesIO(jar.read("lib/layerport-core.jar"))) as core:
             named = "layerport-api121.jar" in core.namelist()
-            if "layerport-api26.jar" in core.namelist():
-                with zipfile.ZipFile(io.BytesIO(core.read("layerport-api26.jar"))) as bridge:
-                    require({"org/layerport/v26/LegacyFeatures.class","org/layerport/v121/WorldAccess.class",
-                             "org/layerport/v121/StructureSelector.class","org/layerport/v121/LegacyJigsaw.class"}
-                            <=set(bridge.namelist()),"Missing 26.4 terrain entry")
+            common={"org/layerport/v26/LegacyFeatures.class","org/layerport/v121/WorldAccess.class",
+                    "org/layerport/v121/StructureSelector.class","org/layerport/v121/LegacyJigsaw.class"}
+            specific={
+                "layerport-api26.jar":{"NetherFeatures$Glowstone","NetherFeatures$Vines","NetherFeatures$Weeping",
+                                       "NetherFeatures$Columns","NetherFeatures$Columns$Substrate"},
+                "layerport-api2612.jar":{"LegacyFeatures$Scatter","LegacyFeatures$LiquidSource","Attachment"},
+            }
+            for entry,features in specific.items():
+                if entry not in core.namelist():
+                    continue  # Portable builds can omit either optional game adapter.
+                with zipfile.ZipFile(io.BytesIO(core.read(entry))) as bridge:
+                    required=common | {"org/layerport/v26/"+feature+".class" for feature in features}
+                    require(required<=set(bridge.namelist()),"Missing terrain entry in "+entry)
+                    other=set.union(*specific.values())-features
+                    require(not any("org/layerport/v26/"+feature+".class" in bridge.namelist() for feature in other),
+                            "Mixed game versions in "+entry)
                     for name in bridge.namelist():
                         require(name.endswith(".class") and name.startswith(("org/layerport/v121/","org/layerport/v26/")),
-                                "Unexpected 26.4 bridge content "+name)
+                                "Unexpected bridge content in "+entry+" "+name)
                         contents=bridge.read(name)
                         require(int.from_bytes(contents[6:8],"big")==69 and b"net/neoforged/" not in contents,
                                 "Unexpected class version or platform dependency "+name)
@@ -58,6 +69,7 @@ def verify(artifact, root, java):
         require((result.returncode != 0) == fail, log)
         return log
     versions = run("versions")
+    require(targets.get("26.1.2",{}).get("java")==25,"Missing Java 25 target for 26.1.2")
     for v in targets:
         require(v in versions, versions)
         client = root / "客户端 with spaces"

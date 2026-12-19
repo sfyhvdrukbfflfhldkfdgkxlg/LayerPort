@@ -123,7 +123,7 @@ final class Versions {
         if (raw == null) return null;
         for (String v : Game.versions()) {
             if (!accepts(v, constraint)) continue;
-            if (raw.equals(v) || (raw.matches("1\\.\\d+") && v.startsWith(raw + "."))) return v;
+            if (raw.equals(v) || (raw.matches("(?:1|26)\\.\\d+") && v.startsWith(raw + "."))) return v;
         }
         return null;
     }
@@ -141,7 +141,7 @@ final class Versions {
         for (String v : Game.versions()) if (accepts(v, declared)) possible.add(v);
         if (possible.size() == 1) return possible.get(0);
         if (fallback != null && possible.contains(fallback)) return fallback;
-        Matcher low = Pattern.compile("(?:^|[\\[=(>~^ ])(1\\.\\d+(?:\\.\\d+)?|26\\.4)").matcher(declared);
+        Matcher low = Pattern.compile("(?:^|[\\[=(>~^ ])((?:1|26)\\.\\d+(?:\\.\\d+)?)").matcher(declared);
         if (low.find()) {
             String lower = train(low.group(1), declared);
             if (lower != null) return lower;

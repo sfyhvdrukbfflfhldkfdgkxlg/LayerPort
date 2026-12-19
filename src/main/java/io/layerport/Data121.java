@@ -32,7 +32,9 @@ final class Data121 {
     }
 
     private final List<Table> deferred=new ArrayList<>();
+    private final Map<Map<String,byte[]>,List<String>> functions=new IdentityHashMap<>();
     boolean pending(Map<String,byte[]> files) {
+        if (functions.containsKey(files)) return true;
         for (Table table:deferred) if (table.files==files) return true;
         return false;
     }
@@ -301,22 +303,64 @@ final class Data121 {
     }
 
     private JsonElement pending;
+    private void patches(JsonElement node,String id) throws IOException {
+        if (node.isJsonArray()) {
+            for (JsonElement child:node.getAsJsonArray()) patches(child,id);
+        } else if (node.isJsonObject()) {
+            JsonObject o=node.getAsJsonObject();
+            if ("item".equals(Data26.id(o,"type")) && o.has("name")) id=o.get("name").getAsString();
+            if ("set_components".equals(Data26.id(o,"function"))) {
+                if (id==null || !o.has("components") || !o.get("components").isJsonObject())
+                    throw new IOException("Component patch without a source item or component map");
+                if (o.getAsJsonObject("components").size()>0) items.add(new Pending(id,null,o));
+            }
+            for (Map.Entry<String,JsonElement> row:o.entrySet())
+                if (!row.getKey().equals("components")) patches(row.getValue(),id);
+        }
+    }
+
+    void queueComponentPatches(String path,byte[] raw) throws IOException {
+        if (!path.matches("data/[^/]+/loot_table/.+\\.json")) return;
+        if (pending!=null || !items.isEmpty()) throw new IOException("Overlapping component migrations");
+        JsonElement data=JsonParser.parseString(IO.utf8(raw));
+        patches(data,null);
+        if (!items.isEmpty()) pending=data;
+    }
+
     void queue(Mod m,Map<String,byte[]> files,String path) throws IOException {
         if (pending==null) return;
         deferred.add(new Table(files,path,version(m.source),pending,new ArrayList<>(items)));
         pending=null;
     }
 
+    void queueFunction(Map<String,byte[]> files,String path) throws IOException {
+        if (!path.matches("data/[^/]+/function/.+\\.mcfunction")) return;
+        String script=IO.utf8(files.get(path));
+        if (script.contains("HandItems") || script.contains("ArmorItems"))
+            functions.computeIfAbsent(files,k->new ArrayList<>()).add(path);
+    }
+
     void finish(GameLoader loader) throws Exception {
-        if (deferred.isEmpty()) return;
+        if (deferred.isEmpty() && functions.isEmpty()) return;
         Method fix=Class.forName("org.layerport.v121.ItemUpgrade",true,loader)
                 .getMethod("components",String.class,String.class,int.class);
+        Method patch=null;
         int count=0;
         for (Table table : deferred) {
             for (Pending item : table.items) {
-                String components=(String)fix.invoke(null,item.item,item.tag,table.source);
-                item.function.remove("tag");
-                item.function.addProperty("function","minecraft:set_components");
+                String components;
+                try {
+                    if (item.tag==null) {
+                        if (patch==null) patch=fix.getDeclaringClass().getMethod("patch",String.class,String.class,int.class);
+                        components=(String)patch.invoke(null,item.item,item.function.get("components").toString(),table.source);
+                    } else {
+                        components=(String)fix.invoke(null,item.item,item.tag,table.source);
+                        item.function.remove("tag");
+                        item.function.addProperty("function","minecraft:set_components");
+                    }
+                } catch (ReflectiveOperationException e) {
+                    throw new IOException("Item migration failed for "+item.item+" from "+table.path,e);
+                }
                 item.function.add("components",JsonParser.parseString(components));
                 count++;
             }
@@ -324,5 +368,22 @@ final class Data121 {
         }
         Main.log("migrated %d loot functions with the game item data fixer",count);
         deferred.clear();
+        if (!functions.isEmpty()) {
+            Method summon=fix.getDeclaringClass().getMethod("summon",String.class,String.class,int.class);
+            int upgraded=0;
+            for (Map.Entry<Map<String,byte[]>,List<String>> source:functions.entrySet()) {
+                Map<String,byte[]> files=source.getKey();
+                for (String path:source.getValue()) {
+                    try {
+                        files.put(path,Data2612.function(IO.utf8(files.get(path)),summon).getBytes(StandardCharsets.UTF_8));
+                        upgraded++;
+                    } catch (Exception e) {
+                        throw new IOException("Equipment conversion failed in "+path,e);
+                    }
+                }
+            }
+            Main.log("migrated equipment in %d functions",upgraded);
+            functions.clear();
+        }
     }
 }

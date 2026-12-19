@@ -15,6 +15,7 @@ final class ForgeUpgrade {
     private static final String CREATE="ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a";
     private static final String EXTRUDER="5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4";
     private static final String ENDER="f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e";
+    private static final String CRAFTS="9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db";
     static void select(Mod m) {
         if (!m.named121 || m.kind!=Mod.Kind.FORGE || !"1.20.1".equals(m.source) || !m.errors.isEmpty()) return;
         if ("create_mechanical_extruder".equals(m.id) && EXTRUDER.equals(m.sha256) &&
@@ -26,6 +27,11 @@ final class ForgeUpgrade {
                 m.classes.contains("com.forsteri.createendertransmission.CreateEnderTransmission")) {
             m.forgeAdapter="ender20";
             m.notes.add("1.20.1 Forge 末影传动，使用 1.21.1 机械动力注册表、库存、流体和网络接口");
+        }
+        if ("createaddition".equals(m.id) && CRAFTS.equals(m.sha256) &&
+                m.classes.contains("com.mrh0.createaddition.CreateAddition")) {
+            m.forgeAdapter="crafts20";
+            m.notes.add("1.20.1 Forge 工艺与附加，使用 1.21.1 机械动力、能量、流体、配方和网络接口");
         }
     }
 
@@ -62,10 +68,14 @@ final class ForgeUpgrade {
     }
 
     static byte[] resource(String key,byte[] content) throws IOException {
+        return resource(key,content,false);
+    }
+
+    static byte[] resource(String key,byte[] content,boolean crafts) throws IOException {
         if (key.equals("pack.mcmeta")) {
             JsonObject root=object(content);
             JsonObject pack=root.getAsJsonObject("pack");
-            if (pack.get("pack_format").getAsInt()!=15) throw new IOException("Unexpected source pack format");
+            if (pack.get("pack_format").getAsInt()!=(crafts?6:15)) throw new IOException("Unexpected source pack format");
             pack.addProperty("pack_format",34);
             JsonObject range=new JsonObject();
             range.addProperty("min_inclusive",34);
@@ -77,7 +87,8 @@ final class ForgeUpgrade {
         String[] parts=key.split("/",4);
         if (parts.length!=4) throw new IOException(key);
         JsonObject row=object(content);
-        if ("recipes".equals(parts[2])) {
+        if (crafts) CraftsResources.apply(parts,row);
+        else if ("recipes".equals(parts[2])) {
             String type=row.get("type").getAsString();
             if ("minecraft:crafting_shaped".equals(type) || "create:mechanical_crafting".equals(type)) {
                 JsonObject result=row.getAsJsonObject("result");
@@ -127,7 +138,8 @@ final class ForgeUpgrade {
         if (EXTRUDER.equals(mod.sha256) && plan.byId.containsKey("kubejs"))
             throw new IOException("此 1.20.1 Forge 挤出机组合尚未适配 KubeJS 或离线数据生成");
         Mod create=plan.byId.get("create");
-        if (create==null || !CREATE.equals(create.sha256) || !(EXTRUDER.equals(mod.sha256) || ENDER.equals(mod.sha256)))
+        boolean crafts=CRAFTS.equals(mod.sha256);
+        if (create==null || !CREATE.equals(create.sha256) || !(EXTRUDER.equals(mod.sha256) || ENDER.equals(mod.sha256) || crafts))
             throw new IOException("此 Forge 组合需要已核实的机械动力 1.21.1 6.0.10 原件");
         ByteArrayOutputStream data=new ByteArrayOutputStream();
         int classes=0,resources=0;
@@ -147,10 +159,12 @@ final class ForgeUpgrade {
                     result=ForgeMethods.upgrade(original,symbols);
                     classes++;
                 } else {
-                    result=resource(key,original);
+                    result=resource(key,original,crafts);
                     if (key.startsWith("data/")) resources++;
                 }
-                ZipEntry next=new ZipEntry(target(key));
+                String path=target(key);
+                if (crafts && path.startsWith("data/forge/tags/")) path="data/c/"+path.substring("data/forge/".length());
+                ZipEntry next=new ZipEntry(path);
                 next.setTime(0L);
                 out.putNextEntry(next);
                 out.write(result);

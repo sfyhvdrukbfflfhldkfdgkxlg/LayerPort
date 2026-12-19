@@ -1,0 +1,563 @@
+{
+  "errors": [],
+  "events": [
+    "WINDOW hidden",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "BACKEND com.mojang.blaze3d.systems.GpuDevice",
+    "FRAME title 854x480 colors=4096 sha256=6e1ea8336660c74f87d2884fc0292e8046bc76b463b9996a1e09e10158c99ad7",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "SCREEN net.minecraft.client.gui.components.PopupScreen",
+    "BUTTON translation{key='demo.help.buy', args=[]}",
+    "BUTTON translation{key='demo.help.later', args=[]}",
+    "CLICK demo.help.later",
+    "SCREEN world",
+    "FRAME world 854x480 colors=4096 sha256=470072d25ba2a3c28727eca61e073cfc5d7abd101c07d4a22211d20f5b8018c3",
+    "FRAME later 854x480 colors=4096 sha256=08dfffd7125c32dc1eedd1326529f7b63a2d38898242b914f75cddc1d9bb584c",
+    "PACKS vanilla|ctov|dungeons_arise|fabric-convention-tags-v2|moogs_structures|mr_dungeons_andtaverns|mvs|nullscape|t_and_t|terralith|file/layerport-000-additionalstructures.zip",
+    "TOWNS spacing=51 separation=12 entries=27 forest=true",
+    "WORLD start=44 end=145 player=-54,98,57"
+  ],
+  "exit": 0,
+  "id": "expedition-2612-control-demo",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.5.116",
+      "detected_id": "chunky",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.1",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "1.5.116",
+      "key": "chunk612",
+      "name": "Chunky-Fabric-1.5.116.jar",
+      "project": "Chunky",
+      "release": "4TTPJJVn",
+      "role": "original",
+      "sha256": "defe9b02f3ec5040f5cdc5bb39fb5332564313585073f58e8a81e55b27f20e3e"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "4.1.1-fabric-26.1.2",
+      "detected_id": "moogs_structures",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.1.0 <26.2.0",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "4.1.1+fabric",
+      "key": "msl612",
+      "name": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "wUVoyhvX",
+      "role": "original",
+      "sha256": "39f28461f2e8abd3c916c012074780f61b063ebf61cccda1025bfeb9df84ccd6"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.1.2-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.1,)",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "3.1.13",
+      "key": "crl612",
+      "name": "cristellib-neoforge-26.1.2-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "WWbbl4Rn",
+      "role": "original",
+      "sha256": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf"
+    },
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "5.2.0+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "5.2.0",
+      "key": "tav612",
+      "name": "dungeons-and-taverns-5.2.0.jar",
+      "project": "Dungeons and Taverns",
+      "release": "Su1qplQ7",
+      "role": "original",
+      "sha256": "d15dc2d153140b94d82d4b4bab2cfba8a511aecb490e84a7a5e10424bf0020ae"
+    },
+    {
+      "catalog_games": [
+        "26.1.2",
+        "26.1.1",
+        "26.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.155.5+26.1.2",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.1-",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "0.155.5+26.1.2",
+      "key": "api612",
+      "name": "fabric-api-0.155.5+26.1.2.jar",
+      "project": "Fabric API",
+      "release": "eWibLX0f",
+      "role": "original",
+      "sha256": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "26.1",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">26.0",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "26.1+v260402",
+      "key": "carpet612",
+      "name": "fabric-carpet-26.1+v260402.jar",
+      "project": "Carpet",
+      "release": "ygtmLbO3",
+      "role": "original",
+      "sha256": "59bd225d12423a7d7a635ca0c94fa786f97ccebb116922b16d76072da4ee67e7"
+    },
+    {
+      "key": "_explore",
+      "name": "layerport-explore-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "a93c8a2110ab3ae199de5c961d87aa1583ebe7b8841273219ce3cfc3526c4d6b"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 25,
+  "kind": "demo26",
+  "limitations": "不含光影。测试辅助包仅限隔离实例。",
+  "loader_sha256": "1e2def0e3e2a44f0aadefc72a1ebfd7766cb65ab16cb616d927cedb479bb5b9e",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 1358,
+      "markers": {},
+      "sha256": "66a3e2183cc9308415ed391cfb1ca882bcec1c6fb2c70c3c1b53ef07aea7c966",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.client.main.Main, 60 classpath entries, 293 ms",
+        "[LayerPort] metadata-resolved 26.1.2/client archives=61 active=61 scan=1236 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/client archives=61 active=61 scan=1236 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 13482 ms",
+        "[LayerPort] exit after 195803 ms, inspected=9230 modified=2049 transform=3830.68 ms",
+        "[LayerPort] mixin audit applications=685 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:43:41] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:43:44] [main/WARN]: Failed retrieving storage space for org.lwjgl.system.SharedLibraryExtractPath",
+        "[02:43:44] [main/WARN]: Failed retrieving storage space for io.netty.native.workdir",
+        "[02:46:31] [Render thread/WARN]: Ignoring chat session from ExploreTest due to missing Services public key"
+      ],
+      "warnings": 4
+    }
+  },
+  "observations": {
+    "demo26": {
+      "commands": false,
+      "data_version": 4790,
+      "end": 145,
+      "level_sha256": "de3ae0639a02cef60698c8098c9c960f526abc17571178fd64bdd352afe0a860",
+      "packs": [
+        "vanilla",
+        "ctov",
+        "dungeons_arise",
+        "fabric-convention-tags-v2",
+        "moogs_structures",
+        "mr_dungeons_andtaverns",
+        "mvs",
+        "nullscape",
+        "t_and_t",
+        "terralith",
+        "file/layerport-000-additionalstructures.zip"
+      ],
+      "packs_recorded": false,
+      "start": 44,
+      "status": "minecraft:full",
+      "time": 149,
+      "x": -54,
+      "y": 98,
+      "z": 57
+    },
+    "towns-demo": {
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38"
+    }
+  },
+  "plan": {
+    "archives": 61,
+    "backports": {
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures2612",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 26.1.2，原约束 [26.3,)",
+          "原包 26.4 → 26.1.2，保留 837 个模板，迁移结构、处理器、战利品和草丛分布至 101.1",
+          "26.4 -> 26.1.2 t_and_t convertedJson=71 originalTemplates=837",
+          "使用 Fabric Resource Loader 挂载此模组的目标版本资源"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "51df819a0fc5ba9b1e619554093ae6f2b9295fc653ad16d4e172d0a162b612bd",
+    "discoveryMs": 1236,
+    "errors": [],
+    "order": [
+      "additionalstructures",
+      "carpet",
+      "clumps",
+      "cristellib",
+      "ctov",
+      "dungeons_arise",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "fabric-api",
+      "chunky",
+      "fabric-api-base",
+      "fabric-biome-api-v1",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-key-mapping-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-debug-api-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-rendering-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-content-registries-v0",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-screen-api-v1",
+      "fabric-serialization-api-v1",
+      "fabric-sound-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-renderer-api-v1",
+      "fabric-model-loading-api-v1",
+      "fabric-renderer-indigo",
+      "layerport_explore",
+      "mixinextras",
+      "moogs_structures",
+      "mr_dungeons_andtaverns",
+      "mvs",
+      "nullscape",
+      "t_and_t",
+      "terralith",
+      "worldedit"
+    ],
+    "sha256": "44ee950792071301326ed8e5910f8b06d9a5c030a33ebcb4f7c905c2664b4067",
+    "side": "client",
+    "status": "linked"
+  },
+  "runtime": "layerport",
+  "scope": "15 包对照在原版试玩进入世界，核对资源、帧、存档和村庄注册。",
+  "source_trial_sha256": "f10dad47632aab29d86003d2c506bb3e7e5f2ae6424b7045724db8691cdc3786",
+  "status": "verified-exploration",
+  "target": "26.1.2",
+  "verified": true
+}

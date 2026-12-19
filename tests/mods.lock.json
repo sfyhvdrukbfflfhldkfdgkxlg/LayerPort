@@ -257,6 +257,27 @@
     "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb",
     "size": 1839181
   },
+  "api612": {
+    "name": "Fabric API",
+    "slug": "fabric-api",
+    "project_id": "P7dR8mSH",
+    "version": "0.155.5+26.1.2",
+    "release": "eWibLX0f",
+    "game_versions": [
+      "26.1.2",
+      "26.1.1",
+      "26.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "Apache-2.0",
+    "filename": "fabric-api-0.155.5+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar",
+    "sha256": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd",
+    "sha512": "297dca1f8aa84856cf828704da4507c538d2d81242b28ccac75729de72a4fcbd0bde724e8909d4fb95b47311a17fa391d1e81112594af25bfa1093801c78a6ff",
+    "size": 2521361
+  },
   "arise16": {
     "name": "When Dungeons Arise",
     "slug": "when-dungeons-arise",
@@ -314,6 +335,27 @@
     "sha256": "fee2a4e4671e6eb259698990bb52aa86ff0c9add2416f842146c9b6b595a79ba",
     "sha512": "527932f802bcc5398a4b9163109f51d6b09a4441dbad737a9ec23fca381bc29a86372128fb4fa42169133d0d0026f08d5e1784c0f5bd2f72cb3511d581e0f4c9",
     "size": 1721178
+  },
+  "carpet612": {
+    "name": "Carpet",
+    "slug": "carpet",
+    "project_id": "TQTTVgYE",
+    "version": "26.1",
+    "release": "ygtmLbO3",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "fabric-carpet-26.1+v260402.jar",
+    "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/ygtmLbO3/fabric-carpet-26.1%2Bv260402.jar",
+    "sha256": "59bd225d12423a7d7a635ca0c94fa786f97ccebb116922b16d76072da4ee67e7",
+    "sha512": "d98b02eb2bd2c7594aac3913c7ddfc8ef6ff724a6b1e86098611e09c303134626eb76e1c9fe910101c6972c8fe0993fb0b21ea99c7affc0e33a0ac64f941954b",
+    "size": 1535777
   },
   "cc": {
     "name": "CC: Tweaked",
@@ -409,6 +451,29 @@
     "sha256": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c",
     "sha512": "a851c730b1b7bcbbd7a15c67acad6ad4fd7033831bdac95b84f0b59b8f44c7e1a5717fc3c1d4d86e917264d94ddbb8ac3040ef938c805883c5a8e66f43085da3",
     "size": 455545
+  },
+  "chunk612": {
+    "name": "Chunky",
+    "slug": "chunky",
+    "project_id": "fALzjamp",
+    "version": "1.5.116",
+    "release": "4TTPJJVn",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "GPL-3.0-only",
+    "filename": "Chunky-Fabric-1.5.116.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar",
+    "sha256": "defe9b02f3ec5040f5cdc5bb39fb5332564313585073f58e8a81e55b27f20e3e",
+    "sha512": "63d783de4a623302d058c246a9e4c73ad4272554283d97a2f6e3c0c9e6d65cf680f01922120846f4a0a5ef1d2650e43e26292c33d225651e0dc8c66f42a5a44e",
+    "size": 450648
   },
   "cinder": {
     "name": "Scyap's Charcoal Block Mod",
@@ -867,6 +932,27 @@
     "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031",
     "sha512": "efb06f8c5cdc8ec4852e705fab68fb6f1668be0b226058a24d7ae9d511d8eb77800d128f314fb5d7652fc56faef81c430d8becb376d54991fb14ec1ebeb1dea3",
     "size": 581558
+  },
+  "crl612": {
+    "name": "Cristel Lib",
+    "slug": "cristel-lib",
+    "project_id": "cl223EMc",
+    "version": "neoforge-26.1.2-3.1.13",
+    "release": "WWbbl4Rn",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "filename": "cristellib-neoforge-26.1.2-3.1.13.jar",
+    "url": "https://cdn.modrinth.com/data/cl223EMc/versions/WWbbl4Rn/cristellib-neoforge-26.1.2-3.1.13.jar",
+    "sha256": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf",
+    "sha512": "b8b798c1e2b9ffa9eb93a3bf4cb2f76222ffe59c4c6bc98c6770df9567bccd11030baa81d7a3debfffa228cecfa0f5caf6ad8e1bda0b8cea9e570774236008bc",
+    "size": 581554
   },
   "cs12": {
     "name": "Craftable Saddles",
@@ -1442,6 +1528,27 @@
     "sha512": "57b8026a3c3c433cf6123d63dc6ce7e11f6d480a72926370db1fc7f2b06059bc16a753ecd7e7af659c19e90b592103196b0e89585ce4f0744a4ca433f59bcf1a",
     "size": 2438548
   },
+  "iris612": {
+    "name": "Iris Shaders",
+    "slug": "iris",
+    "project_id": "YL57xq9U",
+    "version": "1.11.4+26.1-fabric",
+    "release": "sZbVsl2Q",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "iris-fabric-1.11.4+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/sZbVsl2Q/iris-fabric-1.11.4%2Bmc26.1.2.jar",
+    "sha256": "69bdb6899ba006cf91b16565e4445a7a4f331e39b790c81c99626814bf6e22df",
+    "sha512": "d99b309d282edb1266dfbdfeda792beba1f808334489604818d6b298c328393dcd7eb5b28a56cea14c9cf8e4eb9c088cb2e80b228b3427a836d154a368b1bcb9",
+    "size": 2792203
+  },
   "irisN": {
     "name": "Iris Shaders",
     "slug": "iris",
@@ -1992,6 +2099,27 @@
     "sha512": "974213e5d6e48de6ac8230ee92b54f9d251af537068e3a9632a31d4c75638dcf5ff3c700c1b909a660b0f447f7aaf77aead509bfeb4e9ac959e5e882d68794e8",
     "size": 1191183
   },
+  "msl612": {
+    "name": "Moog's Structure Lib (moogs_structures)",
+    "slug": "moogs-structure-lib",
+    "project_id": "1oUDhxuy",
+    "version": "4.1.1-fabric-26.1.2",
+    "release": "wUVoyhvX",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/wUVoyhvX/MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+    "sha256": "39f28461f2e8abd3c916c012074780f61b063ebf61cccda1025bfeb9df84ccd6",
+    "sha512": "b4c454e450fd134c316b015d745bbdc87568343c4683a107077243680b4554a9b96c251715efe0555e8bcbb55fbfff7dac161d470871cde78f613cea71f9bc77",
+    "size": 1182606
+  },
   "mvs": {
     "name": "MVS - Moog's Voyager Structures",
     "slug": "moogs-voyager-structures",
@@ -2374,6 +2502,25 @@
     "sha512": "ce58f34d05d96c0a109a5cea23c741f6bdb2e6be31fc087c5989274cefca5f10ba0c08c62083cf554a51f2c7667bf46e4164383f675c844e77633aef2659996b",
     "size": 1162994
   },
+  "sodium612": {
+    "name": "Sodium",
+    "slug": "sodium",
+    "project_id": "AANobbMI",
+    "version": "mc26.1.2-0.9.2-fabric",
+    "release": "tZQ3jqnf",
+    "game_versions": [
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "filename": "sodium-fabric-0.9.2+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tZQ3jqnf/sodium-fabric-0.9.2%2Bmc26.1.2.jar",
+    "sha256": "dd19aaf6755788673941329cff855d89870dc9f69363c653c7f5378e799834f3",
+    "sha512": "9a3cbc8111979fb2cada74d4df24867f4a8a76053b28d76796f0d1c9156cfc96c4f7d88b07072aea8d9574d46b5bc3ebf3b4d23c09c501f0089ee37681743475",
+    "size": 1940135
+  },
   "sodiumI": {
     "name": "Sodium",
     "slug": "sodium",
@@ -2459,6 +2606,27 @@
     "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
     "sha512": "cb817d2cbd00b86e06bcf34adbf83652eef840295127fc53c04c567b4f9086e102de4acca57281e1ce07a9e6bc3feaffdd30521f9f2191c22136106d763432d6",
     "size": 42569406
+  },
+  "tav612": {
+    "name": "Dungeons and Taverns",
+    "slug": "dungeons-and-taverns",
+    "project_id": "tpehi7ww",
+    "version": "5.2.0+mod",
+    "release": "Su1qplQ7",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "dungeons-and-taverns-5.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/Su1qplQ7/dungeons-and-taverns-5.2.0.jar",
+    "sha256": "d15dc2d153140b94d82d4b4bab2cfba8a511aecb490e84a7a5e10424bf0020ae",
+    "sha512": "fc189a68b4953d3d333b07b8bfa53fe949958c479ac1f0e28b30861d2311d8875368e52d910e03a8701f38d4415becbdd5e58ea5ea8af818e74eee6cba1ca040",
+    "size": 39392794
   },
   "tc": {
     "name": "Tinkers' Construct",
@@ -2755,6 +2923,30 @@
     "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
     "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d",
     "size": 3194933
+  },
+  "tt612": {
+    "name": "Towns and Towers",
+    "slug": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version": "1.13.11",
+    "release": "eN3WLQ3P",
+    "game_versions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "filename": "t_and_t-fabric-neoforge-1.13.11-mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/eN3WLQ3P/t_and_t-fabric-neoforge-1.13.11.jar",
+    "sha256": "13b38f18cff6103b02f2b7d768b0d495edb8969df724e1538e13ce5bcc05f8be",
+    "sha512": "e318ec6ea4c15b456c188fdaec3447b8ae875efa21961be5fc365a50aacf4bd7b6b939950a48707a20764a78c42eea37e19052e3cc55c843e147dfb788c2e959",
+    "size": 3566810
   },
   "voice": {
     "name": "Simple Voice Chat",

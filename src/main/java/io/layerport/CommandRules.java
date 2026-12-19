@@ -115,14 +115,18 @@ final class CommandRules implements Opcodes {
     }
 
     static boolean adapt(MethodNode m) {
+        return adapt(m,true);
+    }
+
+    static boolean adapt(MethodNode m,boolean commandBox) {
         boolean changed=false;
         for (AbstractInsnNode n:m.instructions.toArray()) if (n instanceof MethodInsnNode) {
             MethodInsnNode call=(MethodInsnNode)n;
-            if (primitiveArgument(call)) { changed=true;continue; }
+            if (commandBox && primitiveArgument(call)) { changed=true;continue; }
             if (call.getOpcode()==INVOKEVIRTUAL && call.owner.equals(SOURCE) &&
                     call.name.equals("hasPermission") && call.desc.equals("(I)Z")) {
                 changed|=permission(m,call);
-            } else if (call.getOpcode()==INVOKESTATIC && call.owner.equals(POS) && call.name.equals("blockPos")
+            } else if (commandBox && call.getOpcode()==INVOKESTATIC && call.owner.equals(POS) && call.name.equals("blockPos")
                     && call.desc.equals("()L"+POS+";") && argumentBuilder(call.getNext())) {
                 // Now returns toBrigadier(), not the old concrete factory type.
                 call.desc="()"+ARG;

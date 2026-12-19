@@ -96,12 +96,12 @@ def build_api121(root, libs):
     return jar(tree(dest))
 
 
-def game26_paths(root):
+def game_paths(root, version):
     """Resolve the pinned Mojang bundler and verify its member hashes."""
-    meta = json.loads(Path("src/main/resources/games.json").read_bytes())["26.4"]["files"]["server.jar"]
-    server = root / "game/26.4/server.jar"
+    meta = json.loads(Path("src/main/resources/games.json").read_bytes())[version]["files"]["server.jar"]
+    server = root / "game" / version / "server.jar"
     if digest(server.read_bytes()) != meta["sha256"]:
-        raise ValueError("Unexpected 26.4 server artifact")
+        raise ValueError(f"Unexpected {version} server artifact")
     paths = []
     with zipfile.ZipFile(server) as archive:
         for kind in ("versions","libraries"):
@@ -114,6 +114,10 @@ def game26_paths(root):
     return paths
 
 
+def game26_paths(root):
+    return game_paths(root,"26.4")
+
+
 def build_api26(root, libs):
     paths = game26_paths(root)
     dest = BUILD / "api26"
@@ -121,6 +125,16 @@ def build_api26(root, libs):
     shared = Path("src/api121/java/org/layerport/v121")
     names = ("LegacyJigsaw", "LegacyStructure", "StructureSelector", "TemplateUpgrade")
     compile_java("src/api26/java",dest,[CLASSES, *paths, *libs],"25",[shared/(n+".java") for n in names])
+    return jar(tree(dest))
+
+
+def build_api2612(root,libs):
+    dest=BUILD/"api2612"
+    shared=Path("src/api121/java/org/layerport/v121")
+    named=Path("src/api26/java/org/layerport/v26")
+    extra=[shared/(n+".java") for n in ("LegacyJigsaw","LegacyStructure","StructureSelector","TemplateUpgrade")]
+    extra.extend(named/(n+".java") for n in ("ArchivePacks","UnavailableCommand"))
+    compile_java("src/api2612/java",dest,[CLASSES,*game_paths(root,"26.1.2"),*libs],"25",extra)
     return jar(tree(dest))
 
 
@@ -135,6 +149,8 @@ def build(libs):
         core["layerport-api121.jar"] = build_api121(options.neo_api, libs)
     if options.game26:
         core["layerport-api26.jar"] = build_api26(options.game26, libs)
+    if options.game2612:
+        core["layerport-api2612.jar"] = build_api2612(options.game2612,libs)
     outer["META-INF/MANIFEST.MF"] = (
         "Manifest-Version: 1.0\r\nMain-Class: io.layerport.boot.Boot\r\n"
         f"Implementation-Version: {VERSION}\r\n\r\n").encode("ascii")
@@ -174,6 +190,12 @@ def test(libs, artifact):
         compile_java("src/test26/java",target,paths,"25")
         cp = os.pathsep.join(map(str,[target,*paths]))
         subprocess.run(["java","-ea","-cp",cp,"org.layerport.v26.MaskTest"],check=True)
+    if options.game2612:
+        target = BUILD / "test-2612"
+        paths = [BUILD/"api2612",*game_paths(options.game2612,"26.1.2")]
+        compile_java("src/test2612/java",target,paths,"25")
+        cp = os.pathsep.join(map(str,[target,*paths]))
+        subprocess.run(["java","-ea","-cp",cp,"org.layerport.v26.PhaseTest"],check=True)
     subprocess.run(["java", "-jar", str(artifact), "versions"], check=True)
 
 
@@ -183,6 +205,7 @@ if __name__ == "__main__":
     cli.add_argument("--test", action="store_true")
     cli.add_argument("--neo-api", type=Path, help="Local NeoForge 21.1.268 server library root for the optional 1.21.1 adapter")
     cli.add_argument("--game26", type=Path, help="LayerPort cache with a verified 26.4 server for the optional worldgen adapter")
+    cli.add_argument("--game2612",type=Path,help="LayerPort cache containing a verified 26.1.2 server")
     options = cli.parse_args()
     LIBS.mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(4) as pool:

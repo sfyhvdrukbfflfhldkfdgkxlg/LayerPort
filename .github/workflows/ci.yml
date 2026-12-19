@@ -26,6 +26,7 @@ jobs:
       - run: python tests/matrix.py list
       - run: python tests/evidence.py
       - run: python tests/receipt.py
+      - run: python tests/expedition_receipt.py
       - run: python tests/dashboard.py --check
       - run: python tests/perfreport.py --check
       - name: Check repeatable build
@@ -51,12 +52,14 @@ jobs:
         with:
           distribution: temurin
           java-version: '25'
+      - name: Prepare 26.1.2 without starting a game
+        run: java -jar dist/layerport-*.jar prepare --target 26.1.2
       - name: Prepare 26.4 without starting a game
         run: java -jar dist/layerport-*.jar prepare --target 26.4
-      - run: python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache --test
+      - run: python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache --game2612 .layerport/cache --test
       - run: python3 tests/installation.py dist/layerport-*.jar
       - name: Confirm repeatable complete executable
         run: |
           cp dist/layerport-*.jar first.jar
-          python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache
+          python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache --game2612 .layerport/cache
           cmp first.jar dist/layerport-*.jar

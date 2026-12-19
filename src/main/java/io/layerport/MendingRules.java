@@ -38,7 +38,7 @@ final class MendingRules implements Opcodes {
 
     static boolean applicable(Symbols names) {
         return "1.20.1".equals(names.source) &&
-                (names.game.version.equals("1.21.1") || names.game.version.equals("26.4"));
+                (names.game.version.equals("1.21.1") || names.game.named26());
     }
 
     static String selector(Symbols names,String value) {

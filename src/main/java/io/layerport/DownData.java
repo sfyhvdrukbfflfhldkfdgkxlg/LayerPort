@@ -10,11 +10,15 @@ final class DownData {
     private DownData() {}
 
     static boolean convert(String key,JsonObject json) throws IOException {
+        return convert(key,json,false);
+    }
+
+    static boolean convert(String key,JsonObject json,boolean early26) throws IOException {
         if (key.contains("/worldgen/placed_feature/")) {
-            grass(json);
+            grass(json,early26);
             return true;
         }
-        if (key.contains("/loot_table/")) return loot(json);
+        if (key.contains("/loot_table/")) return loot(json,early26);
         if (key.contains("/worldgen/processor_list/")) return processor(json);
         if (!key.contains("/worldgen/structure/") || !json.has("spawn_overrides")) return false;
         int n=0;
@@ -56,11 +60,11 @@ final class DownData {
         return changed;
     }
 
-    private static boolean loot(JsonElement value) throws IOException {
+    private static boolean loot(JsonElement value,boolean early26) throws IOException {
         boolean changed=false;
         if (value.isJsonObject()) {
             JsonObject obj=value.getAsJsonObject();
-            if (obj.has("name") && "minecraft:iron_chain".equals(obj.get("name").getAsString())) {
+            if (!early26 && obj.has("name") && "minecraft:iron_chain".equals(obj.get("name").getAsString())) {
                 obj.addProperty("name","minecraft:chain");
                 changed=true;
             }
@@ -83,8 +87,8 @@ final class DownData {
                 obj.add("functions",functions);
                 changed=true;
             }
-            for (Map.Entry<String,JsonElement> field:obj.entrySet()) changed|=loot(field.getValue());
-        } else if (value.isJsonArray()) for (JsonElement item:value.getAsJsonArray()) changed|=loot(item);
+            for (Map.Entry<String,JsonElement> field:obj.entrySet()) changed|=loot(field.getValue(),early26);
+        } else if (value.isJsonArray()) for (JsonElement item:value.getAsJsonArray()) changed|=loot(item,early26);
         return changed;
     }
 
@@ -106,7 +110,7 @@ final class DownData {
     // trapezoid draws nextInt(n+1)-nextInt(n+1), exactly the three pairs of
     // draws in 1.21.1 RandomPatchFeature. Preserve the air *tag*, the outer
     // count and the order of the inner filter. Do not scatter across a chunk.
-    private static void grass(JsonObject value) throws IOException {
+    private static void grass(JsonObject value,boolean early26) throws IOException {
         JsonArray placement=value.getAsJsonArray("placement");
         String id=value.get("feature").getAsString();
         boolean tall=id.equals("minecraft:tall_grass");
@@ -123,6 +127,15 @@ final class DownData {
         int tries=inner.get("count").getAsInt();
         if (x!=z || tries<1 || tries>256 || !filter.getAsJsonObject("predicate").get("tag").getAsString().equals("minecraft:air"))
             throw new IOException("Invalid random patch "+value);
+        if (early26) {
+            // Both grass features still exist. The older modifier draws X and
+            // Z independently from one provider. Do not insert in_square from
+            // the older mod release as it changes the source distribution.
+            if (!offset.get("x").equals(offset.get("z"))) throw new IOException("Asymmetric XZ offset");
+            placement.set(2,Data26.obj("type","minecraft:random_offset",
+                    "xz_spread",offset.get("x"),"y_spread",offset.get("y")));
+            return;
+        }
         JsonObject patch=JsonParser.parseString("{\"type\":\"minecraft:random_patch\",\"config\":{\"feature\":"+
                 "{\"feature\":{\"type\":\"minecraft:simple_block\",\"config\":{\"to_place\":"+
                 "{\"type\":\"minecraft:simple_state_provider\"}}},\"placement\":[]}}}").getAsJsonObject();

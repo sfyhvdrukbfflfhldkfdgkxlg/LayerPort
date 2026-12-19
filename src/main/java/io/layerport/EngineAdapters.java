@@ -19,10 +19,15 @@ final class EngineAdapters {
     }
     static final String ARCHIVES="org.layerport.v26.ArchivePacks";
     static final String STRUCTURES="org.layerport.v121.WorldAccess";
+    static final String ATTACHMENT="org.layerport.v26.Attachment";
+
+    static void bindAnchor(RuntimeHost host,Mod m) throws IOException {
+        bind(host,m,ATTACHMENT,Collections.singletonList(ATTACHMENT));
+    }
 
     static void select(Mod m,String target) {
         if (m.source==null || !m.errors.isEmpty()) return;
-        boolean named=m.named121 || target.equals("26.4");
+        boolean named=m.named121 || Game.named26(target);
         if (!(named || target.equals("1.7.10") || target.equals("1.12.2"))) return;
         if (m.kind==Mod.Kind.LEGACY && ("1.7.10".equals(m.source) || "1.12.2".equals(m.source))
                 && m.classes.contains("com.sk89q.worldedit.EditSession")
@@ -46,18 +51,18 @@ final class EngineAdapters {
         }
     }
 
-    private static byte[] toCurrent(byte[] original) throws IOException {
+    private static byte[] toCurrent(byte[] original,String target) throws IOException {
         ClassNode node=new ClassNode();
         new ClassReader(original).accept(new ClassRemapper(node,new Remapper(Opcodes.ASM9) {
             @Override public String map(String n) {
                 if (n.startsWith("net/neoforged/") || n.startsWith("net/minecraftforge/"))
                     throw new IllegalStateException("Platform dependency inside portable engine: "+n);
-                return Symbols.modernClass(n);
+                return Symbols.modernClass(n,target);
             }
         }),0);
-        CommandRules.predicates(node);
+        if ("26.4".equals(target)) CommandRules.predicates(node);
         for (MethodNode m:node.methods) {
-            CommandRules.adapt(m);
+            CommandRules.adapt(m,"26.4".equals(target));
             for (AbstractInsnNode n:m.instructions.toArray()) if (n instanceof MethodInsnNode) {
                 MethodInsnNode c=(MethodInsnNode)n;
                 if (c.owner.equals("net/minecraft/nbt/TagParser") && c.name.equals("parseTag")
@@ -99,8 +104,16 @@ final class EngineAdapters {
     }
 
     static void bindTerrain(RuntimeHost host,Mod m) throws IOException {
+        if ("26.1.2".equals(host.game.version)) {
+            bind(host,m,TERRAIN,Arrays.asList(TERRAIN,TERRAIN+"$Scatter",TERRAIN+"$Patch",
+                    TERRAIN+"$Carved",TERRAIN+"$LiquidSource",TERRAIN+"$LiquidPass"));
+            TerrainHooks.installEarly(host.loader);
+            return;
+        }
+        String nether="org.layerport.v26.NetherFeatures";
         bind(host,m,TERRAIN,Arrays.asList(TERRAIN,TERRAIN+"$Patch",TERRAIN+"$Nether",TERRAIN+"$Carved",
-                TERRAIN+"$PhasedMask",TERRAIN+"$LiquidPass",TERRAIN+"$LiquidPass$1"));
+                TERRAIN+"$PhasedMask",TERRAIN+"$LiquidPass",TERRAIN+"$LiquidPass$1",
+                nether,nether+"$Vines",nether+"$Weeping",nether+"$Glowstone",nether+"$Columns",nether+"$Columns$Substrate"));
         TerrainHooks.install(host.loader);
     }
 
@@ -112,9 +125,11 @@ final class EngineAdapters {
     }
 
     private static void bind(RuntimeHost host,Mod m,String engine,List<String> required) throws IOException {
-        if (!"26.4".equals(host.game.version)) throw new IOException("Wrong standalone engine environment");
-        boolean native26=engine.equals(TERRAIN) || engine.equals(STRUCTURES) || engine.equals(ARCHIVES) || engine.equals(DENIED);
-        InputStream input=EngineAdapters.class.getResourceAsStream(native26 ? "/layerport-api26.jar" : "/layerport-api121.jar");
+        if (!host.game.named26()) throw new IOException("Wrong standalone engine environment");
+        boolean native26=engine.equals(TERRAIN) || engine.equals(STRUCTURES) || engine.equals(ARCHIVES)
+                || engine.equals(DENIED) || engine.equals(ATTACHMENT);
+        String backend="26.1.2".equals(host.game.version) ? "/layerport-api2612.jar" : "/layerport-api26.jar";
+        InputStream input=EngineAdapters.class.getResourceAsStream(native26 ? backend : "/layerport-api121.jar");
         if (input==null) throw new IOException(engine+" 需要包含适配器的完整 LayerPort 构建");
         // Only the requested engine and its nest members are brought across.
         // Neither the 1.21.1 game nor its platform libraries enter this runtime.
@@ -127,7 +142,7 @@ final class EngineAdapters {
                 if (!required.contains(nest<0 ? name : name.substring(0,nest))) continue;
                 ByteArrayOutputStream data=new ByteArrayOutputStream();
                 IO.transfer(zip,data,IO.CLASS_LIMIT);
-                byte[] adapted=native26 ? data.toByteArray() : toCurrent(data.toByteArray());
+                byte[] adapted=native26 ? data.toByteArray() : toCurrent(data.toByteArray(),host.game.version);
                 if (!name.equals(new ClassReader(adapted).getClassName().replace('/','.')) || classes.put(name,adapted)!=null)
                     throw new IOException("Malformed engine class "+name);
             }

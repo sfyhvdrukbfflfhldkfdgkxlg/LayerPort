@@ -5,17 +5,31 @@
 ## 先核对包与记录
 
 ```powershell
-python tests/installation.py dist/layerport-0.1.0-alpha.3.jar
+python tests/installation.py dist/layerport-0.1.0-alpha.4.jar
 python tests/matrix.py list
 python tests/evidence.py
 python tests/receipt.py
+python tests/expedition_receipt.py
 python tests/dashboard.py --check
 python tests/perfreport.py --check
 ```
 
-`installation.py` 对实际 JAR 做内嵌散列、许可、安装目录、防覆盖、继承参数、八种目标和两种端别的检查。`evidence.py` 核对原包锁、运行摘要、测试数目、退出状态、存档散列与公开索引之间的一致性。`perfreport.py` 重新计算基准表。后两项读取随包测量记录，重新运行游戏须执行下文的独立试验。
+`installation.py` 对实际 JAR 做内嵌散列、许可、安装目录、防覆盖、继承参数、九种目标和两种端别的检查。`evidence.py` 核对原包锁、运行摘要、测试数目、退出状态、存档散列与公开索引之间的一致性。两项回执检查分别核对工坊与 26.1.2 远行的安装器、启动器和实机记录。`perfreport.py` 重新计算基准表。重跑实机验证须使用下文的独立试验。
 
-[构建工作流](../.github/workflows/ci.yml) 在 Java 21 与 25 构建核心版，在 Java 21 准备 1.21.1 的补丁输入，随后用 JDK 25 按各自字节码版本编译两套适配器。CI 不代替任何人接受 EULA。当前工作区提供的是工作流定义及本机测试结果，未声称 GitHub 托管执行器上的状态。
+[构建工作流](../.github/workflows/ci.yml) 在 Java 21 与 25 构建核心版，在 Java 21 准备 1.21.1 的补丁输入，随后用 JDK 25 按各自字节码版本编译三套适配器。CI 不会启动游戏或接受 EULA。请将工作流的构建结果与本地实机报告分开阅读。
+
+## 26.1.2 远行
+
+使用完整构建、Java 25 和新的测试目录。下列服务端命令只适合已阅读并接受 [Minecraft EULA](https://www.minecraft.net/zh-hans/eula) 的操作者。两个服务端场景都默认关闭后重新启动一次。看到初次就绪提示时不要提前打断保存。
+
+```powershell
+python tests/matrix.py fetch tavern-2612-keys expedition-2612-cross expedition-2612-cross-client
+python tests/matrix.py run tavern-2612-keys --lab .build/runs/keys-2612 --accept-eula
+python tests/matrix.py run expedition-2612-cross --lab .build/runs/terrain-2612 --accept-eula
+python tests/explore.py --case expedition-2612-cross-client --lab .build/runs/shaders-2612 --loader dist/layerport-0.1.0-alpha.4.jar --cache .build/game-cache --mods .build/originals --shaders
+```
+
+图形检查需要本地可用的 OpenGL 环境。测试光影输出固定标记，观察器读取两个世界帧和可见区块，并在退出后检查试玩存档。安装版的默认光影设置、原包清单与两次服务端启动由独立的[安装回执](installation-2612.json)和[安装器说明](../installer/Expedition-26.1.2.md)关联。首次运行游戏只在本机下载上游数据。
 
 ## 实例矩阵
 

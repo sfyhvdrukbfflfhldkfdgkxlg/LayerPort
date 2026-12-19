@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>八代工坊 · LayerPort 兼容性实测</title>
+<title>八代远行与工坊 · LayerPort 兼容性实测</title>
 <style>
 :root{--ink:#172e31;--sub:#506364;--green:#00675b;--line:#d5dfdc;--paper:#f4f6f3;--bronze:#995415;--wine:#a13031;color-scheme:light}
 *{box-sizing:border-box}
@@ -35,6 +35,8 @@ summary small{font-weight:400;color:var(--sub);padding-left:12px}
 #pack{border-top:1px solid var(--line);padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 #pack button{text-align:left;overflow-wrap:anywhere;line-height:1.4;padding:12px}
 #pack span{display:block;font-size:13px;color:var(--sub)}
+#editions{padding:0 16px 12px}
+#editions button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .tools{margin:20px 0 15px;align-items:flex-end;gap:10px}
 .tools label{flex:1;font-size:13px;font-weight:600;white-space:nowrap;min-width:120px;color:var(--sub)}
 .tools label:first-child{flex:2.1;min-width:200px}
@@ -87,12 +89,12 @@ footer{padding:16px 0 24px;color:var(--sub);font-size:13px}
 <body>
 <header><div class="wrap">
 <div class="bar"><span class="brand"><svg viewBox="0 0 90 76" aria-hidden="true"><g fill="none" stroke="#90dbc2"><circle cx="32" cy="44" r="20" stroke-width="16"/><circle cx="32" cy="44" r="27" stroke-width="11" stroke-dasharray="11.5 9.7"/></g><g fill="none" stroke="#ffc277"><circle cx="69" cy="19" r="11" stroke-width="10"/><circle cx="69" cy="19" r="15" stroke-width="9" stroke-dasharray="7 6.46"/></g></svg>LAYERPORT</span>
-<nav class="links"><a href="Gearwork.md">安装与玩法</a><a href="Performance.md">性能记录</a><a href="compatibility.csv">导出表格</a><a href="compatibility.json">数据索引</a></nav></div>
-<div class="title"><div><h1>八代工坊 · 兼容性实测</h1><p>对照原包、复核存档，逐项记录测试条件和局限。</p></div><div class="numbers" id="stats"></div></div>
+<nav class="links"><a href="../installer/Expedition-26.1.2.md">远行指南</a><a href="Gearwork.md">工坊指南</a><a href="Performance.md">性能记录</a><a href="compatibility.csv">导出表格</a><a href="compatibility.json">数据索引</a></nav></div>
+<div class="title"><div><h1>远行与工坊 · 兼容性实测</h1><p>对照原包、复核存档，逐项记录测试条件和局限。</p></div><div class="numbers" id="stats"></div></div>
 </div></header>
 <main class="wrap">
 <noscript><p class="blank">请启用本地 JavaScript 查看，或使用上方的表格和数据索引。</p></noscript>
-<details id="manifest"><summary id="pack-title">安装清单</summary><div id="pack"></div></details>
+<details id="manifest"><summary id="pack-title">安装清单</summary><div class="tags" id="editions" aria-label="选择安装清单"></div><div id="pack"></div></details>
 <div class="tools">
 <label>搜索记录<input id="search" type="search" placeholder="机械动力、模组名、文件名、场景…" autocomplete="off"></label>
 <label>来源版号<select id="source"><option value="">全部发行版本</option></select></label>
@@ -113,7 +115,7 @@ footer{padding:16px 0 24px;color:var(--sub);font-size:13px}
 <script>
 'use strict';
 const data=JSON.parse(document.getElementById('payload').textContent);
-const {pack,mods,records}=data;
+const {packs,mods,records}=data;
 const q=id=>document.getElementById(id);
 function el(tag,txt='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=txt;return e}
 function link(text,href){const a=el('a',text);a.href=href;return a}
@@ -121,15 +123,17 @@ function button(txt,action){const b=el('button',txt);b.type='button';b.onclick=a
 function option(id,key,label=key){const o=el('option',label);o.value=key;q(id).append(o)}
 const states={'verified-exploration':'实机探索',passed:'场景通过',failed:'失败',inspect:'待核查','verified-types':'类型检查','verified-registries':'注册验证','verified-graphics-probe':'离屏绘制','verified-live':'实机冲压','verified-ponder':'思索教程','verified-menus':'菜单交互'};
 const origins={forge:'原生 Forge',layerport:'LayerPort',layerport121:'LayerPort + API 1.21.1',neo:'原生 NeoForge',neo26:'原生 NeoForge 26.4',fabric:'原生 Fabric',fabric26:'原生 Fabric 26.4'};
-const allowed=['26.4','1.21.1','1.20.1','1.19.2','1.18.2','1.16.5','1.12.2','1.7.10'];
+const allowed=['26.4','26.1.2','1.21.1','1.20.1','1.19.2','1.18.2','1.16.5','1.12.2','1.7.10'];
 const alias={extruder20:'机械挤出机',ender20:'末影传输',incend21:'下界重塑',tt26:'城镇与高塔',crl26:'村镇配置库',cr21:'机械动力',mek:'通用机械',ae:'应用能源',rs:'精致存储',cc:'电脑',fd21:'农夫乐事',chunk26:'区块预生成',we7:'创世神',arise16:'地牢',rex12:'更多结构',ctov18:'村庄',null19:'末地',irisN:'光影',sodiumI:'钠',terralith:'地形',c21:'地毯'};
-const packMatches=r=>r.target==='1.21.1' && [pack.client,pack.server].some(items=>items.length===r.originals.length&&items.every(k=>r.originals.includes(k)));
+Object.assign(alias,{sodium612:'钠',iris612:'光影',dnt:'地牢 酒馆 钥匙',tav26:'地牢 酒馆',tav612:'地牢 酒馆',cl21:'经验合并',mvs:'旅者建筑'});
+const packMatches=(r,p)=>r.target===p.target && [p.client,p.server].some(items=>items.length===r.originals.length&&items.every(k=>r.originals.includes(k)));
 const isProblem=r=>r.status==='failed'||r.status==='inspect';
-const filters={'所有记录':r=>true,'当前整包':packMatches,'服务端通过':r=>r.status==='passed','客户端':r=>r.kind||r.status.startsWith('verified-'),'原生对照':r=>!r.runtime.startsWith('layerport'),'失败与待核查':isProblem};
+const filters={'所有记录':r=>true,...Object.fromEntries(packs.map(p=>[p.label,r=>packMatches(r,p)])),'服务端通过':r=>r.status==='passed','客户端':r=>r.kind||r.status.startsWith('verified-'),'原生对照':r=>!r.runtime.startsWith('layerport'),'失败与待核查':isProblem};
 const fields=['search','source','loader','target','engine'];
 let active='所有记录',choice=null,selected=location.hash.slice(1);
-const priority=[pack.name,'setup-dedicated-'+pack.client.length,'setup-demo-press-'+pack.client.length,pack.name+'-tests',pack.name+'-protocol','shader-'+pack.name,'hour-'+pack.client.length];
-function rank(r){const i=priority.indexOf(r.id);return i>=0?i:packMatches(r)?20:r.status==='passed'?30:isProblem(r)?50:40}
+const gear=packs.find(p=>p.target==='1.21.1');
+const priority=['setup-expedition-2612-server','setup-expedition-2612-client','expedition-2612-shader','tavern-2612-keys',gear.name,'setup-dedicated-'+gear.client.length,'setup-demo-press-'+gear.client.length,gear.name+'-tests',gear.name+'-protocol','shader-'+gear.name,'hour-'+gear.client.length];
+function rank(r){const i=priority.indexOf(r.id);return i>=0?i:packs.some(p=>packMatches(r,p))?20:r.status==='passed'?30:isProblem(r)?50:40}
 records.sort((a,b)=>rank(a)-rank(b)||a.id.localeCompare(b.id,'en'));
 for(const [v,k] of [[records.length,'场景记录'],[new Set(records.map(r=>r.target)).size,'目标版本'],[Object.keys(mods).length,'原包版本'],[records.filter(isProblem).length,'失败或待核查']]){
  const d=el('div');d.append(el('strong',v),el('span',k));q('stats').append(d)
@@ -137,13 +141,23 @@ for(const [v,k] of [[records.length,'场景记录'],[new Set(records.map(r=>r.ta
 for(const v of allowed){option('target',v);option('source',v)}
 for(const v of ['neoforge','fabric','forge','quilt'])option('loader',v,{neoforge:'NeoForge',forge:'Forge',fabric:'Fabric',quilt:'Quilt'}[v]);
 for(const [k,v] of Object.entries(origins))if(records.some(r=>r.runtime===k))option('engine',k,v);
-q('pack-title').textContent='安装清单 · 1.21.1';
-q('pack-title').append(el('small','客户端 '+pack.client.length+' 个原包，独立服务端 '+pack.server.length+' 个。展开后选择模组查看相关记录。'));
-for(const k of pack.client){
- const m=mods[k],b=button('',()=>{reset();choice=k;q('manifest').open=false;refresh()});
- b.append(el('b',m.name),el('span',m.version+' · '+(pack.server.includes(k)?'两端':'仅客户端')));q('pack').append(b)
+function showPack(pack){
+ q('pack-title').textContent='安装清单 · '+pack.label;
+ q('pack-title').append(el('small','客户端 '+pack.client.length+' 个原包，独立服务端 '+pack.server.length+' 个。展开后切换整合包或按模组查找。'));
+ for(const b of q('editions').children)b.setAttribute('aria-pressed',String(b.textContent===pack.label));
+ q('pack').replaceChildren();
+ for(const k of pack.client){
+  const m=mods[k],b=button('',()=>{reset();choice=k;q('manifest').open=false;refresh()});
+  b.append(el('b',m.name),el('span',m.version+' · '+(pack.server.includes(k)?'两端':'仅客户端')));q('pack').append(b)
+ }
 }
-for(const label of Object.keys(filters))q('groups').append(button(label,()=>{active=label;refresh()}));
+for(const p of packs)q('editions').append(button(p.label,()=>showPack(p)));
+showPack(packs[0]);
+for(const label of Object.keys(filters))q('groups').append(button(label,()=>{
+ const p=packs.find(p=>p.label===label);
+ if(p){reset();showPack(p)}
+ active=label;refresh()
+}));
 function reset(){active='所有记录';choice=null;selected='';for(const id of fields)q(id).value=''}
 q('clear').onclick=()=>{reset();refresh()};
 for(const id of fields)q(id).oninput=()=>{if(id==='search')choice=null;refresh()};

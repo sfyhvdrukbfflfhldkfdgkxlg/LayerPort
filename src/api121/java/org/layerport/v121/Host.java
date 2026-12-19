@@ -112,6 +112,8 @@ public final class Host {
                 if (forge.contains(getModId()) && getModId().equals("create_mechanical_extruder"))
                     ForgeAccess.registerItemProvider(bus,net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(
                             getModId(),"mechanical_extruder"));
+                if (forge.contains(getModId()) && getModId().equals("createaddition"))
+                    ForgePower.crafts(bus);
                 if (forge.contains(getModId()) && getModId().equals("createendertransmission")) {
                     ForgeStorage.bind(instances.stream().filter(ForgeStorage.Session.class::isInstance)
                             .map(ForgeStorage.Session.class::cast).findFirst().orElseThrow());

@@ -42,6 +42,7 @@ final class PackSet {
         case "1.19.2": return resources ? 9 : 10;
         case "1.20.1": return 15;
         case "1.21": case "1.21.1": return resources ? 34 : 48;
+        case "26.1.2": return resources ? 84 : 101;
         case "26.4": return resources ? 104 : 129;
         default: throw new IllegalArgumentException("没有原生数据包接口 " + game);
         }
@@ -49,22 +50,32 @@ final class PackSet {
 
     private static final Map<String,String> RENAMES = new LinkedHashMap<>();
 
-    // Modern packs may explicitly declare a range embracing several game
-    // versions. Compare against (major, 0), the versions of the pinned 26.4
-    // data and resource packs. Never infer game-code compatibility from it.
+    // Modern packs have separate data and resource format pairs. An integer
+    // upper bound includes all minor releases of that major.
     static boolean covers(JsonObject meta,int major) {
+        return covers(meta,major,0);
+    }
+
+    static boolean covers(JsonObject meta,int major,int minor) {
+        if (major<0 || minor<0) return false;
         JsonElement element=meta.get("pack");
         if (element==null || !element.isJsonObject()) return false;
         JsonObject pack=element.getAsJsonObject();
         if (!pack.has("min_format") || !pack.has("max_format")) return false;
         try {
             long first=bound(pack.get("min_format"));
-            long last=bound(pack.get("max_format"));
-            long exact=((long)major)<<32;
+            JsonElement maximum=pack.get("max_format");
+            long last=bound(maximum) | (maximum.isJsonArray()?0:Integer.MAX_VALUE);
+            long exact=(((long)major)<<32) | minor;
             return first<=exact && last>=exact;
         } catch (IllegalArgumentException | ArithmeticException e) {
             return false;
         }
+    }
+
+    private boolean coversTarget(JsonObject meta,boolean resources) {
+        int minor=!resources && game.version.equals("26.1.2") ? 1 : 0;
+        return covers(meta,format(game.version,resources),minor);
     }
 
     private static long bound(JsonElement element) {
@@ -144,6 +155,8 @@ final class PackSet {
         if (m.data + m.assets == 0) return;
         try (JarFile jar = new JarFile(m.path.toFile())) {
             boolean same = game.version.equals(m.source);
+            boolean structures2612="structures2612".equals(m.backport);
+            int converted2612=0,templates2612=0;
             boolean nativeData=false;
             boolean templates="structure12".equals(m.platformAdapter);
             if ("jigsaw16".equals(m.platformAdapter))
@@ -154,7 +167,7 @@ final class PackSet {
                 legacyTemplates(m);
                 preFlattening.add(m.id);
             }
-            boolean modern=!same && "26.4".equals(game.version) && Data26.supports(m,jar);
+            boolean modern=!same && game.named26() && Data26.supports(m,jar);
             Features26 features=new Features26();
             boolean upgrading=!same && (Data121.supports(m) || modern);
             if (upgrading && (!modern || "jigsaw16".equals(m.platformAdapter)) && m.isFml() && m.data>0)
@@ -175,20 +188,20 @@ final class PackSet {
                     Main.log("resolved pack format template %s %s",m.id,m.source);
                 }
                 JsonObject meta = JsonParser.parseString(rawMeta).getAsJsonObject();
-                if (same && !m.hasCode() && game.version.equals("26.4") && meta.has("pack") &&
+                if (same && !m.hasCode() && game.named26() && meta.has("pack") &&
                         meta.getAsJsonObject("pack").has("min_format")) {
                     // A content-only archive for the current game can use
                     // serializers beyond the cross-version recipe subset.
                     // Preserve its header, estimates, overlays and bytes and
                     // let the actual target codecs load or reject them.
                     nativeData=true;
-                    m.notes.add("原生数据包由 26.4 游戏编解码器解析并验证，保留原始格式声明");
-                    if (m.data>0 && !covers(meta,format(game.version,false)))
+                    m.notes.add("原生数据包由 "+game.version+" 游戏编解码器解析并验证，保留原始格式声明");
+                    if (m.data>0 && !coversTarget(meta,false))
                         Main.log("NOTICE %s pack header outside target format, retaining original metadata",m.id);
                 }
-                if (!same && !m.hasCode() && game.version.equals("26.4") && !meta.has("filter") &&
-                        (m.data==0 || covers(meta,format(game.version,false))) &&
-                        (!game.client || m.assets==0 || covers(meta,format(game.version,true)))) {
+                if (!same && !m.hasCode() && game.named26() && !meta.has("filter") &&
+                        (m.data==0 || coversTarget(meta,false)) &&
+                        (!game.client || m.assets==0 || coversTarget(meta,true))) {
                     nativeData=true;
                     same=true;
                     modern=false;
@@ -219,6 +232,19 @@ final class PackSet {
                 String n = current.getKey();
                 String actual=current.getValue().getName();
                 try {
+                    if (structures2612 && n.startsWith("data/")) {
+                        byte[] bytes=IO.entry(jar,actual,IO.NESTED_LIMIT);
+                        if (n.endsWith(".nbt")) templates2612++;
+                        else if (n.endsWith(".json")) {
+                            JsonObject resource=JsonParser.parseString(IO.utf8(bytes)).getAsJsonObject();
+                            if (DownData.convert(n,resource,true)) {
+                                converted2612++;
+                                bytes=Data26.encode(resource);
+                            }
+                        } else throw new IOException("Unexpected Towns resource "+n);
+                        put(data,m.id,n,bytes);
+                        continue;
+                    }
                     if (nativeData && n.startsWith("data/")) {
                         put(data,m.id,n,IO.entry(jar,actual,IO.NESTED_LIMIT));
                         continue;
@@ -236,11 +262,16 @@ final class PackSet {
                         if (upgrading) {
                             String target=Data121.migratePath(migrate(n));
                             byte[] bytes=resources121.convert(m,n,IO.entry(jar,actual,IO.NESTED_LIMIT));
-                            if (modern) {
+                            if (modern && "26.1.2".equals(game.version)) {
+                                bytes=Data2612.convert(game,features,target,bytes);
+                                if ("1.21.1".equals(m.source)) resources121.queueComponentPatches(target,bytes);
+                            } else if (modern) {
                                 target=Data26.path(target);
                                 bytes=Data26.convert(game,features,target,bytes);
                             }
                             put(data,m.id,target,bytes);
+                            if (modern && "26.1.2".equals(game.version) && "1.21.1".equals(m.source))
+                                resources121.queueFunction(data.get(m.id),target);
                             resources121.queue(m,data.get(m.id),target);
                             continue;
                         }
@@ -254,17 +285,25 @@ final class PackSet {
                         byte[] bytes = IO.entry(jar, n, IO.NESTED_LIMIT);
                         if (same) put(assets, m.id, n, bytes);
                         else for (Map.Entry<String,byte[]> asset : AssetRules.migrate(n, bytes,
-                                game.version.equals("26.4")).entrySet()) put(assets,m.id,asset.getKey(),asset.getValue());
+                                game.named26()).entrySet()) put(assets,m.id,asset.getKey(),asset.getValue());
                     }
                 } catch (RuntimeException | IOException ex) {
                     throw new IOException(m.file + "!" + n + " " + ex.getMessage(), ex);
                 }
             }
+            if (structures2612) {
+                if (!"26.1.2".equals(game.version) || templates2612!=837 || converted2612==0 ||
+                        data.get(m.id).size()!=m.data) throw new IOException("Incomplete format 101.1 translation");
+                String result="26.4 -> 26.1.2 "+m.id+" convertedJson="+converted2612+" originalTemplates="+templates2612;
+                m.notes.add(result);
+                Main.log("%s",result);
+            }
             if (templates && imported!=183) throw new IOException("结构模板数量异常 "+imported);
             if (modern && data.containsKey(m.id)) {
-                if (features.retainedColumns>0) m.notes.add("26.4 钟乳石簇保留已扫描的洞顶列，避免重复水平抽样跨越两区块，影响 "+features.retainedColumns+" 处");
+                if ("26.1.2".equals(game.version)) Data2612.advancementRoots(m,data.get(m.id));
+                if (features.retainedColumns>0) m.notes.add(game.version+" 钟乳石簇保留已扫描的洞顶列，避免重复水平抽样跨越两区块，影响 "+features.retainedColumns+" 处");
                 FeatureOrder.align(game,data.get(m.id));
-                Noise26.migrate(data.get(m.id),features.generated);
+                if ("26.4".equals(game.version)) Noise26.migrate(data.get(m.id),features.generated);
                 for (Map.Entry<String,byte[]> row:features.generated.entrySet()) put(data,m.id,row.getKey(),row.getValue());
                 if (features.codecs && !featuresBound) {
                     EngineAdapters.bindTerrain(RuntimeHost.instance,m);
@@ -274,8 +313,8 @@ final class PackSet {
                     if (!itemsBound) EngineAdapters.bindItems(RuntimeHost.instance,m);
                     itemsBound=true;
                     lootSources.put(m.id,m.source);
-                } else Data26.loot(data.get(m.id),m.source);
-                m.notes.add("按目标 26.4 的数据注册表迁移地形、结构与战利品，仍需实机验证");
+                } else modernLoot(data.get(m.id),m.source);
+                m.notes.add("按目标 "+game.version+" 的数据注册表迁移地形、结构与战利品，仍需实机验证");
             }
         }
     }
@@ -322,9 +361,12 @@ final class PackSet {
             String id = group.getKey();
             JsonObject header = new JsonObject(), meta = new JsonObject();
             header.addProperty("description", "LayerPort / " + id);
-            if (format >= 100) {
-                header.addProperty("min_format", format);
-                header.addProperty("max_format", format);
+            if (game.named26()) {
+                JsonArray pair=new JsonArray();
+                pair.add(format);
+                pair.add(!resources && game.version.equals("26.1.2") ? 1 : 0);
+                header.add("min_format", pair);
+                header.add("max_format", pair);
             } else header.addProperty("pack_format", format);
             meta.add("pack", header);
             group.getValue().putIfAbsent("pack.mcmeta", meta.toString().getBytes(StandardCharsets.UTF_8));
@@ -430,11 +472,16 @@ final class PackSet {
         if (!delayedViews.isEmpty()) upgrade(loader);
     }
 
+    private void modernLoot(Map<String,byte[]> entries,String source) throws IOException {
+        if ("26.1.2".equals(game.version)) Data2612.loot(entries,source);
+        else Data26.loot(entries,source);
+    }
+
     private void upgrade(GameLoader loader) throws Exception {
         if (upgraded) return;
         resources121.finish(loader);
         for (Map.Entry<String,String> source:lootSources.entrySet())
-            Data26.loot(data.get(source.getKey()),source.getValue());
+            modernLoot(data.get(source.getKey()),source.getValue());
         for (String id:preFlattening) Class.forName("org.layerport.v121.TemplateUpgrade",true,loader)
                 .getMethod("upgrade",Map.class).invoke(null,data.get(id));
         if (!oldForgeTemplates.isEmpty()) {

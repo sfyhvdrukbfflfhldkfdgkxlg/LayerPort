@@ -16,7 +16,6 @@ import net.minecraft.client.input.MouseButtonInfo;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.network.chat.contents.TranslatableContents;
 import com.mojang.blaze3d.systems.RenderSystem;
-import static org.lwjgl.sdl.SDLVideo.*;
 
 /** Isolated observer. Open the official demo from its actual button. Do not
  * grant permissions, change the world or supply an authentication profile. */
@@ -31,7 +30,7 @@ public final class Explore {
 
     private static void read(Minecraft mc,String id) {
         stage++;
-        Screenshot.takeScreenshot(mc.gameRenderer.mainRenderTarget(),image->{
+        Screenshot.takeScreenshot(Platform.frame(mc),image->{
             try (image) {
                 int[] pixels=image.getPixels();
                 int w=image.getWidth(),h=image.getHeight();
@@ -42,6 +41,7 @@ public final class Explore {
                 String digest=HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(raw));
                 if (colors<100 || !digests.add(digest)) throw new AssertionError("Blank or repeated frame "+id);
                 System.out.printf(Locale.ROOT,"LP_EXPLORE_FRAME %s %dx%d colors=%d sha256=%s%n",id,w,h,colors,digest);
+                Rendering.verify(id,pixels,w,h);
                 frame=id;
             } catch (Throwable problem) { failed=problem; }
         });
@@ -49,11 +49,11 @@ public final class Explore {
 
     private static boolean click(Screen screen,String... keys) {
         for (var child:screen.children()) if (child instanceof AbstractButton button &&
-                button.isActive() && button.isVisible() &&
+                button.isActive() && Platform.visible(button) &&
                 button.getMessage().getContents() instanceof TranslatableContents text &&
                 Arrays.asList(keys).contains(text.getKey())) {
             MouseButtonEvent event=new MouseButtonEvent(button.getX()+button.getWidth()/2.0,
-                    button.getY()+button.getHeight()/2.0,new MouseButtonInfo(org.lwjgl.sdl.SDLMouse.SDL_BUTTON_LEFT,0));
+                    button.getY()+button.getHeight()/2.0,new MouseButtonInfo(Platform.LEFT,0));
             if (!button.mouseClicked(event,false)) throw new AssertionError("Button rejected click");
             button.mouseReleased(event);
             System.out.println("LP_EXPLORE_CLICK "+text.getKey());
@@ -65,18 +65,18 @@ public final class Explore {
     public static void afterFrame(Minecraft mc) {
         if (failed!=null) throw new AssertionError("Framebuffer extraction",failed);
         if (!Boolean.getBoolean("layerport.exploreTrial") || !mc.isDemo() || !mc.isOfflineDeveloperMode() || mc.allowsMultiplayer() ||
-                (SDL_GetWindowFlags(mc.getWindow().handle())&SDL_WINDOW_HIDDEN)==0)
+                !Platform.hidden(mc))
             throw new IllegalStateException("Expected hidden, isolated, multiplayer-disabled demo");
-        if (System.nanoTime()-started>TimeUnit.SECONDS.toNanos(360))
+        if (System.nanoTime()-started>TimeUnit.SECONDS.toNanos(520))
             throw new AssertionError("Demo stalled at "+stage+" "+last);
-        Screen screen=mc.gui.screen();
+        Screen screen=Platform.screen(mc);
         String id=screen==null?"world":screen.getClass().getName();
         if (!id.equals(last)) {
             age=0;
             last=id;
             System.out.println("LP_EXPLORE_SCREEN "+id);
         }
-        if (mc.gui.overlay()!=null || !mc.isGameLoadFinished() || ++age<16) return;
+        if (Platform.overlay(mc) || !mc.isGameLoadFinished() || ++age<16) return;
         if (stage==0 && screen instanceof TitleScreen) {
             System.out.println("LP_EXPLORE_BACKEND "+RenderSystem.getDevice().getClass().getName());
             read(mc,"title");

@@ -1,0 +1,1907 @@
+{
+  "id": "expedition-2612-loot-failure",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "4.1.1-fabric-26.1.2",
+      "detected_id": "moogs_structures",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.1.0 <26.2.0",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "4.1.1+fabric",
+      "key": "msl612",
+      "name": "MoogsStructureLib-fabric-26.1.2-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "wUVoyhvX",
+      "role": "original",
+      "sha256": "39f28461f2e8abd3c916c012074780f61b063ebf61cccda1025bfeb9df84ccd6"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    },
+    {
+      "catalog_games": [
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.1.2-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.1,)",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "3.1.13",
+      "key": "crl612",
+      "name": "cristellib-neoforge-26.1.2-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "WWbbl4Rn",
+      "role": "original",
+      "sha256": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf"
+    },
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "v4.4.4+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1-v4.4.4",
+      "key": "dnt",
+      "name": "dungeons-and-taverns-v4.4.4.jar",
+      "project": "Dungeons and Taverns",
+      "release": "BYUUUeZA",
+      "role": "original",
+      "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05"
+    },
+    {
+      "catalog_games": [
+        "26.1.2",
+        "26.1.1",
+        "26.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.155.5+26.1.2",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.1-",
+      "detected_skipped": false,
+      "detected_source": "26.1.2",
+      "detected_version": "0.155.5+26.1.2",
+      "key": "api612",
+      "name": "fabric-api-0.155.5+26.1.2.jar",
+      "project": "Fabric API",
+      "release": "eWibLX0f",
+      "role": "original",
+      "sha256": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 25,
+  "limitations": "16 张战利品表未通过，两个进度的父节点不存在。",
+  "loader_sha256": "d191a4d4d830ec6b61ec4344e46e90eccb011ac27b1188b9b5ad2c7d666e519f",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        12375,
+        17657,
+        10357,
+        2271,
+        15803,
+        37747,
+        51418,
+        71178
+      ],
+      "diagnostics": [],
+      "error_samples": [
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@3c5dbc3]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@735d0234]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@7563f844]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@c965061]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@2d9a6d5d]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@15947c83]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@6eec6f74]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@6a644adf]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@2ca67880]"
+      ],
+      "errors": 34,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 894,
+      "markers": {
+        "LP_ANCHORS_VERIFIED": 1,
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_CTOV_LOOT_VERIFIED": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_HIVE_11_5": 1,
+        "LP_HIVE_11_7": 1,
+        "LP_HIVE_11_9": 1,
+        "LP_HIVE_5_5": 1,
+        "LP_HIVE_5_7": 1,
+        "LP_HIVE_5_9": 1,
+        "LP_HIVE_7_5": 1,
+        "LP_HIVE_9_5": 1,
+        "LP_LOOPBACK_775": 3,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WE6_PROTECTED": 1,
+        "LP_WE6_REDO": 1,
+        "LP_WE6_REPLACE": 1,
+        "LP_WE6_SHAPE": 1,
+        "LP_WE6_UNDO": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "29a4f7906903d9718abfbeb997fb255f90d320ab0ec9d7b0092de7274a06adc2",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 1082 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=58 active=51 scan=2180 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=58 active=51 scan=2180 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 35875 ms",
+        "[LayerPort] exit after 503232 ms, inspected=5932 modified=1045 transform=3371.49 ms",
+        "[LayerPort] mixin audit applications=299 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:33:33] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:34:39] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:spawners/end_castle/spawner_boss_ominous@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/end_ship_key of type minecraft:loot_table",
+        "[03:34:39] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:spawners/trident_trial_monument/ttm_elder_guardian@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/trident_trial_boss_key of type minecraft:loot_table",
+        "[03:34:39] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:mob/piglin_brute_outstation@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/piglin_outstation_key of type minecraft:loot_table"
+      ],
+      "warnings": 90
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        2013
+      ],
+      "diagnostics": [],
+      "error_samples": [
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@33791a9a]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@51c34ba6]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@4368cbc0]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@502e5307]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@511d3027]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@6b6d0687]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@45a68ebf]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@a43aede]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@20d70328]"
+      ],
+      "errors": 34,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 852,
+      "markers": {
+        "LP_ANCHORS_VERIFIED": 1,
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_CTOV_LOOT_VERIFIED": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_LOOPBACK_775": 3,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WE6_NEW_UNDO": 1,
+        "LP_WE6_PERSISTED": 1,
+        "LP_WE6_REOPEN": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "754ca0a4efda1889b3ee9890b39b629f92a6a59f173ce505f775f273fadefa96",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 709 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=58 active=51 scan=1239 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=58 active=51 scan=1239 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 15653 ms",
+        "[LayerPort] mixin audit applications=296 unvisited=0",
+        "[LayerPort] exit after 125740 ms, inspected=5749 modified=1022 transform=3134.72 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:41:38] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:42:23] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:spawners/end_castle/spawner_boss_ominous@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/end_ship_key of type minecraft:loot_table",
+        "[03:42:23] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:spawners/trident_trial_monument/ttm_elder_guardian@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/trident_trial_boss_key of type minecraft:loot_table",
+        "[03:42:23] [Worker-Main-1/WARN]: Found loot table element validation problem in {nova_structures:mob/piglin_brute_outstation@minecraft:loot_table}.pools[1].entries[0]: Missing element nova_structures:keys/piglin_outstation_key of type minecraft:loot_table"
+      ],
+      "warnings": 78
+    }
+  },
+  "natural": true,
+  "observations": {
+    "anchors-0": [
+      {
+        "anchor": [
+          73,
+          217,
+          74
+        ],
+        "facing": 2,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          68,
+          225,
+          73
+        ],
+        "facing": 5,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          69,
+          233,
+          68
+        ],
+        "facing": 3,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          74,
+          241,
+          69
+        ],
+        "facing": 4,
+        "item": "minecraft:clock"
+      }
+    ],
+    "anchors-1": [
+      {
+        "anchor": [
+          73,
+          217,
+          74
+        ],
+        "facing": 2,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          68,
+          225,
+          73
+        ],
+        "facing": 5,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          69,
+          233,
+          68
+        ],
+        "facing": 3,
+        "item": "minecraft:clock"
+      },
+      {
+        "anchor": [
+          74,
+          241,
+          69
+        ],
+        "facing": 4,
+        "item": "minecraft:clock"
+      }
+    ],
+    "editor-0": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "excavation-0": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:diamond_block",
+          10
+        ],
+        [
+          "minecraft:diamond_leggings",
+          1
+        ],
+        [
+          "minecraft:diamond_spear",
+          1
+        ],
+        [
+          "minecraft:diamond_sword",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:iron_block",
+          2
+        ],
+        [
+          "minecraft:iron_ingot",
+          9
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:spectral_arrow",
+          17
+        ]
+      ]
+    },
+    "excavation-1": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:diamond_block",
+          10
+        ],
+        [
+          "minecraft:diamond_leggings",
+          1
+        ],
+        [
+          "minecraft:diamond_spear",
+          1
+        ],
+        [
+          "minecraft:diamond_sword",
+          1
+        ],
+        [
+          "minecraft:enchanted_book",
+          1
+        ],
+        [
+          "minecraft:iron_block",
+          2
+        ],
+        [
+          "minecraft:iron_ingot",
+          9
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:spectral_arrow",
+          17
+        ]
+      ]
+    },
+    "hives-0": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-1": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "illusioner-0": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-1": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "locations-0": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 6,
+              "materials": [
+                "minecraft:jungle_log"
+              ]
+            },
+            "bounds": [
+              8,
+              72,
+              -62,
+              8,
+              72,
+              -57
+            ],
+            "first": "additionalstructures:jungle_log",
+            "layout_sha256": "d217de236bf1de8b063d325e16e5b00c8bff66107abceb859dd282c2f52830f9",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": -64
+      },
+      "ctov": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#ctov:small_village",
+        "starts": {
+          "ctov:small/village_swamp": {
+            "blocks": {
+              "matched": 456,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:crimson_planks",
+                "minecraft:crimson_stairs",
+                "minecraft:dark_oak_planks",
+                "minecraft:dark_oak_stairs",
+                "minecraft:lantern",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_log",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_stairs",
+                "minecraft:stone_bricks"
+              ]
+            },
+            "bounds": [
+              4,
+              70,
+              400,
+              16,
+              83,
+              412
+            ],
+            "expanded": [
+              [
+                1,
+                17,
+                2
+              ],
+              [
+                4,
+                17,
+                2
+              ],
+              [
+                17,
+                17,
+                2
+              ],
+              [
+                21,
+                17,
+                2
+              ],
+              [
+                22,
+                5,
+                3
+              ],
+              [
+                42,
+                5,
+                3
+              ],
+              [
+                44,
+                5,
+                3
+              ],
+              [
+                47,
+                5,
+                3
+              ],
+              [
+                48,
+                17,
+                2
+              ],
+              [
+                59,
+                17,
+                2
+              ],
+              [
+                61,
+                17,
+                2
+              ]
+            ],
+            "first": "ctov:village/swamp/town_center",
+            "layout_sha256": "818740fc377e879b72a51e4f8e52afcac0aa7267ff7737d68e33d47927975066",
+            "pieces": 132
+          }
+        },
+        "status": "minecraft:full",
+        "x": 16,
+        "y": null,
+        "z": 400
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      },
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              110,
+              -595,
+              -543,
+              116,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "d25a0f95d0909ee7a7b66fa50686cad4b54b1d83c6faf6d18990413ff2c3ecdd",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      },
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_acacia": {
+            "blocks": {
+              "matched": 1199,
+              "materials": [
+                "minecraft:acacia_door",
+                "minecraft:acacia_fence",
+                "minecraft:acacia_log",
+                "minecraft:acacia_planks",
+                "minecraft:acacia_slab",
+                "minecraft:acacia_stairs",
+                "minecraft:acacia_trapdoor",
+                "minecraft:acacia_wood",
+                "minecraft:bell",
+                "minecraft:brown_wall_banner",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:melon",
+                "minecraft:orange_candle",
+                "minecraft:orange_terracotta",
+                "minecraft:red_bed",
+                "minecraft:red_terracotta",
+                "minecraft:smoker",
+                "minecraft:stripped_acacia_log",
+                "minecraft:terracotta",
+                "minecraft:torch",
+                "minecraft:wall_torch",
+                "minecraft:yellow_terracotta"
+              ]
+            },
+            "bounds": [
+              -400,
+              96,
+              368,
+              -384,
+              110,
+              386
+            ],
+            "first": "nova_structures:tavern/tavern_house_acacia",
+            "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": -400,
+        "y": null,
+        "z": 368
+      },
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      },
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      },
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:exclusives/village_mediterranean": {
+            "blocks": {
+              "matched": 987,
+              "materials": [
+                "minecraft:andesite",
+                "minecraft:bell",
+                "minecraft:birch_stairs",
+                "minecraft:brewing_stand",
+                "minecraft:brick_slab",
+                "minecraft:brick_stairs",
+                "minecraft:bricks",
+                "minecraft:cake",
+                "minecraft:chest",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:dark_oak_fence",
+                "minecraft:dark_oak_planks",
+                "minecraft:diorite_wall",
+                "minecraft:flower_pot",
+                "minecraft:flowering_azalea_leaves",
+                "minecraft:grass_block",
+                "minecraft:hopper",
+                "minecraft:lantern",
+                "minecraft:oak_wall_sign",
+                "minecraft:orange_wool",
+                "minecraft:polished_andesite",
+                "minecraft:polished_andesite_stairs",
+                "minecraft:polished_diorite",
+                "minecraft:polished_diorite_stairs",
+                "minecraft:potted_azalea_bush",
+                "minecraft:quartz_block",
+                "minecraft:quartz_bricks",
+                "minecraft:quartz_pillar",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:red_carpet",
+                "minecraft:smooth_quartz",
+                "minecraft:spruce_door",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:white_stained_glass_pane",
+                "minecraft:white_wool"
+              ]
+            },
+            "bounds": [
+              -304,
+              95,
+              272,
+              -280,
+              111,
+              294
+            ],
+            "expanded": [
+              [
+                5,
+                6,
+                2
+              ],
+              [
+                18,
+                6,
+                2
+              ],
+              [
+                22,
+                6,
+                2
+              ],
+              [
+                23,
+                6,
+                2
+              ],
+              [
+                37,
+                6,
+                2
+              ],
+              [
+                45,
+                10,
+                2
+              ],
+              [
+                60,
+                6,
+                2
+              ],
+              [
+                62,
+                6,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/exclusives/mediterranean/town_centers/med_meeting_point_1",
+            "layout_sha256": "d5b1dc31c22b82fe14c4d11c7406297d8c54dfb8b720484c0c72e054c65ca91a",
+            "pieces": 74
+          }
+        },
+        "status": "minecraft:full",
+        "x": -304,
+        "y": null,
+        "z": 272
+      }
+    },
+    "locations-1": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 6,
+              "materials": [
+                "minecraft:jungle_log"
+              ]
+            },
+            "bounds": [
+              8,
+              72,
+              -62,
+              8,
+              72,
+              -57
+            ],
+            "first": "additionalstructures:jungle_log",
+            "layout_sha256": "d217de236bf1de8b063d325e16e5b00c8bff66107abceb859dd282c2f52830f9",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": -64
+      },
+      "ctov": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#ctov:small_village",
+        "starts": {
+          "ctov:small/village_swamp": {
+            "blocks": {
+              "matched": 456,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:crimson_planks",
+                "minecraft:crimson_stairs",
+                "minecraft:dark_oak_planks",
+                "minecraft:dark_oak_stairs",
+                "minecraft:lantern",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_log",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_stairs",
+                "minecraft:stone_bricks"
+              ]
+            },
+            "bounds": [
+              4,
+              70,
+              400,
+              16,
+              83,
+              412
+            ],
+            "expanded": [],
+            "first": "ctov:village/swamp/town_center",
+            "layout_sha256": "818740fc377e879b72a51e4f8e52afcac0aa7267ff7737d68e33d47927975066",
+            "pieces": 132
+          }
+        },
+        "status": "minecraft:full",
+        "x": 16,
+        "y": null,
+        "z": 400
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      },
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              110,
+              -595,
+              -543,
+              116,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "d25a0f95d0909ee7a7b66fa50686cad4b54b1d83c6faf6d18990413ff2c3ecdd",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      },
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_acacia": {
+            "blocks": {
+              "matched": 1199,
+              "materials": [
+                "minecraft:acacia_door",
+                "minecraft:acacia_fence",
+                "minecraft:acacia_log",
+                "minecraft:acacia_planks",
+                "minecraft:acacia_slab",
+                "minecraft:acacia_stairs",
+                "minecraft:acacia_trapdoor",
+                "minecraft:acacia_wood",
+                "minecraft:bell",
+                "minecraft:brown_wall_banner",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:melon",
+                "minecraft:orange_candle",
+                "minecraft:orange_terracotta",
+                "minecraft:red_bed",
+                "minecraft:red_terracotta",
+                "minecraft:smoker",
+                "minecraft:stripped_acacia_log",
+                "minecraft:terracotta",
+                "minecraft:torch",
+                "minecraft:wall_torch",
+                "minecraft:yellow_terracotta"
+              ]
+            },
+            "bounds": [
+              -400,
+              96,
+              368,
+              -384,
+              110,
+              386
+            ],
+            "first": "nova_structures:tavern/tavern_house_acacia",
+            "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": -400,
+        "y": null,
+        "z": 368
+      },
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      },
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      },
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:exclusives/village_mediterranean": {
+            "blocks": {
+              "matched": 987,
+              "materials": [
+                "minecraft:andesite",
+                "minecraft:bell",
+                "minecraft:birch_stairs",
+                "minecraft:brewing_stand",
+                "minecraft:brick_slab",
+                "minecraft:brick_stairs",
+                "minecraft:bricks",
+                "minecraft:cake",
+                "minecraft:chest",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:dark_oak_fence",
+                "minecraft:dark_oak_planks",
+                "minecraft:diorite_wall",
+                "minecraft:flower_pot",
+                "minecraft:flowering_azalea_leaves",
+                "minecraft:grass_block",
+                "minecraft:hopper",
+                "minecraft:lantern",
+                "minecraft:oak_wall_sign",
+                "minecraft:orange_wool",
+                "minecraft:polished_andesite",
+                "minecraft:polished_andesite_stairs",
+                "minecraft:polished_diorite",
+                "minecraft:polished_diorite_stairs",
+                "minecraft:potted_azalea_bush",
+                "minecraft:quartz_block",
+                "minecraft:quartz_bricks",
+                "minecraft:quartz_pillar",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:red_carpet",
+                "minecraft:smooth_quartz",
+                "minecraft:spruce_door",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_planks",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:white_stained_glass_pane",
+                "minecraft:white_wool"
+              ]
+            },
+            "bounds": [
+              -304,
+              95,
+              272,
+              -280,
+              111,
+              294
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/exclusives/mediterranean/town_centers/med_meeting_point_1",
+            "layout_sha256": "d5b1dc31c22b82fe14c4d11c7406297d8c54dfb8b720484c0c72e054c65ca91a",
+            "pieces": 74
+          }
+        },
+        "status": "minecraft:full",
+        "x": -304,
+        "y": null,
+        "z": 272
+      }
+    },
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "1bed161cc174fb79e7048f1b74a64419b41299461298fb21d7dd8137712845c9",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "c1fc3c9c9dcdd788200634d914ea52b1c7790470963de4ed77975f0d639234cb",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "status-0": {
+      "ping_ms": 0.565,
+      "players": 0,
+      "version": {
+        "name": "26.1.2",
+        "protocol": 775
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.283,
+      "players": 0,
+      "version": {
+        "name": "26.1.2",
+        "protocol": 775
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            5
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            7
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-1": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            5
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            7
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "treasure-0": {
+      "minecraft:arrow": 27,
+      "minecraft:bow": 2,
+      "minecraft:crossbow": 2,
+      "minecraft:iron_sword": 2
+    },
+    "treasure-1": {
+      "minecraft:arrow": 27,
+      "minecraft:bow": 2,
+      "minecraft:crossbow": 2,
+      "minecraft:iron_sword": 2
+    }
+  },
+  "plan": {
+    "archives": 58,
+    "backports": {
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures2612",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 26.1.2，原约束 [26.3,)",
+          "原包 26.4 → 26.1.2，保留 837 个模板，迁移结构、处理器、战利品和草丛分布至 101.1",
+          "26.4 -> 26.1.2 t_and_t convertedJson=71 originalTemplates=837",
+          "使用 Fabric Resource Loader 挂载此模组的目标版本资源"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "fb4759a7b6817207c25772b6056b91e97ca4f5de3c75115c9bbb0481a82b4d47",
+    "discoveryMs": 1239,
+    "errors": [],
+    "order": [
+      "additionalstructures",
+      "clumps",
+      "cristellib",
+      "ctov",
+      "dungeons_arise",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "fabric-api",
+      "fabric-api-base",
+      "fabric-biome-api-v1",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-debug-api-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-content-registries-v0",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "mixinextras",
+      "moogs_structures",
+      "mr_dungeons_andtaverns",
+      "mvs",
+      "nullscape",
+      "t_and_t",
+      "terralith",
+      "worldedit"
+    ],
+    "sha256": "673984bbfac12073df392ba06a256006d8341b9cb290780ef1e88e714a38463d",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "combined.cross",
+  "runs": [
+    {
+      "errors": [
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@3c5dbc3]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@735d0234]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@7563f844]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@c965061]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@2d9a6d5d]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@15947c83]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@6eec6f74]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@6a644adf]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@2ca67880]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_outstation_key' from 'nova_structures:loot_table/keys/piglin_outstation_key.json': DataResult.Error['Not a JSON object: 718 missed input: {\"minecraft:custom_model_data\":718}': net.minecraft.world.level.storage.loot.LootTable@734d4316]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/shrine_key' from 'nova_structures:loot_table/keys/shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@79124429]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_boss_key' from 'nova_structures:loot_table/keys/toxic_boss_key.json': DataResult.Error['Not a JSON object: 723 missed input: {\"minecraft:custom_model_data\":723}': net.minecraft.world.level.storage.loot.LootTable@43b765b7]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_key' from 'nova_structures:loot_table/keys/toxic_key.json': DataResult.Error['Not a JSON object: 722 missed input: {\"minecraft:custom_model_data\":722}': net.minecraft.world.level.storage.loot.LootTable@518baa04]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_boss_key' from 'nova_structures:loot_table/keys/trident_trial_boss_key.json': DataResult.Error['Not a JSON object: 716 missed input: {\"minecraft:custom_model_data\":716}': net.minecraft.world.level.storage.loot.LootTable@b26d92d]",
+        "[03:34:39] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_key' from 'nova_structures:loot_table/keys/trident_trial_key.json': DataResult.Error['Not a JSON object: 715 missed input: {\"minecraft:custom_model_data\":715}': net.minecraft.world.level.storage.loot.LootTable@1a0856d]",
+        "[03:34:42] [main/ERROR]: Couldn't load advancements: [minecraft:wander_add_map, minecraft:give_quest_trader_trade]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@505a5391]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@7d23147c]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@7005fa6a]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@3b29056a]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@1ec52ce]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@50167b87]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@5e27f128]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@6df1d5b1]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@331aaf0e]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_outstation_key' from 'nova_structures:loot_table/keys/piglin_outstation_key.json': DataResult.Error['Not a JSON object: 718 missed input: {\"minecraft:custom_model_data\":718}': net.minecraft.world.level.storage.loot.LootTable@53d30717]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/shrine_key' from 'nova_structures:loot_table/keys/shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@86d7fad]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_boss_key' from 'nova_structures:loot_table/keys/toxic_boss_key.json': DataResult.Error['Not a JSON object: 723 missed input: {\"minecraft:custom_model_data\":723}': net.minecraft.world.level.storage.loot.LootTable@58760417]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_key' from 'nova_structures:loot_table/keys/toxic_key.json': DataResult.Error['Not a JSON object: 722 missed input: {\"minecraft:custom_model_data\":722}': net.minecraft.world.level.storage.loot.LootTable@675721c2]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_boss_key' from 'nova_structures:loot_table/keys/trident_trial_boss_key.json': DataResult.Error['Not a JSON object: 716 missed input: {\"minecraft:custom_model_data\":716}': net.minecraft.world.level.storage.loot.LootTable@1ecf028b]",
+        "[03:35:58] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_key' from 'nova_structures:loot_table/keys/trident_trial_key.json': DataResult.Error['Not a JSON object: 715 missed input: {\"minecraft:custom_model_data\":715}': net.minecraft.world.level.storage.loot.LootTable@6d3c196c]",
+        "[03:35:59] [Server thread/ERROR]: Couldn't load advancements: [minecraft:wander_add_map, minecraft:give_quest_trader_trade]"
+      ],
+      "exit": 0,
+      "level_sha256": "975a7c5737ed461486b9198807e1320aaa3a0f935a00f1275f2b9dc75e4e6c01",
+      "ready_s": 151.485,
+      "total_s": 504.922
+    },
+    {
+      "errors": [
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@33791a9a]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@51c34ba6]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@4368cbc0]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@502e5307]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@511d3027]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@6b6d0687]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@45a68ebf]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@a43aede]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@20d70328]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_outstation_key' from 'nova_structures:loot_table/keys/piglin_outstation_key.json': DataResult.Error['Not a JSON object: 718 missed input: {\"minecraft:custom_model_data\":718}': net.minecraft.world.level.storage.loot.LootTable@12fd3802]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/shrine_key' from 'nova_structures:loot_table/keys/shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@7fa491ab]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_boss_key' from 'nova_structures:loot_table/keys/toxic_boss_key.json': DataResult.Error['Not a JSON object: 723 missed input: {\"minecraft:custom_model_data\":723}': net.minecraft.world.level.storage.loot.LootTable@7ffdc0a3]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_key' from 'nova_structures:loot_table/keys/toxic_key.json': DataResult.Error['Not a JSON object: 722 missed input: {\"minecraft:custom_model_data\":722}': net.minecraft.world.level.storage.loot.LootTable@5b98287b]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_boss_key' from 'nova_structures:loot_table/keys/trident_trial_boss_key.json': DataResult.Error['Not a JSON object: 716 missed input: {\"minecraft:custom_model_data\":716}': net.minecraft.world.level.storage.loot.LootTable@16f2e1a7]",
+        "[03:42:23] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_key' from 'nova_structures:loot_table/keys/trident_trial_key.json': DataResult.Error['Not a JSON object: 715 missed input: {\"minecraft:custom_model_data\":715}': net.minecraft.world.level.storage.loot.LootTable@899a6c0]",
+        "[03:42:25] [main/ERROR]: Couldn't load advancements: [minecraft:wander_add_map, minecraft:give_quest_trader_trade]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:equipment/piglin_donjon/equipment_piglin_donjon' from 'nova_structures:loot_table/equipment/piglin_donjon/equipment_piglin_donjon.json': DataResult.Error['Not a json array: {\"modifiers\":[{\"type\":\"minecraft:generic.movement_speed\",\"id\":\"nova_structures:generic.movement_speed\",\"amount\":-0.025,\"operation\":\"add_value\"}]} misse",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_boss_key' from 'nova_structures:loot_table/keys/citadel_boss_key.json': DataResult.Error['Not a JSON object: 714 missed input: {\"minecraft:custom_model_data\":714}': net.minecraft.world.level.storage.loot.LootTable@24b4973f]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/citadel_key' from 'nova_structures:loot_table/keys/citadel_key.json': DataResult.Error['Not a JSON object: 713 missed input: {\"minecraft:custom_model_data\":713}': net.minecraft.world.level.storage.loot.LootTable@4688f266]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/creeper_key' from 'nova_structures:loot_table/keys/creeper_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@6aacfef8]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_castle_key' from 'nova_structures:loot_table/keys/end_castle_key.json': DataResult.Error['Not a JSON object: 721 missed input: {\"minecraft:custom_model_data\":721}': net.minecraft.world.level.storage.loot.LootTable@619daa67]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/end_ship_key' from 'nova_structures:loot_table/keys/end_ship_key.json': DataResult.Error['Not a JSON object: 720 missed input: {\"minecraft:custom_model_data\":720}': net.minecraft.world.level.storage.loot.LootTable@45336e03]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/nether_keep_key' from 'nova_structures:loot_table/keys/nether_keep_key.json': DataResult.Error['Not a JSON object: 719 missed input: {\"minecraft:custom_model_data\":719}': net.minecraft.world.level.storage.loot.LootTable@773c46e7]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_shrine_key' from 'nova_structures:loot_table/keys/ominous_shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@37b51a73]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/ominous_toxic_key' from 'nova_structures:loot_table/keys/ominous_toxic_key.json': DataResult.Error['Not a JSON object: 712 missed input: {\"minecraft:custom_model_data\":712}': net.minecraft.world.level.storage.loot.LootTable@7e7294e3]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_donjon_key' from 'nova_structures:loot_table/keys/piglin_donjon_key.json': DataResult.Error['Not a JSON object: 717 missed input: {\"minecraft:custom_model_data\":717}': net.minecraft.world.level.storage.loot.LootTable@35ef429]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/piglin_outstation_key' from 'nova_structures:loot_table/keys/piglin_outstation_key.json': DataResult.Error['Not a JSON object: 718 missed input: {\"minecraft:custom_model_data\":718}': net.minecraft.world.level.storage.loot.LootTable@47605306]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/shrine_key' from 'nova_structures:loot_table/keys/shrine_key.json': DataResult.Error['Not a JSON object: 711 missed input: {\"minecraft:custom_model_data\":711}': net.minecraft.world.level.storage.loot.LootTable@76da7f12]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_boss_key' from 'nova_structures:loot_table/keys/toxic_boss_key.json': DataResult.Error['Not a JSON object: 723 missed input: {\"minecraft:custom_model_data\":723}': net.minecraft.world.level.storage.loot.LootTable@3551b432]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/toxic_key' from 'nova_structures:loot_table/keys/toxic_key.json': DataResult.Error['Not a JSON object: 722 missed input: {\"minecraft:custom_model_data\":722}': net.minecraft.world.level.storage.loot.LootTable@65978c57]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_boss_key' from 'nova_structures:loot_table/keys/trident_trial_boss_key.json': DataResult.Error['Not a JSON object: 716 missed input: {\"minecraft:custom_model_data\":716}': net.minecraft.world.level.storage.loot.LootTable@20cd7574]",
+        "[03:43:24] [Worker-Main-1/ERROR]: Couldn't parse data file 'nova_structures:keys/trident_trial_key' from 'nova_structures:loot_table/keys/trident_trial_key.json': DataResult.Error['Not a JSON object: 715 missed input: {\"minecraft:custom_model_data\":715}': net.minecraft.world.level.storage.loot.LootTable@29b31f55]",
+        "[03:43:25] [Server thread/ERROR]: Couldn't load advancements: [minecraft:wander_add_map, minecraft:give_quest_trader_trade]"
+      ],
+      "exit": 0,
+      "level_sha256": "d2b0f89a25fc7c371bc21bc9723cc98a99609f1da8b671d0ae0552cd024fdf6f",
+      "ready_s": 112.391,
+      "total_s": 126.704
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "13 包在修复附魔后两次启动。解析战利品或进度仍有错误，不能作为发行验证。",
+  "source_trial_sha256": "715244ec86b42e52c79a2981c008d16794acfb82c64a1b01d636317679d2aac7",
+  "status": "inspect",
+  "target": "26.1.2"
+}

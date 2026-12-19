@@ -221,8 +221,47 @@ final class Data26 {
         }
     }
 
+    // Mojang split two boat entities by wood family, and two potion entities
+    // by impact behaviour. Preserve tag membership including optional entries.
+    static void splitEntities(Game game,JsonObject tag) throws IOException {
+        JsonArray out=new JsonArray();
+        for (JsonElement entry:tag.getAsJsonArray("values")) {
+            String id=entry.isJsonObject()?entry.getAsJsonObject().get("id").getAsString():entry.getAsString();
+            LinkedHashSet<String> ids=new LinkedHashSet<>();
+            switch (id.startsWith("minecraft:")?id.substring(10):id) {
+                case "boat":ids.add("#minecraft:boat");break;
+                case "chest_boat":
+                    try (JarFile file=new JarFile(game.gameJar.toFile())) {
+                        JsonObject types=IO.object(file,"data/minecraft/tags/entity_type/boat.json");
+                        for (JsonElement type:types.getAsJsonArray("values")) {
+                            String name=type.getAsString();
+                            if (!name.matches("minecraft:[a-z_]+_(boat|raft)"))
+                                throw new IOException("Unknown boat entity "+name);
+                            ids.add(name.replaceFirst("_(boat|raft)$","_chest_$1"));
+                        }
+                    }
+                    break;
+                case "potion":ids.add("minecraft:splash_potion");ids.add("minecraft:lingering_potion");break;
+                default:out.add(entry);continue;
+            }
+            if (ids.isEmpty()) throw new IOException("Empty target entity family "+id);
+            for (String item:ids) {
+                if (entry.isJsonObject()) {
+                    JsonObject copy=entry.getAsJsonObject().deepCopy();
+                    copy.addProperty("id",item);out.add(copy);
+                } else out.add(item);
+            }
+        }
+        tag.add("values",out);
+    }
+
     static byte[] convert(Game game,Features26 features,String target,byte[] raw) throws IOException {
         if (!target.endsWith(".json")) return raw;
+        if (target.matches("data/[^/]+/tags/entity_type/.+\\.json")) {
+            JsonObject tag=JsonParser.parseString(IO.utf8(raw)).getAsJsonObject();
+            splitEntities(game,tag);
+            return encode(tag);
+        }
         if (target.matches("data/[^/]+/advancement/.+\\.json")) {
             JsonObject o=JsonParser.parseString(IO.utf8(raw)).getAsJsonObject();
             advancement(o);
