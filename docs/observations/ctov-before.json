@@ -1,0 +1,83 @@
+{
+  "id": "ctov-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。旧 configured_structure_feature 格式和目标版的结构注册表不同。",
+  "loader_sha256": "53e82aa17bfb111cbe2238bc46a6b6f521e7373117eb887222dfd2bf5e10f473",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: 入口失败 ctov-2.9.4.jar phase=construct",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: java.lang.NoClassDefFoundError: net/minecraftforge/event/server/ServerStartingEvent",
+        "Caused by: java.lang.ClassNotFoundException: net.minecraftforge.event.server.ServerStartingEvent"
+      ],
+      "error_samples": [
+        "[00:20:47] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 81,
+      "markers": {},
+      "sha256": "c45a60215815767c813f41445bd9dd4f3c3335ce786b49c5b1a88f0790620009",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 458 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=183 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=183 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3514 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 12499 ms, inspected=3444 modified=205 transform=933.85 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "0da9e7466bb7511b48dff4316e1ba2a3f7297504210beeeed3d6146754e0c4b4",
+    "discoveryMs": 183,
+    "errors": [],
+    "order": [
+      "ctov"
+    ],
+    "sha256": "2d92cd310a381ad18bcc51c7eccac66ffaaf622dea4b73d7d52b0b056722a8f1",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat com.choicetheorem.ctov.ctov.<init>(ctov.java:35) ~[ctov-2.9.4.jar:?] {}\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(Unknown Source) ~[?:?] {}\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Unknown Source) ~[?:?] {}\n\tat java.base/java.lang.reflect.Constructor.newInstance(Unknow",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "c050543327c170093bb6dfeea0e0a6c010ad6d21a0dc2eee6a552c6076cc9ac0",
+  "status": "failed",
+  "target": "1.21.1"
+}

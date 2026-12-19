@@ -1,0 +1,168 @@
+{
+  "errors": [
+    "[12:51:21] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Transmitter interaction returned PASS",
+    "[12:51:21] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+    "[12:51:24] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID e6e879a0-9920-4267-ad79-a46fc0b04769",
+    "[12:51:24] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 0b31e075-c19c-4b13-8dcc-26ca905da5fb"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=ab43c259ff55a1a18d9f566d824de9c10c708896d5badb23181acc12296117eb",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-42 y=73 z=58",
+    "FRAME running tick=26 854x480 colors=4096 delta=102436 sha256=9d44fa7c8e29dcae5415edb9e8e2b9e1ffcf403de99a97ecf56f5c8640925b6f",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=35 854x480 colors=4096 delta=72839 sha256=7f465a431e994d0c025d051d7c4b9014ce55da3cdb8911661b43699278a01fbd",
+    "FRAME stroke tick=43 854x480 colors=4096 delta=50949 sha256=066af9e3502d9529cb0580e027cb3412730b5867eac885512a723cd11f6ad87e",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME sheet tick=66 854x480 colors=4096 delta=64522 sha256=c01b327e248142f33be89a088673de1b999b52f40ed1c2b5ae4245576498e6f6",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=89 854x480 colors=4096 delta=59285 sha256=ac437e483de13d67da2ee4b1e71386e7afec620b421d7cb3bc2fbbcd26735321",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "FRAME restored tick=113 854x480 colors=4096 delta=65397 sha256=f6b99fa92c4113b4fec37a954fe758f91f98b338a1902e44a7591f27868f2e14",
+    "RESULT rpm=128 frames=113 peak=1.000 visuals=5",
+    "TX_PLACED x=-38 y=74 z=54"
+  ],
+  "exit": 4294967295,
+  "id": "transmission-20-gui-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "c3b0456c356c916203784f41d6f54d91240f71a59d8790c95fa15b6a74f222b5"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "旧版 use 未分派到新手部接口，操作返回 PASS，未打开界面。",
+  "loader_sha256": "21e02c0d0e03ba1a200ab22a0771e9df1a00c1fd7957b7cfbe2f9916d78a42f8",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.AssertionError: Transmitter interaction returned PASS",
+        "java.lang.AssertionError: Transmitter interaction returned PASS",
+        "java.lang.AssertionError: Transmitter interaction returned PASS"
+      ],
+      "error_samples": [
+        "[12:51:21] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Transmitter interaction returned PASS",
+        "[12:51:21] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+        "[12:51:24] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID e6e879a0-9920-4267-ad79-a46fc0b04769",
+        "[12:51:24] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 0b31e075-c19c-4b13-8dcc-26ca905da5fb"
+      ],
+      "errors": 4,
+      "lines": 545,
+      "markers": {},
+      "sha256": "aed3c568d3f8dadb30620364e38cce3c705a04773251d1c1f8f40cc3d725a336",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 194 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=668 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=668 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6089 ms",
+        "[LayerPort] exit after 77969 ms, inspected=9657 modified=719 transform=3118.65 ms",
+        "[LayerPort] mixin audit applications=103 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:50:12] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:50:12] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:50:12] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[12:50:38] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 6,
+    "digest": "abb35d25f56ef366c8823af931c27c485e127fc0a0037e52786888634123c81e",
+    "discoveryMs": 668,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "069e550743f060e0a45cfd34f007eb3e22e4513809cc36fd33f5d1f7395ab5fa",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "本机试玩打开原版末影传输器界面，更改频道并点击确认，检查客户端同步、重新打开及存档。",
+  "shaders": false,
+  "source_trial_sha256": "f6a5f0383fbf498c3a406ba1add22bf808a3ba5ffc6bf3247f38bad90d48b7b9",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

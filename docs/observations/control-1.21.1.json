@@ -1,0 +1,127 @@
+{
+  "id": "control-1.21.1",
+  "inputs": [],
+  "java": 21,
+  "limitations": "没有装入模组。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 166,
+      "markers": {
+        "LP_CREEPER_GONE": 1,
+        "LP_ENDERMAN_VANILLA": 1,
+        "LP_FARM_DIRT": 1,
+        "LP_FARM_PROTECTED_CONTROL": 1,
+        "LP_FURNACE_CONTROL": 1,
+        "LP_GLASS_PRESERVED_CONTROL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_SADDLE_PATTERN": 1,
+        "LP_NO_SLIME": 1,
+        "LP_PERSISTED": 1,
+        "LP_SMOKER_CONTROL": 1,
+        "LP_WIRE_OFF": 1,
+        "LP_WIRE_POWER_12": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "fdf3918b58d91dc2d4baa759e89e8ba78738cc2e7c7d48a38ae9e2213cf48178",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 680 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=0 active=0 scan=23 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=0 active=0 scan=23 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1895 ms",
+        "[LayerPort] exit after 22109 ms, inspected=3 modified=3 transform=41.23 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 160,
+      "markers": {
+        "LP_CREEPER_GONE": 1,
+        "LP_ENDERMAN_VANILLA": 1,
+        "LP_FARM_DIRT": 1,
+        "LP_FARM_PROTECTED_CONTROL": 1,
+        "LP_FARM_RELOADED_CONTROL": 1,
+        "LP_FURNACE_CONTROL": 1,
+        "LP_GLASS_PRESERVED_CONTROL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_SADDLE_PATTERN": 1,
+        "LP_NO_SLIME": 1,
+        "LP_PERSISTED": 1,
+        "LP_SMOKER_CONTROL": 1,
+        "LP_WIRE_OFF": 1,
+        "LP_WIRE_POWER_12": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "7aa2a5574a5478870a43490af79f7174206893b4800870ee8b29ba8967c8809e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 519 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=0 active=0 scan=15 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=0 active=0 scan=15 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1819 ms",
+        "[LayerPort] exit after 21816 ms, inspected=3 modified=3 transform=40.91 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.608,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.942,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 15,
+    "errors": [],
+    "order": [],
+    "sha256": "67ff238e7a85b5f50852c573687e1392504c8e34c038a314c42e8bf63e5645bc",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "combined.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "924da48667d6159b1bc624f8551f864e5ceccea06b938ea849d877652e7fb90c",
+      "ready_s": 13.125,
+      "total_s": 22.813
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d1a2348630a376de7eab6eb780d9ad94ecca42de3c9f7a123a627a40d2d4602e",
+      "ready_s": 14.703,
+      "total_s": 22.484
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "空环境对照，同一套命令验证原版方块、实体行为及存档。",
+  "source_trial_sha256": "c3b3e7147e9778dd712959bbb21b579034bc088da630dc84201c90bc72935822",
+  "status": "passed",
+  "target": "1.21.1"
+}

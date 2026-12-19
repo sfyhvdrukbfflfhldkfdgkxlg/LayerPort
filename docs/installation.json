@@ -1,0 +1,55 @@
+{
+  "bytes": 2027366827,
+  "catalog_sha256": "0e526cc58be9ce383ee5080f567a64e39f3f8968dde86699e06d9628a0d59e5b",
+  "copy": {
+    "calls": [
+      {
+        "action": "--install",
+        "code": 0
+      },
+      {
+        "action": "--verify",
+        "code": 0
+      },
+      {
+        "action": "--install",
+        "code": 1
+      },
+      {
+        "action": "--verify",
+        "code": 1
+      },
+      {
+        "action": "--verify",
+        "code": 1
+      },
+      {
+        "action": "--verify",
+        "code": 0
+      }
+    ],
+    "client": 33,
+    "loader": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+    "pack": "gearwork-33",
+    "server": 31,
+    "setup": "70b14748ef1d55a164f539eb795eea431f08d98e044c91818b1d901f6e7f017e",
+    "source_has_client_trial": true,
+    "source_has_eula": true,
+    "source_has_test_world": true
+  },
+  "files": 4899,
+  "instance": {
+    "client": 33,
+    "id": "1.21.1-LayerPort-0.1.0-alpha.3-API121",
+    "loader_sha256": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+    "pack": "gearwork-33",
+    "server": 31,
+    "target": "1.21.1"
+  },
+  "launcher": {
+    "hmcl": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
+    "loader": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+    "result": "LP_HMCL_RESOLVED versions=2 entry=io.layerport.boot.Boot game=1.21.1 libraries=98 layerport=1"
+  },
+  "setup_sha256": "70b14748ef1d55a164f539eb795eea431f08d98e044c91818b1d901f6e7f017e"
+}

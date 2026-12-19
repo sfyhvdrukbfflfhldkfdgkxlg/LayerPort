@@ -1,0 +1,146 @@
+{
+  "id": "chunky-26-on-21",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    }
+  ],
+  "java": 21,
+  "limitations": "只覆盖本次方形选区。1.21.1 使用独立 Java 25 运行原始 26.4 任务，平台命令由本项目适配。",
+  "loader_sha256": "2b312f0e5419b320b0cc4dedd5cc9ec8983aceeab362c8334ad09e7401ad36b2",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 77,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "994a0b0abb4d2d16bda1868dbbafaa8adfd03e0932a746b1cc13903543828c82",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 489 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=174 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=174 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3716 ms",
+        "[LayerPort] exit after 21133 ms, inspected=4664 modified=243 transform=1042.88 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 74,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "c550cfa715bec16670ddc51af500814038630ebaab8472f326f7954a5ced4c7b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 523 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=341 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=341 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3839 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 18941 ms, inspected=4635 modified=242 transform=978.14 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 0,
+      "generated": 25
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 25,
+      "generated": 0
+    },
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "status-0": {
+      "ping_ms": 4.508,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.427,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "73b56cafd86023bd9ca514d8aa9f6bfe0a01e174a4972843d70ca8aae709055f",
+    "discoveryMs": 341,
+    "errors": [],
+    "order": [
+      "chunky"
+    ],
+    "sha256": "edb90712f012b9e6c4a6f6b2e7c99f7944b655f7e3228b6a701b61912ec34a61",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "chunky.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d4d09917896cf08afedc2473faf75253fe96cf376a733e8b6fc5d0727791d75a",
+      "ready_s": 17.203,
+      "total_s": 22.047
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b891fafa2d9779317a14546410df95b221fc787b819ab1ab3bf147d2077a436b",
+      "ready_s": 18.093,
+      "total_s": 19.578
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "以 (2648,2392) 为中心预生成方形范围，核对 25 个 FULL 区块和坐标摘要。重启后在相同位置重复任务。",
+  "source_trial_sha256": "ce420565fd1dc4e4849b6eeb5ce87e315259ac0c2b2e07955773cba965c3a6e4",
+  "status": "passed",
+  "target": "1.21.1"
+}

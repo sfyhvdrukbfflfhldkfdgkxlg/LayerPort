@@ -1,0 +1,242 @@
+{
+  "id": "wire-26-neo",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-mc1.21-1.9.0",
+      "detected_id": "alternate_current",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21",
+      "detected_version": "1.9.0",
+      "key": "ac21n",
+      "name": "alternate_current-mc1.21-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "PCNyL6v4",
+      "role": "original",
+      "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5"
+    }
+  ],
+  "java": 25,
+  "limitations": "默认红石规则。与 26.4 版同一模组在 LayerPort 的实测对照，未测多人同步、实验性红石及所有电路。此 NeoForge 原包内嵌范围为 [1.21,1.21.1)，按 1.21 源映射加载。",
+  "loader_sha256": "fb7ef1924d4a7793ba5c70df6be246faa48492649c64fb6541c31f5cb50c63a0",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 288,
+      "markers": {
+        "LP_GAP_CLOSED": 1,
+        "LP_GAP_DARK": 1,
+        "LP_GAP_LIGHT": 1,
+        "LP_GAP_OPEN": 1,
+        "LP_GAP_SOURCE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPEATER_OFF_0": 1,
+        "LP_REPEATER_OFF_1": 1,
+        "LP_REPEATER_OFF_2": 1,
+        "LP_REPEATER_ON_0": 1,
+        "LP_REPEATER_ON_1": 1,
+        "LP_REPEATER_ON_2": 1,
+        "LP_WIRE_OFF_0": 1,
+        "LP_WIRE_OFF_1": 1,
+        "LP_WIRE_OFF_2": 1,
+        "LP_WIRE_POWER_12_0": 1,
+        "LP_WIRE_POWER_12_1": 1,
+        "LP_WIRE_POWER_12_2": 1,
+        "LP_Y_OFF_": 1,
+        "LP_Y_OFF_281": 1,
+        "LP_Y_OFF_70": 1,
+        "LP_Y_ON_": 1,
+        "LP_Y_ON_281": 1,
+        "LP_Y_ON_70": 1,
+        "LP_Y_SENTINEL_UNCHANGED": 1
+      },
+      "sha256": "11fc54542dcd65e637e3e39c4b2d478ac3bde3f9209cf6652cc0be21f0d7c5d6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 556 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=163 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=163 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2617 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 22218 ms, inspected=5213 modified=33 transform=247.47 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:50:04] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 273,
+      "markers": {
+        "LP_GAP_CLOSED": 1,
+        "LP_GAP_DARK": 1,
+        "LP_GAP_LIGHT": 1,
+        "LP_GAP_OPEN": 1,
+        "LP_GAP_SOURCE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPEATER_OFF_0": 1,
+        "LP_REPEATER_OFF_1": 1,
+        "LP_REPEATER_OFF_2": 1,
+        "LP_REPEATER_ON_0": 1,
+        "LP_REPEATER_ON_1": 1,
+        "LP_REPEATER_ON_2": 1,
+        "LP_WIRE_OFF_0": 1,
+        "LP_WIRE_OFF_1": 1,
+        "LP_WIRE_OFF_2": 1,
+        "LP_WIRE_POWER_12_0": 1,
+        "LP_WIRE_POWER_12_1": 1,
+        "LP_WIRE_POWER_12_2": 1,
+        "LP_WIRE_RELOAD": 1,
+        "LP_Y_OFF_": 1,
+        "LP_Y_OFF_281": 1,
+        "LP_Y_OFF_70": 1,
+        "LP_Y_ON_": 1,
+        "LP_Y_ON_281": 1,
+        "LP_Y_ON_70": 1,
+        "LP_Y_RELOAD_": 1,
+        "LP_Y_RELOAD_281": 1,
+        "LP_Y_RELOAD_70": 1,
+        "LP_Y_SENTINEL_RELOADED": 1,
+        "LP_Y_SENTINEL_UNCHANGED": 1
+      },
+      "sha256": "a7efabfc64a2033d893c6b9f8e1e0d5a7792679ce2ab72fc588b87017b69df74",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 587 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=171 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=171 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2493 ms",
+        "[LayerPort] exit after 19198 ms, inspected=5186 modified=33 transform=228.06 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:50:26] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "wire-order-0": {
+      "horizontal_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "horizontal_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ],
+      "vanilla": [
+        "copper_ingot",
+        "iron_ingot",
+        "gold_ingot",
+        "diamond",
+        "emerald"
+      ],
+      "vertical_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "vertical_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ]
+    },
+    "wire-order-1": {
+      "horizontal_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "horizontal_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ],
+      "vanilla": [
+        "copper_ingot",
+        "iron_ingot",
+        "gold_ingot",
+        "diamond",
+        "emerald"
+      ],
+      "vertical_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "vertical_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ]
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "d30f25d2cb0fa4f486dae806a70c54fa41f257d322a9c258f46bcfe5ae36ba3f",
+    "discoveryMs": 171,
+    "errors": [],
+    "order": [
+      "alternate_current"
+    ],
+    "sha256": "3f69793b17f2c478671ca8b8071da650997d4cfd1d5fb6702f494d80fe38f3a8",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.order",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "1c0e0d392e5cfcb3399c5bf3fe8d79b1280f9fc8bf774f4e6f42020a600776e8",
+      "ready_s": 15.61,
+      "total_s": 22.813
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "57d535c7c32ad3337962a3d674253202b2fe7688d6789d9d4f539280d22f700d",
+      "ready_s": 14.813,
+      "total_s": 19.954
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "26.4 使用 Y = −25、70 和 281 的三层红石线。测试带电断线、接回、中继器、灯和重启。切换原版与四种更新顺序，比较五个投掷器向同一木桶投料的顺序，存盘后复查。确认关闭的性能分析命令对控制台保持不可用。",
+  "source_trial_sha256": "2d3def31dd1ff69f71e4bb220475fc858f947f25b960a4c92b7f31e77635e058",
+  "status": "passed",
+  "target": "26.4"
+}

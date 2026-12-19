@@ -1,0 +1,211 @@
+{
+  "id": "transmission-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.1-1.21.1",
+      "key": "ender",
+      "name": "createendertransmission-2.1.1-1.21.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "eI9pk5JC",
+      "role": "original",
+      "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63"
+    }
+  ],
+  "java": 21,
+  "limitations": "主世界两块强加载区块，初始水量 6000 mB，物品输入与远端冲压分别计数。未验证跨维度或区块加载器。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 159,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_WIRELESS_POWER": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 1
+      },
+      "sha256": "5e0763831d6e0924bc49b7c4dcb4813462be09367950d297ea150eb6c382d5e0",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:24:47.973] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[21:24:48.515] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[21:25:06] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[21:25:06] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 120,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 2,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_RESIDUAL_WATER": 1,
+        "LP_ONLY_NINE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSFERRED_6000": 1,
+        "LP_TRANSFERRED_NINE": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 2
+      },
+      "sha256": "d782ddee513ffba71007443a0142092a9939d009a13c0c07f9323d3c9e1ae41d",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:25:26.265] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[21:25:26.804] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[21:25:42] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[21:25:42] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.491,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.263,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "transmission-0": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          9,
+          0,
+          0
+        ],
+        "network_sha256": "3617786ab200a27dbb415ec5d3f523edf3219e1db96fa96ec924c108d675c0b2",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "79935aa2b9c7461974440ec9bf3d9d15c31a6683c1bdf0c2c9521e37364b47c6",
+        "water_mb": [
+          5000,
+          1000,
+          0
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 0,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 0
+    },
+    "transmission-1": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "network_sha256": "178bfbac14e35b329a2d70727ba30dc173bce9c0feb28c8eae4365a4b6b0fb57",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "61968c9bc15922048555c23061a0cdd45e891c644ebf4f615f91f12b82ca32bd",
+        "water_mb": [
+          0,
+          0,
+          6000
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 9,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 6000
+    }
+  },
+  "probe": "transmission.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2308f27e1dc645332ebe4e1d722b7c74a76010e447150bd2724d7ee4fe4c8505",
+      "ready_s": 29.844,
+      "total_s": 37.61
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e770830f4e11f882f1442a4548cf81ef6136a49777dccdf29fb22efca5ac601c",
+      "ready_s": 26.797,
+      "total_s": 30.141
+    }
+  ],
+  "runtime": "neo",
+  "scope": "相隔 128 格的两个区块，检查远程 128 RPM 传动、冲压铁板、拆卸和恢复、频道隔离。暂停出料后存入 9 张铁板和 1000 mB 水，重启后收齐 9 张铁板和 6000 mB 水。",
+  "source_trial_sha256": "4a8d94711f3fcbd07f55cd0fa34313cb03d4c7f91065690e8b4f5103bab1a0c3",
+  "status": "passed",
+  "target": "1.21.1"
+}

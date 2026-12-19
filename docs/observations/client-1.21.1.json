@@ -1,0 +1,562 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "client-1.21.1",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.21.1-0.3",
+      "detected_id": "charcoalblock",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-0.3",
+      "key": "coalf",
+      "name": "CharcoalBlock-1.21.1-0.3.jar",
+      "project": "Charcoal Blocks",
+      "release": "Ht3YT5rH",
+      "role": "original",
+      "sha256": "8a6550470e479573678713344f87a058e2121cca6a096738c392d44649bccb70"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0",
+      "detected_id": "csaddle",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "1.2",
+      "key": "cs7",
+      "name": "Craftable-Saddles-[1.7.10]-1.0.jar",
+      "project": "Craftable Saddles",
+      "release": "tleliro4",
+      "role": "original",
+      "sha256": "4ade404668bf70204ad65795ee45e0192488872299ec48dd58b7264536cc6103"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.1.0.1+fabric.d0d58ab",
+      "detected_id": "scalablelux",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.1.0.1+fabric.d0d58ab",
+      "key": "scalable",
+      "name": "ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+      "project": "ScalableLux",
+      "release": "Yx1tgJMI",
+      "role": "original",
+      "sha256": "f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.1.5",
+      "detected_id": "tinycoal",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.1.5",
+      "key": "tinyg",
+      "name": "TinyCoal-forge-1.20.1-1.1.5.jar",
+      "project": "Tiny Coal",
+      "release": "B4SHKp0P",
+      "role": "original",
+      "sha256": "ebf2216676042281255725bc45219de9bd11fc5039c4f4f39447acf6d0c6f22a"
+    },
+    {
+      "catalog_games": [
+        "1.18",
+        "1.18.1",
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.18-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.18.x",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "1.9.0",
+      "key": "ac18",
+      "name": "alternate-current-mc1.18-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "bCj5orh2",
+      "role": "original",
+      "sha256": "3254eee7b94dab3bdb9250cc22ed6a7d33b3baaf6d3572ed094e051262fbdca3"
+    },
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0.0",
+      "detected_id": "craftableslimeballs",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "1.0.0",
+      "key": "slime",
+      "name": "craftableslimeballs-1.0.0.jar",
+      "project": "Craftable Slime Balls",
+      "release": "y9o6k90Q",
+      "role": "original",
+      "sha256": "f058cdf0d81a319080fd60b9893ce4bbce0a3a99b5b143c252534df36268420b"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.116.19+1.21.1",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.21- <1.21.2-",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.116.19+1.21.1",
+      "key": "api21",
+      "name": "fabric-api-0.116.19+1.21.1.jar",
+      "project": "Fabric API",
+      "release": "xAFIszFy",
+      "role": "original",
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.8.14-beta.1+1.21.1-fabric",
+      "detected_id": "iris",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.8.14-beta.1+mc1.21.1",
+      "key": "iris",
+      "name": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "project": "Iris Shaders",
+      "release": "bAo1Qhte",
+      "role": "original",
+      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "3.0.0",
+      "detected_id": "leather_craft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "3.0.0",
+      "key": "le21n",
+      "name": "leathercraft-3.0.0-neoforge-1.21.x.jar",
+      "project": "Leather Craft",
+      "release": "f7KO1lPp",
+      "role": "original",
+      "sha256": "0dcbb5b119ea9f9be27cb71e33ea433ca8bd4892467b04946067e261fecf5122"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.21.1-0.15.4-fabric",
+      "detected_id": "lithium",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21 || 1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.15.4+mc1.21.1",
+      "key": "lith",
+      "name": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "project": "Lithium",
+      "release": "N08Z8wog",
+      "role": "original",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa"
+    },
+    {
+      "catalog_games": [
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.16.1",
+        "1.16"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "v3.1.0+mc1.16.2-1.20.1+mod",
+      "detected_id": "no_enderman_grief",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1-v3.1.0+mc1.16.2-1.20.1",
+      "key": "eg20",
+      "name": "no-enderman-grief-v3.1.0+mc1.16.2-1.20.1.jar",
+      "project": "No Enderman Grief",
+      "release": "XKJm9wws",
+      "role": "original",
+      "sha256": "6a2d98259d15580ab7ee099bd5758286ecde6c03216f5b901c9787da91c119ae"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "1.0.0+fabric-1.20-1.21.10",
+      "detected_id": "nocreeperexplosions",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.20 <=1.21.10",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.0.0+fabric-1.20-1.21.10",
+      "key": "creeper",
+      "name": "nocreeperexplosions-1.0.0+fabric-1.20-1.21.10.jar",
+      "project": "No Creeper Explosions",
+      "release": "heHqVQQT",
+      "role": "original",
+      "sha256": "cdd0fd3cfb5166c4f6ebdd7ddd413cc8a6abe59821bc8f80f938a633d23f6765"
+    },
+    {
+      "catalog_games": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "2.0.0",
+      "detected_id": "nofarmgriefing",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.0",
+      "key": "farm",
+      "name": "nofarmgriefing-1.21.1-fabric-v2.0.0.jar",
+      "project": "No Farm Griefing",
+      "release": "YlWMU4Hb",
+      "role": "original",
+      "sha256": "ee154b735253bbd4c1d0352c3203910630bf6f867d876c429fc12320a3039688"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "2.3.0+mc1.21-1.21.1",
+      "detected_id": "noisium",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.21 <=1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.3.0+mc1.21-1.21.1",
+      "key": "noisium",
+      "name": "noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+      "project": "Noisium",
+      "release": "4sGQgiu2",
+      "role": "original",
+      "sha256": "c32c163861e936b7786995ebe1209eb7a4c6e7bb493e7cc75747ddac3340cf85"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "mc1.21.1-0.8.15-fabric",
+      "detected_id": "sodium",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21 || 1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.8.15+mc1.21.1",
+      "key": "sodium",
+      "name": "sodium-fabric-0.8.15+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "P6SEPTir",
+      "role": "original",
+      "sha256": "242208ce6717cc0e1a6b5ea0b920d5db8f44daeefa5b6983b7db2b5905a803f9"
+    }
+  ],
+  "java": 21,
+  "kind": "client-class-verification-only",
+  "limitations": "只验证报告列出的类型。没有验证客户端初始化、帧率或光影。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 600,
+      "markers": {},
+      "sha256": "ec181131c6dbb6aacd2f0453137833f514f0505cbffd1cb4d41fdc97bd3989a0",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 241 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=78 active=70 scan=1147 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/client archives=78 active=70 scan=1147 ms report=<local-path>",
+        "[LayerPort] verified 12 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=323 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:30:52] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:30:53] [mixin/WARN] Reference map 'iris-fabric.refmap.json' for mixins.iris.fabric.json could not be read. If this is a development environment you can ignore this message",
+        "[08:30:53] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:30:53] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.forge.mixins.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 9
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 78,
+    "digest": "675bc094e16e68dc7a5969af56864af1c9371ffbda861215fa0f29ecd384bc9a",
+    "discoveryMs": 1147,
+    "errors": [],
+    "order": [
+      "alternate-current",
+      "carpet",
+      "clumps",
+      "craftableslimeballs",
+      "csaddle",
+      "fabric-api",
+      "charcoalblock",
+      "fabric-api-base",
+      "fabric-biome-api-v1",
+      "fabric-block-api-v1",
+      "fabric-block-view-api-v2",
+      "fabric-blockrenderlayer-v1",
+      "fabric-client-tags-api-v1",
+      "fabric-command-api-v2",
+      "fabric-command-api-v1",
+      "fabric-commands-v0",
+      "fabric-convention-tags-v1",
+      "fabric-crash-report-info-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-item-api-v1",
+      "fabric-key-binding-api-v1",
+      "fabric-keybindings-v0",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-model-loading-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "fabric-particles-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-renderer-api-v1",
+      "fabric-renderer-indigo",
+      "fabric-rendering-data-attachment-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-rendering-v1",
+      "fabric-renderer-registries-v1",
+      "fabric-rendering-v0",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v0",
+      "fabric-content-registries-v0",
+      "fabric-item-group-api-v1",
+      "fabric-loot-api-v2",
+      "fabric-loot-api-v3",
+      "fabric-screen-api-v1",
+      "fabric-screen-handler-api-v1",
+      "fabric-sound-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "io_github_douira_glsl-transformer",
+      "leather_craft",
+      "lithium",
+      "mixinextras",
+      "no_enderman_grief",
+      "nocreeperexplosions",
+      "nofarmgriefing",
+      "noisium",
+      "org_anarres_jcpp",
+      "org_antlr_antlr4-runtime",
+      "scalablelux",
+      "sodium",
+      "iris",
+      "tinycoal"
+    ],
+    "sha256": "5b5e93057c0c2f4e26ac563816a080878a441c84f5e2d7d145e495c5f2e86a05",
+    "side": "client",
+    "status": "linked"
+  },
+  "runtime": "layerport",
+  "scope": "真实客户端原版类、Mixin 与字节码校验。",
+  "source_trial_sha256": "d4de6addf2138bc94b43a6cd490e3d84fc1c60d43daf6ba284233623d108feda",
+  "status": "verified-types",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager"
+  ]
+}

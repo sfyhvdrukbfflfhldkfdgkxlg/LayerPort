@@ -1,0 +1,175 @@
+{
+  "id": "terra-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 25,
+  "limitations": "只覆盖这个种子的样本区块。村庄道路预留空间按原始模板核对。26.4 使用新的噪声采样方式，未要求与旧版地图逐格一致。",
+  "loader_sha256": "fa9185b8653db17c3b8e3a46fe6c1fd6ea010ac14079d99f5df72f9beee47ed2",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        5908
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 97,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "ec732cecd3a4da51c439b09012f577e3f2997f82f1ed82cf401f645d421ce093",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 542 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=166 ms report=<local-path>",
+        "[LayerPort] converted 104 legacy density functions (50 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=166 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3512 ms",
+        "[LayerPort] exit after 36372 ms, inspected=9 modified=9 transform=23.48 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:53:08] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[22:53:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5908ms or 118 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 95,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "83db090942d96b2ffacbf6f871ad58ecce3388e45bf47c7b9ecf6f393ca5dbf5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 551 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=167 ms report=<local-path>",
+        "[LayerPort] converted 104 legacy density functions (50 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=167 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3535 ms",
+        "[LayerPort] exit after 18777 ms, inspected=8 modified=8 transform=22.30 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:53:45] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      }
+    },
+    "locations-1": {
+      "terralith": {
+        "biomes": [
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "dimension": "overworld",
+        "kind": "biome",
+        "selector": "#terralith:skylands",
+        "status": "minecraft:full",
+        "x": -1152,
+        "y": 90,
+        "z": 512
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.24,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.203,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "89c53a58625ddfc116e46a51d2fdcb0d976a60ba4fb090afffc97a44bf63b588",
+    "discoveryMs": 167,
+    "errors": [],
+    "order": [
+      "terralith"
+    ],
+    "sha256": "fb4f3794165d7354bdaadb418b259092555f9de821c35cc9027b63c5e3f19bb4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.skylands",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "95062b0832a3167bdf611863a245bc7d4ed1eb188834c03423cce00c4ab4b8b0",
+      "ready_s": 25.547,
+      "total_s": 37.0
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "306482bce1f47fc6c7c61dba908a3d746a69303583f7ffdc37e3c267608be9be",
+      "ready_s": 18.078,
+      "total_s": 19.343
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "1.20.1 Terralith 生成主世界空岛，定位并重读群系。",
+  "source_trial_sha256": "0d09d3b3c94e07bde85251efcd4c05bd719b7d0819cfc28234f728517148b654",
+  "status": "passed",
+  "target": "26.4"
+}

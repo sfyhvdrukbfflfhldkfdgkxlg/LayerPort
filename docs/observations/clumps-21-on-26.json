@@ -1,0 +1,82 @@
+{
+  "id": "clumps-21-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    }
+  ],
+  "java": 25,
+  "limitations": "历史失败。经验球的 value 字段已被移除。同步方法和持久化转换后见 migrate-clumps。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [clumps.mixins.json:MixinExperienceOrb from mod (unknown)] from phase [DEFAULT] in config [clumps.mixins.json] FAILED during APPLY",
+        "Caused by: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow field value was not located in the target class net.minecraft.world.entity.ExperienceOrb. No refMap loaded."
+      ],
+      "error_samples": [
+        "[08:17:54] [mixin/FATAL] Mixin apply for mod (unknown) failed clumps.mixins.json:MixinExperienceOrb from mod (unknown) -> net.minecraft.world.entity.ExperienceOrb: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow field value was not located in the target class net.minecraft.world.entity.ExperienceOrb. No refMap loaded.",
+        "[08:17:54] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 2,
+      "lines": 168,
+      "markers": {},
+      "sha256": "be017a14f3b411b3c56cecd084033f4a7731699b2977ce08e6667708f90a156d",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 754 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=185 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=185 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2920 ms",
+        "[LayerPort] mixin audit applications=1 unvisited=0",
+        "[LayerPort] exit after 9504 ms, inspected=1902 modified=4 transform=91.04 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:17:47] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:17:49] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "b2668f23d90d3df14962eb47e5f477d2d1734747f0c160f7f2d0d7db0b9dc415",
+    "discoveryMs": 185,
+    "errors": [],
+    "order": [
+      "clumps"
+    ],
+    "sha256": "e4731e01d4b0a87491e509097363fe4046bfee227f495411c415e84ce1e4b749",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:311)\n\tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:286)\n\tat org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1308)\n\tat org",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 加载 1.21.1 的 Clumps。",
+  "source_trial_sha256": "9ac53e3f3bb0a3f88ad1fa49f88db0971cfc26ab8c26e5930f9470802b59a2c7",
+  "status": "failed",
+  "target": "26.4"
+}

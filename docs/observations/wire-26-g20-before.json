@@ -1,0 +1,138 @@
+{
+  "id": "wire-26-g20-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "forge-mc1.20-1.7.0",
+      "detected_id": "alternate_current",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.7.0",
+      "key": "ac20g",
+      "name": "alternate_current-mc1.20-1.7.0.jar",
+      "project": "Alternate Current",
+      "release": "kC6SY4Zp",
+      "role": "original",
+      "sha256": "9dfa5365ef170323612d6ada820b7cac12e05135f00f16d0f627488426f59565"
+    }
+  ],
+  "java": 25,
+  "limitations": "检查器要求 1.7.0 版本的开关重启后保持关闭，读回启用，保留失败。",
+  "loader_sha256": "fb7ef1924d4a7793ba5c70df6be246faa48492649c64fb6541c31f5cb50c63a0",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 187,
+      "markers": {
+        "LP_GAP_CLOSED": 1,
+        "LP_GAP_DARK": 1,
+        "LP_GAP_LIGHT": 1,
+        "LP_GAP_OPEN": 1,
+        "LP_GAP_SOURCE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPEATER_OFF_0": 1,
+        "LP_REPEATER_OFF_1": 1,
+        "LP_REPEATER_OFF_2": 1,
+        "LP_REPEATER_ON_0": 1,
+        "LP_REPEATER_ON_1": 1,
+        "LP_REPEATER_ON_2": 1,
+        "LP_WIRE_OFF_0": 1,
+        "LP_WIRE_OFF_1": 1,
+        "LP_WIRE_OFF_2": 1,
+        "LP_WIRE_POWER_12_0": 1,
+        "LP_WIRE_POWER_12_1": 1,
+        "LP_WIRE_POWER_12_2": 1,
+        "LP_Y_OFF_": 1,
+        "LP_Y_OFF_281": 1,
+        "LP_Y_OFF_70": 1,
+        "LP_Y_ON_": 1,
+        "LP_Y_ON_281": 1,
+        "LP_Y_ON_70": 1,
+        "LP_Y_SENTINEL_UNCHANGED": 1
+      },
+      "sha256": "4958ef2740706d444dc82def1a2f89aba94e9064a019a944f8c2c961296a3934",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 1527 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=518 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=518 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6216 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 27469 ms, inspected=5160 modified=25 transform=302.55 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:00:56] [mixin/WARN] Reference map 'alternate-current.mixins.refmap.json' for alternate-current.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:00:58] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "3aa8e23da8334c0c1c1cfba01af084048b4f4b5a7b58426cf66f9dff672014e2",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 572 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=168 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=168 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2882 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 37083 ms, inspected=5110 modified=20 transform=419.37 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:01:21] [mixin/WARN] Reference map 'alternate-current.mixins.refmap.json' for alternate-current.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:01:23] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "7765dbe86fa4b2e4316b515e64b565a21cc1b8b07ae98ff256c3ed38d93797c6",
+    "discoveryMs": 168,
+    "errors": [],
+    "order": [
+      "alternate_current"
+    ],
+    "sha256": "1a21bb2362400c5fe6c470d9301efde96206c72f37d799c73972df8cd6f09715",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.probe",
+  "reason": "boot-1: missing Alternate Current is currently disabled | [03:01:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld\n[03:01:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether\n[03:01:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end\n[LayerPort] ServerStarting delivered on Server th",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a2cd57048d0e85b67b022710a021bff003b1dc590a74d647497fd5630922c7be",
+      "ready_s": 23.172,
+      "total_s": 28.235
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "26.4 使用 Y = −25、70 和 281 的三层红石线。测试带电断线、接回、中继器、灯和重启。",
+  "source_trial_sha256": "177bf2a1695f2e310a8133143d0ee21ee6e273139d5dd4643313af52f23d1180",
+  "status": "failed",
+  "target": "26.4"
+}

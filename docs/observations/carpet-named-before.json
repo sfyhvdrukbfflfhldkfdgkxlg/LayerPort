@@ -1,0 +1,81 @@
+{
+  "id": "carpet-named-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。检查版本、平台入口与注入目标，未进入世界。",
+  "loader_sha256": "ffa21eed070f2d93940d0db58cfa2c0ec53cb8aa1f89b6962cffc8dc5137694f",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered",
+        "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered",
+        "Caused by: org.spongepowered.asm.mixin.injection.throwables.InjectionError: Critical injection failure: Constant modifier method addFillUpdatesInt(I)I in carpet.mixins.json:Level_fillUpdatesMixin from mod (unknown) failed injection check, (0/1) succeeded. Scanned 0 target(s). Using refmap fabric-carpet-refmap.json"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered"
+      ],
+      "errors": 1,
+      "lines": 77,
+      "markers": {},
+      "sha256": "2ff95ce09cd68aaf46b2704db13380a7d26bbae654b162bf0febd0c5b18874ef",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 483 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=80 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=80 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4907 ms",
+        "[LayerPort] exit after 7050 ms, inspected=247 modified=22 transform=1004.16 ms",
+        "[LayerPort] mixin audit applications=24 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "505a8a4ee84936b727f982b0af73d93b9318d47f31faeadb41b6e6a97ae4690b",
+    "discoveryMs": 80,
+    "errors": [],
+    "order": [
+      "carpet"
+    ],
+    "sha256": "61fea7b6af0b5eba9171cc4336b193c4f3cdf7ada963a89d9865bb6031a582f0",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinTargetContext.applyInjections(MixinTargetContext.java:1490)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyInjections(MixinApplicatorStandard.java:752)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "尝试在 1.21.1 命名环境运行对应原包。",
+  "source_trial_sha256": "264aedf0d6eb23258442ddbded46292ab7cdeedc35b1450538a58ac55b2f76d9",
+  "status": "failed",
+  "target": "1.21.1"
+}

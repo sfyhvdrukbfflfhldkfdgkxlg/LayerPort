@@ -1,0 +1,131 @@
+{
+  "id": "control-26.4",
+  "inputs": [],
+  "java": 25,
+  "limitations": "没有装入模组。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 183,
+      "markers": {
+        "LP_CREEPER_GONE": 1,
+        "LP_ENDERMAN_VANILLA": 1,
+        "LP_FARM_DIRT": 1,
+        "LP_FARM_PROTECTED_CONTROL": 1,
+        "LP_FURNACE_CONTROL": 1,
+        "LP_GLASS_PRESERVED_CONTROL": 1,
+        "LP_LOOPBACK_778": 1,
+        "LP_NO_SADDLE_PATTERN": 1,
+        "LP_NO_SLIME": 1,
+        "LP_PERSISTED": 1,
+        "LP_SMOKER_CONTROL": 1,
+        "LP_WIRE_OFF": 1,
+        "LP_WIRE_POWER_12": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "ac61b6405dabb9962d029b25893b2d2eccac0150795954afc1057990289a1432",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 633 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=21 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=21 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1822 ms",
+        "[LayerPort] exit after 26057 ms, inspected=3 modified=3 transform=46.20 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:13:32] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 176,
+      "markers": {
+        "LP_CREEPER_GONE": 1,
+        "LP_ENDERMAN_VANILLA": 1,
+        "LP_FARM_DIRT": 1,
+        "LP_FARM_PROTECTED_CONTROL": 1,
+        "LP_FARM_RELOADED_CONTROL": 1,
+        "LP_FURNACE_CONTROL": 1,
+        "LP_GLASS_PRESERVED_CONTROL": 1,
+        "LP_LOOPBACK_778": 1,
+        "LP_NO_SADDLE_PATTERN": 1,
+        "LP_NO_SLIME": 1,
+        "LP_PERSISTED": 1,
+        "LP_SMOKER_CONTROL": 1,
+        "LP_WIRE_OFF": 1,
+        "LP_WIRE_POWER_12": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "41fcdc8783d6e55819a378898a034384697532cd2838e079ba46358c6d91176f",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 600 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=22 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=22 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1740 ms",
+        "[LayerPort] exit after 21516 ms, inspected=3 modified=3 transform=40.57 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:13:59] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.279,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.12,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 22,
+    "errors": [],
+    "order": [],
+    "sha256": "01913124873bd137fa541598d182da505c7b4844c306b192d03b81bf8465bfa4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "combined.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d0ef8c8f9d3fcf36aa0b4a0a001a10265af78a71818ee58665d30c16c9c7f593",
+      "ready_s": 16.375,
+      "total_s": 26.641
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "1c183ff18f263f0d6a91c458b3a902c772d1ea93b323630cc286b687d7a92518",
+      "ready_s": 14.39,
+      "total_s": 22.093
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "空环境对照，同一套命令验证原版方块、实体行为及存档。",
+  "source_trial_sha256": "106660eb5013c033abdd2600078be9e288423f76cf6fffb3084cfc284ec0b718",
+  "status": "passed",
+  "target": "26.4"
+}

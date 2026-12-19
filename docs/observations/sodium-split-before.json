@@ -1,0 +1,118 @@
+{
+  "errors": [
+    "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+    "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+  ],
+  "events": [],
+  "exit": 1,
+  "id": "sodium-split-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "014bd6cda82d53b5efeff41a5c24df9559d7c487a2ef7ac094cc4f1e0d70e4c9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.8.15-neoforge",
+      "detected_id": "sodium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.8.15+mc1.21.1",
+      "key": "sodiumN",
+      "name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "npJ9iftz",
+      "role": "original",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "历史失败。分发外壳携带和内层完全相同的 TOML，重复注册了模组 ID，外壳也没有内层的 Mixin 配置。",
+  "loader_sha256": "e64def9e57665cd0215391e4f6590d1422f0afd264d15e21bce4979d23baf6bf",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 26,
+      "markers": {},
+      "sha256": "e78410fea771028b04e37fa2b47dddf64fcd0de99a949e3e31f18d86ca0d8cfb",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 276 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 11,
+    "digest": "0d61a8f2178d47c5a401befe310be048027620afd48fd86fef123117c1705a89",
+    "discoveryMs": 1038,
+    "errors": [
+      "重复模组 ID sodium 属于 sodium-neoforge-0.8.15+mc1.21.1.jar 和 sodium-neoforge-0.8.15+mc1.21.1.jar!/META-INF/jarjar/net.caffeinemc.sodium-neoforge-0.8.15+mc1.21.1-mod.jar",
+      "sodium 找不到 Mixin 配置 sodium-common.mixins.json",
+      "sodium 找不到 Mixin 配置 sodium-neoforge.mixins.json"
+    ],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "fabric_api_base",
+      "fabric_block_view_api_v2",
+      "fabric_renderer_api_v1",
+      "fabric_rendering_data_attachment_v1",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest",
+      "sodium",
+      "sodium"
+    ],
+    "sha256": "f49638e0f544f3657c036e417fe47d1b437cfb4c39e68ce108a8eca91e824c9e",
+    "side": "client",
+    "status": "blocked"
+  },
+  "runtime": "layerport121",
+  "scope": "载入机械动力和 Sodium 0.8.15 的 NeoForge 版。",
+  "source_trial_sha256": "fe86bf7e1f0487f25eaffbb6751e3065ca50c9c313774b25316a509abf8f432d",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": []
+}

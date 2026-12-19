@@ -1,0 +1,141 @@
+{
+  "id": "clumps-fabric-20-full-before-fix",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20f",
+      "name": "Clumps-fabric-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "hefSwtn6",
+      "role": "original",
+      "sha256": "2eb70931dee86cef68c8538b8284c684225964632cd10e636ea938af6f66e6f7"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.4-",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    }
+  ],
+  "java": 25,
+  "limitations": "历史失败。旧 repairPlayerItems 回调的玩家类型和装备选择接口与目标游戏不同。",
+  "loader_sha256": "5924fd8ba7e8c59ff2de4992b4b0a69c43a01fd9d450a70a029dbb9d121badd4",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [clumps.mixins.json:MixinExperienceOrb from mod (unknown)] from phase [DEFAULT] in config [clumps.mixins.json] FAILED during APPLY",
+        "Caused by: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow method repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I in clumps.mixins.json:MixinExperienceOrb from mod (unknown) was not located in the target class net.minecraft.world.entity.ExperienceOrb. Using refmap Clumps-fabric-1.20.1-refmap.json"
+      ],
+      "error_samples": [
+        "[14:51:37] [mixin/FATAL] Mixin apply for mod (unknown) failed clumps.mixins.json:MixinExperienceOrb from mod (unknown) -> net.minecraft.world.entity.ExperienceOrb: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow method repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I in clumps.mixins.json:MixinExperienceOrb from mod (unknown) was not located in the t",
+        "[14:51:37] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 2,
+      "lines": 387,
+      "markers": {},
+      "sha256": "d803289c4b8bf67de57e6a9098829d862de300a0ee142ee87e9d4d20c6374dcd",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 655 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=47 active=40 scan=451 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=47 active=40 scan=451 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5575 ms",
+        "[LayerPort] exit after 14461 ms, inspected=2012 modified=298 transform=1500.51 ms",
+        "[LayerPort] mixin audit applications=123 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:51:29] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 47,
+    "digest": "0591d36eb6d16db426d707067b1d4458d873cb7071e50ad4102753b99109555c",
+    "discoveryMs": 451,
+    "errors": [],
+    "order": [
+      "clumps",
+      "fabric-api",
+      "fabric-api-base",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-mod-protocol-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-biome-api-v1",
+      "fabric-debug-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-advancement-api-v1",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-content-registries-v0",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1"
+    ],
+    "sha256": "e126fb47915b56d86f647ff701ce1b128ced09296a923f6447f9a06b61566352",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:308)\n\tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:286)\n\tat org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1308)\n\tat org",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "原始 1.20.1 Clumps 的跨版本合并检查。",
+  "source_trial_sha256": "14fcd337d31463153efc7710ee48d9a48bbc306bb4ce50eb9ff494060af6a3f8",
+  "status": "failed",
+  "target": "26.4"
+}

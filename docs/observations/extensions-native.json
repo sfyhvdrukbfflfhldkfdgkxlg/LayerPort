@@ -1,0 +1,314 @@
+{
+  "id": "extensions-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.3.4",
+      "key": "fd21",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "project": "Farmer's Delight",
+      "release": "XTVZDOol",
+      "role": "original",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.2.0+mc1.21.1",
+      "key": "newage",
+      "name": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "project": "Create: New Age",
+      "release": "IwtuwMZy",
+      "role": "original",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-2.2.2-6.0.10",
+      "key": "extruder",
+      "name": "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "fFDOEXAA",
+      "role": "original",
+      "sha256": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.13.0",
+      "key": "kff",
+      "name": "kotlinforforge-5.13.0-all.jar",
+      "project": "Kotlin for Forge",
+      "release": "9ZlVvei8",
+      "role": "original",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.1.6",
+      "key": "mechanical",
+      "name": "mechanicals-1.21.1-1.1.6.jar",
+      "project": "Mechanicals Lib",
+      "release": "GBSlpwLT",
+      "role": "original",
+      "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.3.4",
+      "key": "slice",
+      "name": "sliceanddice-4.3.4-neoforge.jar",
+      "project": "Create Slice & Dice",
+      "release": "D6mQaFRW",
+      "role": "original",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+    }
+  ],
+  "java": 21,
+  "limitations": "覆盖 8 个原包，具体判定见 extensions.py。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 186,
+      "markers": {
+        "LP_BASIN_DRAINED": 1,
+        "LP_BASIN_LEAVES": 1,
+        "LP_DEPOT_LEAVES": 1,
+        "LP_EXTRUDER_IDLE": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_SPILL_BASIN": 1,
+        "LP_NO_SPILL_DEPOT": 1,
+        "LP_PERSISTED": 1,
+        "LP_TOOL_WEAR_BASIN": 1,
+        "LP_TOOL_WEAR_DEPOT": 1,
+        "LP_UNSLICED_BASIN": 1,
+        "LP_UNSLICED_DEPOT": 1
+      },
+      "sha256": "60c0a6fd943c8d8445eccbd442194fd4754c1e2773e4fb35d436dc8400371cf2",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:34:04.019] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:34:04.455] [main/WARN] [mixin/]: Error loading class: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour (java.lang.ClassNotFoundException: io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour)",
+        "[02:34:04.456] [main/WARN] [mixin/]: @Mixin target io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour was not found sliceanddice.mixins.json:EnchantableHarvesterMovementBehaviourMixin from mod sliceanddice",
+        "[02:34:04.487] [main/WARN] [mixin/]: Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity)"
+      ],
+      "warnings": 10
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 153,
+      "markers": {
+        "LP_BASIN_DRAINED": 1,
+        "LP_BASIN_LEAVES": 1,
+        "LP_DEPOT_LEAVES": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_SPILL_BASIN": 1,
+        "LP_NO_SPILL_DEPOT": 1,
+        "LP_PERSISTED": 1,
+        "LP_TOOL_WEAR_BASIN": 1,
+        "LP_TOOL_WEAR_DEPOT": 1
+      },
+      "sha256": "96d115becfc8ca4fa62647fd59cc1d3539c5c4ceaa814961dc686861faa70cad",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:34:35.027] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:34:35.477] [main/WARN] [mixin/]: Error loading class: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour (java.lang.ClassNotFoundException: io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour)",
+        "[02:34:35.477] [main/WARN] [mixin/]: @Mixin target io.github.cotrin8672.cem.content.block.harvester.EnchantableHarvesterMovementBehaviour was not found sliceanddice.mixins.json:EnchantableHarvesterMovementBehaviourMixin from mod sliceanddice",
+        "[02:34:35.506] [main/WARN] [mixin/]: Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity)"
+      ],
+      "warnings": 10
+    }
+  },
+  "observations": {
+    "extensions-0": {
+      "alternator_rpm": 128.0,
+      "basin": {
+        "knife_damage": 1,
+        "leaves": 2,
+        "rpm": -128.0
+      },
+      "capacity": 512.0,
+      "coast_rpm": 0.0,
+      "coasting_energy": 15220.0,
+      "cobblestone": 23,
+      "depot": {
+        "knife_damage": 1,
+        "leaves": 2,
+        "rpm": -128.0
+      },
+      "energy": 16000.0,
+      "exhausted_energy": 0.0,
+      "recharged": 16000.0,
+      "restarted_rpm": 16.0,
+      "shaft_rpm": 16.0,
+      "usage": 15.0
+    },
+    "extensions-1": {
+      "alternator_rpm": 128.0,
+      "basin": {
+        "knife_damage": 1,
+        "leaves": 2,
+        "rpm": -128.0
+      },
+      "capacity": 512.0,
+      "coast_rpm": 0.0,
+      "coasting_energy": 15205.0,
+      "cobblestone": 23,
+      "depot": {
+        "knife_damage": 1,
+        "leaves": 2,
+        "rpm": -128.0
+      },
+      "energy": 15985.0,
+      "exhausted_energy": 0.0,
+      "recharged": 16000.0,
+      "restarted_rpm": 16.0,
+      "shaft_rpm": 16.0,
+      "usage": 15.0
+    },
+    "status-0": {
+      "ping_ms": 1.866,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.078,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "basin": {
+        "count": 2,
+        "id": "farmersdelight:cabbage_leaf"
+      },
+      "block_entities": 13,
+      "damage_11": 1,
+      "damage_7": 1,
+      "data_version": 3955,
+      "depot": {
+        "count": 2,
+        "id": "farmersdelight:cabbage_leaf"
+      },
+      "extruder": {
+        "count": 23,
+        "id": "minecraft:cobblestone"
+      },
+      "last_update": 4134,
+      "level_sha256": "80287dc1184ca465f08dcee90005c47267c90b4f63e94e8ba848f1d3e3a5771a",
+      "motor_rpm": 16.0,
+      "region_sha256": "c765354da4c655cb95de4d25037290d7e3190f7bc6229527d6e8c7958956be06"
+    }
+  },
+  "probe": "extensions.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "37ae89927256448f4683d0619bc8b0f6e842e7787510c6b3c308305cd980b7c2",
+      "metrics": {
+        "cpu_s": 61.203,
+        "peak_rss_mib": 1095.9,
+        "rss_mib": 1095.1
+      },
+      "ready_s": 24.812,
+      "total_s": 30.937
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "80287dc1184ca465f08dcee90005c47267c90b4f63e94e8ba848f1d3e3a5771a",
+      "metrics": {
+        "cpu_s": 59.078,
+        "peak_rss_mib": 937.1,
+        "rss_mib": 935.0
+      },
+      "ready_s": 24.844,
+      "total_s": 27.797
+    }
+  ],
+  "runtime": "neo",
+  "scope": "置物台与工作盆的两条切片配方、工具磨损、挤压机产物、动力附加给新生代电动机供能、断电耗尽缓冲及重启。",
+  "source_trial_sha256": "89d373a18025b8f174886ae4d8c43f7d8adf10965aa1104e5ba1a91da6011c64",
+  "status": "passed",
+  "target": "1.21.1"
+}

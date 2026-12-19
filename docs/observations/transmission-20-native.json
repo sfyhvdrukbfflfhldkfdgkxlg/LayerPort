@@ -1,0 +1,219 @@
+{
+  "id": "transmission-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 17,
+  "limitations": "原生 Forge 47.4.29 和机械动力 6.0.8。从存档恢复水箱时原回调提前请求保存，所属对象尚未构造完成，日志记录了读取错误。两轮均保留库存检查。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 352,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 1,
+        "LP_LOOPBACK_763": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_WIRELESS_POWER": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 1
+      },
+      "sha256": "d0bad905c16115c3263634cb719cfdff9bb891ceb84804a0cd66e00da852b22f",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:46:04] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[12:46:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:46:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:46:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 197
+    },
+    "boot-1.log": {
+      "diagnostics": [
+        "java.lang.NullPointerException: Cannot invoke \"com.forsteri.createendertransmission.blocks.MatterWorldSavedData.m_77762_()\" because \"com.forsteri.createendertransmission.CreateEnderTransmission.savedData\" is null"
+      ],
+      "error_samples": [
+        "[12:47:45] [Server thread/ERROR] [minecraft/DimensionDataStorage]: Error loading saved data: ender_transmission_matter_transmission"
+      ],
+      "errors": 1,
+      "lines": 154,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 2,
+        "LP_LOOPBACK_763": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_RESIDUAL_WATER": 1,
+        "LP_ONLY_NINE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSFERRED_6000": 1,
+        "LP_TRANSFERRED_NINE": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 2
+      },
+      "sha256": "a43d8e89001b5ce5f459ee5f4bd27323e117b10b8140efd5ed3f5028aebfc1af",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:47:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:47:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:47:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:47:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 6
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.271,
+      "players": 0,
+      "version": {
+        "name": "1.20.1",
+        "protocol": 763
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.115,
+      "players": 0,
+      "version": {
+        "name": "1.20.1",
+        "protocol": 763
+      }
+    },
+    "transmission-0": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          9,
+          0,
+          0
+        ],
+        "network_sha256": "ed96a6eba314c94bc71d08d9370d125fc2719b32e807dd2e403ac8617766b716",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "abdf8da7e0b79014ff4fb47d6963c5fc840a303a83291fc480a6c1036b5d76a7",
+        "water_mb": [
+          5000,
+          1000,
+          0
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 0,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 0
+    },
+    "transmission-1": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "network_sha256": "9f0475de268d5968d56f5d3eb1fa7dc0616972fbcebd54270cfca7d6086b2518",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "da2b9178c7f1908040e20c47d7d87ed4842d27eca1676d56a62c172653f48ff5",
+        "water_mb": [
+          0,
+          0,
+          6000
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 9,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 6000
+    }
+  },
+  "probe": "transmission.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9dc11a1858e22e54784b1483af9c3cfa3bc0f4690fe8689ea8fabae1b95b8693",
+      "ready_s": 33.532,
+      "total_s": 69.985
+    },
+    {
+      "errors": [
+        "[12:47:45] [Server thread/ERROR] [minecraft/DimensionDataStorage]: Error loading saved data: ender_transmission_matter_transmission"
+      ],
+      "exit": 0,
+      "level_sha256": "b023809c7dd9c3cde6d43e99df2f5fb5a982028782c98acc3f809ebfd6e81413",
+      "ready_s": 39.5,
+      "total_s": 74.828
+    }
+  ],
+  "runtime": "forge",
+  "scope": "1.20.1 Forge 末影传输跨 128 格带动 128 RPM 冲压机。断开与恢复传动，重启取出 9 张铁板和 6,000 mB 水，异频道隔离。",
+  "source_trial_sha256": "ebf8590a1d169f8b90c51896c2ab0a5d4a9960b251c05282ebeb269a84e33298",
+  "status": "inspect",
+  "target": "1.20.1"
+}

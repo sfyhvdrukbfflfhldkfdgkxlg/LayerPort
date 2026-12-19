@@ -1,0 +1,204 @@
+{
+  "id": "towns-config-feature-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "limitations": "检查器将四个地物部件误作含 location 的结构模板，首轮失败。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        5584
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 127,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_TOWNS_26_VERIFIED": 1
+      },
+      "sha256": "7cff9af1a046214a3078548e0f8d57d4a2a76187279e8b430bdf9c217240f7bd",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:18:41] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[23:19:07] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 5584ms or 111 ticks behind"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {
+    "status-0": {
+      "ping_ms": 4.497,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            1
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:cod",
+            4
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ],
+          [
+            "minecraft:salmon",
+            5
+          ]
+        ],
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            12
+          ],
+          [
+            "minecraft:salmon",
+            10
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            13
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            16
+          ],
+          [
+            "minecraft:cod",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            10
+          ]
+        ]
+      ],
+      "forest": false,
+      "placement": {
+        "salt": 9321785,
+        "separation": 14,
+        "spacing": 34
+      },
+      "settings_sha256": "eeb47241bbc8e596f22e3194cd767f81c1a0c032703a4244156aada38df9845b",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    }
+  },
+  "probe": "towns.changed",
+  "reason": "'location'",
+  "runs": [],
+  "runtime": "neo26",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。自定义间距和盐值，关闭森林村庄，核对丛林村庄及 181 个部件。",
+  "source_trial_sha256": "04675dfb12e9cb550e7d5be306b376e123a4b1f7ffe8b1976ed9448ea050724e",
+  "status": "failed",
+  "target": "26.4"
+}

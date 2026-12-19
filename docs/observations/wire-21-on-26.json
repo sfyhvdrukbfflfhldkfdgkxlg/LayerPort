@@ -1,0 +1,83 @@
+{
+  "id": "wire-21-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.21-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.x",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.9.0",
+      "key": "ac21",
+      "name": "alternate-current-mc1.21-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "78P98rac",
+      "role": "original",
+      "sha256": "75520a1ba75b7f1fb13508a111828c3406c509a0557c64b5b1f29862ab10d606"
+    }
+  ],
+  "java": 25,
+  "limitations": "RedStoneWireBlock 注入目标和相关游戏接口已变化。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [alternate-current.mixins.json:RedStoneWireBlockMixin from mod (unknown)] from phase [DEFAULT] in config [alternate-current.mixins.json] FAILED during APPLY",
+        "Caused by: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: Critical injection failure: @Inject annotation on alternate_current$onUpdate could not find any targets matching 'Lnet/minecraft/world/level/block/RedstoneWireBlock;updatePowerStrength(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;)V' in net/minec"
+      ],
+      "error_samples": [
+        "[08:18:00] [mixin/FATAL] Mixin apply for mod (unknown) failed alternate-current.mixins.json:RedStoneWireBlockMixin from mod (unknown) -> net.minecraft.world.level.block.RedstoneWireBlock: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException Critical injection failure: @Inject annotation on alternate_current$onUpdate could not find any targets matching 'Lnet/minecraft/world/le",
+        "[08:18:00] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 2,
+      "lines": 146,
+      "markers": {},
+      "sha256": "17d6b0f02631cd45215062fffa6462afefcf32349b330a78d69d4df379201330",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 719 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=44 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=44 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3017 ms",
+        "[LayerPort] exit after 5543 ms, inspected=680 modified=5 transform=173.07 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:17:59] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d280a51909cfaf7e97d0ddfcfe6f86c49d2bef793d1f1ba987ad58398efd70d7",
+    "discoveryMs": 44,
+    "errors": [],
+    "order": [
+      "alternate-current"
+    ],
+    "sha256": "47464ee687ce3e927af7f5926b5ee1390161a63510d6af4c64c6d5661cb64ce4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.lambda$runApplicatorPass$1(MixinApplicatorStandard.java:303)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.processMixins(MixinApplicatorStandard.java:381)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.runApplicatorPass(Mixi",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 加载 1.21.1 的 Alternate Current。",
+  "source_trial_sha256": "96cf503bd156dad03eae6d3a1a922567b0426976a5ba19b7026cd47919c9bf29",
+  "status": "failed",
+  "target": "26.4"
+}

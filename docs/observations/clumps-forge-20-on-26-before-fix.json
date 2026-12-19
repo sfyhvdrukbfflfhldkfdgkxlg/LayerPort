@@ -1,0 +1,81 @@
+{
+  "id": "clumps-forge-20-on-26-before-fix",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20",
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "nAHGB5ls",
+      "role": "original",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    }
+  ],
+  "java": 25,
+  "limitations": "历史失败。旧 repairPlayerItems 回调的玩家类型和装备选择接口与目标游戏不同。",
+  "loader_sha256": "bcac3a474bd1b2a03d91b390547943084e9d801cb58c3fb10955c36dc9ee8e07",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: org.spongepowered.asm.mixin.throwables.MixinApplyError: Mixin [clumps.mixins.json:MixinExperienceOrb from mod (unknown)] from phase [DEFAULT] in config [clumps.mixins.json] FAILED during APPLY",
+        "Caused by: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException: @Shadow method repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I in clumps.mixins.json:MixinExperienceOrb from mod (unknown) was not located in the target class net.minecraft.world.entity.ExperienceOrb. Using refmap clumps.refmap.json"
+      ],
+      "error_samples": [
+        "[14:45:50] [mixin/FATAL] Mixin apply for mod (unknown) failed clumps.mixins.json:MixinExperienceOrb from mod (unknown) -> net.minecraft.world.entity.ExperienceOrb: org.spongepowered.asm.mixin.transformer.throwables.InvalidMixinException @Shadow method repairPlayerItems(Lnet/minecraft/world/entity/player/Player;I)I in clumps.mixins.json:MixinExperienceOrb from mod (unknown) was not located in the t",
+        "[14:45:50] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 2,
+      "lines": 171,
+      "markers": {},
+      "sha256": "3cf97a07c6f49e1feda17dba8754eb2077439bf077e1107a44d299ed5218b63a",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 806 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=232 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=232 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4105 ms",
+        "[LayerPort] exit after 10854 ms, inspected=1902 modified=4 transform=130.40 ms",
+        "[LayerPort] mixin audit applications=1 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:45:45] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "13d8a1a55b1fa658ad3926b320d4d70036dbb213193ad38c42ca7ea4507df5d4",
+    "discoveryMs": 232,
+    "errors": [],
+    "order": [
+      "clumps"
+    ],
+    "sha256": "b7b354dfa9a5a3cd688b94972d002128f2b1f62c0e0af4e90ada921dae5fb174",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.attach(MixinPreProcessorStandard.java:308)\n\tat org.spongepowered.asm.mixin.transformer.MixinPreProcessorStandard.createContextFor(MixinPreProcessorStandard.java:286)\n\tat org.spongepowered.asm.mixin.transformer.MixinInfo.createContextFor(MixinInfo.java:1308)\n\tat org",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "原始 1.20.1 Clumps 的跨版本合并检查。",
+  "source_trial_sha256": "a82bd377221d9b8c21edf56c4ab310e293ead651bffdb9f9e8f5f1b44dc220e2",
+  "status": "failed",
+  "target": "26.4"
+}

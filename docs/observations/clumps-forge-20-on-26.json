@@ -1,0 +1,158 @@
+{
+  "id": "clumps-forge-20-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20",
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "nAHGB5ls",
+      "role": "original",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    }
+  ],
+  "java": 25,
+  "limitations": "只覆盖无重力测试区的合并、持久化和读取。拾取与修补另测。",
+  "loader_sha256": "78fbbcaff775546f49f0b5e2dc241ce21cf9d336b5fe9dc4f78f29586c166771",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 105,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "df4f1c58d05961623ab1a142ec49f197ade794b8bb23e9b30aa6edaeee9cbfce",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 853 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=243 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=243 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4352 ms",
+        "[LayerPort] exit after 36711 ms, inspected=5225 modified=12 transform=347.58 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:54:55] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        2446
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 98,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "561b3e8cb9155a11c34099416033b60678e636222cfb10e6364f3fca9af7420b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 792 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=206 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=206 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4166 ms",
+        "[LayerPort] exit after 30860 ms, inspected=5183 modified=12 transform=343.00 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:55:32] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[14:55:57] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2446ms or 48 ticks behind"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "1754071458ce58d4b42265cf29cc6aa178c8c7795a050a93fa24d61a236fffd7",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "b44cbf72b69e60e46bc6b4a538a9ae5f8d49bceabd366233d8a1b74f15160f34",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "13d8a1a55b1fa658ad3926b320d4d70036dbb213193ad38c42ca7ea4507df5d4",
+    "discoveryMs": 206,
+    "errors": [],
+    "order": [
+      "clumps"
+    ],
+    "sha256": "be74c9b2b9bf6ae58bf059407c482509a61f498035e4a528b4f3f36b508b4b28",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "3cf9cde1f03598aca175a3d8090bc6435714eca80d5c8df34f674e4330489149",
+      "ready_s": 28.297,
+      "total_s": 37.734
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "5145319914aedc1c86144487e1d8fbe863da0dfd885f98adc4a0833b5395ed2a",
+      "ready_s": 22.047,
+      "total_s": 31.89
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。",
+  "source_trial_sha256": "227801a03592dfa982788984f8321aac5098c12e0c6c0de01181fa7d8365029f",
+  "status": "passed",
+  "target": "26.4"
+}

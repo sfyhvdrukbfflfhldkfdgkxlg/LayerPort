@@ -1,0 +1,546 @@
+{
+  "id": "voyager-26-editor",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.4",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26f",
+      "name": "Chunky-Fabric-1.5.120.jar",
+      "project": "Chunky",
+      "release": "TixXfsPc",
+      "role": "original",
+      "sha256": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "4.1.1-fabric-26.4",
+      "detected_id": "moogs_structures",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.4 <26.5",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "4.1.1+fabric",
+      "key": "msl26f",
+      "name": "MoogsStructureLib-fabric-26.4-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "1yvaBW8b",
+      "role": "original",
+      "sha256": "5a5ce5c30449b0a3fc2c4c6d5b2be6ff0423232f09e50e480ab4259522e60506"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.4-",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "26.4",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">26.3",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "26.4+v261209",
+      "key": "c26",
+      "name": "fabric-carpet-26.4+v261209.jar",
+      "project": "Carpet",
+      "release": "njLz4gX0",
+      "role": "original",
+      "sha256": "fee2a4e4671e6eb259698990bb52aa86ff0c9add2416f842146c9b6b595a79ba"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 新世界。只运行适配的编辑命令，未覆盖客户端选区工具。",
+  "loader_sha256": "40fb57f9c5c04d3296bca7226531482c404ac2b66c999ef828270cf5046fbb1b",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2592
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 852,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_778": 3,
+        "LP_PREGEN_CHECKED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1,
+        "LP_WE6_PROTECTED": 1,
+        "LP_WE6_REDO": 1,
+        "LP_WE6_REPLACE": 1,
+        "LP_WE6_SHAPE": 1,
+        "LP_WE6_UNDO": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "4b515cae95e8fb3952b9745aba0307f799f2dcfe87a7392c2d01aaff3833ae16",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 646 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=53 active=46 scan=748 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=53 active=46 scan=748 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6993 ms",
+        "[LayerPort] exit after 56397 ms, inspected=6634 modified=1560 transform=2547.63 ms",
+        "[LayerPort] mixin audit applications=493 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:10:57] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[01:11:00] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[01:11:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2592ms or 51 ticks behind"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 839,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_778": 3,
+        "LP_PREGEN_CHECKED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1,
+        "LP_WE6_NEW_UNDO": 1,
+        "LP_WE6_PERSISTED": 1,
+        "LP_WE6_REOPEN": 1,
+        "LP_WORLDGEN_VERIFIED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "7bb3343c953d2d273b3e8460045fcfa090b0ee52a62b5376d60b69da1a386088",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 619 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=53 active=46 scan=703 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=53 active=46 scan=703 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6691 ms",
+        "[LayerPort] exit after 36030 ms, inspected=6494 modified=1556 transform=2411.88 ms",
+        "[LayerPort] mixin audit applications=491 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:11:54] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[01:11:56] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "editor-0": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "locations-0": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "locations-1": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "bd80610882db5a9605a31be39ffff28ee003461d822c1bd123a15cbb2ee269e7",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "df6bdb57edf80b1bfd425839f891d6ba3f8476f82e01895715cf13bf6bbc5dc4",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "scarpet-0": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "scarpet-1": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "status-0": {
+      "ping_ms": 0.404,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 2.851,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 53,
+    "digest": "1e2d7d95b90da1df5ea246a9b80829a31ece76754ef31dd920fb02c2e3863476",
+    "discoveryMs": 703,
+    "errors": [],
+    "order": [
+      "carpet",
+      "clumps",
+      "fabric-api",
+      "chunky",
+      "fabric-api-base",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-mod-protocol-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-biome-api-v1",
+      "fabric-debug-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-advancement-api-v1",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-content-registries-v0",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "mixinextras",
+      "moogs_structures",
+      "mvs",
+      "worldedit"
+    ],
+    "sha256": "7825602a7e78f66c00410203f757de6a6f1683779049338381de5188c6dd9804",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "combined.voyager",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "243a9d3635e49141fb007170063b0346b5325c9a86b7acd6a733b1a1384dd338",
+      "ready_s": 31.078,
+      "total_s": 57.031
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "99175ea1ee46cb04ee693d548bd21ee69130655b7d753f5a6cf9e85809978a14",
+      "ready_s": 26.859,
+      "total_s": 36.625
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "使用 WorldEdit 原包的 EditSession 实际构造 81 格球体、撤销、重做、36 格平台填充及替换、保护箱子、存盘后重开。自然生成水井，逐块核对，保存并重开世界。以 (2648,2392) 为中心预生成方形范围，核对 25 个 FULL 区块和坐标摘要。Scarpet 算术，关闭方块更新移除火把支撑，恢复更新后重复同一操作，检查悬浮和掉落两种结果。六组活塞动作，交叉测试链条规则开关、轴向、黏液块及蜂蜜块双向排斥。经验球 3、7、13 合并成 23，保留面值并从磁盘重读，重载数据包。",
+  "source_trial_sha256": "eef9b54a912137e3e679b3d4188d7ef160d32ee59a3c7a90b69cdd892a89bcaf",
+  "status": "passed",
+  "target": "26.4"
+}

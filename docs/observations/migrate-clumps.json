@@ -1,0 +1,156 @@
+{
+  "id": "migrate-clumps",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    }
+  ],
+  "java": 25,
+  "limitations": "只覆盖无重力测试区的合并、持久化和读取。拾取与修补另测。",
+  "loader_sha256": "bcac3a474bd1b2a03d91b390547943084e9d801cb58c3fb10955c36dc9ee8e07",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 106,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "286b96ff2b6b969faf9e48bf3ad30b90e5e92257a8023de47724eff133f6a906",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 723 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=209 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=209 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3372 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 25577 ms, inspected=5225 modified=12 transform=277.66 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:45:54] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[14:45:56] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 98,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "e0fd4a42079aecc76311f85b6159f881ab302d888fd24dafcdc67c7b03410f6b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 736 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=210 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=210 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3317 ms",
+        "[LayerPort] exit after 22474 ms, inspected=5183 modified=12 transform=310.12 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:46:20] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[14:46:22] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "929a1fd9be2a7c3812662dc69be2ba97e409b51507b675ad510f37470c4ad05e",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "f86a2755f2b4bea9925922630d793f3dd3ae65e15d59135e9fbf142795a21a0a",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "b2668f23d90d3df14962eb47e5f477d2d1734747f0c160f7f2d0d7db0b9dc415",
+    "discoveryMs": 210,
+    "errors": [],
+    "order": [
+      "clumps"
+    ],
+    "sha256": "f0b580dacf906dcfe3f55532c315129c15a8128767e5c4ffa7d2a5e757a1932f",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "42e8c2b465259ce288a7c602953052a7ccb4b18bec8e3ea8b97274f816fcd1a1",
+      "ready_s": 19.469,
+      "total_s": 26.39
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "1f339989ef227038d4131235680877cab6c2abd2fba83fd0a14d27345df6a1e7",
+      "ready_s": 19.0,
+      "total_s": 23.281
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。",
+  "source_trial_sha256": "eb740a0a761e7a910753ee8c4a305fae479701dc3f7cc6ba6d9a26d8e112303b",
+  "status": "passed",
+  "target": "26.4"
+}

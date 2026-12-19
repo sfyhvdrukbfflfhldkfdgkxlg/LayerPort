@@ -1,0 +1,212 @@
+{
+  "id": "clumps-fabric-20",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20f",
+      "name": "Clumps-fabric-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "hefSwtn6",
+      "role": "original",
+      "sha256": "2eb70931dee86cef68c8538b8284c684225964632cd10e636ea938af6f66e6f7"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.92.13+1.20.1",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.20 <1.20.2-",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "0.92.13+1.20.1",
+      "key": "api20",
+      "name": "fabric-api-0.92.13+1.20.1.jar",
+      "project": "Fabric API",
+      "release": "yrEIcolH",
+      "role": "original",
+      "sha256": "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca"
+    }
+  ],
+  "java": 17,
+  "limitations": "只覆盖无重力测试区的合并、持久化和读取。拾取与修补另测。",
+  "loader_sha256": "5924fd8ba7e8c59ff2de4992b4b0a69c43a01fd9d450a70a029dbb9d121badd4",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 378,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "ba1b04b58c073cf6600a69fa133b86036a3ae183b66d948e3e7865aadce9e422",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.20.1 net.minecraft.server.Main, 30 classpath entries, 825 ms",
+        "[LayerPort] metadata-resolved 1.20.1/server archives=55 active=42 scan=696 ms report=<local-path>",
+        "[LayerPort] linked 1.20.1/server archives=55 active=42 scan=696 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5495 ms",
+        "[LayerPort] exit after 34920 ms, inspected=3855 modified=542 transform=1510.78 ms",
+        "[LayerPort] mixin audit applications=170 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 377,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "0cdb2b6d11adda7cf06160a112bc2bd23a586a037884e767b5c402334226c31c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.20.1 net.minecraft.server.Main, 30 classpath entries, 606 ms",
+        "[LayerPort] metadata-resolved 1.20.1/server archives=55 active=42 scan=696 ms report=<local-path>",
+        "[LayerPort] linked 1.20.1/server archives=55 active=42 scan=696 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6456 ms",
+        "[LayerPort] mixin audit applications=170 unvisited=0",
+        "[LayerPort] exit after 44681 ms, inspected=3832 modified=542 transform=2283.44 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "545355c252a4f6081ed547340a9c5a3e43a93ed698a4fa98ce1328828d4e1747",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "cf05a96149310ab79be749e830c40377b58d9ea08e050337bfc492f3c2f9a9bd",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 55,
+    "digest": "e2d6885ed1e2286bb118fac980c7eaba9bdf7a2932ffa9c367ebf699f19faf0f",
+    "discoveryMs": 696,
+    "errors": [],
+    "order": [
+      "clumps",
+      "fabric-api",
+      "fabric-api-base",
+      "fabric-biome-api-v1",
+      "fabric-block-api-v1",
+      "fabric-block-view-api-v2",
+      "fabric-command-api-v2",
+      "fabric-command-api-v1",
+      "fabric-commands-v0",
+      "fabric-convention-tags-v1",
+      "fabric-crash-report-info-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-item-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-events-lifecycle-v0",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-containers-v0",
+      "fabric-events-interaction-v0",
+      "fabric-networking-v0",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "fabric-particles-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-rendering-data-attachment-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v0",
+      "fabric-content-registries-v0",
+      "fabric-item-group-api-v1",
+      "fabric-loot-api-v2",
+      "fabric-loot-tables-v1",
+      "fabric-mining-level-api-v1",
+      "fabric-screen-handler-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1"
+    ],
+    "sha256": "16af966e76b2bb5f847a486029f5944809ff1c135a08127a5837a977c5cd439f",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fdf5571491d475933c1e14c11abef75e6aa71e591af0f0fd3ee8b365c23728d8",
+      "ready_s": 28.36,
+      "total_s": 36.032
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "203fc18e9f7797815be3b2f7a938964107ca2880158dee0ccf481d41663536bc",
+      "ready_s": 37.89,
+      "total_s": 45.562
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。",
+  "source_trial_sha256": "23fd1fae0257dfb3c8d43b342829357b5803cde5754a9cdbca5e888559223c76",
+  "status": "passed",
+  "target": "1.20.1"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "wire-26-fabric-denial-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.21-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.x",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.9.0",
+      "key": "ac21",
+      "name": "alternate-current-mc1.21-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "78P98rac",
+      "role": "original",
+      "sha256": "75520a1ba75b7f1fb13508a111828c3406c509a0557c64b5b1f29862ab10d606"
+    }
+  ],
+  "java": 25,
+  "limitations": "启动失败。旧版关闭性能分析器的恒假条件不能传给 26.4 的命令树转换器。",
+  "loader_sha256": "85d0f7295e20b9b5eb360697d218937bad592c21eb8bcf4fde8981030ea81ea6",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.util.concurrent.ExecutionException: java.lang.UnsupportedOperationException: Unsupported predicate: alternate.current.command.AlternateCurrentCommand$$Lambda/0x0000000024017b20@71837551, use PermissionProviderCheck instead",
+        "Caused by: java.lang.UnsupportedOperationException: Unsupported predicate: alternate.current.command.AlternateCurrentCommand$$Lambda/0x0000000024017b20@71837551, use PermissionProviderCheck instead"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 114,
+      "markers": {},
+      "sha256": "cae70c2f966c1ddc96a7935230005ef1c3a4ac69f089c502ea83622704880063",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 654 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=80 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=80 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4245 ms",
+        "[LayerPort] mixin audit applications=4 unvisited=0",
+        "[LayerPort] exit after 16105 ms, inspected=4554 modified=19 transform=339.85 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:45:59] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:46:10] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d280a51909cfaf7e97d0ddfcfe6f86c49d2bef793d1f1ba987ad58398efd70d7",
+    "discoveryMs": 80,
+    "errors": [],
+    "order": [
+      "alternate-current"
+    ],
+    "sha256": "63d58b884a7944838cd523e070c4d401a9d819cbe98fe81d71acc2ec08ff316c",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.order",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture.postComplete(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(Unknown So",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 使用 Y = −25、70 和 281 的三层红石线。测试带电断线、接回、中继器、灯和重启。",
+  "source_trial_sha256": "217d9c9d9bcf6f2ebbe14b1243098f44f627306aa994ac4653d18bff6d36b8b2",
+  "status": "failed",
+  "target": "26.4"
+}

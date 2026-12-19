@@ -1,0 +1,153 @@
+{
+  "errors": [],
+  "events": [
+    "WINDOW hidden",
+    "OPEN net.minecraft.client.gui.screens.TitleScreen",
+    "FRAME net.minecraft.client.gui.screens.TitleScreen 854x480 colors=2048 buttons=7 sha256=2a7781bc5423bdfb193bcebc3befe710e4a14b36263da47d7ba655f8f16aace7",
+    "OPEN com.simibubi.create.infrastructure.gui.CreateMainMenuScreen",
+    "FRAME com.simibubi.create.infrastructure.gui.CreateMainMenuScreen 854x480 colors=2048 buttons=7 sha256=02cd8a6c04246d47616381763d2514fb5518edc7cec7948605298e4c564b33a0",
+    "CLICK create.menu.configure",
+    "OPEN net.createmod.catnip.config.ui.BaseConfigScreen",
+    "FRAME net.createmod.catnip.config.ui.BaseConfigScreen 854x480 colors=2048 buttons=0 sha256=d6597ba023ae176bae0e01b9d8436ee604a2685cfea577cdaed041d12f6c9cbb",
+    "RESULT rendered"
+  ],
+  "exit": 0,
+  "id": "create-menu-jei",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "2eb002222c9abfe56f0cb2d2a1859a4e93fd2ab6d5958549fdd4659d4e7ba9de"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-menu",
+  "limitations": "显式使用测试模组隐藏窗口，在游戏内直接打开机械动力菜单。没有登录、打开存档、修改设置或测试多人。",
+  "loader_sha256": "c7c8b1bb14c48309aa125a962eef774800d022cc3a78667994dbf677d79c27c0",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 240,
+      "markers": {},
+      "sha256": "44b02a6af77a3c9efa3979528a30aa6b7b611dde4c8c710948d4aeb288cb88d6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 224 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=8 active=8 scan=1041 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, mezz_config, jei, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=8 active=8 scan=1041 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6706 ms",
+        "[LayerPort] mixin audit applications=89 unvisited=0",
+        "[LayerPort] exit after 40684 ms, inspected=8015 modified=600 transform=3134.70 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:36:59] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[14:37:00] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[14:37:00] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[14:37:26] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 8,
+    "digest": "34413e856c2b72d2c38485dd46f9ac09ebceb4bac9e11e87629027db4fcbfa8c",
+    "discoveryMs": 1041,
+    "errors": [],
+    "order": [
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "mezz_config",
+      "jei",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "e98289030ea3a9b5945de6f5f6fbeab9f3a6cbbdbf55a45525157d9ea069f8de",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "实际客户端进入试玩标题页，构造机械动力主菜单并点击设置按钮，检查配置界面和三次帧缓冲区读数。",
+  "source_trial_sha256": "1d3c159bad9d8dbf269fcef21110ec816b1ae1b4e08cff52529a5fe8ac2aa15b",
+  "status": "verified-menus",
+  "target": "1.21.1",
+  "verified": [
+    "net.minecraft.client.gui.screens.TitleScreen",
+    "com.simibubi.create.infrastructure.gui.CreateMainMenuScreen",
+    "net.createmod.catnip.config.ui.BaseConfigScreen"
+  ]
+}

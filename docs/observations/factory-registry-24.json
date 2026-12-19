@@ -1,0 +1,711 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "factory-registry-24",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0",
+      "detected_id": "csaddle",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "1.2",
+      "key": "cs7",
+      "name": "Craftable-Saddles-[1.7.10]-1.0.jar",
+      "project": "Craftable Saddles",
+      "release": "tleliro4",
+      "role": "original",
+      "sha256": "4ade404668bf70204ad65795ee45e0192488872299ec48dd58b7264536cc6103"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.3.4",
+      "detected_id": "farmersdelight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.3.4",
+      "key": "fd21",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "project": "Farmer's Delight",
+      "release": "XTVZDOol",
+      "role": "original",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.1.5",
+      "detected_id": "tinycoal",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.1.5",
+      "key": "tinyg",
+      "name": "TinyCoal-forge-1.20.1-1.1.5.jar",
+      "project": "Tiny Coal",
+      "release": "B4SHKp0P",
+      "role": "original",
+      "sha256": "ebf2216676042281255725bc45219de9bd11fc5039c4f4f39447acf6d0c6f22a"
+    },
+    {
+      "catalog_games": [
+        "1.16",
+        "1.16.1",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.16-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.16.x",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "1.9.0",
+      "key": "ac16",
+      "name": "alternate-current-mc1.16-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "eCfaPr1x",
+      "role": "original",
+      "sha256": "34d1b79157e0bd09b1b8420e355f690b10f0402d72230b1930862780ee03f4e2"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-0.1",
+      "detected_id": "charcoalblock",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-0.1",
+      "key": "coaln",
+      "name": "charcoalblock-1.21.1-0.1.jar",
+      "project": "Charcoal Blocks",
+      "release": "aJPnihNw",
+      "role": "original",
+      "sha256": "85b0db3d3a412279d157562bb427bb61bd67367cda4f38d39de47b69c2676084"
+    },
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0.0",
+      "detected_id": "craftableslimeballs",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "1.0.0",
+      "key": "slime",
+      "name": "craftableslimeballs-1.0.0.jar",
+      "project": "Craftable Slime Balls",
+      "release": "y9o6k90Q",
+      "role": "original",
+      "sha256": "f058cdf0d81a319080fd60b9893ce4bbce0a3a99b5b143c252534df36268420b"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.2.0+mc1.21.1",
+      "detected_id": "create_new_age",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.2.0+mc1.21.1",
+      "key": "newage",
+      "name": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "project": "Create: New Age",
+      "release": "IwtuwMZy",
+      "role": "original",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "create_jetpack",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "jet",
+      "name": "create_jetpack-forge-5.2.1.jar",
+      "project": "Create Jetpack",
+      "release": "sCwiqLqq",
+      "role": "original",
+      "sha256": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-2.2.2-6.0.10",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-2.2.1-6.0.10",
+      "key": "extruder",
+      "name": "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "fFDOEXAA",
+      "role": "original",
+      "sha256": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    {
+      "catalog_games": [
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.13.0",
+      "detected_id": "embedded-1aa52c3e992d8ee4d1b9",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "kff",
+      "name": "kotlinforforge-5.13.0-all.jar",
+      "project": "Kotlin for Forge",
+      "release": "9ZlVvei8",
+      "role": "original",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "3.0.0",
+      "detected_id": "leather_craft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "3.0.0",
+      "key": "le21n",
+      "name": "leathercraft-3.0.0-neoforge-1.21.x.jar",
+      "project": "Leather Craft",
+      "release": "f7KO1lPp",
+      "role": "original",
+      "sha256": "0dcbb5b119ea9f9be27cb71e33ea433ca8bd4892467b04946067e261fecf5122"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.1.6",
+      "detected_id": "mechanicals",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.1.6",
+      "key": "mechanical",
+      "name": "mechanicals-1.21.1-1.1.6.jar",
+      "project": "Mechanicals Lib",
+      "release": "GBSlpwLT",
+      "role": "original",
+      "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549"
+    },
+    {
+      "catalog_games": [
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.16.1",
+        "1.16"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "v3.1.0+mc1.16.2-1.20.1+mod",
+      "detected_id": "no_enderman_grief",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1-v3.1.0+mc1.16.2-1.20.1",
+      "key": "eg20",
+      "name": "no-enderman-grief-v3.1.0+mc1.16.2-1.20.1.jar",
+      "project": "No Enderman Grief",
+      "release": "XKJm9wws",
+      "role": "original",
+      "sha256": "6a2d98259d15580ab7ee099bd5758286ecde6c03216f5b901c9787da91c119ae"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "1.0.0+fabric-1.20-1.21.10",
+      "detected_id": "nocreeperexplosions",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.20 <=1.21.10",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.0.0+fabric-1.20-1.21.10",
+      "key": "creeper",
+      "name": "nocreeperexplosions-1.0.0+fabric-1.20-1.21.10.jar",
+      "project": "No Creeper Explosions",
+      "release": "heHqVQQT",
+      "role": "original",
+      "sha256": "cdd0fd3cfb5166c4f6ebdd7ddd413cc8a6abe59821bc8f80f938a633d23f6765"
+    },
+    {
+      "catalog_games": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "2.0.0",
+      "detected_id": "nofarmgriefing",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.0",
+      "key": "farm",
+      "name": "nofarmgriefing-1.21.1-fabric-v2.0.0.jar",
+      "project": "No Farm Griefing",
+      "release": "YlWMU4Hb",
+      "role": "original",
+      "sha256": "ee154b735253bbd4c1d0352c3203910630bf6f867d876c429fc12320a3039688"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "detected_id": "refinedstorage",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.3.4",
+      "detected_id": "sliceanddice",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "4.3.4",
+      "key": "slice",
+      "name": "sliceanddice-4.3.4-neoforge.jar",
+      "project": "Create Slice & Dice",
+      "release": "D6mQaFRW",
+      "role": "original",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+    }
+  ],
+  "java": 21,
+  "kind": "client-registry-check",
+  "limitations": "未启动登录会话，未测世界渲染、Flywheel 帧、Ponder 教程或 GUI 交互。",
+  "loader_sha256": "938dc1af1a410185777d1d3cd2e01c76613bff081817592380ddb861bf50745a",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: com/simibubi/create/foundation/ponder/PonderWorld",
+        "java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "java.lang.ClassNotFoundException: dev/ryanhcode/sable/mixinhelpers/sublevel_render/vanilla/VanillaSubLevelBlockEntityRenderer",
+        "java.lang.ClassNotFoundException: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour",
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 591,
+      "markers": {},
+      "sha256": "8746bdf7633ccc1ec10bf248eb531fd32ff84a01cbb2a0599d7c8f67701bf1a8",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 204 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=50 active=45 scan=2476 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, ae2, atmosphere, charcoalblock, clumps, computercraft, create_jetpack, create_new_age, createaddition, esl, farmersdelight, flightlib, flywheel, guideme, kotlinforforge, leather_craft, mechanicals, mekanism, ponder, create, create_mechanical_extruder, refinedstorage, sablecompanion, sliceanddice]",
+        "[LayerPort] converted section bounds/index via LevelHeightAccessor in setWireState(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Z",
+        "[LayerPort] linked 1.21.1/client archives=50 active=45 scan=2476 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=133 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:10:17] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:10:17] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:10:17] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:10:17] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.forge.mixins.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 17
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 50,
+    "digest": "40c3d248b6070565766d9f393b22ac9922926ec647605666773004eecbfb4a0a",
+    "discoveryMs": 2476,
+    "errors": [],
+    "order": [
+      "ae2",
+      "alternate-current",
+      "atmosphere",
+      "charcoalblock",
+      "clumps",
+      "computercraft",
+      "craftableslimeballs",
+      "create_jetpack",
+      "create_new_age",
+      "createaddition",
+      "csaddle",
+      "embedded-1238f179da55360725ec",
+      "embedded-1aa52c3e992d8ee4d1b9",
+      "embedded-389b0dd9b4b952db889c",
+      "embedded-446936d38f43d4ef9e35",
+      "embedded-50437e4a4f83b2723e46",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-6fce867d4c24c92a8b64",
+      "embedded-7c9e8bda3cafa85b6569",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "embedded-bd8250210584cb659847",
+      "embedded-d1d75aa01dffbb4d1c52",
+      "embedded-db2eb98f585a408970ce",
+      "embedded-eb83cbc07ee68fcd5f22",
+      "embedded-ec9092a6945e66b04afa",
+      "esl",
+      "farmersdelight",
+      "flightlib",
+      "flywheel",
+      "guideme",
+      "kotlinforforge",
+      "leather_craft",
+      "mechanicals",
+      "mekanism",
+      "no_enderman_grief",
+      "nocreeperexplosions",
+      "nofarmgriefing",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "refinedstorage",
+      "sablecompanion",
+      "sliceanddice",
+      "tinycoal"
+    ],
+    "sha256": "6880c6915ddf15783cdfb971d62ffbea4ca17aeb866a6b59a9b6a6f22a7aaac5",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "registries": {
+    "BLOCK": "ae2=102, charcoalblock=1, computercraft=16, create=643, create_jetpack=2, create_mechanical_extruder=2, create_new_age=36, createaddition=22, farmersdelight=132, mekanism=200, minecraft=1060, refinedstorage=352, sliceanddice=3",
+    "BLOCK_ENTITY_TYPE": "ae2=37, computercraft=16, create=114, create_jetpack=1, create_mechanical_extruder=2, create_new_age=19, createaddition=15, farmersdelight=8, mekanism=154, minecraft=44, refinedstorage=36, sliceanddice=2",
+    "ENTITY_TYPE": "ae2=1, create=9, farmersdelight=1, mekanism=2, minecraft=130",
+    "ITEM": "ae2=364, charcoalblock=1, computercraft=23, create=699, create_jetpack=4, create_mechanical_extruder=2, create_new_age=54, createaddition=48, farmersdelight=185, guideme=1, mechanicals=1, mekanism=381, minecraft=1333, refinedstorage=405, sliceanddice=4, tinycoal=2",
+    "MENU": "ae2=40, computercraft=7, create=14, farmersdelight=1, mekanism=71, minecraft=25, refinedstorage=31",
+    "RECIPE_TYPE": "ae2=8, create=17, create_mechanical_extruder=1, create_new_age=1, createaddition=3, farmersdelight=2, mekanism=26, minecraft=7, sliceanddice=1"
+  },
+  "runtime": "layerport121",
+  "scope": "客户端类验证、构造器、注册表冻结，提取六类注册数量。",
+  "source_trial_sha256": "238073fa6451857a4d4b6cca1b1561e9af0aff4b1e00d409193140e59de0ebd4",
+  "status": "verified-registries",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

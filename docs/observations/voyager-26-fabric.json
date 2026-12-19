@@ -1,0 +1,334 @@
+{
+  "id": "voyager-26-fabric",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "4.1.1-fabric-26.4",
+      "detected_id": "moogs_structures",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.4 <26.5",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "4.1.1+fabric",
+      "key": "msl26f",
+      "name": "MoogsStructureLib-fabric-26.4-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "1yvaBW8b",
+      "role": "original",
+      "sha256": "5a5ce5c30449b0a3fc2c4c6d5b2be6ff0423232f09e50e480ab4259522e60506"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.4-",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    }
+  ],
+  "java": 25,
+  "limitations": "使用原始 Fabric 版结构库。两次保存后的水井和原生 NeoForge 对照同位置、同布局，34 个方块核对相同。",
+  "loader_sha256": "8ebbd4a6a45fbb657a69ee4a044c0a4f9a395ebcd24e87fb78327125fe1e4bb5",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        5273
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 527,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "f04443d6f605fd28a912da92f0b05b993eab99f2ffbd20e21f5fed359fbd84c6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 639 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=49 active=42 scan=543 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=49 active=42 scan=543 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4918 ms",
+        "[LayerPort] mixin audit applications=306 unvisited=0",
+        "[LayerPort] exit after 34415 ms, inspected=6098 modified=1020 transform=1810.81 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:07:55] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[14:08:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5273ms or 105 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 529,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "fc39b30d4bb5204ebe9bb2f01969bfefdad421d0713b86a20cd5da4e5004d6c9",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 727 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=49 active=42 scan=550 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=49 active=42 scan=550 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 8060 ms",
+        "[LayerPort] exit after 36917 ms, inspected=5949 modified=1000 transform=3295.84 ms",
+        "[LayerPort] mixin audit applications=305 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:08:36] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "locations-1": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "status-0": {
+      "ping_ms": 12.627,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.322,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 49,
+    "digest": "4629fff526da8f55b6913e5f17a8cdd75afb40355c6068588351afafb0178da8",
+    "discoveryMs": 550,
+    "errors": [],
+    "order": [
+      "fabric-api",
+      "fabric-api-base",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-mod-protocol-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-biome-api-v1",
+      "fabric-debug-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-advancement-api-v1",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-content-registries-v0",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "mixinextras",
+      "moogs_structures",
+      "mvs"
+    ],
+    "sha256": "f9921da1eebf70d28f93bbc39131605eacef3868f50d76c0cfb1fc2cdf5cd1f2",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.voyager",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "726ba09be114c3a71bd2d35a0a9804aedc32f799bc2cfaa28b4a2c42d697300b",
+      "ready_s": 26.485,
+      "total_s": 35.11
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "026f672d3f4bd8e4c2d0bf151c9970db5416b2648f3cb11504277dbb710aa476",
+      "ready_s": 36.063,
+      "total_s": 37.516
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "自然生成水井，逐块核对，保存并重开世界。",
+  "source_trial_sha256": "cdf4ae1f1509d79b637f9d231a93fcf292b78cdf714120e42532caea9ad24fff",
+  "status": "passed",
+  "target": "26.4"
+}

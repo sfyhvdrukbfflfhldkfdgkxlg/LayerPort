@@ -1,0 +1,100 @@
+{
+  "id": "terra-26-before-1",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 25,
+  "limitations": "生物群系的必需注册表键缺失。",
+  "loader_sha256": "75d5ec2f7376cdc1e286c267d0349f4a68691492c7f76d8a9069f76e91d83afb",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/biome]: [terralith:comment_dont_generate_strips_here, terralith:icy_spires]",
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/density_function]: [minecraft:continentalness, minecraft:depth, minecraft:erosion, minecraft:humidity, minecraft:offset, minecraft:temperature, minecraft:weirdness]",
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/feature]: [minecraft:patch_brown_mushroom, minecraft:patch_grass, minecraft:patch_pumpkin, minecraft:patch_red_mushroom]",
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/placed_feature]: [terralith:cave/stone/diorite_clearing, terralith:cave/stone/granite_roots]",
+        "java.lang.IllegalStateException: Failed to parse minecraft:ashen from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key spawn_conditions in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_ashen_angry\",\"biomes\":\"#c:has_wolf_variant/ashen\",\"tame_texture\":\"minecraft:entity/wolf/wolf_ashen_tame\",\"wild_texture\":\"minecraft:entity/wolf/wolf_ashen\"}]; No key baby_assets in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_ashen_angry\",\"biomes\":\"#c:has_wolf_variant/",
+        "java.lang.IllegalStateException: Failed to parse minecraft:black from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key spawn_conditions in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_black_angry\",\"biomes\":\"#c:has_wolf_variant/black\",\"tame_texture\":\"minecraft:entity/wolf/wolf_black_tame\",\"wild_texture\":\"minecraft:entity/wolf/wolf_black\"}]; No key baby_assets in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_black_angry\",\"biomes\":\"#c:has_wolf_variant/",
+        "java.lang.IllegalStateException: Failed to parse minecraft:chestnut from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key spawn_conditions in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_chestnut_angry\",\"biomes\":\"#c:has_wolf_variant/chestnut\",\"tame_texture\":\"minecraft:entity/wolf/wolf_chestnut_tame\",\"wild_texture\":\"minecraft:entity/wolf/wolf_chestnut\"}]; No key baby_assets in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_chestnut_angry\",\"biomes\":\"#c:ha",
+        "java.lang.IllegalStateException: Failed to parse minecraft:pale from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key spawn_conditions in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_angry\",\"biomes\":\"#c:has_wolf_variant/pale\",\"tame_texture\":\"minecraft:entity/wolf/wolf_tame\",\"wild_texture\":\"minecraft:entity/wolf/wolf\"}]; No key baby_assets in MapLike[{\"angry_texture\":\"minecraft:entity/wolf/wolf_angry\",\"biomes\":\"#c:has_wolf_variant/pale\",\"tame_texture\":\"min"
+      ],
+      "error_samples": [
+        "[01:14:10] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "lines": 363,
+      "markers": {},
+      "sha256": "508a306692002ad2a5f213d09cbe0cb9646e82e745e2b967b7b65c6e132702ef",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 655 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=273 ms report=<local-path>",
+        "[LayerPort] converted 104 legacy density functions (50 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=273 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3060 ms",
+        "[LayerPort] exit after 14251 ms, inspected=7 modified=7 transform=30.18 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:14:00] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[01:14:10] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "89c53a58625ddfc116e46a51d2fdcb0d976a60ba4fb090afffc97a44bf63b588",
+    "discoveryMs": 273,
+    "errors": [],
+    "order": [
+      "terralith"
+    ],
+    "sha256": "52845de9af9659a5e5f78bdb7d6ec1a23c90f29c15896477d1291014bc7834d0",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.skylands",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.20.1 Terralith 生成主世界空岛，定位并重读群系。",
+  "source_trial_sha256": "0c6934982d9abaa83ba94b16ca22d6ad19a41fb605b10e2ddc98f4c98821c69c",
+  "status": "failed",
+  "target": "26.4"
+}

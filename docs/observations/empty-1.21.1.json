@@ -1,0 +1,83 @@
+{
+  "id": "empty-1.21.1",
+  "inputs": [],
+  "java": 21,
+  "limitations": "空模组对照。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 47,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "aa17fa2128ba175ef618d1b8dd6689cd23fe1e92966b6933cb884369b4c796da",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 533 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=0 active=0 scan=16 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=0 active=0 scan=16 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1694 ms",
+        "[LayerPort] exit after 16021 ms, inspected=3 modified=3 transform=38.84 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 44,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "ff46e4f5500de7e005c8736730a8c5de4826ac8ab7964ba6cf829c8a19cc8fe6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 511 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=0 active=0 scan=20 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=0 active=0 scan=20 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2028 ms",
+        "[LayerPort] exit after 13193 ms, inspected=3 modified=3 transform=43.79 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 20,
+    "errors": [],
+    "order": [],
+    "sha256": "a15efe5ebbd15176cf9efb102a2c4d09c6bed75a52561fea9d9dd066a965cafc",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f2da3799646bf1100e27ed67213b558963413866763de965b13867f3c2122371",
+      "ready_s": 13.89,
+      "total_s": 16.656
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b4702f519cba3ce9b8d9c78a5f74ef750358e9da4d499d77bd81dce6fc948e3a",
+      "ready_s": 13.0,
+      "total_s": 13.891
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "新建世界、写入金块、存盘、正常退出、第二次启动验证金块。",
+  "source_trial_sha256": "e05c0a8c64aaead0acdbb3d3c5dff022cbd16013ffa9a81ccc6e0acb1e13a70e",
+  "status": "passed",
+  "target": "1.21.1"
+}

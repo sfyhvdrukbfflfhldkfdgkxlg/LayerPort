@@ -1,0 +1,176 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=3991 delta=0 sha256=42751376adaa33fba49af1ca842dc9ff8062b8ebcd5ca616502847bdc8af115f",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=false retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-58 y=64 z=53",
+    "FRAME running tick=27 854x480 colors=4096 delta=102429 sha256=f41cb48a42b3fc26ae8832d1c98c58d801c40247ad5eae98a895d888dcc6d11c",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=32 854x480 colors=4096 delta=56606 sha256=5eb2a66923c711f8533a500a87a01afff619c36f9abfb675e1fcf52acd7ab826",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=37 854x480 colors=4096 delta=26145 sha256=c36fda3a54d80fee57dd1c1f015e5ecdb08532e1d7781461ff948cf3d9866356",
+    "FRAME sheet tick=49 854x480 colors=4096 delta=74385 sha256=5f2a9a81a424a5c8e0240da1d63508db0350277332dddafda8806ab04d3d14a0",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=139 854x480 colors=4096 delta=96587 sha256=906a2400a143911de04b6a95774057f3621a71ee3474e01e1692c25acd73321b",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "FRAME restored tick=163 854x480 colors=4096 delta=86031 sha256=c2846c59b42098bb73e4a123361f46fa6603c62816ef4b36791354ba4c517a1f",
+    "RESULT rpm=128 frames=163 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "live-sodium-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "014bd6cda82d53b5efeff41a5c24df9559d7c487a2ef7ac094cc4f1e0d70e4c9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.8.15-neoforge",
+      "key": "sodiumN",
+      "name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "npJ9iftz",
+      "role": "original",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "由测试模组放置输入，未操作外部账户和多人服务器。七帧仅保留统计和散列。原生环境，未启用光影包。机器产出正常，缓冲区首次绑定前无效，API 错误仍出现。",
+  "logs": {
+    "verify.log": {
+      "behind_ms": [
+        2576
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 606,
+      "markers": {},
+      "sha256": "c63aa8915ad85f0e7b9ccd6ebd7e62d484a764e56f6eea1eff841d364ac80c56",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:37:24.056] [main/WARN] [loading.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting ",
+        "[21:37:24.058] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false ",
+        "[21:37:24.058] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1 ",
+        "[21:37:24.058] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [versionCheck] was corrected from null to true "
+      ],
+      "warnings": 24
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 324,
+      "gl_callers": [
+        "org.lwjgl.opengl.GLDebugMessageCallbackI.callback:46",
+        "org.lwjgl.opengl.GL31.glTexBuffer:336",
+        "dev.engine_room.flywheel.backend.gl.TextureBuffer.bind:21",
+        "dev.engine_room.flywheel.backend.engine.instancing.InstancedLight.bind:28",
+        "dev.engine_room.flywheel.backend.engine.instancing.InstancedDrawManager.render:119",
+        "dev.engine_room.flywheel.backend.engine.EngineImpl.render:93",
+        "dev.engine_room.flywheel.impl.visualization.VisualizationManagerImpl.render:276",
+        "dev.engine_room.flywheel.impl.visualization.VisualizationManagerImpl$RenderDispatcherImpl.afterEntities:372",
+        "net.minecraft.client.renderer.LevelRenderer.handler$zeg000$flywheel$beforeBlockEntities:8762",
+        "net.minecraft.client.renderer.LevelRenderer.renderLevel:1046",
+        "net.minecraft.client.renderer.GameRenderer.renderLevel:1271",
+        "net.minecraft.client.renderer.GameRenderer.render:1024",
+        "net.minecraft.client.Minecraft.runTick:1195",
+        "net.minecraft.client.Minecraft.run:807",
+        "net.minecraft.client.main.Main.main:230",
+        "net.neoforged.fml.loading.targets.CommonLaunchHandler.runTarget:136",
+        "net.neoforged.fml.loading.targets.CommonLaunchHandler.clientService:124",
+        "net.neoforged.fml.loading.targets.CommonClientLaunchHandler.runService:32",
+        "net.neoforged.fml.loading.targets.CommonLaunchHandler.lambda$launchService$4:118",
+        "cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch:30",
+        "cpw.mods.modlauncher.LaunchServiceHandler.launch:53",
+        "cpw.mods.modlauncher.LaunchServiceHandler.launch:71",
+        "cpw.mods.modlauncher.Launcher.run:103",
+        "cpw.mods.modlauncher.Launcher.main:74",
+        "dev.engine_room.flywheel.backend.engine.instancing.InstancedLight.bind:30"
+      ],
+      "gl_errors": 326,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "399be6d787ca7ce00ba784e6acb85e17bf8b7c4a47ae846ef126d52c3357b8b5",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 204
+    },
+    "machine": {
+      "depot": [
+        -58,
+        64,
+        53
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "3bfc52bb303fde77686035d367ef3d28448cacf5324efff881966b0d80405737",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "raw_status": "inspect",
+  "runtime": "neo",
+  "scope": "新建单人试玩世界，内置服务端在空气中放置机械动力装置并投入一个铁锭。核对客户端复制的物品、压头运动、Flywheel、断轴停转、恢复、退出与落盘区块。",
+  "source_trial_sha256": "178f3bc7821ee34daeeb4291080e3245941018eb42a5f0a0d1501c48ea5dd6e2",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "digital",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "detected_id": "refinedstorage",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    }
+  ],
+  "java": 21,
+  "limitations": "通过命令搭建装置和配置过滤器，程序仅使用游戏电脑的库存与红石 API。未操作图形终端或 RS 网络界面。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 218,
+      "markers": {
+        "LP_CC_EMPTY": 1,
+        "LP_CC_PROCESSED": 1,
+        "LP_CC_RAW": 1,
+        "LP_CC_SHEET": 1,
+        "LP_CC_WAITING": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_RS_NO_OVERFLOW": 1,
+        "LP_RS_REMOVED": 1,
+        "LP_RS_UNPOWERED": 1
+      },
+      "sha256": "3bc801f3a3b161df6f54abced1b5f995c405e65b845de04ac3277ab030980479",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 528 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=900 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, computercraft, flywheel, ponder, create, refinedstorage]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=900 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6245 ms",
+        "[LayerPort] exit after 39977 ms, inspected=7923 modified=486 transform=2632.42 ms",
+        "[LayerPort] mixin audit applications=50 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:25:27] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:25:27] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:25:27] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 198,
+      "markers": {
+        "LP_CC_EMPTY": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_RS_NO_OVERFLOW": 1,
+        "LP_RS_REMOVED": 1,
+        "LP_RS_SHEET_DELIVERED": 1,
+        "LP_RS_WRONG_FILTER": 1
+      },
+      "sha256": "72b433adcb52d8c8408101f629d6a47f59d1ed112df7f038ca5ddae7f0d75eb5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 571 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=907 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, computercraft, flywheel, ponder, create, refinedstorage]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=907 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6485 ms",
+        "[LayerPort] mixin audit applications=50 unvisited=0",
+        "[LayerPort] exit after 35893 ms, inspected=7887 modified=486 transform=2805.95 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:26:08] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:26:08] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:26:08] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "digital-0": {
+      "events": [
+        "online 317 create:depot",
+        "empty",
+        "minecraft:iron_ingot 1",
+        "create:iron_sheet 1",
+        "empty"
+      ],
+      "exported": 0,
+      "id": "f9cf3aef-3111-429d-87b8-e9523a4140b8",
+      "storage_sha256": "9fb77371280d0ad88214947cb7ae72baa7ab7401bf9f0f0aca117b6b51fc7e72",
+      "stored": 1
+    },
+    "digital-1": {
+      "events": [
+        "online 317 create:depot",
+        "empty",
+        "minecraft:iron_ingot 1",
+        "create:iron_sheet 1",
+        "empty",
+        "online 317 create:depot",
+        "empty"
+      ],
+      "exported": 1,
+      "id": "f9cf3aef-3111-429d-87b8-e9523a4140b8",
+      "storage_sha256": "520ef4bb1a27570bded62cd7cc12bcf1c3e9bb8dbb20ed755bc85bb54f963fda",
+      "stored": 0
+    },
+    "status-0": {
+      "ping_ms": 1.643,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.968,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "block_entities": 9,
+      "data_version": 3955,
+      "last_update": 430,
+      "level_sha256": "abfd434b562ec9d5789ec163beb2f1579ec3e8a611b2da8b311675309abaa7de",
+      "region_sha256": "766469c375b62d58bb4dfb9670ea063ae4c144a03a651e9cb8f962501b2eb9ac",
+      "rs": {
+        "id": "f9cf3aef-3111-429d-87b8-e9523a4140b8",
+        "storage_sha256": "9fb77371280d0ad88214947cb7ae72baa7ab7401bf9f0f0aca117b6b51fc7e72",
+        "stored": 1
+      }
+    },
+    "storage-1": {
+      "block_entities": 9,
+      "data_version": 3955,
+      "export": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      },
+      "last_update": 720,
+      "level_sha256": "3bc6b43f99b7ec2131564346b5193c3ea5bca99d081b820a3b4ff2b87901709e",
+      "region_sha256": "126ad1745d96fda48c69cdcddfcf6ec615d8cfffb4a1a504906116d83fcd21c7",
+      "rs": {
+        "id": "f9cf3aef-3111-429d-87b8-e9523a4140b8",
+        "storage_sha256": "520ef4bb1a27570bded62cd7cc12bcf1c3e9bb8dbb20ed755bc85bb54f963fda",
+        "stored": 0
+      }
+    }
+  },
+  "plan": {
+    "archives": 8,
+    "digest": "35d4ba91107e0d28ea9920d8e5a9e851fd9763f1a4e4c38f0cf56f6ddfc240e8",
+    "discoveryMs": 907,
+    "errors": [],
+    "order": [
+      "computercraft",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "flywheel",
+      "ponder",
+      "create",
+      "refinedstorage"
+    ],
+    "sha256": "c8500a9ae09a7175d876fa01dc467059eaf5a5237a15b06b5b246092be985e61",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "digital.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "abfd434b562ec9d5789ec163beb2f1579ec3e8a611b2da8b311675309abaa7de",
+      "ready_s": 33.047,
+      "total_s": 40.781
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "3bc6b43f99b7ec2131564346b5193c3ea5bca99d081b820a3b4ff2b87901709e",
+      "ready_s": 32.954,
+      "total_s": 36.657
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "CC:Tweaked 的 Lua 程序读出置物台铁锭和冲压后的铁板，检查红石灯反馈。RS 断电对照、输入、存储、按存储块 UUID 解析磁盘、重启、过滤导出至箱子。",
+  "source_trial_sha256": "e02a79972d9709220c8c7d197efec3672e64f394db692b5ce7d93d3755c272cf",
+  "status": "passed",
+  "target": "1.21.1"
+}

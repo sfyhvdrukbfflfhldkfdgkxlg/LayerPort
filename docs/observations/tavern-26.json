@@ -1,0 +1,251 @@
+{
+  "id": "tavern-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.2.0+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "6.2.0",
+      "key": "tav26",
+      "name": "dungeons-and-taverns-6.2.0.jar",
+      "project": "Dungeons and Taverns",
+      "release": "xIZY0Uqm",
+      "role": "original",
+      "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07"
+    }
+  ],
+  "java": 25,
+  "limitations": "同版本两次启动，原生 NeoForge 与 LayerPort 使用同一原包和种子。",
+  "loader_sha256": "9a6b922c6614f6c581e391c09efe04ab6c3b2a19ab27e19a3dbc67a00c563c80",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        9071
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 92,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "414156619ff36e740238cd9bbe0bd8970756ab9abe4ed8a37aa478d82d91e70c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 538 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=299 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=299 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2055 ms",
+        "[LayerPort] exit after 41212 ms, inspected=4 modified=4 transform=49.86 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:21:13] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:21:48] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 9071ms or 181 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 107,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "07f886f4fe4cd0d6194dc0b633dca21df60280b9eab9da494966b4047038cfa4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 538 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=287 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=287 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2063 ms",
+        "[LayerPort] exit after 27088 ms, inspected=4 modified=4 transform=50.99 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:21:54] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_oak": {
+            "blocks": {
+              "matched": 1234,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:bookshelf",
+                "minecraft:campfire",
+                "minecraft:candle",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:cobblestone_stairs",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:oak_door",
+                "minecraft:oak_fence",
+                "minecraft:oak_log",
+                "minecraft:oak_planks",
+                "minecraft:oak_slab",
+                "minecraft:oak_stairs",
+                "minecraft:oak_trapdoor",
+                "minecraft:pumpkin",
+                "minecraft:smoker",
+                "minecraft:stripped_oak_log",
+                "minecraft:white_candle",
+                "minecraft:yellow_bed"
+              ]
+            },
+            "bounds": [
+              112,
+              67,
+              128,
+              129,
+              79,
+              147
+            ],
+            "first": "nova_structures:tavern/tavern_house_oak",
+            "layout_sha256": "090a948f074421b0fb538dc15ecee08b3ff723774cc938ee1417a6cad7498cba",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      }
+    },
+    "locations-1": {
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_oak": {
+            "blocks": {
+              "matched": 1234,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:bookshelf",
+                "minecraft:campfire",
+                "minecraft:candle",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:cobblestone_stairs",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:oak_door",
+                "minecraft:oak_fence",
+                "minecraft:oak_log",
+                "minecraft:oak_planks",
+                "minecraft:oak_slab",
+                "minecraft:oak_stairs",
+                "minecraft:oak_trapdoor",
+                "minecraft:pumpkin",
+                "minecraft:smoker",
+                "minecraft:stripped_oak_log",
+                "minecraft:white_candle",
+                "minecraft:yellow_bed"
+              ]
+            },
+            "bounds": [
+              112,
+              67,
+              128,
+              129,
+              79,
+              147
+            ],
+            "first": "nova_structures:tavern/tavern_house_oak",
+            "layout_sha256": "090a948f074421b0fb538dc15ecee08b3ff723774cc938ee1417a6cad7498cba",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.352,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.504,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "7f2ec4e35bd5e3abf733dbc0b4da7c1acc9e7cf46d341f5bbd065892a7075a1f",
+    "discoveryMs": 287,
+    "errors": [],
+    "order": [
+      "mr_dungeons_andtaverns"
+    ],
+    "sha256": "aa1e6ed0fbaedcd3b8e60bdf3c5bf5506b9d8c052c806264d98e0e295298f5fc",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.tavern",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f918c8c8894761996b013e8c6a45f5ef31114603ca08194576cc6eff1a0a2151",
+      "ready_s": 26.063,
+      "total_s": 41.813
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "0e73f930cc4023df104fad30df8ec87c338534bd454df81d6bf6cb4ed495b1bd",
+      "ready_s": 25.797,
+      "total_s": 27.641
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在 26.4 中定位 Dungeons and Taverns 自然生成的酒馆，核对 12 个部件及橡木酒馆首个模板。",
+  "source_trial_sha256": "20b9b38116498a0bce740c3d9db01446107837b57ab8d76f0afab7f4fb3a5caf",
+  "status": "passed",
+  "target": "26.4"
+}

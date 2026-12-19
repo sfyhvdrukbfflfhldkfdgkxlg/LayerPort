@@ -1,0 +1,204 @@
+{
+  "id": "create-addition-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    }
+  ],
+  "java": 21,
+  "limitations": "原生独立服务端对照。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 139,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "83e16a9662fd4ca5a54e29b442dc2d3f59cde33dea976e79a007a3b975981f85",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:03:34.316] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:03:34.851] [main/WARN] [mixin/]: Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity)",
+        "[23:03:34.852] [main/WARN] [mixin/]: @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod createaddition",
+        "[23:03:34.854] [main/WARN] [mixin/]: Error loading class: dev/ryanhcode/sable/mixinhelpers/sublevel_render/vanilla/VanillaSubLevelBlockEntityRenderer (java.lang.ClassNotFoundException: dev.ryanhcode.sable.mixinhelpers.sublevel_render.vanilla.VanillaSubLevelBlockEntityRenderer)"
+      ],
+      "warnings": 8
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 118,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "e67a4821515af038436e86e6825400f17c28548efb93155037ce9c18cd92ffdf",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:04:06.616] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:04:07.229] [main/WARN] [mixin/]: Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity)",
+        "[23:04:07.230] [main/WARN] [mixin/]: @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod createaddition",
+        "[23:04:07.232] [main/WARN] [mixin/]: Error loading class: dev/ryanhcode/sable/mixinhelpers/sublevel_render/vanilla/VanillaSubLevelBlockEntityRenderer (java.lang.ClassNotFoundException: dev.ryanhcode.sable.mixinhelpers.sublevel_render.vanilla.VanillaSubLevelBlockEntityRenderer)"
+      ],
+      "warnings": 8
+    }
+  },
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 44460,
+      "initial_fe": 4320,
+      "paused_fe": 35460,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 35280,
+      "stress": 9216.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 60840,
+      "paused_fe": 51480,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 51300,
+      "stress": 9216.0
+    },
+    "status-0": {
+      "ping_ms": 1.176,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.348,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "block_entities": 8,
+      "data_version": 3955,
+      "last_update": 529,
+      "level_sha256": "14f9170dd17bdcaef32b7278067a05cf9b2ca70cc8020cf9c6f7b8df832562ec",
+      "press_rpm": 128.0,
+      "region_sha256": "7de46c082259fc8d183d1b384174f8a9ce462d019a29911bedebd4e20d4f1259",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a29db20dc75f7d4f29741953e5a139611d4e9277082e5db921118a51582a346c",
+      "metrics": {
+        "cpu_s": 58.328,
+        "peak_rss_mib": 838.3,
+        "rss_mib": 838.3
+      },
+      "ready_s": 26.281,
+      "total_s": 31.453
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "14f9170dd17bdcaef32b7278067a05cf9b2ca70cc8020cf9c6f7b8df832562ec",
+      "metrics": {
+        "cpu_s": 59.438,
+        "peak_rss_mib": 811.4,
+        "rss_mib": 811.4
+      },
+      "ready_s": 28.281,
+      "total_s": 30.781
+    }
+  ],
+  "runtime": "neo",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。加入动力附加的交流发电机和模块化蓄电池，检查断轴、恢复和电量持久化。",
+  "source_trial_sha256": "0e8fd29fd2943a71e390fcafdfce422e6b198a49b85641f7827d78020c188089",
+  "status": "passed",
+  "target": "1.21.1"
+}

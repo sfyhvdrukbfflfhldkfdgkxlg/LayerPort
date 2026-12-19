@@ -1,0 +1,117 @@
+{
+  "id": "tinkers-21",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.11.128",
+      "detected_id": "mantle",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.20.2)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.11.128",
+      "key": "mantle",
+      "name": "Mantle-1.20.1-1.11.128.jar",
+      "project": "Mantle",
+      "release": "WWRIIbP8",
+      "role": "original",
+      "sha256": "7006205556fef70b0d8c3dc96f6bc98707168e0b74f580d83a97857580d0c49d"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "3.11.2.166",
+      "detected_id": "tconstruct",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.20.2)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "3.11.2.166",
+      "key": "tc",
+      "name": "TConstruct-1.20.1-3.11.2.166.jar",
+      "project": "Tinkers' Construct",
+      "release": "kJ9LD194",
+      "role": "original",
+      "sha256": "653b49d73481a1325ba78adc7273dee6c765a51bafdf264a7510576d6ef91c43"
+    }
+  ],
+  "java": 21,
+  "limitations": "未转换 Mantle 的流体传输数据、访问规则和 Forge API。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: AT 目标不存在 net/minecraft/tags/TagContainer in mantle/META-INF/accesstransformer.cfg:58",
+        "java.io.IOException: AT 目标不存在 net/minecraft/world/level/material/Material$Builder in tconstruct/META-INF/accesstransformer.cfg:146",
+        "java.io.IOException: Mantle-1.20.1-1.11.128.jar!data/mantle/mantle/fluid_transfer/beetroot_soup_empty.json 该类数据尚未经过跨版 schema 转换 data/mantle/mantle/fluid_transfer/beetroot_soup_empty.json",
+        "Caused by: java.io.IOException: 该类数据尚未经过跨版 schema 转换 data/mantle/mantle/fluid_transfer/beetroot_soup_empty.json",
+        "java.io.IOException: TConstruct-1.20.1-3.11.2.166.jar!data/forge/loot_modifiers/global_loot_modifiers.json 该类数据尚未经过跨版 schema 转换 data/forge/loot_modifiers/global_loot_modifiers.json",
+        "Caused by: java.io.IOException: 该类数据尚未经过跨版 schema 转换 data/forge/loot_modifiers/global_loot_modifiers.json",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 140,
+      "markers": {},
+      "sha256": "cfcf1e89e57a4e1400018445c64ad6fbf667125d794116f5552d525bc8c64f98",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 738 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=2 active=2 scan=867 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 2,
+    "digest": "1de08bc5c8a253bf9d47de3fc9119c98c25e6d78da6c5cfadde48ec42c2d3481",
+    "discoveryMs": 867,
+    "errors": [
+      "mantle 访问规则 Mantle-1.20.1-1.11.128.jar 失败 java.io.IOException: AT 目标不存在 net/minecraft/tags/TagContainer in mantle/META-INF/accesstransformer.cfg:58",
+      "mantle 资源转换 Mantle-1.20.1-1.11.128.jar 失败 java.io.IOException: Mantle-1.20.1-1.11.128.jar!data/mantle/mantle/fluid_transfer/beetroot_soup_empty.json 该类数据尚未经过跨版 schema 转换 data/mantle/mantle/fluid_transfer/beetroot_soup_empty.json",
+      "mantle 缺成员 io/layerport/Registers$Registration.getForgeRegistry()Lio/layerport/Registers$Key; ← slimeknights/mantle/Mantle.register",
+      "mantle 缺成员 io/layerport/Registers.COMMAND_ARGUMENT_TYPES:Lio/layerport/Registers$Key; ← slimeknights/mantle/Mantle.register",
+      "mantle 缺成员 io/layerport/Registers$Key.register(Lakr;Ljava/lang/Object;)V ← slimeknights/mantle/Mantle.register",
+      "mantle 缺成员 io/layerport/Bridge$RegisterCommands.getBuildContext()Lep; ← slimeknights/mantle/command/MantleCommand.registerCommand",
+      "mantle 缺成员 io/layerport/Registers.DISPLAY_CONTEXTS:Ljava/util/function/Supplier; ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.fromKey",
+      "mantle 缺成员 io/layerport/Registers$Key.containsKey(Lakr;)Z ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.fromKey",
+      "mantle 缺成员 io/layerport/Registers$Key.getValue(Lakr;)Ljava/lang/Object; ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.fromKey",
+      "mantle 缺成员 io/layerport/Registers.DISPLAY_CONTEXTS:Ljava/util/function/Supplier; ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.getKey",
+      "mantle 缺成员 io/layerport/Registers$Key.getKey(Ljava/lang/Object;)Lakr; ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.getKey",
+      "mantle 缺成员 io/layerport/Registers.DISPLAY_CONTEXTS:Ljava/util/function/Supplier; ← slimeknights/mantle/data/loadable/common/DisplayContextLoadable.decode"
+    ],
+    "order": [
+      "mantle",
+      "tconstruct"
+    ],
+    "sha256": "e1e3ed63af9b4f128d5243fae6b6817d88335867e80c2275b18904a4eb88ff2b",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! tconstruct 共 726 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:125)\n\tat io.layerport.Main.dispatch(Main.",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.21.1 加载 Forge 匠魂和地幔。",
+  "source_trial_sha256": "0905223f7547e3934b5378c77632263a42328e831dcff8043256a02c69d2c3fe",
+  "status": "failed",
+  "target": "1.21.1"
+}

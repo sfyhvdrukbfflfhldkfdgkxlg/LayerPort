@@ -1,0 +1,20 @@
+{
+  "21": {
+    "filename": "zulu21.54.201-ca-fx-jre21.0.13.1-win_x64.zip",
+    "url": "https://cdn.azul.com/zulu/bin/zulu21.54.201-ca-fx-jre21.0.13.1-win_x64.zip",
+    "sha256": "95427167f1ccec2c95a5b6a18bd7a23fdb9bdd938c79a4870cbbca9400c40e74",
+    "size": 92293324
+  },
+  "25": {
+    "filename": "zulu25.38.201-ca-jre25.0.5.1-win_x64.zip",
+    "url": "https://cdn.azul.com/zulu/bin/zulu25.38.201-ca-jre25.0.5.1-win_x64.zip",
+    "sha256": "6c2c84c1541ea2db58bf15387454b21911505ede8d02cfcb7afba2de680ae379",
+    "size": 58634229
+  },
+  "hmcl": {
+    "filename": "HMCL-3.17.3.jar",
+    "url": "https://github.com/HMCL-dev/HMCL/releases/download/v3.17.3/HMCL-3.17.3.jar",
+    "sha256": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
+    "size": 11655810
+  }
+}

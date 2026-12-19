@@ -1,0 +1,154 @@
+{
+  "id": "editor-12-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.10",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "6.1.10",
+      "key": "we12",
+      "name": "worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+      "project": "WorldEdit",
+      "release": "GaGvu76z",
+      "role": "original",
+      "sha256": "cd4768ded9e2b527e3fc093fdf4ce07f058187de7961bdc0d7fa821c1b756f75"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 新世界。只运行适配的编辑命令，未覆盖客户端选区工具。",
+  "loader_sha256": "40fb57f9c5c04d3296bca7226531482c404ac2b66c999ef828270cf5046fbb1b",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_PERSISTED": 1,
+        "LP_WE6_PROTECTED": 1,
+        "LP_WE6_REDO": 1,
+        "LP_WE6_REPLACE": 1,
+        "LP_WE6_SHAPE": 1,
+        "LP_WE6_UNDO": 1
+      },
+      "sha256": "0bbe99b7e9b49fc0c9d606a4c1bcb674f159ea67d9f48a21e4e0932746d60056",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 583 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=133 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=133 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1884 ms",
+        "[LayerPort] exit after 21243 ms, inspected=4 modified=4 transform=33.15 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:10:06] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 92,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_PERSISTED": 1,
+        "LP_WE6_NEW_UNDO": 1,
+        "LP_WE6_PERSISTED": 1,
+        "LP_WE6_REOPEN": 1
+      },
+      "sha256": "559f5fe759ee5a488ff2e546115481aaf7ecd9db3cb3d41bc1d36a3c85d8af0e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 789 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3082 ms",
+        "[LayerPort] exit after 25993 ms, inspected=4 modified=4 transform=46.10 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:10:32] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "editor-0": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "status-0": {
+      "ping_ms": 3.818,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.101,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "c8ef54fd40d8191115016fb3cf56b163410962742b001667a74ebe9380f53c93",
+    "discoveryMs": 160,
+    "errors": [],
+    "order": [
+      "worldedit"
+    ],
+    "sha256": "514bed77e595b03bdd7fb23db730669947b97e7e43bc9a1fb746d88621747371",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "editor.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7d31fc9a1c7843f285065d955e630189817320dda0b633ddf365a44dec070f7d",
+      "ready_s": 15.922,
+      "total_s": 21.843
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "1945591d52b1f34a42183932980db0c0aecfd00cd7e2cd81de0c7866ca86c5b2",
+      "ready_s": 25.469,
+      "total_s": 26.641
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "使用 WorldEdit 原包的 EditSession 实际构造 81 格球体、撤销、重做、36 格平台填充及替换、保护箱子、存盘后重开。",
+  "source_trial_sha256": "8181b3056fb6710d2292799e997893dbef0a0d27f535996c3bf94265d8234ea7",
+  "status": "passed",
+  "target": "26.4"
+}

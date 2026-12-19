@@ -1,0 +1,487 @@
+{
+  "id": "setup-shortcut-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    },
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.3.4",
+      "key": "fd21",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "project": "Farmer's Delight",
+      "release": "XTVZDOol",
+      "role": "original",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.1.1-neoforge-1.21.1",
+      "key": "msl21",
+      "name": "MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "lS90J0dm",
+      "role": "original",
+      "sha256": "d06ea87e128bd3654025a7caf3d83bd9e57b466d062da3f277ce12e1adcea44f"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.2.0+mc1.21.1",
+      "key": "newage",
+      "name": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "project": "Create: New Age",
+      "release": "IwtuwMZy",
+      "role": "original",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "key": "jet",
+      "name": "create_jetpack-forge-5.2.1.jar",
+      "project": "Create Jetpack",
+      "release": "sCwiqLqq",
+      "role": "original",
+      "sha256": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-2.2.2-6.0.10",
+      "key": "extruder",
+      "name": "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "fFDOEXAA",
+      "role": "original",
+      "sha256": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.1-1.21.1",
+      "key": "ender",
+      "name": "createendertransmission-2.1.1-1.21.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "eI9pk5JC",
+      "role": "original",
+      "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63"
+    },
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "7.0.3-neoforge",
+      "key": "ferrite",
+      "name": "ferritecore-7.0.3-neoforge.jar",
+      "project": "FerriteCore",
+      "release": "x7kQWVju",
+      "role": "original",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "catalog_games": [
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.13.0",
+      "key": "kff",
+      "name": "kotlinforforge-5.13.0-all.jar",
+      "project": "Kotlin for Forge",
+      "release": "9ZlVvei8",
+      "role": "original",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.1.6",
+      "key": "mechanical",
+      "name": "mechanicals-1.21.1-1.1.6.jar",
+      "project": "Mechanicals Lib",
+      "release": "GBSlpwLT",
+      "role": "original",
+      "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.3.4",
+      "key": "slice",
+      "name": "sliceanddice-4.3.4-neoforge.jar",
+      "project": "Create Slice & Dice",
+      "release": "D6mQaFRW",
+      "role": "original",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。工作目录变化后，内层相对命令文件的路径被展开两次。",
+  "loader_sha256": "1a875af51078ebf67a245b4d0d42c8b998956e46cab2e5249db1c14198a9ed20",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 2,
+      "markers": {},
+      "sha256": "30ac4f56f9f645d154bfb764a9749c680ecf83c81ee21b4a53d88031ee5d39cb",
+      "shutdown": false,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "probe": "gearwork.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | ϵͳ�Ҳ���ָ����·����\n�밴���������. . .",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "首次通过 3-Server.cmd 调用独立服务端。",
+  "source_trial_sha256": "54806f071873c4c8bf65adc33d072550832ab3138ff79f16079adad2db1c9f65",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "foundry-26-tag-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 25,
+  "limitations": "原始唱片标签与工具提示标志尚未适配。",
+  "loader_sha256": "682c23cc0632e9ed16a6dbbe54083c06e1071d0f991e45ead6312d2b6ef7b61a",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/desert_garden_treasure from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Not a boolean: 0 missed input: {\"minecraft:tooltip_display\":{\"hidden_components\":[\"minecraft:enchantments\"],\"hide_tooltip\":0}}",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/illager_castle/illager_hall_treasure from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Not a boolean: 0 missed input: {\"minecraft:tooltip_display\":{\"hidden_components\":[\"minecraft:enchantments\"],\"hide_tooltip\":0}}",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/illager_castle/illager_hall_weaponry from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Not a boolean: 0 missed input: {\"minecraft:tooltip_display\":{\"hidden_components\":[\"minecraft:enchantments\"],\"hide_tooltip\":0}}",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/illager_fort/illager_fort_barrels from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Missing tag: 'minecraft:music_discs' in 'minecraft:item'",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/illager_fort/illager_fort_normal from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Missing tag: 'minecraft:music_discs' in 'minecraft:item'",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:chests/illager_fort/illager_fort_treasure from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Missing tag: 'minecraft:music_discs' in 'minecraft:item'"
+      ],
+      "error_samples": [
+        "[22:46:33] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 404,
+      "markers": {},
+      "sha256": "3893e3dcd2aa4b4199da8e227db838b64e0121885e5b96629ec22bfe470040e7",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 544 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=184 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=184 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2081 ms",
+        "[LayerPort] exit after 15233 ms, inspected=8 modified=8 transform=23.84 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:46:21] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[22:46:33] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "651777cd7fbb14660e326f96e8ef8d0bc528f4f2a4f6b9b82dfc73a401bca23e",
+    "discoveryMs": 184,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "5ef546a3292912c58fcaf2b6dbc656b6b03a110ed440e17f6b42834307129cc1",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.dungeons",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "从 1.16.5 原包构建拼图结构，定位自然生成的铸造厂并核对组成与实际建筑。",
+  "source_trial_sha256": "20bf36ab61a9f05698ef95b78dd42f7a0ca11f73d36f6137a71bd0fe336046fb",
+  "status": "failed",
+  "target": "26.4"
+}

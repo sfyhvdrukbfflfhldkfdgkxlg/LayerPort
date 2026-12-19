@@ -1,0 +1,93 @@
+{
+  "id": "null-26-before-1",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    }
+  ],
+  "java": 25,
+  "limitations": "注册表引用和狼群系变体标签不匹配。",
+  "loader_sha256": "75d5ec2f7376cdc1e286c267d0349f4a68691492c7f76d8a9069f76e91d83afb",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/density_function]: [minecraft:continentalness, minecraft:depth, minecraft:erosion, minecraft:humidity, minecraft:offset, minecraft:temperature, minecraft:weirdness]",
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/feature]: [nullscape:float/asteroid, nullscape:float/asteroid_special]",
+        "java.lang.IllegalStateException: Failed to parse nullscape:float/asteroid from pack file/layerport-000-nullscape.zip",
+        "Caused by: java.lang.IllegalStateException: Missing tag: 'minecraft:carpets' in 'minecraft:block'",
+        "java.lang.IllegalStateException: Failed to parse nullscape:float/asteroid_special from pack file/layerport-000-nullscape.zip",
+        "Caused by: java.lang.IllegalStateException: Missing tag: 'minecraft:carpets' in 'minecraft:block'",
+        "java.util.concurrent.ExecutionException: net.minecraft.ReportedException: Registry Loading",
+        "Caused by: net.minecraft.ReportedException: Registry Loading",
+        "Caused by: java.lang.IllegalStateException: Failed to load registries due to errors"
+      ],
+      "error_samples": [
+        "[01:13:55] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "lines": 177,
+      "markers": {},
+      "sha256": "13e9a0c024cf6cd09eb9e3b899d48abd038c0e47949a62f2bbe3b446fc147080",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 638 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=205 ms report=<local-path>",
+        "[LayerPort] converted 88 legacy density functions (41 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=205 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3492 ms",
+        "[LayerPort] exit after 16005 ms, inspected=12 modified=12 transform=31.50 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:13:44] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[01:13:56] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d0e133385d050c26d5721bc4fdb661411090281a00f74bd729c7ff31b777c8f8",
+    "discoveryMs": 205,
+    "errors": [],
+    "order": [
+      "nullscape"
+    ],
+    "sha256": "b2cc2d17a9b64edad3b8f5875f2102161730ff1634378028ae82b5ff2a22e6b3",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.end",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.19.2 Nullscape 生成末地外岛，定位自定义群系并重读存档。",
+  "source_trial_sha256": "75aaf39e15032f945555bb6e78f98c54c6400e22c8538f94693602d5f17b9969",
+  "status": "failed",
+  "target": "26.4"
+}

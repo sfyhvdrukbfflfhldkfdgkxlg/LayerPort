@@ -1,0 +1,82 @@
+{
+  "id": "foundry-boot",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 21,
+  "limitations": "仅启动与保存测试。",
+  "loader_sha256": "ffa21eed070f2d93940d0db58cfa2c0ec53cb8aa1f89b6962cffc8dc5137694f",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 77,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "08213b0c02ae214cb9779ca64fbe6e79ec6e801963a632503b85ffe809b1c5ea",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 467 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=199 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=199 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3564 ms",
+        "[LayerPort] exit after 24975 ms, inspected=4641 modified=245 transform=1099.10 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "b3870ebd2ccda8218cb22fc61a84d09d3aca1b819fe37b48a7741c47e07260c6",
+    "discoveryMs": 199,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "03a6286eac82398899e2901f819317633f0f9c3253d4a2a9ed24ec8d37b468cf",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "bc4adde98dacc3f67fc9d3694badb65f11e483f9763331f25a87a1946bf67916",
+      "ready_s": 23.032,
+      "total_s": 25.641
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "4c36c8734e620bdb9664604983594dfd3dcafed4f6715f95ff0e56879852631e",
+  "status": "passed",
+  "target": "1.21.1"
+}

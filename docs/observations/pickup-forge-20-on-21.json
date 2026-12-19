@@ -1,0 +1,163 @@
+{
+  "id": "pickup-forge-20-on-21",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20",
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "nAHGB5ls",
+      "role": "original",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    },
+    {
+      "key": "_mending",
+      "name": "layerport-mending-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "bc7f4822912a4a04f54cb88a7a9a78f06a7f6512f7a8b40a015d2bcf73dd21fa"
+    }
+  ],
+  "java": 21,
+  "limitations": "使用仅限隔离世界的观测模组，玩家对象未登录。1.21.1 的编译类路径使用命名 API，运行时使用基础加载器。",
+  "loader_sha256": "78fbbcaff775546f49f0b5e2dc241ce21cf9d336b5fe9dc4f78f29586c166771",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 78,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "6d1692f85f5cad0146474b873ac35c95072bc9dc04d3a75b064e92b5428df0f7",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 633 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=2 active=2 scan=248 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=2 active=2 scan=248 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4683 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 25440 ms, inspected=3924 modified=11 transform=384.80 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 110,
+      "markers": {
+        "LP_EMPTY_ORB_CELL": 3,
+        "LP_MEND": 3,
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 3
+      },
+      "sha256": "0e50512a960190d7c6e2366f1d7b92f12d96611f6d27fe0d4193fffa2c537990",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 555 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=2 active=2 scan=223 ms report=<local-path>",
+        "[LayerPort] linked 1.21.1/server archives=2 active=2 scan=223 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4166 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 28628 ms, inspected=3958 modified=20 transform=327.28 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "mending-1": [
+      {
+        "enchanted": true,
+        "initial": 100,
+        "remaining": 54,
+        "removed": true,
+        "xp": 0
+      },
+      {
+        "enchanted": true,
+        "initial": 10,
+        "remaining": 0,
+        "removed": true,
+        "xp": 18
+      },
+      {
+        "enchanted": false,
+        "initial": 100,
+        "remaining": 100,
+        "removed": true,
+        "xp": 23
+      }
+    ],
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "d024701eb638a019899022cb3dfc94cb383318792a50cbb0c7dc895e2be3d043",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 2,
+    "digest": "f426aa3f6c5dc61c20b3d4bb7ed0d7a41c34276dcf5f26ce5e368db5e38743de",
+    "discoveryMs": 223,
+    "errors": [],
+    "order": [
+      "clumps",
+      "layerport_mending"
+    ],
+    "sha256": "53cff40fcb06e71feea1b019b8d4faeaed064a234931458df93348480230962f",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "mending.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "4183813347c4259693e7fc7e02edc4240055444a6d976ec527e50e1e4f7cce31",
+      "ready_s": 20.0,
+      "total_s": 26.39
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9ae4cbb9981111046344c03a9e9869c7bd866c091c62b1ecb0975d8543f71925",
+      "ready_s": 18.359,
+      "total_s": 29.422
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。重启后由服务端玩家对象拾取。实测修补 46 点、修补 10 点余 18 经验、无附魔时得到 23 经验，逐次检查实体移除。",
+  "source_trial_sha256": "d234b3bd0558e5fe72a3617f785f29038c3dcc22fbc509570e7b161e650c6dfa",
+  "status": "passed",
+  "target": "1.21.1"
+}

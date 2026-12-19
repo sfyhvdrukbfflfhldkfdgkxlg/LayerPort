@@ -1,0 +1,87 @@
+{
+  "id": "nullscape-boot",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    }
+  ],
+  "java": 21,
+  "limitations": "仅启动与保存测试。",
+  "loader_sha256": "1a0fd8b5eb48aaf703e70543c8addcfc12c090ad89077845367dbadab6151b32",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 79,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "5567aaaf87f8ae5abb9b4f38e87dad81c501add508b685a5aa722e6d8fd191f0",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 481 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=166 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=166 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4387 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 21121 ms, inspected=4613 modified=245 transform=1063.23 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "a706ce426425dd2d572ec81484e6344c384dcf4e6d2fec088f3b8e77df8b2c80",
+    "discoveryMs": 166,
+    "errors": [],
+    "order": [
+      "nullscape"
+    ],
+    "sha256": "fbc4a35142c5e3974886c36915c806b98d16015a1ea2992e8bc68fabb83ec682",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8c685579897550a286fd8c54ca954b754df7b611d04dead5f24f45936a68f7fd",
+      "ready_s": 19.0,
+      "total_s": 21.765
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "b1ea5f60ea96aabce9b709e451f76e65008f3f36071706b4e7d825bc806eb160",
+  "status": "passed",
+  "target": "1.21.1"
+}

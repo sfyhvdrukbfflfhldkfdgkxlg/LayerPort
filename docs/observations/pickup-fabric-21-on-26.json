@@ -1,0 +1,227 @@
+{
+  "id": "pickup-fabric-21-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21f",
+      "name": "Clumps-fabric-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "3ene3W1l",
+      "role": "original",
+      "sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.4-",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    },
+    {
+      "key": "_mending",
+      "name": "layerport-mending-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "f8db9387444ddcfefce41937cf6dd036e9cfd7add732705b3bcc0b7cb407c182"
+    }
+  ],
+  "java": 25,
+  "limitations": "使用仅限隔离世界的观测模组，玩家对象未登录。1.21.1 的编译类路径使用命名 API，运行时使用基础加载器。",
+  "loader_sha256": "78fbbcaff775546f49f0b5e2dc241ce21cf9d336b5fe9dc4f78f29586c166771",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 500,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "739560dbb3a8ed739bb7714735d48dc9d84ee8d7081f1f77d394de8e7c732665",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 714 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=48 active=41 scan=678 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=48 active=41 scan=678 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6449 ms",
+        "[LayerPort] mixin audit applications=278 unvisited=0",
+        "[LayerPort] exit after 32352 ms, inspected=5768 modified=862 transform=2328.94 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:07:06] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 524,
+      "markers": {
+        "LP_EMPTY_ORB_CELL": 3,
+        "LP_MEND": 3,
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 3
+      },
+      "sha256": "144b45e0c1747465b6310c8faba9fc4887ea9df69f2411bd9c7f138f61ffc8aa",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 738 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=48 active=41 scan=614 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=48 active=41 scan=614 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6722 ms",
+        "[LayerPort] mixin audit applications=281 unvisited=0",
+        "[LayerPort] exit after 40735 ms, inspected=5816 modified=879 transform=2683.24 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:07:39] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "mending-1": [
+      {
+        "enchanted": true,
+        "initial": 100,
+        "remaining": 54,
+        "removed": true,
+        "xp": 0
+      },
+      {
+        "enchanted": true,
+        "initial": 10,
+        "remaining": 0,
+        "removed": true,
+        "xp": 18
+      },
+      {
+        "enchanted": false,
+        "initial": 100,
+        "remaining": 100,
+        "removed": true,
+        "xp": 23
+      }
+    ],
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "c2bdc03c9db0dc68125a192e5c2062eb670500f518ea20b179816dcec10f4a44",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 48,
+    "digest": "0830847274f2f340223f61ff623a4750c2c124e5179484856c2cd464aa979c39",
+    "discoveryMs": 614,
+    "errors": [],
+    "order": [
+      "clumps",
+      "fabric-api",
+      "fabric-api-base",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-mod-protocol-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-biome-api-v1",
+      "fabric-debug-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-advancement-api-v1",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-content-registries-v0",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1",
+      "layerport_mending"
+    ],
+    "sha256": "3bd720d882bcad1452909d935fdc100a663dcbfcdb44688b3e285de90b770aee",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "mending.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9bf4625d4b3615431f1bdc9d111a2a3eff9c8028464bf07409ba5ea5422038f4",
+      "ready_s": 26.203,
+      "total_s": 33.187
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "607e94e450798ede03c1f5e23a84c0bdfd390b1381a38499c5ad5f22d8e60485",
+      "ready_s": 30.0,
+      "total_s": 41.532
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。重启后由服务端玩家对象拾取。实测修补 46 点、修补 10 点余 18 经验、无附魔时得到 23 经验，逐次检查实体移除。",
+  "source_trial_sha256": "658c39fbbeb580251ee4d818e7185b432b4d3b22bd1c721e19d9e813c24b7b65",
+  "status": "passed",
+  "target": "26.4"
+}

@@ -1,0 +1,228 @@
+{
+  "errors": [
+    "[12:45:53] [Render thread/ERROR] [me.je.li.gu.re.RecipeLayout/]: Error while getting tooltip from recipe:",
+    "[12:45:53] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Ponder trial failed",
+    "[12:45:53] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+    "[12:45:56] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Missing JEI screen net.minecraft.client.gui.screens.GenericMessageScreen@6eaf783e",
+    "[12:45:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 0c4b8dc5-336e-470d-93a0-69a91ec43ad6",
+    "[12:45:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 3d5786f5-1594-4cb3-a1a9-d8b3cad0966c"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=54fe525546fbb6884b2ea166b3250918dff998e379b90915467e69681ee75629",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-57 y=69 z=76",
+    "FRAME running tick=27 854x480 colors=4096 delta=100992 sha256=a882134f9730f73edafa709d82a8cc02ef411f3999bd32381900e6d8486c73ef",
+    "CLIENT rpm=128 gear=-128 visuals=7",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=34 854x480 colors=4096 delta=43144 sha256=4939d55f16aa9b043556db567f1622e9b51cfbe809a7683c7a0bb0ed1c1cc0ff",
+    "FRAME stroke tick=41 854x480 colors=4096 delta=37966 sha256=e8f42d2d6b7877df98a9ecfcee4706289cbb33d760ce5edb0ecce061d9b573e9",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME sheet tick=61 854x480 colors=4096 delta=71874 sha256=d4d9ca2042637660699f10cea8ec0d99e331e8329143c7f316cb37955f53dda6",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=85 854x480 colors=4096 delta=49730 sha256=fb47037a7f88635048422ad0cf58a894beea971354eae6866d4ac8315d1ace88",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "EXTRUDER rpm=128 recipes=6 samples=107 min=0.0000 max=1.0000 item=minecraft:basalt",
+    "FRAME restored tick=109 854x480 colors=4096 delta=71280 sha256=0a22d1384519ff77a37e96534ae5cec4ff1e9a8a4523bc4436c7657bd2e09eaa",
+    "RESULT rpm=128 frames=109 peak=1.000 visuals=7"
+  ],
+  "exit": 4294967295,
+  "id": "extruder-20-jei-tooltip",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "ffdee495c8d78832f6810f502508f4ab3e51601383569d4afe0257b578ea3a76"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "悬停提示将旧配方强转为新版 RecipeHolder 时抛出异常。测试端还错误使用了配方供应接口，已切换到可见槽位接口。",
+  "loader_sha256": "8d9c99c93d4b2ee6e069b711097d93a76ece502fdebfa91f7f9b51544bb7396c",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.ClassCastException: class com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe cannot be cast to class net.minecraft.world.item.crafting.RecipeHolder (com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe and net.minecraft.world.item.crafting.RecipeHolder are in unnamed module of loader io.layerport.GameLoader @294ebe11)",
+        "java.lang.IllegalStateException: Ponder trial failed",
+        "Caused by: java.lang.IllegalArgumentException: object is not an instance of declaring class",
+        "java.lang.IllegalStateException: Ponder trial failed",
+        "Caused by: java.lang.IllegalArgumentException: object is not an instance of declaring class",
+        "java.lang.AssertionError: Missing JEI screen net.minecraft.client.gui.screens.GenericMessageScreen@6eaf783e",
+        "java.lang.IllegalStateException: Ponder trial failed",
+        "Caused by: java.lang.IllegalArgumentException: object is not an instance of declaring class"
+      ],
+      "error_samples": [
+        "[12:45:53] [Render thread/ERROR] [me.je.li.gu.re.RecipeLayout/]: Error while getting tooltip from recipe:",
+        "[12:45:53] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Ponder trial failed",
+        "[12:45:53] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+        "[12:45:56] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Missing JEI screen net.minecraft.client.gui.screens.GenericMessageScreen@6eaf783e",
+        "[12:45:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 0c4b8dc5-336e-470d-93a0-69a91ec43ad6",
+        "[12:45:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 3d5786f5-1594-4cb3-a1a9-d8b3cad0966c"
+      ],
+      "errors": 6,
+      "lines": 706,
+      "markers": {},
+      "sha256": "293606160e8159389cf7f000eafbf960099363807b5c0ab664e4bfa36dd930af",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 235 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=9 active=9 scan=1020 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, mezz_config, jei, ponder, create, create_mechanical_extruder, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=9 active=9 scan=1020 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6816 ms",
+        "[LayerPort] mixin audit applications=102 unvisited=0",
+        "[LayerPort] exit after 85521 ms, inspected=11520 modified=729 transform=3506.92 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:44:37] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:44:37] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:44:38] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:44:38] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 7
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 9,
+    "digest": "9bf94774eddc13a26c2dc5136921b0b79a55e20b299f85fdaac0284810e7315e",
+    "discoveryMs": 1020,
+    "errors": [],
+    "order": [
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "mezz_config",
+      "jei",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_menutest"
+    ],
+    "sha256": "aa8573fd78b331b01b8e9fac5ddf4234fc7e5f76a7efffc1aa37fdde70566bfa",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "在集成服务器实际打开 JEI，逐页读取五条机械挤出配方的可见材料、液量、产物和帧摘要。",
+  "shaders": false,
+  "source_trial_sha256": "86f7cfbd9d875735df8c2416ce8db56c8a468e444ba8e1f884a884bd1f6dc594",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

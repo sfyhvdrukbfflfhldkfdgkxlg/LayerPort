@@ -1,0 +1,85 @@
+{
+  "errors": [
+    "[01:43:48] [Render thread/ERROR]: Failed to create backend Vulkan",
+    "[01:43:49] [Download-2/ERROR]: Failed to fetch user properties",
+    "[01:43:50] [Download-1/ERROR]: Failed to fetch Realms feature flags",
+    "[01:43:55] [Download-1/ERROR]: Couldn't connect to realms",
+    "[01:43:57] [Render thread/ERROR]: Unreported exception thrown!"
+  ],
+  "events": [
+    "FRAME title 854x480 colors=4096 sha256=06ed4996651e34aa04febee002dab83ba715fd06979b0383166eb6c73366c97b"
+  ],
+  "exit": 4294967295,
+  "id": "demo26-click-before",
+  "inputs": [
+    {
+      "key": "_explore",
+      "name": "layerport-explore-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "542766d76e540fc6a21f03d4d346c1513033b3388b841e209144fe5dc3be62d5"
+    }
+  ],
+  "java": 25,
+  "kind": "demo26",
+  "limitations": "测试器使用旧左键编号，按钮未响应。记录 Vulkan 及在线服务错误。",
+  "loader_sha256": "7fd300bd629a3afc7214d4e5d300506aa748c10286a2b96192959fbd9fa728c4",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.UnsatisfiedLinkError: Failed to locate library: vulkan-1.dll",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=ErrorResponse[path=/player/attributes, error=null, errorMessage=null, details=null]]",
+        "java.util.concurrent.CompletionException: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]",
+        "java.lang.AssertionError: Button rejected click",
+        "java.lang.AssertionError: Button rejected click"
+      ],
+      "error_samples": [
+        "[01:43:48] [Render thread/ERROR]: Failed to create backend Vulkan",
+        "[01:43:49] [Download-2/ERROR]: Failed to fetch user properties",
+        "[01:43:50] [Download-1/ERROR]: Failed to fetch Realms feature flags",
+        "[01:43:55] [Download-1/ERROR]: Couldn't connect to realms",
+        "[01:43:57] [Render thread/ERROR]: Unreported exception thrown!"
+      ],
+      "errors": 5,
+      "lines": 329,
+      "markers": {},
+      "sha256": "bb626d0aa7ebd97de93180420336a877b04ad3564c51f06addf1a890a5e48382",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.client.main.Main, 66 classpath entries, 241 ms",
+        "[LayerPort] metadata-resolved 26.4/client archives=1 active=1 scan=38 ms report=<local-path>",
+        "[LayerPort] linked 26.4/client archives=1 active=1 scan=38 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 1245 ms",
+        "[LayerPort] exit after 19225 ms, inspected=6218 modified=10 transform=193.81 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:43:41] [main/WARN]: Failed to load Vulkan loader",
+        "[01:43:43] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[01:43:50] [Signaling/WARN]: Signaling authentication rejected; reconnect disabled for this service"
+      ],
+      "warnings": 3
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "5c7dc9940e44207cd2006f0091006ab2b633d00656c3312233c4382361275cf4",
+    "discoveryMs": 38,
+    "errors": [],
+    "order": [
+      "layerport_explore"
+    ],
+    "sha256": "c8835cbc09639ee6eb20dec4d50d2fd13b7eb6f10a45316b2bcb3e617db1defb",
+    "side": "client",
+    "status": "linked"
+  },
+  "reason": "('Client returned', 4294967295, ['[01:43:48] [Render thread/ERROR]: Failed to create backend Vulkan', '[01:43:49] [Download-2/ERROR]: Failed to fetch user properties'])",
+  "runtime": "layerport",
+  "scope": "26.4 试玩，尝试从主界面进入世界。",
+  "source_trial_sha256": "0efeb965d69cc660cd977d7f145ad24eb29b709485cd8f52c97fb72e4be73c0b",
+  "status": "failed",
+  "target": "26.4",
+  "verified": false
+}

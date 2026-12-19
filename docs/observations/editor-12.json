@@ -1,0 +1,154 @@
+{
+  "id": "editor-12",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.10",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "6.1.10",
+      "key": "we12",
+      "name": "worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+      "project": "WorldEdit",
+      "release": "GaGvu76z",
+      "role": "original",
+      "sha256": "cd4768ded9e2b527e3fc093fdf4ce07f058187de7961bdc0d7fa821c1b756f75"
+    }
+  ],
+  "java": 21,
+  "limitations": "原版平台适配器使用 we6 命令。有限方块和操作，不含旧 Forge 界面。",
+  "loader_sha256": "471a303adb5bc1cb5806c6ac3a068b9187707cb1cf40b176d2df106b62cbc727",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 92,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_WE6_PROTECTED": 1,
+        "LP_WE6_REDO": 1,
+        "LP_WE6_REPLACE": 1,
+        "LP_WE6_SHAPE": 1,
+        "LP_WE6_UNDO": 1
+      },
+      "sha256": "8072c304a81f3d2188354b32dd175ee0ec911fa3780fd5497da7c8c565fd0e6e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 483 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=130 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=130 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3731 ms",
+        "[LayerPort] exit after 20786 ms, inspected=4789 modified=242 transform=1104.46 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 82,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_WE6_NEW_UNDO": 1,
+        "LP_WE6_PERSISTED": 1,
+        "LP_WE6_REOPEN": 1
+      },
+      "sha256": "c679a9d7855b2962cfd2e56787f8736dc668968144dce91677ee8a4cc8830dc5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 488 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=129 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=129 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3240 ms",
+        "[LayerPort] exit after 17693 ms, inspected=4772 modified=242 transform=1104.99 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "editor-0": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "status-0": {
+      "ping_ms": 1.476,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 3.335,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "bfa98f63835a4d0793ee025728c64da41449b6613f3910ce9aa8934af734ccc4",
+    "discoveryMs": 129,
+    "errors": [],
+    "order": [
+      "worldedit"
+    ],
+    "sha256": "2984921dc19928d21e137ae047e58984b4d19f09d077fbbdd6e36ba2393bee93",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "editor.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "433a359b2b4ec9059ffcc3064f1fc768d5e6714ae640387ed58e17039ceedc37",
+      "ready_s": 17.859,
+      "total_s": 21.453
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d133397cf0319fef4fd5ab22d33c0a20a778c3e1b36afe04cc93790213409969",
+      "ready_s": 17.172,
+      "total_s": 18.328
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "使用 WorldEdit 原包的 EditSession 实际构造 81 格球体、撤销、重做、36 格平台填充及替换、保护箱子、存盘后重开。",
+  "source_trial_sha256": "f2179d863440d78272742c6b49f4cec5e6fdf361828b52ec0d8ab493722d77ce",
+  "status": "passed",
+  "target": "1.21.1"
+}

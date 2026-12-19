@@ -1,0 +1,87 @@
+{
+  "id": "foundry-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。旧草径标识在新版本无法解析。",
+  "loader_sha256": "9480c337839ab579fc289cd3c91b31d1258308faef765e211d739b4cfd9b3583",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:worldgen/processor_list/street_plains.json from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path; Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:worldgen/processor_list/street_savanna.json from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path; Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path",
+        "java.lang.IllegalStateException: Failed to parse dungeons_arise:worldgen/processor_list/street_snowy_or_taiga.json from pack file/layerport-000-dungeons_arise.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path; Unknown registry key in ResourceKey[minecraft:root / minecraft:block]: minecraft:grass_path",
+        "java.util.concurrent.ExecutionException: java.lang.IllegalStateException: Failed to load registries due to above errors",
+        "Caused by: java.lang.IllegalStateException: Failed to load registries due to above errors"
+      ],
+      "error_samples": [
+        "[07:42:15] [main/ERROR] [minecraft/RegistryDataLoader]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "lines": 154,
+      "markers": {},
+      "sha256": "48b77ba2a47a015e7bfe9252ac678849b9b9c5e948060df94cfd46d590676de7",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 520 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=211 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=211 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3489 ms",
+        "[LayerPort] exit after 16386 ms, inspected=3719 modified=214 transform=1067.37 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:42:15] [main/WARN] [minecraft/Main]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "b3870ebd2ccda8218cb22fc61a84d09d3aca1b819fe37b48a7741c47e07260c6",
+    "discoveryMs": 211,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "dfadd39cce955eb2fdb23b8e9330bf6f2cebe9f7fd6dee6783182016f4e1bdc9",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat net.minecraft.server.WorldLoader.loadLayer(WorldLoader.java:76) ~[neoforge-21.1.268-server.jar:?] {}\n\tat net.minecraft.server.WorldLoader.loadAndReplaceLayer(WorldLoader.java:82) ~[neoforge-21.1.268-server.jar:?] {}\n\tat net.minecraft.server.WorldLoader.load(WorldLoader.java:35) ~[neoforge-21.1.268-server.jar:?] {}\n\tat net.minecra",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "38706406e9ed5c05bfa71fce135d6e847904e7b30e7b08cf2547111be46b3434",
+  "status": "failed",
+  "target": "1.21.1"
+}

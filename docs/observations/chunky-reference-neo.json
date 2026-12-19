@@ -1,0 +1,110 @@
+{
+  "id": "chunky-reference-neo",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 参考运行，区块坐标从最终存档独立核对。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 108,
+      "markers": {
+        "LP_LOOPBACK_778": 1
+      },
+      "sha256": "4c5b8c8e3561aeb9d7e537705bad1f8d40d1a0bbd9b74c306cd9b85809c438f1",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:48:23] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 94,
+      "markers": {
+        "LP_LOOPBACK_778": 1
+      },
+      "sha256": "e36c15fb9a2942afa1ae543d2f1051e07036e02faf853a53de22e849818f328f",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:48:44] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "observations": {
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "status-0": {
+      "ping_ms": 2.048,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.154,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "probe": "__main__.ch",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e0adac5ae882bd5f26d8f049bb571da3decff27b10ae8cd3ef4fe59ed440af2d",
+      "metrics": {
+        "cpu_s": 42.422,
+        "peak_rss_mib": 835.4,
+        "rss_mib": 835.4
+      },
+      "ready_s": 18.843,
+      "total_s": 22.375
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f3406bf58d32236ef95145c63a2ea16fcf7b00a21328beb9fa7dee121d21b8e8",
+      "metrics": {
+        "cpu_s": 34.078,
+        "peak_rss_mib": 659.5,
+        "rss_mib": 659.5
+      },
+      "ready_s": 15.922,
+      "total_s": 17.0
+    }
+  ],
+  "runtime": "neo26",
+  "scope": "以 (2648,2392) 为中心预生成方形范围，核对 25 个 FULL 区块和坐标摘要。",
+  "source_trial_sha256": "2cfecd9a2286d2aa3217792b75f271dd6ec36d6f4491e3803da2de16e53b1e22",
+  "status": "passed",
+  "target": "26.4"
+}

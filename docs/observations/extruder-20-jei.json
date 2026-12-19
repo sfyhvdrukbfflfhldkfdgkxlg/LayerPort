@@ -1,0 +1,248 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=bc79a04322b31ebe153bec032d8bf8f368b9bed8c669a2613d6536ccb86d2659",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-47 y=70 z=56",
+    "FRAME running tick=27 854x480 colors=4096 delta=101876 sha256=3c907fa43c17fae449f92a8fbf480680bce5e95adc10c274f0b5a9776ab3204c",
+    "CLIENT rpm=128 gear=-128 visuals=7",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=37 854x480 colors=4096 delta=42866 sha256=5bc875bbac9ab39582ac77b125aa2c6109feedbcc40078876891e41ebb57ce78",
+    "FRAME stroke tick=45 854x480 colors=4096 delta=24983 sha256=50403324af942e687581bb24d8ea7d1f17ac7b4d6ff8b59e0de860a200cb6bc5",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME sheet tick=69 854x480 colors=4096 delta=55222 sha256=9a7ab77784607fac50eaac6d665dc73603217494620a4100b5882ba7867d79cd",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=93 854x480 colors=4096 delta=62123 sha256=c813138f6c6c613ae03dd2fa9d1f535c535b81f87cdb31b497d51ce5b90cc045",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "EXTRUDER rpm=128 recipes=6 samples=109 min=0.0000 max=1.0000 item=minecraft:basalt",
+    "FRAME restored tick=111 854x480 colors=4096 delta=40995 sha256=46577a19adfc7506fad44d5446bb970bc63e77792d755de60fedbfc950cb0e17",
+    "RESULT rpm=128 frames=111 peak=1.000 visuals=7",
+    "JEI create_mechanical_extruder:extruding/scoria in=create:chocolate*1000,minecraft:lava*1000 out=create:scoria*1 colors=2048 sha256=a5b1b380fdfd7cdf9bd36f3475c90c35701ac9f1f49d18941f6ab8b6eb8f8b8d",
+    "JEI create_mechanical_extruder:extruding/stone in=minecraft:lava*1000,minecraft:water*1000 out=minecraft:stone*1 colors=2048 sha256=31560d04f3c8698b93f7da226afddaaf7631e06cf9ed6bf588dae88759314494",
+    "JEI create_mechanical_extruder:extruding/basalt in=minecraft:blue_ice*1,minecraft:lava*1000,minecraft:soul_soil*1 out=minecraft:basalt*1 colors=2048 sha256=24576f4b629ef0a82af40accf237349c07dd26c294fceb29e3be8585d34b3e39",
+    "JEI create_mechanical_extruder:extruding/limestone in=create:honey*1000,minecraft:lava*1000 out=create:limestone*1 colors=2048 sha256=d938934866e8e825d98320d4392778e37d84473ff534c3bb11034b31650a1b3e",
+    "JEI create_mechanical_extruder:extruding/cobblestone in=minecraft:lava*1000,minecraft:water*1000 out=minecraft:cobblestone*1 colors=2048 sha256=18e52b60211bc8a1b199b817797ba9b0bf8927bf8ad6f6f6a5e2a3b92f187af4"
+  ],
+  "exit": 0,
+  "id": "extruder-20-jei",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "c3b0456c356c916203784f41d6f54d91240f71a59d8790c95fa15b6a74f222b5"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "原版试玩，未测试账户登录、远程联机或光影包。",
+  "loader_sha256": "b70e338b4896de9dd99aad9509deadab4145aa2ab8d77c7b3b5da180cdb5c543",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 434,
+      "markers": {},
+      "sha256": "372f2fd027fb6ae91409b3cc1b5f34a58e086b046fe10c92ac15b31a11246b9d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 202 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=9 active=9 scan=858 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, mezz_config, jei, ponder, create, create_mechanical_extruder, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=9 active=9 scan=858 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6557 ms",
+        "[LayerPort] mixin audit applications=102 unvisited=0",
+        "[LayerPort] exit after 83216 ms, inspected=11551 modified=731 transform=3373.30 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:48:38] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:48:38] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:48:39] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:48:39] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 7
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "8ec8b9780d16bfbcf30f54664a0a9a92eb1bfec191f26a4f660af4429f96f229",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 308
+    },
+    "machine": {
+      "depot": [
+        -47,
+        70,
+        56
+      ],
+      "extruder": {
+        "count": 9,
+        "product": "minecraft:basalt",
+        "rpm": 128.0
+      },
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "d2a30bad59f9adee9749260da18dbe5ed862fc6d0d5b023af28e9db5306254c5",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 9,
+    "digest": "1e8f5e4a88cae85a4f3fd235fb2483f071cc1dccb54903522630cd20e7235f62",
+    "discoveryMs": 858,
+    "errors": [],
+    "order": [
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "mezz_config",
+      "jei",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_menutest"
+    ],
+    "sha256": "c1ca4603bb19d900d2b99817b9261d527c3ccf965342d9ec9bf83cacbf32c8b7",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "集成服务端与客户端，实际冲压铁板、挤出玄武岩，检查同步配方、动画行程和保存后的产品。在集成服务器实际打开 JEI，逐页读取五条机械挤出配方的可见材料、液量、产物和帧摘要。",
+  "shaders": false,
+  "source_trial_sha256": "554c25939f6017a338807a472a13e354092663f5d0adcc3ebdb6fc9e9b8a57bc",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

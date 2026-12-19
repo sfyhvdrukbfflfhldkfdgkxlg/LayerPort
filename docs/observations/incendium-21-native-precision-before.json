@@ -1,0 +1,64 @@
+{
+  "id": "incendium-21-native-precision-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    }
+  ],
+  "java": 21,
+  "limitations": "测试器用精确相等检查单精度扩大后的修饰符数值，已记录失败。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2379
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 89,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_SINGLE_HELPER": 1
+      },
+      "sha256": "73e2b3dceb7886a25f98737812a0823ec8d26afc1282c6a67b31c3adb1f6f1ab",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:27:24] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[02:27:24] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[02:27:54] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2379ms or 47 ticks behind"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "probe": "inferno.probe",
+  "reason": "{'minecraft:armor': [6.0, 'add_value', 'chest'], 'minecraft:armor_toughness': [1.0, 'add_value', 'chest'], 'minecraft:movement_speed': [-0.05000000074505806, 'add_multiplied_base', 'chest']}",
+  "runs": [],
+  "runtime": "neo",
+  "scope": "Incendium 的辅助实体、函数、特殊掉落和下界自然高塔。",
+  "source_trial_sha256": "54e6977b95d093450ce05087eeb687956a21ebf3a4fd45d9a3ef000ca92d7659",
+  "status": "failed",
+  "target": "1.21.1"
+}

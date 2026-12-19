@@ -1,0 +1,113 @@
+{
+  "id": "extruder-20-before-file",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    }
+  ],
+  "java": 21,
+  "limitations": "旧版配置文件的自动保存与目标的原子替换争用同一文件。",
+  "loader_sha256": "1ae55dc9a8e77323d44a090a5993a23488087c31e0d9c8eb5961e870f2655837",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.reflect.InvocationTargetException: null",
+        "Caused by: com.electronwill.nightconfig.core.io.WritingException: Failed to atomically write (REPLACE_ATOMIC) the config to: <local-path>",
+        "Caused by: com.electronwill.nightconfig.core.io.IoUtils$RetryFailedException: IO operation 'move' failed after 3 attempts",
+        "Caused by: java.nio.file.AccessDeniedException: <local-path> -> <local-path>"
+      ],
+      "error_samples": [
+        "[03:09:11] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 196,
+      "markers": {},
+      "sha256": "9f0edbeb3eb1197d24cc84b4ffca3112e3501ca5933d46efd42780215ec583c4",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 466 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=594 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=594 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5701 ms",
+        "[LayerPort] mixin audit applications=41 unvisited=0",
+        "[LayerPort] exit after 18429 ms, inspected=4785 modified=444 transform=1850.73 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:08:59] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:08:59] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:08:59] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[03:08:59] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 9
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "869c2d3c593cf70150e9417679d4351d8029893fd7c88567dd39d7e333396214",
+    "discoveryMs": 594,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder"
+    ],
+    "sha256": "b08df5390fef0cc64ae491ea1386a1420d3297864f6ba4040d44af86b19925a9",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat net.neoforged.fml.config.LoadedConfig.save(LoadedConfig.java:17) ~[loader-4.0.45.jar:4.0] {}\n\tat net.neoforged.neoforge.common.ModConfigSpec.acceptConfig(ModConfigSpec.java:123) ~[neoforge-21.1.268-universal.jar:?] {}\n\tat org.layerport.v121.ForgeAccess.loadConfig(ForgeAccess.java:51) ~[layerport-api121.jar:?] {}\n\tat com.oierbravo",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "1.20.1 Forge 挤出机搭配 1.21.1 机械动力。",
+  "source_trial_sha256": "f29ad0d3c7321f8799fb96097d68777f5a5dfea625d99cd23984ad8a8faf256a",
+  "status": "failed",
+  "target": "1.21.1"
+}

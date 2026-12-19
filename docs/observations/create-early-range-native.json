@@ -1,0 +1,192 @@
+{
+  "id": "create-early-range-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.1-1.21.1",
+      "key": "ender",
+      "name": "createendertransmission-2.1.1-1.21.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "eI9pk5JC",
+      "role": "original",
+      "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63"
+    }
+  ],
+  "java": 21,
+  "limitations": "原生 NeoForge 共存对照。未单独判定附加模组功能。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 120,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "214a58a0f8e9c49713fc694a4bee070ac91597ea8555397355e51d6b14b99c5d",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:19:21.680] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:19:22.233] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[08:19:39] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[08:19:39] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "fb996c5a4ac24002e33fa8714bb2c852a8ee375ae211ea8ec47c693a40dba9d1",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:19:56.358] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:19:56.945] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[08:20:13] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[08:20:13] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    }
+  },
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "status-0": {
+      "ping_ms": 1.133,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.004,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 435,
+      "level_sha256": "052ada60e76d8982e263dc99260374f6aa9973b1f44f039d5a5a034345530fe0",
+      "press_rpm": 128.0,
+      "region_sha256": "458f2b7076de8d6155a6cff6fd9193a31a3ef6b7476ace28958cf6a21dbce4c1",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "160746288d86192e1ce5bab719b53c3e11bb9d57b992b85bafae196024489fd7",
+      "metrics": {
+        "cpu_s": 61.891,
+        "peak_rss_mib": 973.6,
+        "rss_mib": 973.6
+      },
+      "ready_s": 29.172,
+      "total_s": 34.0
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "052ada60e76d8982e263dc99260374f6aa9973b1f44f039d5a5a034345530fe0",
+      "metrics": {
+        "cpu_s": 62.766,
+        "peak_rss_mib": 841.9,
+        "rss_mib": 841.9
+      },
+      "ready_s": 31.25,
+      "total_s": 34.328
+    }
+  ],
+  "runtime": "neo",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。",
+  "source_trial_sha256": "5d29abbe601276b5ad7691daf566e02f2a235be501e342acd75a11ff2d0d6384",
+  "status": "passed",
+  "target": "1.21.1"
+}

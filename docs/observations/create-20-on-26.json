@@ -1,0 +1,120 @@
+{
+  "id": "create-20-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "detected_id": "create",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1]",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 25,
+  "limitations": "跨版本配方、访问规则和 Forge API 未完成。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: AT 目标不存在 net/minecraft/world/item/alchemy/PotionBrewing in create/META-INF/accesstransformer.cfg:15",
+        "java.io.IOException: createaddition-1.20.1-1.3.3.jar!data/create/recipes/crushing/ochrum.json 未移植的配方序列化器 create:crushing",
+        "Caused by: java.lang.IllegalArgumentException: 未移植的配方序列化器 create:crushing",
+        "java.io.IOException: create-1.20.1-6.0.8.jar!data/create/advancements/andesite_alloy.json 该类数据尚未经过跨版 schema 转换 data/create/advancements/andesite_alloy.json",
+        "Caused by: java.io.IOException: 该类数据尚未经过跨版 schema 转换 data/create/advancements/andesite_alloy.json",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 201,
+      "markers": {},
+      "sha256": "a17edb522715f1f1bbb0bdc8c87eb6fca9ef983d215ade39504a7e57af25d799",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 629 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=7 active=7 scan=696 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 7,
+    "digest": "073c405b803eb0d3d6d80ada7cd6c2f55aebcc5d584bcdedfbff6277ec18a5c0",
+    "discoveryMs": 696,
+    "errors": [
+      "create 访问规则 create-1.20.1-6.0.8.jar 失败 java.io.IOException: AT 目标不存在 net/minecraft/world/item/alchemy/PotionBrewing in create/META-INF/accesstransformer.cfg:15",
+      "create 资源转换 create-1.20.1-6.0.8.jar 失败 java.io.IOException: create-1.20.1-6.0.8.jar!data/create/advancements/andesite_alloy.json 该类数据尚未经过跨版 schema 转换 data/create/advancements/andesite_alloy.json",
+      "create 缺成员 io/layerport/Registers.BLOCK_ENTITY_TYPES:Lio/layerport/Registers$Key; ← com/simibubi/create/AllBlockSpoutingBehaviours.registerDefaults",
+      "create 缺成员 io/layerport/Registers$Key.containsKey(Lnet/minecraft/resources/Identifier;)Z ← com/simibubi/create/AllBlockSpoutingBehaviours.registerDefaults",
+      "create 缺成员 io/layerport/Registers$Key.getValue(Lnet/minecraft/resources/Identifier;)Ljava/lang/Object; ← com/simibubi/create/AllBlockSpoutingBehaviours.registerDefaults",
+      "create 缺成员 io/layerport/Registers$Holder.getKey()Lnet/minecraft/resources/ResourceKey; ← com/simibubi/create/AllCreativeModeTabs.lambda$static$3",
+      "create 缺成员 io/layerport/Registers.BLOCK_ENTITY_TYPES:Lio/layerport/Registers$Key; ← com/simibubi/create/AllDisplaySources.lambda$static$0",
+      "create 缺成员 io/layerport/Registers$Key.containsKey(Lnet/minecraft/resources/Identifier;)Z ← com/simibubi/create/AllDisplaySources.lambda$static$0",
+      "create 缺成员 io/layerport/Registers$Key.getValue(Lnet/minecraft/resources/Identifier;)Ljava/lang/Object; ← com/simibubi/create/AllDisplaySources.lambda$static$0",
+      "create 缺成员 io/layerport/Registers.PARTICLE_TYPES:Lio/layerport/Registers$Key; ← com/simibubi/create/AllParticleTypes$ParticleEntry.<clinit>",
+      "create 缺成员 io/layerport/Registers.RECIPE_SERIALIZERS:Lio/layerport/Registers$Key; ← com/simibubi/create/AllRecipeTypes$Registers.<clinit>",
+      "create 缺成员 io/layerport/Registers$Registration.register(Lnet/minecraft/resources/ResourceKey;Ljava/util/function/Consumer;)V ← com/simibubi/create/AllSoundEvents.register"
+    ],
+    "order": [
+      "createaddition",
+      "embedded-226862d4638b77273f46",
+      "embedded-d13c480d4e84128e76e8",
+      "flywheel",
+      "mixinextras",
+      "ponder",
+      "create"
+    ],
+    "sha256": "e7d07d532cd2693bb7493c39c31eb9f4a40ac9a58302cac7d2da31392ec204d2",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! createaddition 共 125 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:125)\n\tat io.layerport.Main.dispatch(M",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 加载 1.20.1 Forge Create 和动力附加。",
+  "source_trial_sha256": "c6c7ce68164903f489721b0e2720595e6ea73f4e31ff2a4622d03bcbed73c180",
+  "status": "failed",
+  "target": "26.4"
+}

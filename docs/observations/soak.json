@@ -1,0 +1,1218 @@
+{
+  "id": "soak",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    }
+  ],
+  "java": 21,
+  "limitations": "本机持续加速负载，无法代表实际小时数或多人负载。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 909,
+      "markers": {
+        "LP_CHARGED_AE2": 13,
+        "LP_CLEAN_DEPOT": 12,
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_CUBE_EMPTY": 1,
+        "LP_EMPTY_DEPOT": 12,
+        "LP_FRESH_SHEET": 12,
+        "LP_HOPPER_DELIVERY": 1,
+        "LP_INDUSTRY_OK": 1,
+        "LP_LOOPBACK_767": 13,
+        "LP_MEK_WATER_6000": 13,
+        "LP_NO_EXTRA_SHEET": 12,
+        "LP_NO_PUMP_FLOW": 1,
+        "LP_PERSISTED": 1,
+        "LP_PREVIOUS_SHEET": 12,
+        "LP_SOAK_PASS": 1,
+        "LP_SOURCE_DRAINED": 13,
+        "LP_TANK_EMPTY": 1,
+        "LP_UNPOWERED_AE2": 1
+      },
+      "sha256": "184c3b90b2835edcf8ad7199d9f2562a6071f3fc9b8b50f38f7ca636e5bef3dd",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 516 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=9 active=9 scan=1420 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=9 active=9 scan=1420 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 7533 ms",
+        "[LayerPort] exit after 107301 ms, inspected=8864 modified=549 transform=2788.86 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:55:45] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:55:45] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[07:55:45] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[07:55:45] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 371,
+      "markers": {
+        "LP_CHARGED_AE2": 2,
+        "LP_CLEAN_DEPOT": 2,
+        "LP_EMPTY_DEPOT": 2,
+        "LP_FRESH_SHEET": 2,
+        "LP_LOOPBACK_767": 2,
+        "LP_MEK_WATER_6000": 2,
+        "LP_NO_EXTRA_SHEET": 2,
+        "LP_PERSISTED": 1,
+        "LP_PREVIOUS_SHEET": 2,
+        "LP_SOAK_PASS": 1,
+        "LP_SOURCE_DRAINED": 2
+      },
+      "sha256": "8c2a8ac778713f7d9120ecb5c69d3adcee08c621b4a7169ae291febeebb6edee",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 563 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=9 active=9 scan=1486 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=9 active=9 scan=1486 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 7190 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0",
+        "[LayerPort] exit after 49366 ms, inspected=8833 modified=549 transform=2773.22 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:57:33] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:57:33] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[07:57:33] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[07:57:33] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    }
+  },
+  "natural": false,
+  "observations": {
+    "endurance-0": {
+      "natural_seconds_per_round": 0,
+      "requested": 12,
+      "rounds": [
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 13146,
+            "level_sha256": "b09d696764256348084b82c0d2388754584dda6bc88d73f17c97c9f98b953615",
+            "press_rpm": 128.0,
+            "region_sha256": "4dedce21aef1cde0153be9c6f1d51f69760ca830c13103094f4f50a68952fa6c",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 11.219,
+          "game_time": 13132,
+          "index": 0,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.318,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 84.672,
+            "peak_rss_mib": 1152.1,
+            "rss_mib": 1146.7
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 5468,
+            "wall_s": 2.282
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 25337,
+            "level_sha256": "5d11e6e4fe29157cd22864baf42c4fc8c7697c39cdd05f33978f55c064d2f5f8",
+            "press_rpm": 128.0,
+            "region_sha256": "17c483a542c2be3ac51fd627a11b7d826a05dea493d164097f2eda7fa76bf90a",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 16.812,
+          "game_time": 25322,
+          "index": 1,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.788,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 92.922,
+            "peak_rss_mib": 1186.6,
+            "rss_mib": 1181.1
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 8160,
+            "wall_s": 1.562
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 37536,
+            "level_sha256": "c36821eca0ee17482f5cb246e47b227d9671cc81e0f26423ad6b97ca41c6d159",
+            "press_rpm": 128.0,
+            "region_sha256": "c15f895d158795592805b92aff34037be3d076133c97409ff60c5cecea469d40",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 22.391,
+          "game_time": 37521,
+          "index": 2,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.607,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 99.078,
+            "peak_rss_mib": 1195.1,
+            "rss_mib": 1195.1
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 15922,
+            "wall_s": 0.86
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 49736,
+            "level_sha256": "1f9a1a9000317aa8379f41a3cca1f98f7cc31f7fdb0d1e6397e1e5ec6b914bfb",
+            "press_rpm": 128.0,
+            "region_sha256": "d00543ba0b816f3b268c0f321cd4bc9716f6d2d1e96567836a7b50f4a725ac9a",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 27.75,
+          "game_time": 49721,
+          "index": 3,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.382,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 104.922,
+            "peak_rss_mib": 1292.8,
+            "rss_mib": 1292.8
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 17394,
+            "wall_s": 0.796
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 61932,
+            "level_sha256": "4d567e0bbf7bf78c5a740cc2c30b5ae4762801b1a327a3ff22c39c574a75096b",
+            "press_rpm": 128.0,
+            "region_sha256": "3f9f812e73c0d76e57a4ad2bf56a09a3ffc1c50b28c409c469473519cef433e2",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 32.5,
+          "game_time": 61919,
+          "index": 4,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.355,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 109.672,
+            "peak_rss_mib": 1300.5,
+            "rss_mib": 1300.5
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 17601,
+            "wall_s": 0.797
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 74132,
+            "level_sha256": "93bc9332fa1564e5cfc0783ccbf805e8e78695740c6503b6a9b3d91b17ac1ee7",
+            "press_rpm": 128.0,
+            "region_sha256": "d03af71e9444b4aea8e05ec197d3ab8df976668ded382a6fb9dff19c98cbb003",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 37.422,
+          "game_time": 74117,
+          "index": 5,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.367,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 114.141,
+            "peak_rss_mib": 1301.8,
+            "rss_mib": 1301.8
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 16586,
+            "wall_s": 0.828
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 86323,
+            "level_sha256": "9176893a6005682326993d6ff8facbc12fd09a159d0af2061fd035b4c2a3a20b",
+            "press_rpm": 128.0,
+            "region_sha256": "c2e3e364bce5cf33048692094e94c92b690592977e7428c0d435d034629c8a3d",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 42.5,
+          "game_time": 86312,
+          "index": 6,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.405,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 118.734,
+            "peak_rss_mib": 1317.4,
+            "rss_mib": 1317.4
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 14715,
+            "wall_s": 0.86
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 98523,
+            "level_sha256": "5ac168e4ca860d326d6ceb31b530f660958aa870ac3feaac7b8e42d91b58fcbe",
+            "press_rpm": 128.0,
+            "region_sha256": "a6447217701c577dffd17f3913f520704e08ff7d7d6c321caef02717ceaa51c6",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 47.281,
+          "game_time": 98508,
+          "index": 7,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.596,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 122.125,
+            "peak_rss_mib": 1317.7,
+            "rss_mib": 1307.1
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 19844,
+            "wall_s": 0.703
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 110721,
+            "level_sha256": "715688a92a7b1ed7c1cbf8e1452032e9a6c95d9fd0fbde090adb693036f7aea7",
+            "press_rpm": 128.0,
+            "region_sha256": "8f568e99d14a46a52f97c15675c0232c65c2424a8fb3c185b322ae7779b48f5f",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 52.891,
+          "game_time": 110707,
+          "index": 8,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.285,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 126.984,
+            "peak_rss_mib": 1317.7,
+            "rss_mib": 1311.9
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 20204,
+            "wall_s": 0.687
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 122917,
+            "level_sha256": "1216d6a940094c9a5b259a0d0ddb28a280dd2a98acbb2a7284246e90e42f21a6",
+            "press_rpm": 128.0,
+            "region_sha256": "35ad7dd163337d27481e7850c03ab99d0ba7d540adc66ef85961f85759e77c93",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 57.719,
+          "game_time": 122905,
+          "index": 9,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.917,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 131.453,
+            "peak_rss_mib": 1318.7,
+            "rss_mib": 1317.9
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 22609,
+            "wall_s": 0.641
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 135110,
+            "level_sha256": "0cf73bcb4dda3ee8eabc3ebf9187068a1cd4c5a65f1614822686715919c22537",
+            "press_rpm": 128.0,
+            "region_sha256": "dada17d5cb953b70bf6226b1226756a64ff54ae92575828b075917d2a2f66da3",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 63.391,
+          "game_time": 135097,
+          "index": 10,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.283,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 135.953,
+            "peak_rss_mib": 1354.9,
+            "rss_mib": 1347.3
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 21711,
+            "wall_s": 0.641
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 147302,
+            "level_sha256": "813b4fbb3e58bb70305452eef28b6392e4445b56c019df5b18f5a656eca4e3d1",
+            "press_rpm": 128.0,
+            "region_sha256": "61c36d840dd09d310608e421eda34f03e434d72842e23c3b70256b10f889d686",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 67.781,
+          "game_time": 147291,
+          "index": 11,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.432,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 140.109,
+            "peak_rss_mib": 1354.9,
+            "rss_mib": 1351.6
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 17114,
+            "wall_s": 0.796
+          }
+        }
+      ],
+      "sprint_per_round": 12000
+    },
+    "endurance-1": {
+      "natural_seconds_per_round": 0,
+      "requested": 2,
+      "rounds": [
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 159519,
+            "level_sha256": "6151cb8aaf41b4fd5051f50dd5688e4fe215e6936ed4136162e29cead949ff08",
+            "press_rpm": 128.0,
+            "region_sha256": "30f0c29a86e10e6f6df702ba147ab94d21dd757eed83b890cbc1a3a519ad8636",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 7.188,
+          "game_time": 159504,
+          "index": 0,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 1.344,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 78.594,
+            "peak_rss_mib": 1028.4,
+            "rss_mib": 1028.4
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 5574,
+            "wall_s": 2.281
+          }
+        },
+        {
+          "disk": {
+            "ae_power": 1600.0,
+            "block_entities": 18,
+            "charged": {
+              "count": 1,
+              "id": "ae2:charged_certus_quartz_crystal"
+            },
+            "data_version": 3955,
+            "delivered": {
+              "amount": 6000,
+              "id": "minecraft:water"
+            },
+            "joules": 4000000,
+            "last_update": 171715,
+            "level_sha256": "4bec8033975145d955990a96eeeddeab6c4b75fbe1653e0c7611c6225f37560e",
+            "press_rpm": 128.0,
+            "region_sha256": "683d00a1459df904092168c4fe121acd6546397e25d3544fec8fe4925e48e098",
+            "sheet": {
+              "count": 1,
+              "id": "create:iron_sheet"
+            }
+          },
+          "elapsed_s": 13.125,
+          "game_time": 171700,
+          "index": 1,
+          "industry": {
+            "ae_power": 1600.0,
+            "cube_j": 4000000,
+            "pump_rpm": -128.0,
+            "water_mb": 6000
+          },
+          "loopback": {
+            "ping_ms": 0.644,
+            "players": 0,
+            "version": {
+              "name": "1.21.1",
+              "protocol": 767
+            }
+          },
+          "process": {
+            "cpu_s": 87.25,
+            "peak_rss_mib": 1088.0,
+            "rss_mib": 1088.0
+          },
+          "reload": {
+            "advancements": 3043,
+            "recipes": 5094
+          },
+          "rotation": {
+            "3 72 3": 128.0,
+            "4 72 3": 128.0,
+            "5 72 3": 128.0,
+            "6 72 3": 128.0,
+            "6 72 4": -128.0,
+            "7 72 4": -128.0
+          },
+          "sprint": {
+            "ticks": 12000,
+            "tps": 8825,
+            "wall_s": 1.485
+          }
+        }
+      ],
+      "sprint_per_round": 12000
+    },
+    "industry-0": {
+      "ae_power": 1600.0,
+      "cube_j": 144650,
+      "disconnected_j": 145100,
+      "pump_rpm": -128.0,
+      "resumed_j": 172550,
+      "water_mb": 6000
+    },
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 44280,
+      "initial_fe": 4320,
+      "paused_fe": 34920,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 34740,
+      "stress": 9216.0
+    },
+    "status-0": {
+      "ping_ms": 0.432,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.644,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "ae_power": 1600.0,
+      "block_entities": 18,
+      "charged": {
+        "count": 1,
+        "id": "ae2:charged_certus_quartz_crystal"
+      },
+      "data_version": 3955,
+      "delivered": {
+        "amount": 6000,
+        "id": "minecraft:water"
+      },
+      "joules": 4000000,
+      "last_update": 147302,
+      "level_sha256": "ca5a362a2bba94918515283fcf41c09b0675a912fd0f778155513b97f27e7430",
+      "press_rpm": 128.0,
+      "region_sha256": "0444162533f7503fe382588c43dd9f1e61980de1132899020360b34de20ba38c",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 9,
+    "digest": "c0b40b94136cb24a802e314e4ea37177773b2a15268031068ba6c9ab9fc5ddf5",
+    "discoveryMs": 1486,
+    "errors": [],
+    "order": [
+      "ae2",
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "guideme",
+      "mekanism",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "20fe57e9a8adb9057ac2630578ce3ad1214d51159599995fc3fef683255acaf4",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "endurance.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "ca5a362a2bba94918515283fcf41c09b0675a912fd0f778155513b97f27e7430",
+      "ready_s": 36.579,
+      "total_s": 108.094
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "bcb5572c6b0450554b1fd01b87d1f9e024c72325f76f9958e5cb67aec0264035",
+      "ready_s": 36.015,
+      "total_s": 50.328
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "14 次重载，逐轮冲压、液体和电量检查、保存后解码区块、本机状态、重启。每轮加速 12000 刻。",
+  "source_trial_sha256": "4d038e7e2d36e969e17be0936bd5e39a687c2740308a6f9a049e947d096883f9",
+  "status": "passed",
+  "target": "1.21.1"
+}

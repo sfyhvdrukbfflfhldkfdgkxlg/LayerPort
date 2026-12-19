@@ -1,0 +1,254 @@
+{
+  "id": "transmission-20-retest",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 21,
+  "limitations": "区块加载范围与网络注册修正后，两轮重测无线传动、物品和流体，核查存档。",
+  "loader_sha256": "38f4cfaf7c434556d6a14160aa0c2e45b7eeca8d8b53a2c8d7d20ebd685dab45",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 260,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_WIRELESS_POWER": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 1
+      },
+      "sha256": "a7959fd1a65688336ea98adcde9d9bc167003b54ef84e4b2699774556c3c2036",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 485 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=761 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=761 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6357 ms",
+        "[LayerPort] mixin audit applications=46 unvisited=0",
+        "[LayerPort] exit after 34140 ms, inspected=6548 modified=506 transform=2151.90 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[13:08:09] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[13:08:09] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[13:08:09] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 221,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 2,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_RESIDUAL_WATER": 1,
+        "LP_ONLY_NINE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSFERRED_6000": 1,
+        "LP_TRANSFERRED_NINE": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 2
+      },
+      "sha256": "feda7e4cc4133105ed13a264307f8ff97e732fae1ff426041f85fd310471c744",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 489 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=593 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=593 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5862 ms",
+        "[LayerPort] mixin audit applications=46 unvisited=0",
+        "[LayerPort] exit after 28401 ms, inspected=6496 modified=505 transform=2012.29 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[13:08:43] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[13:08:44] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[13:08:44] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.256,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.444,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "transmission-0": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          9,
+          0,
+          0
+        ],
+        "network_sha256": "3617786ab200a27dbb415ec5d3f523edf3219e1db96fa96ec924c108d675c0b2",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "ade20b3d22aa4358c5489f4c68600acae8718ce97fd395f900fa0f0374e17043",
+        "water_mb": [
+          5000,
+          1000,
+          0
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 0,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 0
+    },
+    "transmission-1": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "network_sha256": "178bfbac14e35b329a2d70727ba30dc173bce9c0feb28c8eae4365a4b6b0fb57",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "5e09c11ce0a14b886805c87bc365337a2155c8e9c268acf1320c5483011f89b1",
+        "water_mb": [
+          0,
+          0,
+          6000
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 9,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 6000
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "2644a2439ce686dfac60e3ddfb559dacff8da73c55718b7503b789d6f9b8e2e0",
+    "discoveryMs": 593,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "bdcccb09a3c5b227bc4ace3af3e5da150fe94f00ed13a4d4aee4c3559495630d",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "transmission.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b2c55fbee3f009599db6ebe2e41e639f3eae1dd9b3b0c4385a9509e98e51839d",
+      "ready_s": 27.703,
+      "total_s": 34.875
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7f743d57428808827c1e71a12b3b1fbe65b43794061a941aafe979d1c971b54b",
+      "ready_s": 25.766,
+      "total_s": 29.094
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "1.20.1 Forge 末影传输跨 128 格带动 128 RPM 冲压机。断开与恢复传动，重启取出 9 张铁板和 6,000 mB 水，异频道隔离。",
+  "source_trial_sha256": "4bdf7144487914c05fc13e686a21368266708718a05eaa8e0d396bd3451a9198",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,193 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=47",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=18a73d7d674c3291f8879bf798930d1eeb0e46cd21b1a0f57e84c8ab629efa14",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-50 y=68 z=75",
+    "FRAME running tick=28 854x480 colors=4096 delta=102188 sha256=7981654aaf2c47400bdcbcd16d9374f904516a751b83210281bb410410840752",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=37 854x480 colors=4096 delta=24452 sha256=cba153f71e58378a42d466bc1810c085411bda2aea99ddbf1929657b0410f4b0",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=46 854x480 colors=4096 delta=44508 sha256=24e4d7b5ad7da8393d359b55cb68efe7eeeee89b03dadc933a1c247e0e02af30",
+    "FRAME sheet tick=69 854x480 colors=4096 delta=61176 sha256=b493ecb6b78f610f0f5c6e2e827a7d18c201909923134453ffc5faaefaf20e29",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=93 854x480 colors=4096 delta=63179 sha256=97ca7aebb6c03ee8a8bca84b8ce2dc61d2c4572894b1d5f0c91a3e79ec3e95f7",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "FRAME restored tick=113 854x480 colors=4096 delta=58290 sha256=f88e887723d471c0a49118e1584e8018f3bb60f9e39006afb2968f0a37f2918d",
+    "RESULT rpm=128 frames=113 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "live-sodium",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "014bd6cda82d53b5efeff41a5c24df9559d7c487a2ef7ac094cc4f1e0d70e4c9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.8.15-neoforge",
+      "detected_id": "embedded-2cb5842101f43d21ebea",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "sodiumN",
+      "name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "npJ9iftz",
+      "role": "original",
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "由测试模组放置输入，未操作外部账户和多人服务器。七帧仅保留统计和散列。激活 Sodium 的显卡初始化和 Intel 驱动兼容措施。该轮未单独读取可见区块计数。",
+  "loader_sha256": "0df0fcc431264145ba39d2671873e719d9cf24b35ee371638a6361a6176c917f",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 463,
+      "markers": {},
+      "sha256": "3e32ae7757020e6b6717aac963892eddb9bc99be1f935932ccbfaf15e3199a04",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 211 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=11 active=11 scan=734 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, fabric_api_base, fabric_block_view_api_v2, fabric_renderer_api_v1, fabric_rendering_data_attachment_v1, flywheel, ponder, create, layerport_menutest, sodium]",
+        "[LayerPort] linked 1.21.1/client archives=11 active=11 scan=734 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6077 ms",
+        "[LayerPort] mixin audit applications=205 unvisited=0",
+        "[LayerPort] exit after 79957 ms, inspected=10186 modified=744 transform=4401.38 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:59:14] [main/WARN] [Sodium-Workarounds/]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [INTEL_FRAMEBUFFER_BLIT_CRASH_WHEN_UNFOCUSED, INTEL_DEPTH_BUFFER_COMPARISON_UNRELIABLE]",
+        "[23:59:14] [main/WARN] [Sodium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.",
+        "[23:59:14] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:59:15] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "warnings": 8
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "026d60dd5836c5ed034b8cdb255cda70038ef6454a8c17d0c1bdf8276ad4191a",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 194
+    },
+    "machine": {
+      "depot": [
+        -50,
+        68,
+        75
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "86033fede47907b5ea96164176d0f17a7db7336ea1048ed2b478dc2e1f42a87d",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 11,
+    "digest": "805418321f20327ed2b105c8b9a44e4e09799de640ccb5997940139105f29b6d",
+    "discoveryMs": 734,
+    "errors": [],
+    "order": [
+      "embedded-2cb5842101f43d21ebea",
+      "embedded-510f4041c41739f1d8ea",
+      "fabric_api_base",
+      "fabric_block_view_api_v2",
+      "fabric_renderer_api_v1",
+      "fabric_rendering_data_attachment_v1",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest",
+      "sodium"
+    ],
+    "sha256": "99715f90781f71c1be29ef2ceaa5470e84cd89c989bca79d9468590b9eb8d761",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "embedded-2cb5842101f43d21ebea FMLModType LIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "新建单人试玩世界，内置服务端在空气中放置机械动力装置并投入一个铁锭。核对客户端复制的物品、压头运动、Flywheel、断轴停转、恢复、退出与落盘区块。",
+  "source_trial_sha256": "b56f0fef41073c1866ed712247b8df8ba6a63e3baef7ed47f163218ecfd09381",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

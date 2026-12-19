@@ -1,0 +1,96 @@
+{
+  "errors": [],
+  "events": [],
+  "exit": 4294967295,
+  "id": "menu-bootstrap-before-fix",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "2eb002222c9abfe56f0cb2d2a1859a4e93fd2ab6d5958549fdd4659d4e7ba9de"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-menu",
+  "limitations": "历史失败。启动器没有调用上游窗口提供器的初始化方法，导致 BackgroundWaiter 的进度回调为空。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.nio.file.NoSuchFileException: <local-path>",
+        "java.nio.file.NoSuchFileException: <local-path>",
+        "java.lang.IllegalStateException: Rendersystem called from wrong thread",
+        "java.lang.NullPointerException: Cannot invoke \"java.lang.Runnable.run()\" because \"tick\" is null"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 336,
+      "markers": {},
+      "sha256": "89bb808ce41af6dd5e1db89a493198778f5a3503f155d3fc765f595e487041c3",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 280 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=5 active=5 scan=1049 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=5 active=5 scan=1049 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 7403 ms",
+        "[LayerPort] mixin audit applications=30 unvisited=0",
+        "[LayerPort] exit after 13134 ms, inspected=859 modified=59 transform=2448.27 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:30:16] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:30:16] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:30:16] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[08:30:20] [main/WARN] [minecraft/SystemReport]: Failed retrieving storage space for org.lwjgl.system.SharedLibraryExtractPath"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "aec0c0505ff095a807555687c819b90e4b673c1ebd19f015a5e616f192ba25e2",
+    "discoveryMs": 1049,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "4cc2688090a474113e926df38154922d0e9117846b66abdc2e66e9609ab25b5f",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "实际客户端主入口的首次隔离菜单试验。",
+  "source_trial_sha256": "658b6ddb33531196cd09c0f035347ba6dc499e93de85c2cc1c9189eb9fb905fb",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": []
+}

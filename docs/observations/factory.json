@@ -1,0 +1,346 @@
+{
+  "id": "factory",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    }
+  ],
+  "java": 21,
+  "limitations": "命令给源罐加水并配置能量立方端口。只覆盖所列生产线，未验证完整 ME 网络或所有设备。",
+  "loader_sha256": "42be41dab4b4a07f2ee73ddf450be5027555413fe2fdce949e7eaa65b52a0f10",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 392,
+      "markers": {
+        "LP_CHARGED_AE2": 1,
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_CUBE_EMPTY": 1,
+        "LP_HOPPER_DELIVERY": 1,
+        "LP_INDUSTRY_OK": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_MEK_WATER_6000": 1,
+        "LP_NO_PUMP_FLOW": 1,
+        "LP_PERSISTED": 1,
+        "LP_SOURCE_DRAINED": 1,
+        "LP_TANK_EMPTY": 1,
+        "LP_UNPOWERED_AE2": 1
+      },
+      "sha256": "78b7986f611af0ba7fdf0a7b7a8e3176fc4f54817d59543b63f815666ba956b5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 511 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=9 active=9 scan=1852 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=9 active=9 scan=1852 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 7576 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0",
+        "[LayerPort] exit after 40977 ms, inspected=8855 modified=549 transform=2483.22 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:31:19] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:31:19] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[23:31:19] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[23:31:19] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 349,
+      "markers": {
+        "LP_CHARGED_AE2": 1,
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_INDUSTRY_OK": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_MEK_WATER_6000": 1,
+        "LP_PERSISTED": 1,
+        "LP_SOURCE_DRAINED": 1
+      },
+      "sha256": "b484ffc9ec526ea44bbd2bb89ffa71c536e71290b1960f644fcbf20de0163804",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 498 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=9 active=9 scan=1795 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=9 active=9 scan=1795 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 7500 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0",
+        "[LayerPort] exit after 36226 ms, inspected=8797 modified=549 transform=2508.55 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:32:00] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:32:00] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[23:32:00] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[23:32:00] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    }
+  },
+  "natural": false,
+  "observations": {
+    "industry-0": {
+      "ae_power": 1600.0,
+      "cube_j": 144650,
+      "disconnected_j": 145100,
+      "pump_rpm": -128.0,
+      "resumed_j": 172550,
+      "water_mb": 6000
+    },
+    "industry-1": {
+      "ae_power": 1600.0,
+      "cube_j": 264350,
+      "disconnected_j": 264800,
+      "pump_rpm": -128.0,
+      "resumed_j": 291800,
+      "water_mb": 6000
+    },
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 44640,
+      "initial_fe": 4320,
+      "paused_fe": 35460,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 35280,
+      "stress": 9216.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 168120,
+      "paused_fe": 159300,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 159120,
+      "stress": 9216.0
+    },
+    "status-0": {
+      "ping_ms": 1.188,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.022,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "ae_power": 1600.0,
+      "block_entities": 18,
+      "charged": {
+        "count": 1,
+        "id": "ae2:charged_certus_quartz_crystal"
+      },
+      "data_version": 3955,
+      "delivered": {
+        "amount": 6000,
+        "id": "minecraft:water"
+      },
+      "joules": 293150,
+      "last_update": 1311,
+      "level_sha256": "502b959cb6f67304eb5eb8ca493737708edf6a4d6a77f0678cdcefb94e305721",
+      "press_rpm": 128.0,
+      "region_sha256": "8b75ca442b512195b93fe009b45cea81afd46eb6bb2fd4239d7d52a79526fa92",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 9,
+    "digest": "c0b40b94136cb24a802e314e4ea37177773b2a15268031068ba6c9ab9fc5ddf5",
+    "discoveryMs": 1795,
+    "errors": [],
+    "order": [
+      "ae2",
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "guideme",
+      "mekanism",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "aac26f2e9f60e1cd7c068827d9e31015f0c6da07fcd8f956154eec48bb24fff2",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "industry.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "caa8dcb2376cc3140cca8c9c080855209e8ab4fe626bdd45a41a9d3549a3a22b",
+      "ready_s": 34.125,
+      "total_s": 41.656
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "502b959cb6f67304eb5eb8ca493737708edf6a4d6a77f0678cdcefb94e305721",
+      "ready_s": 33.25,
+      "total_s": 36.891
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "包括传动与冲压。机械泵向通用机械转移 6000 mB 水，交流发电机经能量立方向 AE2 充能器供电，漏斗投入赛特斯石英水晶并取得充能结果。",
+  "source_trial_sha256": "edd661449742b6a5cfd95c5ec1fe2e31ebfb9177ec859864adab42407c053709",
+  "status": "passed",
+  "target": "1.21.1"
+}

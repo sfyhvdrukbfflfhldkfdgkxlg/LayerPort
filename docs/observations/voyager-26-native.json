@@ -1,0 +1,233 @@
+{
+  "id": "voyager-26-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.1.1-neoforge-26.4",
+      "key": "msl26",
+      "name": "MoogsStructureLib-neoforge-26.4-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "flqDXUSp",
+      "role": "original",
+      "sha256": "634be424a788f7c9316887ef13d815a5d5604e0f9e2267adbf0de37899ad03f0"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    }
+  ],
+  "java": 25,
+  "limitations": "原生 NeoForge 对照。与 1.21.1 采用相同 MVS 原包和不同版本的结构库。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        4378
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 105,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "0cab974a6afdf91a8f3e6d94930510f8074b3128798110d94e89729ce2e193a0",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[00:49:36] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[00:49:57] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4378ms or 87 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 105,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "0c6ebfdcec2f54f2586168ebb3ab9b3d4b80e5552d7c3c2fc09f9700a8ff8ad1",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[00:50:04] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "locations-1": {
+      "mvs": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "mvs:small_tower_well",
+        "starts": {
+          "mvs:small_tower_well": {
+            "blocks": {
+              "matched": 34,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:dirt",
+                "minecraft:grass_block",
+                "minecraft:grindstone",
+                "minecraft:iron_chain",
+                "minecraft:lever",
+                "minecraft:oak_fence_gate",
+                "minecraft:oak_log",
+                "minecraft:spruce_fence",
+                "minecraft:spruce_slab",
+                "minecraft:spruce_stairs",
+                "minecraft:spruce_trapdoor",
+                "minecraft:spruce_wall_sign",
+                "minecraft:stone_brick_wall",
+                "minecraft:stone_bricks",
+                "minecraft:water"
+              ]
+            },
+            "bounds": [
+              -545,
+              100,
+              -595,
+              -543,
+              106,
+              -590
+            ],
+            "first": "mvs:1_21_9/small_tower_well",
+            "layout_sha256": "3207730487edb8f81d6a5bfcbd7a3ec4524a438af765092a9db7f1dedbf743bc",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": -544,
+        "y": null,
+        "z": -592
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.589,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.255,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "probe": "terrain_versions.voyager",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "54f546fd5f796da5d64f8b1a4d094472b480320521f2c383b16b357bca815882",
+      "ready_s": 18.89,
+      "total_s": 27.359
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "63b5303c35331da1478eb59c48a2067fabd7dcc6280256adb5d1dbac1d720682",
+      "ready_s": 16.687,
+      "total_s": 20.844
+    }
+  ],
+  "runtime": "neo26",
+  "scope": "自然生成并定位水井，读取方块与结构存档，重启复核。",
+  "source_trial_sha256": "e1051da22c60ac28e71cb4fdd75c486122b39cc11998a73044d6f86a9d211f88",
+  "status": "passed",
+  "target": "26.4"
+}

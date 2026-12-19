@@ -1,0 +1,96 @@
+{
+  "id": "terralith-boot",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 21,
+  "limitations": "仅启动与保存测试。",
+  "loader_sha256": "23c880f2de1870e3f7904185072607e9c94404a151656ad9e2402ae4b4578d58",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 110,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "cc51ea02f9eb78c0a729455a9659a3f16982e43a8de7ae2896aa9a9197a20ed3",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 475 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=170 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=170 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3908 ms",
+        "[LayerPort] exit after 64053 ms, inspected=4774 modified=248 transform=1028.43 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[00:25:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected minecraft:axolotl that was registered with AXOLOTLS mob category but was added under UNDERGROUND_WATER_CREATURE mob category for terralith:alpha_islands biome! Mobs should be added to biomes under the same mob category that the mob was registered as to prevent mob cap spawning issues.",
+        "[00:25:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected minecraft:ocelot that was registered with CREATURE mob category but was added under MONSTER mob category for terralith:amethyst_canyon biome! Mobs should be added to biomes under the same mob category that the mob was registered as to prevent mob cap spawning issues.",
+        "[00:25:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected minecraft:ocelot that was registered with CREATURE mob category but was added under MONSTER mob category for terralith:amethyst_rainforest biome! Mobs should be added to biomes under the same mob category that the mob was registered as to prevent mob cap spawning issues.",
+        "[00:25:06] [Server thread/WARN] [ne.ne.ne.se.ServerLifecycleHooks/]: Detected minecraft:axolotl that was registered with AXOLOTLS mob category but was added under UNDERGROUND_WATER_CREATURE mob category for terralith:fractured_savanna biome! Mobs should be added to biomes under the same mob category that the mob was registered as to prevent mob cap spawning issues."
+      ],
+      "warnings": 7
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "fc008ea857acb86345e3c8fafa55682af0cef74d02bd8f6e4ab59eb49716d618",
+    "discoveryMs": 170,
+    "errors": [],
+    "order": [
+      "terralith"
+    ],
+    "sha256": "324dfdc6699a299f5613418742f256831604f433084347f0b5729e2a05f18495",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "38ac0a2856e4cd7f445619498b114a28f05de17b40efdcedad902b50d6429e50",
+      "ready_s": 61.11,
+      "total_s": 64.703
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "cae7c2f1b90fc836fce27c637b6f78bf217f66d5735d56e1e1380524c6574cc5",
+  "status": "passed",
+  "target": "1.21.1"
+}

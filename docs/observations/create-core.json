@@ -1,0 +1,93 @@
+{
+  "id": "create-core",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 21,
+  "limitations": "缺少游戏 API、注册和混合配方序列化器。可选 API 路径另测。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalArgumentException: AT 规则未匹配 create/META-INF/accesstransformer.cfg:22 czd.recipes",
+        "java.io.IOException: create-1.21.1-6.0.10.jar!data/create/recipe/mixing/lava_from_cobble.json 未移植的配方序列化器 create:mixing",
+        "Caused by: java.lang.IllegalArgumentException: 未移植的配方序列化器 create:mixing",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 142,
+      "markers": {},
+      "sha256": "3d97b1735ca109059045df1bc3a5d382521f15bee4ce54711b1b75f27fb29d0c",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 595 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=4 active=4 scan=675 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 4,
+    "digest": "53fc1c0ae0cafe2ed1890c5046dd57c7a3db5022469be73beb4d0cf6bddafd1f",
+    "discoveryMs": 675,
+    "errors": [
+      "访问规则准备失败 java.lang.IllegalArgumentException: AT 规则未匹配 create/META-INF/accesstransformer.cfg:22 czd.recipes",
+      "create 资源转换 create-1.21.1-6.0.10.jar 失败 java.io.IOException: create-1.21.1-6.0.10.jar!data/create/recipe/mixing/lava_from_cobble.json 未移植的配方序列化器 create:mixing",
+      "create 缺成员 io/layerport/Registers$Deferred.create(Ljz;Ljava/lang/String;)Lio/layerport/Registers$Deferred; ← com/simibubi/create/AllAttachmentTypes.<clinit>",
+      "create 缺成员 io/layerport/Registers$Holder.getKey()Lakq; ← com/simibubi/create/AllCreativeModeTabs.lambda$static$3",
+      "create 缺成员 io/layerport/Registers$Deferred.createDataComponents(Lakq;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister$DataComponents; ← com/simibubi/create/AllDataComponents.<clinit>",
+      "create 缺成员 io/layerport/Registers$Deferred.create(Ljz;Ljava/lang/String;)Lio/layerport/Registers$Deferred; ← com/simibubi/create/AllRecipeTypes$Registers.<clinit>",
+      "create 缺成员 io/layerport/Registers$Registration.register(Lakq;Ljava/util/function/Consumer;)V ← com/simibubi/create/AllSoundEvents.register",
+      "create 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← com/simibubi/create/AllSoundEvents$CustomSoundEntry.prepare",
+      "create 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← com/simibubi/create/AllSoundEvents$WrappedSoundEntry.prepare",
+      "create 缺成员 io/layerport/Registers$Registration.getRegistry()Ljz; ← com/simibubi/create/Create.onRegister",
+      "create 缺成员 io/layerport/Loading.getModFileById(Ljava/lang/String;)Lnet/neoforged/fml/loading/moddiscovery/ModFileInfo; ← com/simibubi/create/compat/Mods.<init>",
+      "create 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← com/simibubi/create/content/logistics/item/filter/attribute/attributes/AddedByAttribute.getTranslationParameters"
+    ],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "87b1f41e2f3261a77bb720abdf5312bb4149259a4f821d0dbe86fd1dcd171e2e",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! 访问规则准备失败 java.lang.IllegalArgumentException: AT 规则未匹配 create/META-INF/accesstransformer.cfg:22 czd.recipes\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layer",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.21.1 纯核心尝试加载 Create。",
+  "source_trial_sha256": "bb82712b4e504eefa9803431f914f31058f7130bf324ae692a3860a148d3e9f1",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "create-early-before-fix",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.1-1.21.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_version": "2.1.1-1.21.1",
+      "key": "ender",
+      "name": "createendertransmission-2.1.1-1.21.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "eI9pk5JC",
+      "role": "original",
+      "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。旧扫描器拒绝声明 [1.21,1.21.1) 的模块。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 20,
+      "markers": {},
+      "sha256": "c6bd5259187a608dab42d706828ef9f2780e6aa9481c5c7c76cee45ee2034dab",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 516 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "1358409d537173874997f5a7c2212c2118f513e30e93470e7757e08949ab8e99",
+    "discoveryMs": 653,
+    "errors": [
+      "createendertransmission 无法在已收录版本内满足游戏约束 [1.21,1.21.1)，编译线索 null",
+      "createendertransmission 必需依赖 neoforge [21.1.125,)，未找到",
+      "createendertransmission 必需依赖 minecraft [1.21,1.21.1)，未找到"
+    ],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "7e528dc649f7beec0eee03b925f5b743d1f291e9f31c606c065ef3fee7190c7d",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! createendertransmission 必需依赖 minecraft [1.21,1.21.1)，未找到\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.Plan.scan(Plan.java:186)\n\tat io.layerport.Mai",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "1.21.1 的上游版本矩阵接入前，机械动力与末影传输共存检查。",
+  "source_trial_sha256": "2b601bb14ccbceccfc8c63f1b4f591f3fd0ab9c5f12100caa6e70ef819799241",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,225 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "RENDER world chunks=16 iris=true shader=false marks=0 heads=0",
+    "FRAME world tick=0 854x480 colors=2069 delta=0 sha256=84203aa81dbf3e501b3d5c8c9787e415b91f05e353958ea8946a5dd42e3962ca",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-55 y=65 z=58",
+    "RENDER running chunks=15 iris=true shader=false marks=0 heads=0",
+    "FRAME running tick=27 854x480 colors=4096 delta=102453 sha256=a5665df40db538d5cb5ecc4aa275e813b72e37c3b3c2298b3923b01cd856cd30",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "RENDER ingot chunks=15 iris=true shader=false marks=0 heads=0",
+    "FRAME ingot tick=32 854x480 colors=4096 delta=49352 sha256=b05a5ee4668cabeecb0d6ef3e6f4f79b941f3ca36312f7f5be1c842839a75bcd",
+    "RENDER stroke chunks=15 iris=true shader=false marks=0 heads=0",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=38 854x480 colors=4096 delta=34821 sha256=b673dd20d755a0ec7f0700d52a6ffee3479b1117a0b062e4b6598f4264f475a6",
+    "RENDER sheet chunks=15 iris=true shader=false marks=0 heads=0",
+    "FRAME sheet tick=55 854x480 colors=4096 delta=58700 sha256=7fa1141ba88cc97af701e8ec764f1e400116d669dea370d837262191a4eeae47",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "RENDER stopped chunks=15 iris=true shader=false marks=0 heads=0",
+    "FRAME stopped tick=79 854x480 colors=4096 delta=78020 sha256=f172a5773c342e319d8fb842af2e6b7f636dbce7e481a524960da607bcb1d5d4",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "RENDER restored chunks=15 iris=true shader=false marks=0 heads=0",
+    "FRAME restored tick=103 854x480 colors=4096 delta=60381 sha256=8db81ed0ad0251ea705424abb12d56dce6793371063b30ac4d79fa2c823c32e0",
+    "RESULT rpm=128 frames=103 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "live-iris-beta",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.8.14-beta.1+1.21.1-neoforge",
+      "detected_id": "iris",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.8.14-beta.1+mc1.21.1",
+      "key": "irisN",
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "project": "Iris Shaders",
+      "release": "KduFYu4t",
+      "role": "original",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "e26a77a5298b0927f4f95d194c244928acb070222a980ea8761296146ab16074"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.8.13-neoforge",
+      "detected_id": "embedded-575d187b15328d7bddd8",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "sodiumI",
+      "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "uMOpc5uV",
+      "role": "original",
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "由测试模组放置输入，未操作外部账户和多人服务器。七帧仅保留统计和散列。Iris 测试版与对应的 Sodium 0.8.13。未启用光影包，检查可见区块和未绘制识别条纹。",
+  "loader_sha256": "0df0fcc431264145ba39d2671873e719d9cf24b35ee371638a6361a6176c917f",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 872,
+      "markers": {},
+      "sha256": "1b19751db9698334de05691823f43e94e5e8257132324ef0b3b66aacd8cf91d2",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 206 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=18 active=14 scan=1003 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, fabric_api_base, fabric_block_view_api_v2, fabric_renderer_api_v1, fabric_rendering_data_attachment_v1, flywheel, iris, ponder, create, layerport_menutest, sodium]",
+        "[LayerPort] linked 1.21.1/client archives=18 active=14 scan=1003 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6108 ms",
+        "[LayerPort] exit after 78875 ms, inspected=10411 modified=794 transform=4911.73 ms",
+        "[LayerPort] mixin audit applications=350 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[00:02:12] [main/WARN] [Sodium-Workarounds/]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [INTEL_FRAMEBUFFER_BLIT_CRASH_WHEN_UNFOCUSED, INTEL_DEPTH_BUFFER_COMPARISON_UNRELIABLE]",
+        "[00:02:12] [main/WARN] [Sodium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.",
+        "[00:02:12] [mixin/WARN] Reference map 'iris.refmap.json' for mixins.iris.json could not be read. If this is a development environment you can ignore this message",
+        "[00:02:12] [mixin/WARN] Reference map 'iris.refmap.json' for mixins.iris.fantastic.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 29
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "be7ca8e2020464077ae0d2e1332612548a447ba4db3e6ea868e75e8511756629",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 201
+    },
+    "machine": {
+      "depot": [
+        -55,
+        65,
+        58
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "d4685a87c7e5e63a872ad6d54bbf9382763813ddef64ddec316db0b328df2e26",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 18,
+    "digest": "5a03734857f23c77c87a494d11a9f414235613c7dc9c2befb8b97de6a3d41646",
+    "discoveryMs": 1003,
+    "errors": [],
+    "order": [
+      "embedded-0d55650fb8e58dad25b7",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-575d187b15328d7bddd8",
+      "embedded-e47d785bff4d116bf522",
+      "fabric_api_base",
+      "fabric_block_view_api_v2",
+      "fabric_renderer_api_v1",
+      "fabric_rendering_data_attachment_v1",
+      "flywheel",
+      "iris",
+      "ponder",
+      "create",
+      "layerport_menutest",
+      "sodium"
+    ],
+    "sha256": "c61a84892e35863df862ccbe218c15ee61bbb90e5568b7c626a762fd8f265cc2",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "iris FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21,1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-575d187b15328d7bddd8 FMLModType LIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "新建单人试玩世界，内置服务端在空气中放置机械动力装置并投入一个铁锭。核对客户端复制的物品、压头运动、Flywheel、断轴停转、恢复、退出与落盘区块。",
+  "shaders": false,
+  "source_trial_sha256": "c43054d0e6d2b5085fb8d001e817e13bf46d5cee1851d893343c484ee3b72fa2",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

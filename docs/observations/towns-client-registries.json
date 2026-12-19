@@ -1,0 +1,156 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "towns-client-registries",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 21,
+  "kind": "client-registry-check",
+  "limitations": "未创建游戏窗口。对应一组特定的 Towns and Towers 和 Cristel Lib 原包。未测试可选的 Waystones 或 Cloth Config 集成。",
+  "loader_sha256": "89ee70be5bf421b046254f10385bdab313aa488a0047d41ec44f31f004eccb87",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 64,
+      "markers": {},
+      "sha256": "e6c106b471ba9bfbff12eaf04cb8ce002c74fd301be43a91d037d60d40ce439b",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 221 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=3 active=3 scan=233 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/client archives=3 active=3 scan=233 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=3 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 3,
+    "backports": {
+      "cristellib": {
+        "bytecode": 69,
+        "method": "archive26",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "原始 Java 25 类和两个 Mixin 配置转换到 Java 21，链接 21.1 资源包、模组查询、颜色与文本接口",
+          "26.4 -> 1.21.1 cristellib classes=96 mixins=2 convertedJson=0 originalTemplates=0",
+          "目标类路径预链接 96 个类，环境 client"
+        ],
+        "source": "26.4"
+      },
+      "embedded-7a71dd9c4ac20cea37ce": {
+        "bytecode": 52,
+        "method": "portableLibrary",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 *",
+          "解析父包声明的原版 Jankson 1.2.3，字节码可直接在 Java 21 执行"
+        ],
+        "source": "26.4"
+      },
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures26",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "将 26.4 结构、处理器、战利品和草丛分布转换为 1.21.1 数据格式，保留原始结构模板",
+          "26.4 -> 1.21.1 t_and_t classes=0 mixins=0 convertedJson=71 originalTemplates=837"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "33fa92bd59fa4a047fd169768e21e23c8af9c0bdafb554e6ef81e3d5887928e2",
+    "discoveryMs": 233,
+    "errors": [],
+    "order": [
+      "cristellib",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "t_and_t"
+    ],
+    "sha256": "a252a3da1c5251d7fa30c7be7dbc831683a6d685c77bd1cf72e79e2e41b0e150",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "registries": {
+    "BLOCK": "minecraft=1060",
+    "BLOCK_ENTITY_TYPE": "minecraft=44",
+    "ENTITY_TYPE": "minecraft=130",
+    "ITEM": "minecraft=1333",
+    "MENU": "minecraft=25",
+    "RECIPE_TYPE": "minecraft=7"
+  },
+  "runtime": "layerport121",
+  "scope": "客户端分发环境加载新版村庄和配置库，检查注册表。",
+  "source_trial_sha256": "e8721b11f30d8bbdec365a65be51cab7373f139583549db85ebfec528cc1e7de",
+  "status": "verified-registries",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

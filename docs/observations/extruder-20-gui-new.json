@@ -1,0 +1,193 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=02ed721be4611fa81be23ec4da7d37dda46cc689a7909a52c9c0c845767314aa",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-55 y=69 z=76",
+    "FRAME running tick=27 854x480 colors=4096 delta=102462 sha256=889670caa9fa98c26e532c4252f26dc64d9bb3611600ffa28dfc6d1456c9543b",
+    "CLIENT rpm=128 gear=-128 visuals=7",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=37 854x480 colors=4096 delta=35957 sha256=5ec9bd0a53c38c6643dd1e6ddbf7fe74fce086263a0e09f44df33912896cb125",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=46 854x480 colors=4096 delta=49905 sha256=575029c69b699e9fd1f98ba0a1595502f8cc779632ff069d431eb309b63fe200",
+    "FRAME sheet tick=69 854x480 colors=4096 delta=55428 sha256=3905c773b608f3d2197ec1fb90772addc5088d5f0ddb9c6140f1c3bd5450e001",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=92 854x480 colors=4096 delta=71381 sha256=bf70e4444c371bed14d8e3121e3da6d369f42765a6a0b106962689a7cb745cb3",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "EXTRUDER rpm=128 recipes=6 samples=113 min=0.0000 max=1.0000 item=minecraft:basalt",
+    "FRAME restored tick=115 854x480 colors=4096 delta=64119 sha256=d4f33a247daf0731e31705cf48dbabf88d15ed2a3976ff574f9375e344326f99",
+    "RESULT rpm=128 frames=115 peak=1.000 visuals=7"
+  ],
+  "exit": 0,
+  "id": "extruder-20-gui-new",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "6e270f7be1d393024e3c362a122f3fc300f52b95dd421538316762e44f0ceb60"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "原版试玩，未测试账户登录、远程联机或光影包。",
+  "loader_sha256": "030fe496cd80377b2e43be7b2fa018d5ec155761be1f4f03606e44a7c6593ac5",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 345,
+      "markers": {},
+      "sha256": "f803ec77ac300b0a409cab964e9cc49b72fa7ff025eed6ba436759da49ca75ae",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 197 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=596 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=596 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 5917 ms",
+        "[LayerPort] exit after 74319 ms, inspected=9666 modified=717 transform=2969.84 ms",
+        "[LayerPort] mixin audit applications=102 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:34:57] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:34:57] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:34:57] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:34:57] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 7
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "b7bf4638652d3a97fbae8f4ddab6e8ed6f5d86c43f41ebbcd93a6ad5a54bf289",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 164
+    },
+    "machine": {
+      "depot": [
+        -55,
+        69,
+        76
+      ],
+      "extruder": {
+        "count": 6,
+        "product": "minecraft:basalt",
+        "rpm": 128.0
+      },
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "ad037f40d02a941e08dde05639b2fc584535d0f528d183c1eea4a16fe4138111",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "1de082c41f3ed0b22e2200bbafbdf0c49bdcfa01c257bea95a9bf49fbb725776",
+    "discoveryMs": 596,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_menutest"
+    ],
+    "sha256": "13b4394e7fc4c3062016fb2d8c97cb2ccba7dead4bde949287ffdf40dffb077e",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "集成服务端与客户端，实际冲压铁板、挤出玄武岩，检查同步配方、动画行程和保存后的产品。",
+  "shaders": false,
+  "source_trial_sha256": "bb0ac1661fd2a5037f31fae1a995d934472b4dd849fd05662d2dbfa569e8a1c0",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

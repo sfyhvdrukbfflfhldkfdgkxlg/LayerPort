@@ -1,0 +1,105 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "create-registry",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 21,
+  "kind": "client-registry-check",
+  "limitations": "未启动登录会话，未测世界渲染、Flywheel 帧、Ponder 教程或 GUI 交互。",
+  "loader_sha256": "938dc1af1a410185777d1d3cd2e01c76613bff081817592380ddb861bf50745a",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 185,
+      "markers": {},
+      "sha256": "d97d6f97677d0ddc534f12f0d25c06014c53ef79527a32f30e84879c5e116460",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 207 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=4 active=4 scan=687 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/client archives=4 active=4 scan=687 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=84 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:09:24] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:09:24] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[02:09:24] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 4,
+    "digest": "0e616e6f163a4cef44927b3b3e0ce432d454ff06076a94792adb81fbe6f4380c",
+    "discoveryMs": 687,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "e7b34fcd8ab4648f237570b04f1aa794a137b5729dd7c3b84b0a44ca4212f93f",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "registries": {
+    "BLOCK": "create=643, minecraft=1060",
+    "BLOCK_ENTITY_TYPE": "create=114, minecraft=44",
+    "ENTITY_TYPE": "create=9, minecraft=130",
+    "ITEM": "create=699, minecraft=1333",
+    "MENU": "create=14, minecraft=25",
+    "RECIPE_TYPE": "create=17, minecraft=7"
+  },
+  "runtime": "layerport121",
+  "scope": "客户端类验证、构造器、注册表冻结，提取六类注册数量。",
+  "source_trial_sha256": "4c1cfc2c0ac8e73185c5616b73f7b06db52c980a4a3bb4a352a4bf21492e4832",
+  "status": "verified-registries",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

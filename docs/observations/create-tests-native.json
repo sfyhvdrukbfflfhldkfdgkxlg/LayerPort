@@ -1,0 +1,974 @@
+{
+  "id": "create-tests-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_reporter",
+      "name": "layerport-gametests-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "11066b42e532b71586ba11d1314d13b603b01e1c5c7a0183e3528947b0370cee"
+    }
+  ],
+  "java": 21,
+  "limitations": "另有一个本地编译的测试辅助模组。没有实际玩家，也未覆盖菜单或渲染。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 219,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "c0f7165e41048b5888ad32d100c4bd75de1626b7f4489166cf10d51c2cf93fa2",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {
+        "PASS": 64
+      },
+      "warning_samples": [
+        "[07:51:33.852] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:51:34.409] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[07:51:52] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[07:51:52] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {
+    "gametests": {
+      "TestContraptions.arrowDispenser": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6070,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/arrow_dispenser",
+        "ticks": 200
+      },
+      "TestContraptions.controls": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4127,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/controls",
+        "ticks": 200
+      },
+      "TestContraptions.cropFarming": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2474,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/crop_farming",
+        "ticks": 200
+      },
+      "TestContraptions.dispensersDontFight": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2264,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/dispensers_dont_fight",
+        "ticks": 100
+      },
+      "TestContraptions.dispensersRefill": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2254,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/dispensers_refill",
+        "ticks": 100
+      },
+      "TestContraptions.elevator": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2193,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/elevator",
+        "ticks": 100
+      },
+      "TestContraptions.mountedFluidDrain": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3162,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/mounted_fluid_drain",
+        "ticks": 200
+      },
+      "TestContraptions.mountedItemExtract": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 12553,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/mounted_item_extract",
+        "ticks": 400
+      },
+      "TestContraptions.ploughing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 148,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/ploughing",
+        "ticks": 100
+      },
+      "TestContraptions.redstoneContacts": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2146,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/redstone_contacts",
+        "ticks": 100
+      },
+      "TestContraptions.rollerFilling": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2854,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/roller_filling",
+        "ticks": 100
+      },
+      "TestContraptions.rollerPavingAndClearing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7840,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/roller_paving_and_clearing",
+        "ticks": 200
+      },
+      "TestContraptions.vaultsProtectFuel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 687,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/vaults_protect_fuel",
+        "ticks": 100
+      },
+      "TestFluids.hosePulleyTransfer": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 13759,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/hose_pulley_transfer",
+        "ticks": 400
+      },
+      "TestFluids.inWorldPumpingIn": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1693,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/in_world_pumping_in",
+        "ticks": 100
+      },
+      "TestFluids.inWorldPumpingOut": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1597,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/in_world_pumping_out",
+        "ticks": 100
+      },
+      "TestFluids.largeWaterwheel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3044,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/large_waterwheel",
+        "ticks": 200
+      },
+      "TestFluids.openPipes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 893,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/open_pipes",
+        "ticks": 100
+      },
+      "TestFluids.smallWaterwheel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 875,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/small_waterwheel",
+        "ticks": 200
+      },
+      "TestFluids.smartObserverPipes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1066,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/smart_observer_pipes",
+        "ticks": 100
+      },
+      "TestFluids.spouting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6152,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/spouting",
+        "ticks": 200
+      },
+      "TestFluids.steamEngine": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 475,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/steam_engine",
+        "ticks": 100
+      },
+      "TestFluids.threePipeCombine": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 11673,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/3_pipe_combine",
+        "ticks": 400
+      },
+      "TestFluids.threePipeSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5669,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/3_pipe_split",
+        "ticks": 200
+      },
+      "TestFluids.thresholdSwitch": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 16777,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/threshold_switch",
+        "ticks": 400
+      },
+      "TestFluids.waterwheelMaterials": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6275,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/waterwheel_materials",
+        "ticks": 300
+      },
+      "TestItems.andesiteTunnelSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 764,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/andesite_tunnel_split",
+        "ticks": 100
+      },
+      "TestItems.armMultiOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2354,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/arm_multi_output",
+        "ticks": 200
+      },
+      "TestItems.armPurgatory": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3648,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/arm_purgatory",
+        "ticks": 200
+      },
+      "TestItems.attributeFilters": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2929,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/attribute_filters",
+        "ticks": 200
+      },
+      "TestItems.beltCoaster": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5000,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/belt_coaster",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelFiltering": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4078,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_filtering",
+        "ticks": 100
+      },
+      "TestItems.brassTunnelPreferNearest": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4923,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_prefer_nearest",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelRoundRobin": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5511,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_round_robin",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2326,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_split",
+        "ticks": 100
+      },
+      "TestItems.brassTunnelSyncInput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7720,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_sync_input",
+        "ticks": 200
+      },
+      "TestItems.depotComparatorOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 0,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/depot_comparator_output",
+        "ticks": 100
+      },
+      "TestItems.depotDisplay": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4326,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/depot_display",
+        "ticks": 200
+      },
+      "TestItems.fanProcessing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8501,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/fan_processing",
+        "ticks": 200
+      },
+      "TestItems.smartObserverBeltAndFunnel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8941,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_belt_and_funnel",
+        "ticks": 200
+      },
+      "TestItems.smartObserverChutes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 798,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_chutes",
+        "ticks": 100
+      },
+      "TestItems.smartObserverCounting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_counting",
+        "ticks": 100
+      },
+      "TestItems.smartObserverFilteredStorage": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 346,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_filtered_storage",
+        "ticks": 100
+      },
+      "TestItems.smartObserverStorage": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 341,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_storage",
+        "ticks": 100
+      },
+      "TestItems.storages": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7874,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/storages",
+        "ticks": 200
+      },
+      "TestItems.thresholdSwitch": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 63,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/threshold_switch",
+        "ticks": 100
+      },
+      "TestItems.vaultComparatorOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3283,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/vault_comparator_output",
+        "ticks": 100
+      },
+      "TestMisc.netheriteBacktank": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8878,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/netherite_backtank",
+        "ticks": 200
+      },
+      "TestMisc.schematicannon": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 11552,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/schematicannon",
+        "ticks": 300
+      },
+      "TestMisc.shearing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/shearing",
+        "ticks": 100
+      },
+      "TestMisc.smartObserverBlocks": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 247,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/smart_observer_blocks",
+        "ticks": 100
+      },
+      "TestMisc.thresholdSwitchPulley": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2748,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/threshold_switch_pulley",
+        "ticks": 100
+      },
+      "TestProcessing.brassMixing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9247,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/brass_mixing",
+        "ticks": 200
+      },
+      "TestProcessing.brassMixing2": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 12345,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/brass_mixing_2",
+        "ticks": 400
+      },
+      "TestProcessing.crushingWheelCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7131,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/crushing_wheel_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.potionBrewing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 19622,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/potion_brewing",
+        "ticks": 600
+      },
+      "TestProcessing.precisionMechanismCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6216,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/precision_mechanism_crafting",
+        "ticks": 400
+      },
+      "TestProcessing.sandWashing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9413,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/sand_washing",
+        "ticks": 200
+      },
+      "TestProcessing.spoutCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4617,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/spout_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.stoneCobbleSandCrushing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7204,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/stone_cobble_sand_crushing",
+        "ticks": 200
+      },
+      "TestProcessing.trackCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9397,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/track_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.waterFillingBottle": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2789,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/water_filling_bottle",
+        "ticks": 100
+      },
+      "TestProcessing.wheatMilling": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3937,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/wheat_milling",
+        "ticks": 100
+      },
+      "TestRegressions.issue9615_efficientDeployers": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3735,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/regressions/issue9615_efficient_deployers",
+        "ticks": 200
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.702,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "probe": "create_suite.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "4e4a7049b80b669c55010af410332fcadba34cad6c276069d35b079c4fd2e7c7",
+      "ready_s": 30.516
+    }
+  ],
+  "runtime": "neo",
+  "scope": "调用原包的 GameTest 注册方法，核对 64 个测试及结构、实际判定、退出和本机状态。",
+  "source_trial_sha256": "b065e6bbbd7509276c26e9517949f6e71b01a36ed8babdcc71edc19ae96b6d25",
+  "status": "passed",
+  "target": "1.21.1"
+}

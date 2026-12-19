@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,5)"
+license="MIT"
+
+[[mods]]
+modId="layerport_gametests"
+displayName="LayerPort isolated Create test reporter"
+version="1.0.0"
+
+[[dependencies.layerport_gametests]]
+modId="create"
+type="required"
+versionRange="[6.0.10]"
+ordering="AFTER"
+side="SERVER"
+
+[[dependencies.layerport_gametests]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="SERVER"

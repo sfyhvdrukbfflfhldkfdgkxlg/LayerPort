@@ -1,0 +1,315 @@
+{
+  "id": "incendium-21-native-frame",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    }
+  ],
+  "java": 21,
+  "limitations": "原生与项目加载器均报告挂墙物品实体锚点越界。功能数据相同，保留待核查结论。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2488,
+        8651
+      ],
+      "diagnostics": [],
+      "error_samples": [
+        "[22:40:14] [Worker-Main-2/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=372, y=120, z=-325}"
+      ],
+      "errors": 1,
+      "lines": 104,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_INFERNO_VERIFIED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_SINGLE_HELPER": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "b25c2025ee00d608c4f770401ccd5a04656b678cbb62e76a31f92d0d6a5729ad",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:39:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[22:39:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[22:40:05] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2488ms or 49 ticks behind",
+        "[22:40:29] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 8651ms or 173 ticks behind"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        3878
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 77,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_INFERNO_VERIFIED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_SINGLE_HELPER": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "6240d8ad89d06a47be916d3409d2e25fcdcbe6d481a3a8a00e2a6b2069819240",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:40:45] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[22:40:45] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[22:41:03] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3878ms or 77 ticks behind"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": true,
+  "observations": {
+    "inferno-0": {
+      "artifacts": {
+        "hefty_pickaxe": {
+          "item": "minecraft:diamond_pickaxe",
+          "lore": 3,
+          "model": 1450500
+        },
+        "infernal_wings": {
+          "item": "minecraft:elytra",
+          "lore": 5,
+          "model": 1450201,
+          "modifiers": {
+            "minecraft:armor": [
+              6.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:armor_toughness": [
+              1.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:movement_speed": [
+              -0.05000000074505806,
+              "add_multiplied_base",
+              "chest"
+            ]
+          }
+        }
+      },
+      "constant": 1000,
+      "helper_count": 1
+    },
+    "inferno-1": {
+      "artifacts": {
+        "hefty_pickaxe": {
+          "item": "minecraft:diamond_pickaxe",
+          "lore": 3,
+          "model": 1450500
+        },
+        "infernal_wings": {
+          "item": "minecraft:elytra",
+          "lore": 5,
+          "model": 1450201,
+          "modifiers": {
+            "minecraft:armor": [
+              6.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:armor_toughness": [
+              1.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:movement_speed": [
+              -0.05000000074505806,
+              "add_multiplied_base",
+              "chest"
+            ]
+          }
+        }
+      },
+      "constant": 1000,
+      "helper_count": 1
+    },
+    "locations-0": {
+      "incendium": {
+        "biomes": [
+          "incendium:quartz_flats"
+        ],
+        "dimension": "the_nether",
+        "kind": "structure",
+        "selector": "incendium:abandoned_tower",
+        "starts": {
+          "incendium:abandoned_tower": {
+            "blocks": {
+              "matched": 3625,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:blackstone",
+                "minecraft:bone_block",
+                "minecraft:chain",
+                "minecraft:chest",
+                "minecraft:chiseled_quartz_block",
+                "minecraft:cobweb",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:ladder",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_button",
+                "minecraft:polished_blackstone_slab",
+                "minecraft:polished_blackstone_wall",
+                "minecraft:quartz_block",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:sea_lantern",
+                "minecraft:smooth_quartz",
+                "minecraft:soul_lantern",
+                "minecraft:stripped_warped_hyphae",
+                "minecraft:warped_fence",
+                "minecraft:warped_planks",
+                "minecraft:warped_slab",
+                "minecraft:warped_stairs",
+                "minecraft:warped_trapdoor"
+              ]
+            },
+            "bounds": [
+              -583,
+              32,
+              43,
+              -560,
+              75,
+              64
+            ],
+            "first": "incendium:quartz_flats/quartz_tower3",
+            "layout_sha256": "946597ea5d25c995851ffcce4a4afcdb096a78c6c2a847c30182ba5f6e3bc122",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": -560,
+        "y": null,
+        "z": 64
+      }
+    },
+    "locations-1": {
+      "incendium": {
+        "biomes": [
+          "incendium:quartz_flats"
+        ],
+        "dimension": "the_nether",
+        "kind": "structure",
+        "selector": "incendium:abandoned_tower",
+        "starts": {
+          "incendium:abandoned_tower": {
+            "blocks": {
+              "matched": 3625,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:blackstone",
+                "minecraft:bone_block",
+                "minecraft:chain",
+                "minecraft:chest",
+                "minecraft:chiseled_quartz_block",
+                "minecraft:cobweb",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:ladder",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_button",
+                "minecraft:polished_blackstone_slab",
+                "minecraft:polished_blackstone_wall",
+                "minecraft:quartz_block",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:sea_lantern",
+                "minecraft:smooth_quartz",
+                "minecraft:soul_lantern",
+                "minecraft:stripped_warped_hyphae",
+                "minecraft:warped_fence",
+                "minecraft:warped_planks",
+                "minecraft:warped_slab",
+                "minecraft:warped_stairs",
+                "minecraft:warped_trapdoor"
+              ]
+            },
+            "bounds": [
+              -583,
+              32,
+              43,
+              -560,
+              75,
+              64
+            ],
+            "first": "incendium:quartz_flats/quartz_tower3",
+            "layout_sha256": "946597ea5d25c995851ffcce4a4afcdb096a78c6c2a847c30182ba5f6e3bc122",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": -560,
+        "y": null,
+        "z": 64
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.22,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.423,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "probe": "inferno.probe",
+  "runs": [
+    {
+      "errors": [
+        "[22:40:14] [Worker-Main-2/ERROR] [minecraft/BlockAttachedEntity]: Block-attached entity at invalid position: BlockPos{x=372, y=120, z=-325}"
+      ],
+      "exit": 0,
+      "level_sha256": "02d5ddd56b7aa4dcfcde9f372686de842459a817da691228bfb08e334d077226",
+      "ready_s": 40.922,
+      "total_s": 71.25
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f9a135ad84c5bd75483adbda13d8429c46131b55528ceb51c529f33facd03c2e",
+      "ready_s": 25.985,
+      "total_s": 32.016
+    }
+  ],
+  "runtime": "neo",
+  "scope": "Incendium 的辅助实体、函数、特殊掉落和下界自然高塔。",
+  "source_trial_sha256": "5804d09c778d01eda534e33f454f825f3f1354e84c40378da3e4dd44e6a4b06c",
+  "status": "inspect",
+  "target": "1.21.1"
+}

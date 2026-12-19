@@ -1,0 +1,137 @@
+{
+  "id": "towns-back-before-3",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 21,
+  "limitations": "1.21.1 不能直接解析新版纯数据包隐含的语言声明。",
+  "loader_sha256": "256bd522212be335c7d7b50bfda9c3596da27cb8215a63763545c9139412135e",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 初始化游戏 API 失败",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 初始化游戏 API 失败",
+        "Caused by: net.neoforged.neoforgespi.locating.InvalidModFileException: Missing ModLoader in file (read-t_and_t-fabric-neoforge-1.13.13.jar)"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 初始化游戏 API 失败"
+      ],
+      "errors": 1,
+      "lines": 37,
+      "markers": {},
+      "sha256": "2d968d186c3afb791a2685d69b7d8591b7db6d168ea0b66c1f26d1ec7e769e3d",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 468 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=3 active=3 scan=202 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/server archives=3 active=3 scan=202 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 3,
+    "backports": {
+      "cristellib": {
+        "bytecode": 69,
+        "method": "archive26",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "原始 Java 25 类和两个 Mixin 配置转换到 Java 21，链接 21.1 资源包、模组查询、颜色与文本接口",
+          "26.4 -> 1.21.1 cristellib classes=96 mixins=2 convertedJson=0 originalTemplates=0",
+          "目标类路径预链接 96 个类，环境 server"
+        ],
+        "source": "26.4"
+      },
+      "embedded-7a71dd9c4ac20cea37ce": {
+        "bytecode": 52,
+        "method": "portableLibrary",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 *",
+          "解析父包声明的原版 Jankson 1.2.3，字节码可直接在 Java 21 执行"
+        ],
+        "source": "26.4"
+      },
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures26",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "将 26.4 结构、处理器、战利品和草丛分布转换为 1.21.1 数据格式，保留原始结构模板",
+          "26.4 -> 1.21.1 t_and_t classes=0 mixins=0 convertedJson=71 originalTemplates=837"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "33fa92bd59fa4a047fd169768e21e23c8af9c0bdafb554e6ef81e3d5887928e2",
+    "discoveryMs": 202,
+    "errors": [],
+    "order": [
+      "cristellib",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "t_and_t"
+    ],
+    "sha256": "e7bd23e5c3cf0075e1c830dfe2ca06168c40a7b479bc85b648ce1bed2762509c",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.town",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat net.neoforged.fml.loading.moddiscovery.ModFileInfo.<init>(ModFileInfo.java:61)\n\tat net.neoforged.fml.loading.moddiscovery.ModFileParser.modsTomlParser(ModFileParser.java:56)\n\tat net.neoforged.fml.loading.moddiscovery.ModFileParser.readModList(ModFileParser.java:37)\n\tat net.neoforged.fml.loading.moddiscovery.ModFile.<init>(ModFile",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。",
+  "source_trial_sha256": "84f26025b055b343fd7139ea6714c8c5c54d7b4e22d0423ef8a7020f3b8e5c1b",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,201 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=459d7399d7d627110335e5f5e442cc329dc29bf6acc2f67e5d2fab5e3b711170",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-56 y=64 z=50",
+    "FRAME running tick=27 854x480 colors=4096 delta=102295 sha256=48b6ab5ddcb25a195543f7aacd6f0e6314a860b3d3a0ea923f7d108b42de6169",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=37 854x480 colors=4096 delta=47023 sha256=5d6f99c4aea916a40441ad72d350017af70f22306355b51491e89c6850dc6257",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=47 854x480 colors=4096 delta=37642 sha256=e09ce2ad2e0c7af9a8a917b95d8866dd2271343be47ae63da7735568a2d21448",
+    "FRAME sheet tick=68 854x480 colors=4096 delta=67078 sha256=a215e1e750ee7ce635fddef3c1fa0df1a5fbead6ed48f472f88272d784947758",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=92 854x480 colors=4096 delta=62055 sha256=df2cd3aa96c64bea88f32c46254d04eae7b333480655dc58ccd8f86c1c5afcb6",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "FRAME restored tick=117 854x480 colors=4096 delta=67796 sha256=2e9dfd3c5c8a662bdf78ce356684ebf7dc1bfd53a830d026d2a3e371a6372d04",
+    "RESULT rpm=128 frames=117 peak=1.000 visuals=5",
+    "TX_PLACED x=-52 y=65 z=57",
+    "TX_USE hand=main phase=0",
+    "TX_SCREEN channel=0 colors=2048 sha256=42db03215ec45b5e11f0838a709bd66fe7ab4c84f56d35f57d3f1773410c5851",
+    "TX_CONFIRM channel=3",
+    "TX_APPLIED channel=3",
+    "TX_USE hand=main phase=2",
+    "TX_SCREEN channel=3 colors=2048 sha256=27307f65c5cf0843865cd182f892ce2d62a4a3e883ce44415e82194666c72034"
+  ],
+  "exit": 0,
+  "id": "transmission-20-gui",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "6a40e58d67ffd93e45fc3f6a3396bd1034f53121180dc0218da0c4bd72f8cbfc"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "本机试玩，经原始配置界面和集成服务端。未测试远程联机。",
+  "loader_sha256": "38f4cfaf7c434556d6a14160aa0c2e45b7eeca8d8b53a2c8d7d20ebd685dab45",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 340,
+      "markers": {},
+      "sha256": "3cf8e240cc4e5ff11c6a19eac7e8aa36723eaa5d96fb00b4f88fa90ebe323bfd",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 188 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=560 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=560 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 5552 ms",
+        "[LayerPort] exit after 67760 ms, inspected=9679 modified=720 transform=2726.76 ms",
+        "[LayerPort] mixin audit applications=103 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[13:01:56] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[13:01:56] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[13:01:56] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[13:02:17] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "267a70b4c4dc848508de2525a87392b7238e3194f4b310fdefaccbd949c03f4c",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 171
+    },
+    "machine": {
+      "depot": [
+        -56,
+        64,
+        50
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "181382afca6c66e0912c89f589cdbc66fe215eb1a2009cf03ac9f2d6e594cb7b",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      },
+      "transmitter": {
+        "channel": 3,
+        "position": [
+          -52,
+          65,
+          57
+        ]
+      }
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "b5ab089d8112fde022c83d8a43ddaac839127be0f76a81437c5c69528b878a2f",
+    "discoveryMs": 560,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "dac5cc5b5e44b59b50e9156671521982244ebadd7aa880563ede0feb76533f66",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "本机试玩打开原版末影传输器界面，更改频道并点击确认，检查客户端同步、重新打开及存档。",
+  "shaders": false,
+  "source_trial_sha256": "26f4910816bc5ecf8ca68d93f4c35483ad1558e919f9a03553b2ab1c1a7bd3a3",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

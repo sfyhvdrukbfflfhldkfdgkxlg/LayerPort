@@ -1,0 +1,157 @@
+{
+  "errors": [],
+  "events": [
+    "WINDOW hidden",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "BACKEND com.mojang.renderpearl.frontend.FrontendGpuDevice",
+    "FRAME title 854x480 colors=4096 sha256=9e0f46757e9919fbee340459eceefcf264acca02b6f8884c3f38f0f955796d8d",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "SCREEN net.minecraft.client.gui.components.PopupScreen",
+    "BUTTON translation{key='demo.help.buy', args=[]}",
+    "BUTTON translation{key='demo.help.later', args=[]}",
+    "CLICK demo.help.later",
+    "SCREEN world",
+    "FRAME world 854x480 colors=4096 sha256=0b8f92b57f134b75244683cee97cc28895160ea27097e56d75247b65f1a09f7d",
+    "FRAME later 854x480 colors=4096 sha256=4f1fd31c9aa6fdfb428e46c619b65fb8ec9678e3a9d6bfec9b89c9efdacb5874",
+    "PACKS vanilla|file/layerport-000-t_and_t.zip",
+    "TOWNS spacing=51 separation=12 entries=27 forest=true",
+    "WORLD start=34 end=135 player=-53,68,71"
+  ],
+  "exit": 0,
+  "id": "demo26-towns",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "key": "_explore",
+      "name": "layerport-explore-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "2e279bed5415c9ccb2e806315e978355268ed96869bda0aa272040d2d233da29"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "kind": "demo26",
+  "limitations": "本机 OpenGL。仅观察了新建试玩存档，未进行账户登录或跨机器联机。",
+  "loader_sha256": "fb7ef1924d4a7793ba5c70df6be246faa48492649c64fb6541c31f5cb50c63a0",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 223,
+      "markers": {},
+      "sha256": "44e1543c6482b56e0133b2d13c35412dcf33eeca7c9a90a8d671fc761adf1fff",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.client.main.Main, 66 classpath entries, 253 ms",
+        "[LayerPort] metadata-resolved 26.4/client archives=4 active=4 scan=212 ms report=<local-path>",
+        "[LayerPort] linked 26.4/client archives=4 active=4 scan=212 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 1894 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 58345 ms, inspected=8371 modified=110 transform=224.34 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:55:52] [main/WARN]: Failed to load Vulkan loader",
+        "[02:55:55] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:56:08] [Render thread/WARN]: Unable to play unknown or empty soundEvent: minecraft:music.menu",
+        "[02:56:36] [Render thread/WARN]: Ignoring chat session from ExploreTest due to missing Services public key"
+      ],
+      "warnings": 5
+    }
+  },
+  "observations": {
+    "demo26": {
+      "commands": false,
+      "data_version": 5136,
+      "end": 135,
+      "level_sha256": "0c79eaf00d1f1f91425a0bc663886a8c6dadda46748d50b6ed7c3da664dc23f3",
+      "packs": [
+        "vanilla",
+        "file/layerport-000-t_and_t.zip"
+      ],
+      "packs_recorded": false,
+      "start": 34,
+      "status": "minecraft:full",
+      "time": 137,
+      "x": -53,
+      "y": 68,
+      "z": 71
+    },
+    "towns-demo": {
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38"
+    }
+  },
+  "plan": {
+    "archives": 4,
+    "digest": "66020b045ec7710b46bb83049cab02e6ffc19ba9873ef523669db24c66f729b5",
+    "discoveryMs": 212,
+    "errors": [],
+    "order": [
+      "cristellib",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "layerport_explore",
+      "t_and_t"
+    ],
+    "sha256": "05048c91fed4bf214da185d5a4566a69c933de726c0752dd20ed932530c89a50",
+    "side": "client",
+    "status": "linked"
+  },
+  "runtime": "layerport",
+  "scope": "原版 26.4 客户端，关闭联网功能并使用游戏内置离线开发与限时试玩模式。验证三帧摘要、内置服务器、玩家区块与退出存档。默认设置下读取内置服务端的村庄结构集。",
+  "source_trial_sha256": "93c212879f69881b3e3ac21838fa04af72eaa3dd7c6d4dff7a8d49731a5de1a2",
+  "status": "verified-exploration",
+  "target": "26.4",
+  "verified": true
+}

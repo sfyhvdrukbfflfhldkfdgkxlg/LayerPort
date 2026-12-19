@@ -1,0 +1,220 @@
+{
+  "id": "tavern-26-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.2.0+mod",
+      "key": "tav26",
+      "name": "dungeons-and-taverns-6.2.0.jar",
+      "project": "Dungeons and Taverns",
+      "release": "xIZY0Uqm",
+      "role": "original",
+      "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07"
+    }
+  ],
+  "java": 25,
+  "limitations": "同版本两次启动，原生 NeoForge 与 LayerPort 使用同一原包和种子。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        9028
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "647ed9c3778adaf602d4649c55a84188cfaf1ca2b62abba3f64e524f42203405",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:22:22] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:22:59] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 9028ms or 180 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 119,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "3606448fba2faf69128cee4c9fd7563d97dfb06c29ee8abebcbe066e18713366",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:23:05] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_oak": {
+            "blocks": {
+              "matched": 1234,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:bookshelf",
+                "minecraft:campfire",
+                "minecraft:candle",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:cobblestone_stairs",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:oak_door",
+                "minecraft:oak_fence",
+                "minecraft:oak_log",
+                "minecraft:oak_planks",
+                "minecraft:oak_slab",
+                "minecraft:oak_stairs",
+                "minecraft:oak_trapdoor",
+                "minecraft:pumpkin",
+                "minecraft:smoker",
+                "minecraft:stripped_oak_log",
+                "minecraft:white_candle",
+                "minecraft:yellow_bed"
+              ]
+            },
+            "bounds": [
+              112,
+              67,
+              128,
+              129,
+              79,
+              147
+            ],
+            "first": "nova_structures:tavern/tavern_house_oak",
+            "layout_sha256": "090a948f074421b0fb538dc15ecee08b3ff723774cc938ee1417a6cad7498cba",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      }
+    },
+    "locations-1": {
+      "nova_structures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#nova_structures:taverns",
+        "starts": {
+          "nova_structures:tavern_oak": {
+            "blocks": {
+              "matched": 1234,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:bookshelf",
+                "minecraft:campfire",
+                "minecraft:candle",
+                "minecraft:cartography_table",
+                "minecraft:chest",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:cobblestone_stairs",
+                "minecraft:crafting_table",
+                "minecraft:decorated_pot",
+                "minecraft:glass_pane",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:oak_door",
+                "minecraft:oak_fence",
+                "minecraft:oak_log",
+                "minecraft:oak_planks",
+                "minecraft:oak_slab",
+                "minecraft:oak_stairs",
+                "minecraft:oak_trapdoor",
+                "minecraft:pumpkin",
+                "minecraft:smoker",
+                "minecraft:stripped_oak_log",
+                "minecraft:white_candle",
+                "minecraft:yellow_bed"
+              ]
+            },
+            "bounds": [
+              112,
+              67,
+              128,
+              129,
+              79,
+              147
+            ],
+            "first": "nova_structures:tavern/tavern_house_oak",
+            "layout_sha256": "090a948f074421b0fb538dc15ecee08b3ff723774cc938ee1417a6cad7498cba",
+            "pieces": 12
+          }
+        },
+        "status": "minecraft:full",
+        "x": 112,
+        "y": null,
+        "z": 128
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.239,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 2.325,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "probe": "terrain_versions.tavern",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "24a50f4c6c768ad20cedd0caf7f0b1713a5695f78550868ef18d6af5886bdba3",
+      "ready_s": 27.406,
+      "total_s": 43.187
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "ca37b0431640234c48d65537edf802be7a838c6cbc9ca23a224904c547a301e1",
+      "ready_s": 26.922,
+      "total_s": 28.797
+    }
+  ],
+  "runtime": "neo26",
+  "scope": "在 26.4 中定位 Dungeons and Taverns 自然生成的酒馆，核对 12 个部件及橡木酒馆首个模板。",
+  "source_trial_sha256": "adbb1ea9a6f7712940eed2ebb0f739cba3058ee0620603b31d71c0e55640cb66",
+  "status": "passed",
+  "target": "26.4"
+}

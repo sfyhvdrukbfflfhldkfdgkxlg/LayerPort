@@ -1,0 +1,169 @@
+{
+  "id": "pickup-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "26.4.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4]",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "26.4.1",
+      "key": "cl26",
+      "name": "Clumps-neoforge-26.4-26.4.1.jar",
+      "project": "Clumps",
+      "release": "se0wfKJ6",
+      "role": "original",
+      "sha256": "7d8f97dcbf9a538d74774a4319848b4319a000b1ac2103e170eb79e4229abfa7"
+    },
+    {
+      "key": "_mending",
+      "name": "layerport-mending-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "f8db9387444ddcfefce41937cf6dd036e9cfd7add732705b3bcc0b7cb407c182"
+    }
+  ],
+  "java": 25,
+  "limitations": "使用仅限隔离世界的观测模组，玩家对象未登录。1.21.1 的编译类路径使用命名 API，运行时使用基础加载器。",
+  "loader_sha256": "78fbbcaff775546f49f0b5e2dc241ce21cf9d336b5fe9dc4f78f29586c166771",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 108,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "73e2e75b68d7f602a39b1b328ab8f17442957dafa9317c2e9182d71fe12e879a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 888 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=221 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=221 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3001 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 24493 ms, inspected=5226 modified=13 transform=324.48 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:02:01] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:02:03] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 127,
+      "markers": {
+        "LP_EMPTY_ORB_CELL": 3,
+        "LP_MEND": 3,
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 3
+      },
+      "sha256": "1c75a03e167e4a1e2b338a9b38f11db7538dee241ab248d39611d669a46e691d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 820 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=242 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=242 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2617 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 28062 ms, inspected=5273 modified=22 transform=258.26 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:02:26] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:02:28] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {
+    "mending-1": [
+      {
+        "enchanted": true,
+        "initial": 100,
+        "remaining": 54,
+        "removed": true,
+        "xp": 0
+      },
+      {
+        "enchanted": true,
+        "initial": 10,
+        "remaining": 0,
+        "removed": true,
+        "xp": 18
+      },
+      {
+        "enchanted": false,
+        "initial": 100,
+        "remaining": 100,
+        "removed": true,
+        "xp": 23
+      }
+    ],
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "ClumpsStoredValues",
+        "region_sha256": "0c5a24fa15cbf9499f0360f0a0ab935959fc1448f37f8e6b2e9539ccf531056a",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 2,
+    "digest": "cbafaba6dd1e9836e51783d719b20c7d180eeb444addf83b3a65655049cb8e1c",
+    "discoveryMs": 242,
+    "errors": [],
+    "order": [
+      "clumps",
+      "layerport_mending"
+    ],
+    "sha256": "0040f32a3a3fce434eb11109f17aaf7e9984f82a575312ad08cd35e6a2a6e33d",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "mending.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9ec54b4f55c66c6541e8990c223944f8a7097f0edf2a668e6cc5d8df9f10a4c5",
+      "ready_s": 18.234,
+      "total_s": 25.296
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8be0e61d16b504a7230004cfe9d40c3e058d663fa5308d0a9d3ed6edfbe521e2",
+      "ready_s": 17.469,
+      "total_s": 28.891
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。重启后由服务端玩家对象拾取。实测修补 46 点、修补 10 点余 18 经验、无附魔时得到 23 经验，逐次检查实体移除。",
+  "source_trial_sha256": "72bb33ca5b028b567acaba330d8efe990542c60df6ca405490bdebfb65c8de46",
+  "status": "passed",
+  "target": "26.4"
+}

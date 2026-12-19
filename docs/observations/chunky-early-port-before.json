@@ -1,0 +1,76 @@
+{
+  "id": "chunky-early-port-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。检查版本、平台入口与注入目标，未进入世界。",
+  "loader_sha256": "ffa21eed070f2d93940d0db58cfa2c0ec53cb8aa1f89b6962cffc8dc5137694f",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 15,
+      "markers": {},
+      "sha256": "53e6248f91f95f5fc0a36509935bf6e67b8b0772d407d7f4a3545e1a32c9cfdc",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 511 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d8614958a1bc5fcb1095ce51076ff3d1adc5968f6e191868713af936f422feba",
+    "discoveryMs": 239,
+    "errors": [
+      "chunky 尚未支持向低版本移植",
+      "chunky 字节码需要 Java 25"
+    ],
+    "order": [
+      "chunky"
+    ],
+    "sha256": "c1067967b07e4e64b1807bb71ec4a80824dc41c35fd92de3efdb21992e622a78",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! chunky 字节码需要 Java 25\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:190)\n\tat io.layerport.Plan.scan(Plan.java:197)\n\tat io.layerport.Main.dispatch(Main.java:64)\n\tat io.laye",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "尝试在 1.21.1 命名环境运行对应原包。",
+  "source_trial_sha256": "9f9863519b66dc66eae4058bd8bc338e0715be0c9232897c372d100d712845d5",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "terra-26-before-3",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 25,
+  "limitations": "南瓜和甘蔗的装饰顺序与原版群系形成循环，地形工作线程失败，隔离进程已终止。",
+  "loader_sha256": "682c23cc0632e9ed16a6dbbe54083c06e1071d0f991e45ead6312d2b6ef7b61a",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: java.lang.IllegalStateException: Feature order cycle found, involved sources: [Reference{ResourceKey[minecraft:worldgen/biome / minecraft:bamboo_jungle]=net.minecraft.world.level.biome.Biome@6817e5a3}, Reference{ResourceKey[minecraft:worldgen/biome / terralith:cave/mantle_caves]=net.minecraft.world.level.biome.Biome@5ec6af41}]"
+      ],
+      "error_samples": [
+        "[22:44:18] [Worker-Main-1/ERROR]: Caught exception in thread Thread[#28,Worker-Main-1,5,main]"
+      ],
+      "errors": 1,
+      "lines": 101,
+      "markers": {},
+      "sha256": "7d53f1a469d90ca16ee281bd47af5e487782370790f08e533ca1dddc69a2e065",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 597 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=172 ms report=<local-path>",
+        "[LayerPort] converted 104 legacy density functions (50 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=172 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3880 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:43:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "89c53a58625ddfc116e46a51d2fdcb0d976a60ba4fb090afffc97a44bf63b588",
+    "discoveryMs": 172,
+    "errors": [],
+    "order": [
+      "terralith"
+    ],
+    "sha256": "d5be01be581a0cf5789b1759015516d2ced093bc08ad1aeb1f828bf0548d5019",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.skylands",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.ForkJoinWorkerThread.run(Unknown Source)\nCaused by: java.lang.IllegalStateException: Feature order cycle found, involved sources: [Reference{ResourceKey[minecraft:worldgen/biome / minecraft:bamboo_jungle]=net.minecraft.world.level.biome.Biome@6817e5a3}, Reference{ResourceKey[minecraft:worldgen/biome",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.20.1 Terralith 生成主世界空岛，定位并重读群系。",
+  "source_trial_sha256": "7e14775f463c12a714327706c96f25260ad8255582a3a977d5f78d17f8f769fa",
+  "status": "failed",
+  "target": "26.4"
+}

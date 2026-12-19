@@ -1,0 +1,94 @@
+{
+  "errors": [
+    "[02:41:04] [Download-2/ERROR]: Failed to fetch user properties",
+    "[02:41:05] [Download-1/ERROR]: Failed to fetch Realms feature flags",
+    "[02:41:11] [Download-1/ERROR]: Couldn't connect to realms"
+  ],
+  "events": [
+    "WINDOW hidden",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "BACKEND com.mojang.renderpearl.frontend.FrontendGpuDevice",
+    "FRAME title 854x480 colors=4096 sha256=57f89d0a0f6e3f62938d4ee8cae408713cc55dd79ef56b4a99613efb3fd17653",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "SCREEN net.minecraft.client.gui.components.PopupScreen",
+    "BUTTON translation{key='demo.help.buy', args=[]}",
+    "BUTTON translation{key='demo.help.later', args=[]}",
+    "CLICK demo.help.later",
+    "SCREEN world",
+    "FRAME world 854x480 colors=4096 sha256=353cfa77433ad3fbc078e5bf334a38924ae1d60333c76223946a858d6592d0ee",
+    "FRAME later 854x480 colors=4096 sha256=8dba25cdb274dfac9a798a0a513d1d724747ce40211acc0eb1f041bf16b8b90b",
+    "WORLD start=33 end=134 player=-51,71,64"
+  ],
+  "exit": 0,
+  "id": "demo26-pack-key-before",
+  "inputs": [
+    {
+      "key": "_explore",
+      "name": "layerport-explore-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "b7da0627b338f93f37e2c4110345c50d0c70c52ad6897aac7b27d6f1e1657efb"
+    }
+  ],
+  "java": 25,
+  "kind": "demo26",
+  "limitations": "退出正常，在线请求出现 401，检查器误将存档的可选数据包字段视为必填。",
+  "loader_sha256": "6e29caa8b423b9e2c13b7bb88483cdd7f5f19bbd2aab62b98489d3e01eaf5bde",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.UnsatisfiedLinkError: Failed to locate library: vulkan-1.dll",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=ErrorResponse[path=/player/attributes, error=null, errorMessage=null, details=null]]",
+        "java.util.concurrent.CompletionException: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]"
+      ],
+      "error_samples": [
+        "[02:41:04] [Download-2/ERROR]: Failed to fetch user properties",
+        "[02:41:05] [Download-1/ERROR]: Failed to fetch Realms feature flags",
+        "[02:41:11] [Download-1/ERROR]: Couldn't connect to realms"
+      ],
+      "errors": 3,
+      "lines": 239,
+      "markers": {},
+      "sha256": "a7e9b1a9569be5efc62e9606f18a5ffc538cd50cc282137fdd9eb6b8445aa39d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.client.main.Main, 66 classpath entries, 256 ms",
+        "[LayerPort] metadata-resolved 26.4/client archives=1 active=1 scan=55 ms report=<local-path>",
+        "[LayerPort] linked 26.4/client archives=1 active=1 scan=55 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 1488 ms",
+        "[LayerPort] exit after 48883 ms, inspected=8275 modified=11 transform=295.29 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:40:54] [main/WARN]: Failed to load Vulkan loader",
+        "[02:40:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:41:05] [Signaling/WARN]: Signaling authentication rejected; reconnect disabled for this service",
+        "[02:41:09] [Render thread/WARN]: Unable to play unknown or empty soundEvent: minecraft:music.menu"
+      ],
+      "warnings": 5
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "3caeb1840992d0dc5e2107217807fe8cfd6cd25b8a00cf4ee93af4f307d0ac76",
+    "discoveryMs": 55,
+    "errors": [],
+    "order": [
+      "layerport_explore"
+    ],
+    "sha256": "1152d673a7825f1b25afc21bc27450db7449232774cad40df3bbec06080b425e",
+    "side": "client",
+    "status": "linked"
+  },
+  "reason": "'DataPacks'",
+  "runtime": "layerport",
+  "scope": "26.4 试玩，检查世界退出。",
+  "source_trial_sha256": "cddc32d143c6a24ccdb30cede7bb91c663e516e8657723284d577d03034825de",
+  "status": "failed",
+  "target": "26.4",
+  "verified": false
+}

@@ -1,0 +1,100 @@
+{
+  "id": "terra-26-before-2",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 25,
+  "limitations": "战利品数值提供器和物品修饰符仍为旧格式。",
+  "loader_sha256": "9a6b922c6614f6c581e391c09efe04ab6c3b2a19ab27e19a3dbc67a00c563c80",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Failed to parse minecraft:recipes/redstone/dispenser from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key recipes in MapLike[{\"recipe\":\"minecraft:dispenser\"}] missed input: {\"has_the_recipe\":{\"conditions\":{\"recipe\":\"minecraft:dispenser\"},\"trigger\":\"minecraft:recipe_unlocked\"}}; Advancement completion requirements did not exactly match specified criteria. Missing: []. Unknown: [has_the_recipe]",
+        "java.lang.IllegalStateException: Failed to parse minecraft:recipes/redstone/dropper from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key recipes in MapLike[{\"recipe\":\"minecraft:dropper\"}] missed input: {\"has_the_recipe\":{\"conditions\":{\"recipe\":\"minecraft:dropper\"},\"trigger\":\"minecraft:recipe_unlocked\"}}; Advancement completion requirements did not exactly match specified criteria. Missing: []. Unknown: [has_the_recipe]",
+        "java.lang.IllegalStateException: Failed to parse minecraft:recipes/redstone/lever from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key recipes in MapLike[{\"recipe\":\"minecraft:lever\"}] missed input: {\"has_the_recipe\":{\"conditions\":{\"recipe\":\"minecraft:lever\"},\"trigger\":\"minecraft:recipe_unlocked\"}}; Advancement completion requirements did not exactly match specified criteria. Missing: []. Unknown: [has_the_recipe]",
+        "java.lang.IllegalStateException: Failed to parse minecraft:recipes/redstone/observer from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key recipes in MapLike[{\"recipe\":\"minecraft:observer\"}] missed input: {\"has_the_recipe\":{\"conditions\":{\"recipe\":\"minecraft:observer\"},\"trigger\":\"minecraft:recipe_unlocked\"}}; Advancement completion requirements did not exactly match specified criteria. Missing: []. Unknown: [has_the_recipe]",
+        "java.lang.IllegalStateException: Failed to parse minecraft:recipes/redstone/piston from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: No key recipes in MapLike[{\"recipe\":\"minecraft:piston\"}] missed input: {\"has_the_recipe\":{\"conditions\":{\"recipe\":\"minecraft:piston\"},\"trigger\":\"minecraft:recipe_unlocked\"}}; Advancement completion requirements did not exactly match specified criteria. Missing: []. Unknown: [has_the_recipe]",
+        "java.lang.IllegalStateException: Failed to parse terralith:spire_helmet from pack file/layerport-000-terralith.zip",
+        "Caused by: java.lang.IllegalStateException: Not a JSON object: [{\"components\":{\"minecraft:trim\":{\"material\":\"minecraft:netherite\",\"pattern\":\"minecraft:spire\"}},\"type\":\"minecraft:set_components\"},{\"enchantments\":{\"minecraft:protection\":3,\"minecraft:unbreaking\":2,\"minecraft:binding_curse\":1},\"type\":\"minecraft:set_enchantments\"},{\"modifiers\":[{\"attribute\":\"minecraft:generic.armor\",\"name\":\"\",\"amount\":"
+      ],
+      "error_samples": [
+        "[02:21:06] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "lines": 281,
+      "markers": {},
+      "sha256": "7e16cf8564ca22e93239386104a2a8d7aa8cc2e511941d1d01e86e12b9a2f3d8",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 539 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] converted 104 legacy density functions (50 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3262 ms",
+        "[LayerPort] exit after 12658 ms, inspected=7 modified=7 transform=17.13 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:20:58] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:21:07] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "89c53a58625ddfc116e46a51d2fdcb0d976a60ba4fb090afffc97a44bf63b588",
+    "discoveryMs": 160,
+    "errors": [],
+    "order": [
+      "terralith"
+    ],
+    "sha256": "4d4c86ac8218b106c2b00bab9e31aac320e706f44be43ec60d185d17c28dd8f6",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.skylands",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.20.1 Terralith 生成主世界空岛，定位并重读群系。",
+  "source_trial_sha256": "95a720dc7d58f6d6821b3fc46d0fe2ee9a263faa49341c3737e6f950e98294dc",
+  "status": "failed",
+  "target": "26.4"
+}

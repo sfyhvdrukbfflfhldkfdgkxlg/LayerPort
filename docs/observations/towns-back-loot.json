@@ -1,0 +1,702 @@
+{
+  "id": "towns-back-loot",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 21,
+  "limitations": "默认设置。对应一组特定的 Towns and Towers 和 Cristel Lib 原包。未测试可选的 Waystones 或 Cloth Config 集成。",
+  "loader_sha256": "89ee70be5bf421b046254f10385bdab313aa488a0047d41ec44f31f004eccb87",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        13120
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 135,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "a63ff44e30c48140270ab00a25f3f448b8acd40b6c57d648aec01bedca92e652",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 460 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=3 active=3 scan=202 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/server archives=3 active=3 scan=202 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3672 ms",
+        "[LayerPort] exit after 64989 ms, inspected=4966 modified=250 transform=937.01 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:13:09] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 13120ms or 262 ticks behind"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 89,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "e043d8b2a08e0b28ae64aad31ff30f09dd4c0ef51c586da884370658a7fcc7e4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 450 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=3 active=3 scan=254 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/server archives=3 active=3 scan=254 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3780 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 31927 ms, inspected=4856 modified=247 transform=1134.77 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [
+              [
+                1,
+                14,
+                2
+              ],
+              [
+                2,
+                14,
+                2
+              ],
+              [
+                4,
+                14,
+                2
+              ],
+              [
+                8,
+                14,
+                2
+              ],
+              [
+                10,
+                14,
+                2
+              ],
+              [
+                12,
+                14,
+                2
+              ],
+              [
+                13,
+                14,
+                2
+              ],
+              [
+                17,
+                14,
+                2
+              ],
+              [
+                18,
+                14,
+                2
+              ],
+              [
+                23,
+                14,
+                2
+              ],
+              [
+                26,
+                14,
+                2
+              ],
+              [
+                27,
+                14,
+                2
+              ],
+              [
+                29,
+                14,
+                2
+              ],
+              [
+                30,
+                14,
+                2
+              ],
+              [
+                31,
+                14,
+                2
+              ],
+              [
+                34,
+                14,
+                2
+              ],
+              [
+                38,
+                14,
+                2
+              ],
+              [
+                40,
+                14,
+                2
+              ],
+              [
+                43,
+                14,
+                2
+              ],
+              [
+                44,
+                14,
+                2
+              ],
+              [
+                48,
+                14,
+                2
+              ],
+              [
+                49,
+                14,
+                2
+              ],
+              [
+                52,
+                14,
+                2
+              ],
+              [
+                60,
+                14,
+                2
+              ],
+              [
+                62,
+                14,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "locations-1": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "status-0": {
+      "ping_ms": 0.979,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.985,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            16
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            17
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            13
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            13
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-1": {
+      "barrels": [
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            16
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            17
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            13
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            13
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-disk": {
+      "barrels": [
+        [
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            16
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            17
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            7
+          ],
+          [
+            "minecraft:dried_kelp",
+            13
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            13
+          ],
+          [
+            "minecraft:dried_kelp",
+            1
+          ]
+        ]
+      ],
+      "table": "minecraft:chests/village/village_plains_house"
+    }
+  },
+  "plan": {
+    "archives": 3,
+    "backports": {
+      "cristellib": {
+        "bytecode": 69,
+        "method": "archive26",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "原始 Java 25 类和两个 Mixin 配置转换到 Java 21，链接 21.1 资源包、模组查询、颜色与文本接口",
+          "26.4 -> 1.21.1 cristellib classes=96 mixins=2 convertedJson=0 originalTemplates=0",
+          "目标类路径预链接 96 个类，环境 server"
+        ],
+        "source": "26.4"
+      },
+      "embedded-7a71dd9c4ac20cea37ce": {
+        "bytecode": 52,
+        "method": "portableLibrary",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 *",
+          "解析父包声明的原版 Jankson 1.2.3，字节码可直接在 Java 21 执行"
+        ],
+        "source": "26.4"
+      },
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures26",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "将 26.4 结构、处理器、战利品和草丛分布转换为 1.21.1 数据格式，保留原始结构模板",
+          "26.4 -> 1.21.1 t_and_t classes=0 mixins=0 convertedJson=71 originalTemplates=837"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "33fa92bd59fa4a047fd169768e21e23c8af9c0bdafb554e6ef81e3d5887928e2",
+    "discoveryMs": 254,
+    "errors": [],
+    "order": [
+      "cristellib",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "t_and_t"
+    ],
+    "sha256": "d900798856171ab83eb7bc8f3d1218ee9c28f2596d067a306885d6398e3a6a25",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "towns.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a64c47c227d78261982e6c428de77ca04eac4749bfec49ed71dc1e52eb293986",
+      "ready_s": 43.313,
+      "total_s": 65.672
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "69bfd9ef7628482bd8affa8958bd06269c85b44f575e8d29a75b6347b36a6abd",
+      "ready_s": 27.781,
+      "total_s": 32.578
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。另行放置 1.13.13 修正过的白桦林小屋，在区块文件检查箱子战利品键和 8 个木桶的物品数量。",
+  "source_trial_sha256": "8a0268e29d6e50e22420ba757bd96a57548682cbf024706ab08ada7551feeea2",
+  "status": "passed",
+  "target": "1.21.1"
+}

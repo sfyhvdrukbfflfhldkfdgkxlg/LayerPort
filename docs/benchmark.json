@@ -1,0 +1,1023 @@
+{
+  "1.21.1+layerport121+cr21": {
+    "target": "1.21.1",
+    "runtime": "layerport121",
+    "mods": {
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    "runs": [
+      {
+        "ready_s": 22.516,
+        "at_ready": {
+          "rss_mib": 760.9,
+          "peak_rss_mib": 761.1,
+          "cpu_s": 48.469
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.929
+        },
+        "observed_tps": 19.995,
+        "sprint_1000_s": 0.2526,
+        "sprint_ms_per_tick": 0.15,
+        "after_ticks": {
+          "rss_mib": 765.3,
+          "peak_rss_mib": 769.1,
+          "cpu_s": 51.109
+        },
+        "total_s": 30.672,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "2273c49f31722074a5d7b947ae68abac938c046aeb2cf42f355f853927bd0368",
+        "log_sha256": "c8e04d93d1714aa4922ec0b3c4062ae6c912fc56d02ae9a7d3047c04a84702ae",
+        "scan_ms": 689,
+        "inspected": 6382,
+        "modified": 478,
+        "transform_ms": 1753.41
+      },
+      {
+        "ready_s": 21.844,
+        "at_ready": {
+          "rss_mib": 800.9,
+          "peak_rss_mib": 800.9,
+          "cpu_s": 47.609
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.956
+        },
+        "observed_tps": 19.985,
+        "sprint_1000_s": 0.1437,
+        "sprint_ms_per_tick": 0.09,
+        "after_ticks": {
+          "rss_mib": 811.6,
+          "peak_rss_mib": 812.8,
+          "cpu_s": 49.641
+        },
+        "total_s": 28.047,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "2275813f994c9be8b4dee7e50924cb308f2f7aae9068bc4a629ab4104a499611",
+        "log_sha256": "61e0ee43ee429c287e0dade7de0176eeb48600eac14ab935298b1c4e6b09aa36",
+        "scan_ms": 693,
+        "inspected": 6367,
+        "modified": 478,
+        "transform_ms": 1819.3
+      },
+      {
+        "ready_s": 21.406,
+        "at_ready": {
+          "rss_mib": 797.7,
+          "peak_rss_mib": 804.9,
+          "cpu_s": 46.047
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 2.66
+        },
+        "observed_tps": 20.0,
+        "sprint_1000_s": 0.2542,
+        "sprint_ms_per_tick": 0.15,
+        "after_ticks": {
+          "rss_mib": 807.3,
+          "peak_rss_mib": 817.6,
+          "cpu_s": 48.297
+        },
+        "total_s": 27.703,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "01339ff8716c320250c6f18f532c51d84d12457e88e19b7eb1b9879d3ae724f4",
+        "log_sha256": "26df53c9142be3981e7c86055e28ab3492e7727a2336f81d66201576e18c1fdc",
+        "scan_ms": 693,
+        "inspected": 6367,
+        "modified": 478,
+        "transform_ms": 1622.34
+      }
+    ],
+    "loader_sha256": "51d731c8470a8e57b37aba0951597e3c7ea12ffacd8a75625316edfc7f721047"
+  },
+  "1.21.1+neo+cr21": {
+    "target": "1.21.1",
+    "runtime": "neo",
+    "mods": {
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    "runs": [
+      {
+        "ready_s": 22.062,
+        "at_ready": {
+          "rss_mib": 849.2,
+          "peak_rss_mib": 849.2,
+          "cpu_s": 49.938
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.163
+        },
+        "observed_tps": 19.977,
+        "sprint_1000_s": 0.2098,
+        "sprint_ms_per_tick": 0.11,
+        "after_ticks": {
+          "rss_mib": 858.0,
+          "peak_rss_mib": 860.0,
+          "cpu_s": 52.5
+        },
+        "total_s": 30.343,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "c4bfdb11eb636182055de14de261b74ffd4e9c6ca1e613a4ee7f61a035eac6d4",
+        "log_sha256": "913683657537d9ab9278eb7aaa09acc6e524f5aa22d61d2866af99ef7556c54c"
+      },
+      {
+        "ready_s": 21.375,
+        "at_ready": {
+          "rss_mib": 756.2,
+          "peak_rss_mib": 756.2,
+          "cpu_s": 48.391
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.204
+        },
+        "observed_tps": 19.998,
+        "sprint_1000_s": 0.2255,
+        "sprint_ms_per_tick": 0.12,
+        "after_ticks": {
+          "rss_mib": 833.3,
+          "peak_rss_mib": 833.3,
+          "cpu_s": 50.531
+        },
+        "total_s": 27.781,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "048a202547b0b803774e7ab4abf4704e6ee411912434337748844dcec7dae6b7",
+        "log_sha256": "b07c336c21fde1e2b5f084aa1bab9595f3c1f012612d4d1c33fa0615fbe5dd18"
+      },
+      {
+        "ready_s": 21.109,
+        "at_ready": {
+          "rss_mib": 815.6,
+          "peak_rss_mib": 820.3,
+          "cpu_s": 48.547
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 2.06
+        },
+        "observed_tps": 20.001,
+        "sprint_1000_s": 0.2394,
+        "sprint_ms_per_tick": 0.13,
+        "after_ticks": {
+          "rss_mib": 829.7,
+          "peak_rss_mib": 830.9,
+          "cpu_s": 50.688
+        },
+        "total_s": 27.594,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "497e7612ae899d6061dee276985cbe67adc4d41c32a9f78fb20e9f535d483301",
+        "log_sha256": "6d476e21d80c63e4e3499cd17d4a01553f60e480b3c94a3f1ba36a5fa2ad0082"
+      }
+    ]
+  },
+  "1.21.1+layerport121+cr21+cca21+mek+ae+guideme": {
+    "target": "1.21.1",
+    "runtime": "layerport121",
+    "mods": {
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "createaddition-1.7.2.jar": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+      "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "appliedenergistics2-19.2.20.jar": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
+      "guideme-21.1.22.jar": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    "runs": [
+      {
+        "ready_s": 27.75,
+        "at_ready": {
+          "rss_mib": 870.5,
+          "peak_rss_mib": 872.2,
+          "cpu_s": 59.672
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.906
+        },
+        "observed_tps": 20.002,
+        "sprint_1000_s": 0.2847,
+        "sprint_ms_per_tick": 0.18,
+        "after_ticks": {
+          "rss_mib": 963.7,
+          "peak_rss_mib": 964.7,
+          "cpu_s": 62.891
+        },
+        "total_s": 36.047,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "8d8987a03c9ee7530b848028dd7be8c4a6fb0bc60b4e4953282e5c1bb2846beb",
+        "log_sha256": "fb3266b50212cd736df7fd9659bcd2858d138a2afbc904ba6bdf23fd8e82431b",
+        "scan_ms": 1515,
+        "inspected": 8628,
+        "modified": 547,
+        "transform_ms": 2065.32
+      },
+      {
+        "ready_s": 27.875,
+        "at_ready": {
+          "rss_mib": 994.5,
+          "peak_rss_mib": 997.6,
+          "cpu_s": 60.062
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.095
+        },
+        "observed_tps": 20.004,
+        "sprint_1000_s": 0.2744,
+        "sprint_ms_per_tick": 0.17,
+        "after_ticks": {
+          "rss_mib": 998.0,
+          "peak_rss_mib": 1004.9,
+          "cpu_s": 62.812
+        },
+        "total_s": 34.375,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "770987ba8ecd9111e3b0d1b4f569189e9c26ec9d79c6a3b42fdb54187854a9e5",
+        "log_sha256": "2464703334f1d989449d86d66316c3c71eb6b1db16c6854c6699c1239e192420",
+        "scan_ms": 1522,
+        "inspected": 8613,
+        "modified": 547,
+        "transform_ms": 2117.63
+      },
+      {
+        "ready_s": 27.359,
+        "at_ready": {
+          "rss_mib": 917.2,
+          "peak_rss_mib": 919.0,
+          "cpu_s": 58.453
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.934
+        },
+        "observed_tps": 20.002,
+        "sprint_1000_s": 0.2938,
+        "sprint_ms_per_tick": 0.19,
+        "after_ticks": {
+          "rss_mib": 926.2,
+          "peak_rss_mib": 927.3,
+          "cpu_s": 61.203
+        },
+        "total_s": 33.906,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "c2f4b8558437d4e6b140c809f888c141650c7d9731b1b385374527f61a0eb055",
+        "log_sha256": "c6fff8a098aea16f178b06ff544ae989a9913bd16b9e5310b6af3f172b8a159a",
+        "scan_ms": 1609,
+        "inspected": 8613,
+        "modified": 547,
+        "transform_ms": 1975.22
+      }
+    ],
+    "loader_sha256": "51d731c8470a8e57b37aba0951597e3c7ea12ffacd8a75625316edfc7f721047"
+  },
+  "1.21.1+neo+cr21+cca21+mek+ae+guideme": {
+    "target": "1.21.1",
+    "runtime": "neo",
+    "mods": {
+      "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+      "createaddition-1.7.2.jar": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+      "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+      "appliedenergistics2-19.2.20.jar": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
+      "guideme-21.1.22.jar": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    "runs": [
+      {
+        "ready_s": 25.656,
+        "at_ready": {
+          "rss_mib": 874.5,
+          "peak_rss_mib": 879.1,
+          "cpu_s": 61.828
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.135
+        },
+        "observed_tps": 19.998,
+        "sprint_1000_s": 0.2808,
+        "sprint_ms_per_tick": 0.18,
+        "after_ticks": {
+          "rss_mib": 928.5,
+          "peak_rss_mib": 928.5,
+          "cpu_s": 64.875
+        },
+        "total_s": 33.906,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "d1cd4a71aa40d7ad94fb1c05c8c12ebf8f8b212839e9e296640a727b35255395",
+        "log_sha256": "d2f9be224a16ba020e5bca6c817f48a08f95d5006a61bf218a771c40f1ceda50"
+      },
+      {
+        "ready_s": 25.453,
+        "at_ready": {
+          "rss_mib": 877.1,
+          "peak_rss_mib": 881.6,
+          "cpu_s": 60.125
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.179
+        },
+        "observed_tps": 20.004,
+        "sprint_1000_s": 0.2888,
+        "sprint_ms_per_tick": 0.18,
+        "after_ticks": {
+          "rss_mib": 873.5,
+          "peak_rss_mib": 892.7,
+          "cpu_s": 62.891
+        },
+        "total_s": 32.031,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "47a8baa7f3599e41bd1d9fedf4f0a2afff97825082ffc8d8ca75c5e127800751",
+        "log_sha256": "eaf3c85bf4ec728b8fd80135807a3618da7cbe4151944450b5f5705316ad7f6c"
+      },
+      {
+        "ready_s": 24.859,
+        "at_ready": {
+          "rss_mib": 894.8,
+          "peak_rss_mib": 895.3,
+          "cpu_s": 58.875
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.183
+        },
+        "observed_tps": 20.009,
+        "sprint_1000_s": 0.3285,
+        "sprint_ms_per_tick": 0.22,
+        "after_ticks": {
+          "rss_mib": 901.7,
+          "peak_rss_mib": 903.6,
+          "cpu_s": 61.516
+        },
+        "total_s": 31.406,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "770e023540bf65a22f6eaf3b8958ccf764046ae4e8b13c12c1fb7649199aac79",
+        "log_sha256": "c84922f9815c3cd102bd5fc9f61e26e73482181228689bd5fe96daf5263a1375"
+      }
+    ]
+  },
+  "1.20.1+forge+cl20": {
+    "target": "1.20.1",
+    "runtime": "forge",
+    "mods": {
+      "Clumps-forge-1.20.1-12.0.0.4.jar": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    },
+    "runs": [
+      {
+        "ready_s": 21.375,
+        "at_ready": {
+          "rss_mib": 993.2,
+          "peak_rss_mib": 993.2,
+          "cpu_s": 50.25
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 1.48
+        },
+        "observed_tps": 20.004,
+        "after_ticks": {
+          "rss_mib": 1061.1,
+          "peak_rss_mib": 1082.3,
+          "cpu_s": 54.344
+        },
+        "total_s": 30.031,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "7105c53ba9d3b1823d70aedc9deeaa390735ba728acf2d3cc488abef508dba8e",
+        "log_sha256": "b6222193fcfabd10a449c8a8c951fd720d1ed3ac14afb0788b99308ba93b9b2a"
+      },
+      {
+        "ready_s": 21.781,
+        "at_ready": {
+          "rss_mib": 1127.4,
+          "peak_rss_mib": 1127.4,
+          "cpu_s": 51.469
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 1.555
+        },
+        "observed_tps": 19.997,
+        "after_ticks": {
+          "rss_mib": 1132.6,
+          "peak_rss_mib": 1156.3,
+          "cpu_s": 55.188
+        },
+        "total_s": 29.813,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "1539ee1d23fe34eb33013103e7505875a7927d792c5c84777fdf1edb0fa305ff",
+        "log_sha256": "311c8ccf11447323472b230eabb90a4b23574c1b67922b7c8d3245fe3f6091c1"
+      },
+      {
+        "ready_s": 20.797,
+        "at_ready": {
+          "rss_mib": 1200.8,
+          "peak_rss_mib": 1200.8,
+          "cpu_s": 49.031
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 1.038
+        },
+        "observed_tps": 19.997,
+        "after_ticks": {
+          "rss_mib": 1325.5,
+          "peak_rss_mib": 1336.0,
+          "cpu_s": 52.969
+        },
+        "total_s": 28.672,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "d208bc63cc5224f0822cf8bec5afaeb84bdab5555ce79e31d53954a76c49ad24",
+        "log_sha256": "8abb0f41d2887cb223de53dcd2aebfbc3bd0fdc4530d9b6af136ec2cc5ce150c"
+      }
+    ]
+  },
+  "1.20.1+layerport+cl20": {
+    "target": "1.20.1",
+    "runtime": "layerport",
+    "mods": {
+      "Clumps-forge-1.20.1-12.0.0.4.jar": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    },
+    "runs": [
+      {
+        "ready_s": 14.578,
+        "at_ready": {
+          "rss_mib": 896.8,
+          "peak_rss_mib": 897.3,
+          "cpu_s": 32.953
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 0.749
+        },
+        "observed_tps": 20.002,
+        "after_ticks": {
+          "rss_mib": 1097.8,
+          "peak_rss_mib": 1114.8,
+          "cpu_s": 36.641
+        },
+        "total_s": 22.906,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "b19eaf5b6184d20e01a2027480f723c86597c7761a15ce2e8c0136c4ac4734cf",
+        "log_sha256": "9abecf5b4775b980f5fbb06afee0a7accc6f9cf444d697b05e034b4b19ef9fde",
+        "scan_ms": 142,
+        "inspected": 3771,
+        "modified": 11,
+        "transform_ms": 159.01
+      },
+      {
+        "ready_s": 15.422,
+        "at_ready": {
+          "rss_mib": 1220.5,
+          "peak_rss_mib": 1220.5,
+          "cpu_s": 35.125
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 0.816
+        },
+        "observed_tps": 20.007,
+        "after_ticks": {
+          "rss_mib": 1236.1,
+          "peak_rss_mib": 1249.6,
+          "cpu_s": 37.609
+        },
+        "total_s": 22.969,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "616e9070f8e66ca4202a0b1d8ac737e3c28541d1b5e188daaec8fe5ee8163074",
+        "log_sha256": "93d9d6ef98dcc3e7cadb2b28adc575d23abce361020fad14f2ebea726a068aa5",
+        "scan_ms": 143,
+        "inspected": 3747,
+        "modified": 11,
+        "transform_ms": 163.41
+      },
+      {
+        "ready_s": 14.344,
+        "at_ready": {
+          "rss_mib": 1197.0,
+          "peak_rss_mib": 1197.0,
+          "cpu_s": 33.406
+        },
+        "status": {
+          "version": {
+            "name": "1.20.1",
+            "protocol": 763
+          },
+          "players": 0,
+          "ping_ms": 0.874
+        },
+        "observed_tps": 19.998,
+        "after_ticks": {
+          "rss_mib": 1320.8,
+          "peak_rss_mib": 1324.1,
+          "cpu_s": 36.391
+        },
+        "total_s": 21.906,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "a39bdef148eabcdce325e6d56cf0b5e6d5234b004623a5532a0aeabd58464d91",
+        "log_sha256": "ee320d6a4715fc19a34213092d124812750e731fac69305d5be6e9bbb509d7f0",
+        "scan_ms": 145,
+        "inspected": 3747,
+        "modified": 11,
+        "transform_ms": 152.87
+      }
+    ],
+    "loader_sha256": "51d731c8470a8e57b37aba0951597e3c7ea12ffacd8a75625316edfc7f721047"
+  },
+  "1.21.1+fabric+c21": {
+    "target": "1.21.1",
+    "runtime": "fabric",
+    "mods": {
+      "fabric-carpet-1.21-1.4.147+v240613.jar": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    "runs": [
+      {
+        "ready_s": 22.0,
+        "at_ready": {
+          "rss_mib": 647.3,
+          "peak_rss_mib": 760.0,
+          "cpu_s": 49.0
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.846
+        },
+        "observed_tps": 19.997,
+        "sprint_1000_s": 0.1985,
+        "sprint_ms_per_tick": 0.1,
+        "after_ticks": {
+          "rss_mib": 650.6,
+          "peak_rss_mib": 760.0,
+          "cpu_s": 51.969
+        },
+        "total_s": 29.844,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "7dfb982a5d5b9417674729a1cba99ea6d6e32ab712b7258b6043384a1fc5d10e",
+        "log_sha256": "1c2a670728ec70661c66eb428f85634e4cf1c232c8b744672a44aa1b3dd71f60"
+      },
+      {
+        "ready_s": 12.641,
+        "at_ready": {
+          "rss_mib": 546.3,
+          "peak_rss_mib": 552.9,
+          "cpu_s": 28.344
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 1.071
+        },
+        "observed_tps": 20.001,
+        "sprint_1000_s": 0.1996,
+        "sprint_ms_per_tick": 0.1,
+        "after_ticks": {
+          "rss_mib": 595.6,
+          "peak_rss_mib": 595.6,
+          "cpu_s": 31.0
+        },
+        "total_s": 18.969,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "a700d05797f7d9c8b4977e94b09f6f46d76e9776d0b9275167f325ec17221d1d",
+        "log_sha256": "16605597a5578c230c1e28af134e1476590e0ed9fed5775cc47839877d56f2ca"
+      },
+      {
+        "ready_s": 12.703,
+        "at_ready": {
+          "rss_mib": 684.6,
+          "peak_rss_mib": 684.6,
+          "cpu_s": 28.281
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.9
+        },
+        "observed_tps": 19.994,
+        "sprint_1000_s": 0.2377,
+        "sprint_ms_per_tick": 0.13,
+        "after_ticks": {
+          "rss_mib": 687.1,
+          "peak_rss_mib": 693.3,
+          "cpu_s": 30.219
+        },
+        "total_s": 18.953,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "28426751366e70f4dd2eaecb8ed9a33dc272d3d4497276b7dd93b87f2879bb21",
+        "log_sha256": "a907d98faee6646099a9ee582e4d40ad49019542353eeac8f39412a336e6ba11"
+      }
+    ]
+  },
+  "1.21.1+layerport+c21": {
+    "target": "1.21.1",
+    "runtime": "layerport",
+    "mods": {
+      "fabric-carpet-1.21-1.4.147+v240613.jar": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    "runs": [
+      {
+        "ready_s": 14.25,
+        "at_ready": {
+          "rss_mib": 626.2,
+          "peak_rss_mib": 626.2,
+          "cpu_s": 31.375
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.91
+        },
+        "observed_tps": 20.006,
+        "sprint_1000_s": 0.222,
+        "sprint_ms_per_tick": 0.12,
+        "after_ticks": {
+          "rss_mib": 625.1,
+          "peak_rss_mib": 632.9,
+          "cpu_s": 33.984
+        },
+        "total_s": 22.203,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "fc5f3de7481e7f0879d81edbdbf7da5743a9fa0c5e92ea3a8e14c6b46b44f379",
+        "log_sha256": "d6f37d366a7e7a0c2337a0d037be88a2e81d5dd49e47af96fde114f13b82ad68",
+        "scan_ms": 101,
+        "inspected": 4278,
+        "modified": 438,
+        "transform_ms": 1077.62
+      },
+      {
+        "ready_s": 13.141,
+        "at_ready": {
+          "rss_mib": 540.7,
+          "peak_rss_mib": 540.7,
+          "cpu_s": 28.766
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.979
+        },
+        "observed_tps": 19.997,
+        "sprint_1000_s": 0.1616,
+        "sprint_ms_per_tick": 0.06,
+        "after_ticks": {
+          "rss_mib": 547.7,
+          "peak_rss_mib": 558.0,
+          "cpu_s": 30.609
+        },
+        "total_s": 19.297,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "00e28c4ca625ce741c167fae3a8f75b43101abdb841ab09da8743cb4a992ef9b",
+        "log_sha256": "864353b82e9fa55f31d499db40d97145552c65671777b1fe597cb5b46ff18f64",
+        "scan_ms": 106,
+        "inspected": 4252,
+        "modified": 437,
+        "transform_ms": 981.32
+      },
+      {
+        "ready_s": 13.5,
+        "at_ready": {
+          "rss_mib": 529.5,
+          "peak_rss_mib": 531.5,
+          "cpu_s": 30.203
+        },
+        "status": {
+          "version": {
+            "name": "1.21.1",
+            "protocol": 767
+          },
+          "players": 0,
+          "ping_ms": 0.904
+        },
+        "observed_tps": 19.995,
+        "sprint_1000_s": 0.2384,
+        "sprint_ms_per_tick": 0.13,
+        "after_ticks": {
+          "rss_mib": 573.4,
+          "peak_rss_mib": 573.4,
+          "cpu_s": 32.016
+        },
+        "total_s": 19.704,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "2b8c4fce95dd14c93e1e9adb2ed4f6043dfdd77b4eac31e1f3c02dae42054b08",
+        "log_sha256": "44e920cdc9236be096b8f81761c5337d5f9df36a52471fb07d1cb8e34f485341",
+        "scan_ms": 100,
+        "inspected": 4252,
+        "modified": 437,
+        "transform_ms": 937.11
+      }
+    ],
+    "loader_sha256": "51d731c8470a8e57b37aba0951597e3c7ea12ffacd8a75625316edfc7f721047"
+  },
+  "26.4+neo26+cl26": {
+    "target": "26.4",
+    "runtime": "neo26",
+    "mods": {
+      "Clumps-neoforge-26.4-26.4.1.jar": "7d8f97dcbf9a538d74774a4319848b4319a000b1ac2103e170eb79e4229abfa7"
+    },
+    "runs": [
+      {
+        "ready_s": 16.11,
+        "at_ready": {
+          "rss_mib": 644.1,
+          "peak_rss_mib": 644.1,
+          "cpu_s": 34.047
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 1.111
+        },
+        "observed_tps": 19.991,
+        "sprint_1000_s": 0.1817,
+        "sprint_ms_per_tick": 0.13,
+        "after_ticks": {
+          "rss_mib": 643.7,
+          "peak_rss_mib": 651.3,
+          "cpu_s": 36.469
+        },
+        "total_s": 24.766,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "ee73f0b9063a19e30d897d37892d100323e45beef7b8ed02ee2882c2d5fbfedc",
+        "log_sha256": "62875145a10b938323c835bc7dd9687d2f76525b6330817b4b258f8bb9e7b66b"
+      },
+      {
+        "ready_s": 15.844,
+        "at_ready": {
+          "rss_mib": 650.0,
+          "peak_rss_mib": 650.0,
+          "cpu_s": 34.406
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 2.209
+        },
+        "observed_tps": 19.993,
+        "sprint_1000_s": 0.2668,
+        "sprint_ms_per_tick": 0.17,
+        "after_ticks": {
+          "rss_mib": 639.7,
+          "peak_rss_mib": 661.2,
+          "cpu_s": 36.141
+        },
+        "total_s": 22.547,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "e5668e3dad016a8d1a36cea8e51f8cc8564395fcae0a76db4a54e9e4d8d735c9",
+        "log_sha256": "4a2be759b72a5f665dba68362a4af3f419db89def0552269592ed908ac5bf5ed"
+      },
+      {
+        "ready_s": 15.343,
+        "at_ready": {
+          "rss_mib": 637.5,
+          "peak_rss_mib": 654.7,
+          "cpu_s": 32.344
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 1.328
+        },
+        "observed_tps": 19.997,
+        "sprint_1000_s": 0.2428,
+        "sprint_ms_per_tick": 0.14,
+        "after_ticks": {
+          "rss_mib": 638.9,
+          "peak_rss_mib": 657.9,
+          "cpu_s": 33.984
+        },
+        "total_s": 21.843,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "424b51549f65ab3503256a43530e0e5917c863e6067f139f7419a0e5e2c6acf3",
+        "log_sha256": "956262e087437fffdda8ebb04f9a6c74e17564976bb3a10775495cbb83989bfa"
+      }
+    ]
+  },
+  "26.4+layerport+cl26": {
+    "target": "26.4",
+    "runtime": "layerport",
+    "mods": {
+      "Clumps-neoforge-26.4-26.4.1.jar": "7d8f97dcbf9a538d74774a4319848b4319a000b1ac2103e170eb79e4229abfa7"
+    },
+    "runs": [
+      {
+        "ready_s": 12.391,
+        "at_ready": {
+          "rss_mib": 599.3,
+          "peak_rss_mib": 599.3,
+          "cpu_s": 25.719
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 1.21
+        },
+        "observed_tps": 20.0,
+        "sprint_1000_s": 0.2099,
+        "sprint_ms_per_tick": 0.11,
+        "after_ticks": {
+          "rss_mib": 601.4,
+          "peak_rss_mib": 611.4,
+          "cpu_s": 27.953
+        },
+        "total_s": 20.859,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "d5a26ea5cbae49eb03ec1edf31b2407a61e7c63c45756f5f2fbf9da6374ee458",
+        "log_sha256": "aa8a09c4693de22fbd00e6a204fca2456e2e8f06041cab14f75d85d8104c0658",
+        "scan_ms": 154,
+        "inspected": 5221,
+        "modified": 12,
+        "transform_ms": 182.47
+      },
+      {
+        "ready_s": 12.219,
+        "at_ready": {
+          "rss_mib": 580.9,
+          "peak_rss_mib": 580.9,
+          "cpu_s": 24.672
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 1.179
+        },
+        "observed_tps": 19.992,
+        "sprint_1000_s": 0.2392,
+        "sprint_ms_per_tick": 0.14,
+        "after_ticks": {
+          "rss_mib": 579.7,
+          "peak_rss_mib": 586.9,
+          "cpu_s": 26.125
+        },
+        "total_s": 18.579,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "ba2de9ca915dec145673bae5985097a0274dc60fc51bb42c1aebd2549121946e",
+        "log_sha256": "8dd7a208bb28365beb1359ef961dc5f2124b978e4f994737dc7e7e9919c00465",
+        "scan_ms": 153,
+        "inspected": 5181,
+        "modified": 12,
+        "transform_ms": 177.99
+      },
+      {
+        "ready_s": 12.328,
+        "at_ready": {
+          "rss_mib": 579.5,
+          "peak_rss_mib": 587.8,
+          "cpu_s": 25.531
+        },
+        "status": {
+          "version": {
+            "name": "26.4",
+            "protocol": 778
+          },
+          "players": 0,
+          "ping_ms": 1.298
+        },
+        "observed_tps": 19.996,
+        "sprint_1000_s": 0.1877,
+        "sprint_ms_per_tick": 0.14,
+        "after_ticks": {
+          "rss_mib": 579.5,
+          "peak_rss_mib": 604.1,
+          "cpu_s": 27.219
+        },
+        "total_s": 18.657,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "3b31bff76f60d1f2dddb6d9b5d34f683d9361d57e94b63534d67ae2538b8ec1c",
+        "log_sha256": "03df1103eb800c0f3ede1ea5112e50c1a5bbcc5b1c4f33c15a7636310c81c0ba",
+        "scan_ms": 158,
+        "inspected": 5181,
+        "modified": 12,
+        "transform_ms": 183.94
+      }
+    ],
+    "loader_sha256": "51d731c8470a8e57b37aba0951597e3c7ea12ffacd8a75625316edfc7f721047"
+  }
+}

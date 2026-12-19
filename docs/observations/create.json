@@ -1,0 +1,198 @@
+{
+  "id": "create",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 21,
+  "limitations": "使用 1.21.1 游戏 API。其他内容需单独验证。",
+  "loader_sha256": "8c3f97359ff1d36dfb3dd38deeff3c319a1f9f8b911acea5e060f36db61c0317",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 166,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "6e1ce5686964c8333f4e6caf3ee8d2d95878b39278c9f7765a476e3ccbda7e62",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 492 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=4 active=4 scan=801 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]",
+        "[LayerPort] launch net.minecraft.server.Main in 4986 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0",
+        "[LayerPort] exit after 29842 ms, inspected=6446 modified=479 transform=1515.30 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:12:24] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 149,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "ad12aa0357a99da217ad14f96f04819e02bf4c369dc56b1520bd117ae58fb3ce",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 706 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=4 active=4 scan=1100 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]",
+        "[LayerPort] launch net.minecraft.server.Main in 5351 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0",
+        "[LayerPort] exit after 26944 ms, inspected=6411 modified=479 transform=1640.75 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:12:55] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "status-0": {
+      "ping_ms": 3.956,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.824,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 432,
+      "level_sha256": "b4b7625ceba46e05a9e49cd0a9d836bdb1ba13339fd0075d3b235edc943fabca",
+      "press_rpm": 128.0,
+      "region_sha256": "0f73812e0dd0de9eca68859d9e2bca528720c52672218d446347523e4de14a7e",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 4,
+    "digest": "0e616e6f163a4cef44927b3b3e0ce432d454ff06076a94792adb81fbe6f4380c",
+    "discoveryMs": 1100,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "a15169a0952bdba8758999753dceb88517c2b92a8eaf77c9533b2bc68e14b2de",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "03e4ec697a5cf6dc39cf1a40f63f26fdb78d5618a920245aba4a69bd8faa0457",
+      "ready_s": 25.954,
+      "total_s": 30.563
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b4b7625ceba46e05a9e49cd0a9d836bdb1ba13339fd0075d3b235edc943fabca",
+      "ready_s": 25.625,
+      "total_s": 27.703
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。",
+  "source_trial_sha256": "608bef448bbc32d577dfe40bc8513015b085def9c14afe253e757ff203eba577",
+  "status": "passed",
+  "target": "1.21.1"
+}

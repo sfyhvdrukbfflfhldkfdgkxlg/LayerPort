@@ -1,0 +1,60 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "client-empty-1.16.5",
+  "inputs": [],
+  "java": 8,
+  "kind": "client-class-verification-only",
+  "limitations": "无模组，未进入图形界面或游戏。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 19,
+      "markers": {},
+      "sha256": "abb5cf07eb32994813614a8267ed5a5c943e24607b1b4e358634977f3e4ee2f8",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.16.5 net.minecraft.client.main.Main, 42 classpath entries, 248 ms",
+        "[LayerPort] metadata-resolved 1.16.5/client archives=0 active=0 scan=94 ms report=<local-path>",
+        "[LayerPort] linked 1.16.5/client archives=0 active=0 scan=94 ms report=<local-path>",
+        "[LayerPort] verified 12 client types, no client main, rendering, session or gameplay"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 94,
+    "errors": [],
+    "order": [],
+    "sha256": "5abac83ba0599735de06617fbb13dee91ff9344b14a7f18f03b2a26d5a435674",
+    "side": "client",
+    "status": "linked"
+  },
+  "runtime": "layerport",
+  "scope": "检查客户端类型、构造器、字段、方法与类加载隔离。",
+  "source_trial_sha256": "d1796403cedfca1f97371fb4217da26835a0007df9029b9e4b6055ce4b17261d",
+  "status": "verified-types",
+  "target": "1.16.5",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager"
+  ]
+}

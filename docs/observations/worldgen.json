@@ -1,0 +1,234 @@
+{
+  "id": "worldgen",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.3.5",
+      "detected_id": "structory",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.3.5",
+      "key": "structory",
+      "name": "Structory_1.20.x_v1.3.5.jar",
+      "project": "Structory",
+      "release": "FkaSuQb0",
+      "role": "original",
+      "sha256": "f13e9f54fa5b7cdf09c3110bda9b79f8f60bd5bb0476fc5626c5e590dd46e6e1"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    }
+  ],
+  "java": 17,
+  "limitations": "限给定种子和样本点，未覆盖跨版本导入。",
+  "loader_sha256": "d88ad57c3ca59f2d222421f68841e5f4a560f2f17436a1126ac59bcbcf29fc24",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        10820
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 244,
+      "markers": {
+        "LP_LOOPBACK_763": 1,
+        "LP_NATURAL_CHUNKS": 1,
+        "LP_STRUCTORY_TEMPLATE": 1,
+        "LP_TERRAIN_ANCHOR": 1
+      },
+      "sha256": "1bb8a8b60b097810d86b607c16a27a47b7ef62decbd9c46037c94b757bdd1599",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.20.1 net.minecraft.server.Main, 30 classpath entries, 566 ms",
+        "[LayerPort] metadata-resolved 1.20.1/server archives=2 active=2 scan=241 ms report=<local-path>",
+        "[LayerPort] linked 1.20.1/server archives=2 active=2 scan=241 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2187 ms",
+        "[LayerPort] exit after 147463 ms, inspected=3 modified=3 transform=36.72 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:28:56] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 10820ms or 216 ticks behind"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        3537
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 66,
+      "markers": {
+        "LP_LOOPBACK_763": 1,
+        "LP_NATURAL_CHUNKS": 1,
+        "LP_STRUCTORY_TEMPLATE": 1,
+        "LP_TERRAIN_ANCHOR": 1
+      },
+      "sha256": "4e25bb1baa99fb2d74ef70d13ddbb5c488a8a82bd69fc0bce40dd68239032161",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.20.1 net.minecraft.server.Main, 30 classpath entries, 465 ms",
+        "[LayerPort] metadata-resolved 1.20.1/server archives=2 active=2 scan=214 ms report=<local-path>",
+        "[LayerPort] linked 1.20.1/server archives=2 active=2 scan=214 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1741 ms",
+        "[LayerPort] exit after 40209 ms, inspected=3 modified=3 transform=35.74 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:29:49] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3537ms or 70 ticks behind"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "status-0": {
+      "ping_ms": 4.328,
+      "players": 0,
+      "version": {
+        "name": "1.20.1",
+        "protocol": 763
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.388,
+      "players": 0,
+      "version": {
+        "name": "1.20.1",
+        "protocol": 763
+      }
+    },
+    "terrain-0": {
+      "structory": {
+        "biomes": [
+          "minecraft:savanna",
+          "terralith:cave/andesite_caves",
+          "terralith:cave/granite_caves",
+          "terralith:cave/mantle_caves"
+        ],
+        "starts": [
+          "structory:ruin_grassy"
+        ],
+        "status": "minecraft:full",
+        "x": -576,
+        "z": -672
+      },
+      "terralith": {
+        "biomes": [
+          "minecraft:deep_ocean",
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "starts": [],
+        "status": "minecraft:full",
+        "x": -1152,
+        "z": 512
+      }
+    },
+    "terrain-1": {
+      "structory": {
+        "biomes": [
+          "minecraft:savanna",
+          "terralith:cave/andesite_caves",
+          "terralith:cave/granite_caves",
+          "terralith:cave/mantle_caves"
+        ],
+        "starts": [
+          "structory:ruin_grassy"
+        ],
+        "status": "minecraft:full",
+        "x": -576,
+        "z": -672
+      },
+      "terralith": {
+        "biomes": [
+          "minecraft:deep_ocean",
+          "terralith:cave/mantle_caves",
+          "terralith:skylands_autumn"
+        ],
+        "starts": [],
+        "status": "minecraft:full",
+        "x": -1152,
+        "z": 512
+      }
+    }
+  },
+  "plan": {
+    "archives": 2,
+    "digest": "49014ee21f88d6c4b866b304a0a28b5afe9868bbe2bacbaadc53010be8c1d4e0",
+    "discoveryMs": 214,
+    "errors": [],
+    "order": [
+      "structory",
+      "terralith"
+    ],
+    "sha256": "c430f45a0b07de8960911179c972cc22208f1d81b8fdcee5bdd783b9874ac95d",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "af114fc4f36a8c055fb36c78bb9ed022a07e971945d08bb6b569804a74875080",
+      "ready_s": 120.282,
+      "total_s": 148.422
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "6afb612c8ab107b46a224394998cbb77b6f54d14eaf174f567442792daa9c89b",
+      "ready_s": 33.532,
+      "total_s": 40.953
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在自然世界查找目标生物群系和结构，存盘后解析 region 中的区块 NBT 并重启。",
+  "source_trial_sha256": "75d3d0eed7be6e87a38938654eae4c9ea3f57de06a0d4552d5caf7e44e93611e",
+  "status": "passed",
+  "target": "1.20.1"
+}

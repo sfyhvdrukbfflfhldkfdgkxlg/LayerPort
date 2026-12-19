@@ -1,0 +1,71 @@
+{
+  "id": "towns-config-incomplete",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "limitations": "原生对照拒绝不完整的自定义配置，必须提供所有结构集合。",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [],
+      "error_samples": [
+        "[23:11:46] [modloading-worker-1/ERROR] [Cristel Lib/]: Structure sets are missing from config: [towns_and_towers:towers, towns_and_towers:other]",
+        "[23:11:46] [modloading-worker-1/ERROR] [Cristel Lib/]: Structure sets are missing from config: [towns_and_towers:towers, towns_and_towers:other]"
+      ],
+      "errors": 2,
+      "lines": 98,
+      "markers": {},
+      "sha256": "4a7a7aca7082e39dd2c12af820dba19920770951f278400ae2ac11a56f292bd2",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:11:35] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "probe": "towns.changed",
+  "reason": "('placement', {'other': {'salt': 213742069, 'separation': 16, 'spacing': 32}, 'towers': {'frequency': 0.2, 'salt': 213742069, 'separation': 12, 'spacing': 48}, 'towns': {'salt': 213742069, 'separation': 12, 'spacing': 51}})",
+  "runs": [],
+  "runtime": "neo26",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。",
+  "source_trial_sha256": "5dd98be28eb2842a1f296c2756b6bc1e060f46dea40edb1fec5b436cba15536d",
+  "status": "failed",
+  "target": "26.4"
+}

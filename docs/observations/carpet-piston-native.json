@@ -1,0 +1,137 @@
+{
+  "id": "carpet-piston-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    }
+  ],
+  "java": 21,
+  "limitations": "原生 Fabric Loader 对照。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 155,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "42110e2c59114c6112a4df814dfc4e956ae514d6e46f63ff04afe6675d92bfbd",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 120,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "0687c7c7bac89259efad7ba7bd0d1b87c8d6cb22aa3202a52a52a412b1f60a91",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "observations": {
+    "scarpet-0": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "scarpet-1": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "status-0": {
+      "ping_ms": 1.006,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.054,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "probe": "fabric_rules.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e856fbd88c33347222d28b76ab4ebc919e85ae17e7a44e0b846c9296c166ff22",
+      "ready_s": 35.672
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a320d9273b0c296d091913ee73229de924e6b04d95bab0950f9d4ffd31f85229",
+      "ready_s": 14.969
+    }
+  ],
+  "runtime": "fabric",
+  "scope": "Scarpet 算术，关闭方块更新移除火把支撑，恢复更新后重复同一操作，检查悬浮和掉落两种结果。六组活塞动作，交叉测试链条规则开关、轴向、黏液块及蜂蜜块双向排斥。",
+  "source_trial_sha256": "640abd69effc8f0e949e1ec4a00bd948e5a8ef87cbe7f13c5c1d7baf97a73bc2",
+  "status": "passed",
+  "target": "1.21.1"
+}

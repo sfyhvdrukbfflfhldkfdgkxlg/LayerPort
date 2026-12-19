@@ -1,0 +1,69 @@
+{
+  "id": "transmission-chunks-forge",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 17,
+  "limitations": "原生 Forge 47.4.29 对照。重复调用原版共享加载接口，远端已确认的手工区块没有写入 chunks.dat。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 275,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "b5c146da9362d394fa920e8b9a383887fc4743e449b939555f7a864a27b4e020",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:54:55] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[12:54:55] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:54:55] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[12:54:55] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 197
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "probe": "transmission.chunks",
+  "reason": "(0, 0, [(8, 0)])",
+  "runs": [],
+  "runtime": "forge",
+  "scope": "旋转区块加载器，停车与 64、128、256 RPM，下次开服复核，断开与拆除。从区块存储读取实际坐标和控制者。",
+  "source_trial_sha256": "6229853ee4ca7eb028614b2f3609d5960642f305bd8c4fbffe67463fa8c44799",
+  "status": "failed",
+  "target": "1.20.1"
+}

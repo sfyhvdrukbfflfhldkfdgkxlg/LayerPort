@@ -1,0 +1,970 @@
+{
+  "id": "editor-7-classic-engine",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 8,
+  "limitations": "只处理已加载区域内的有限编辑。旧平台事件、客户端界面和跨重启撤销历史没有迁移。",
+  "loader_sha256": "3d718a80989ccb4d440cf0e15f60d066206d186d22291624f9e3e86bbf41e093",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 60,
+      "markers": {
+        "LP_LOOPBACK_5": 1
+      },
+      "sha256": "f5c37312358ca05bd4332caa231c9a320a4502e2e0192ae0d7fd931208be33ca",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.7.10 net.minecraft.server.MinecraftServer, 1 classpath entries, 233 ms",
+        "[LayerPort] metadata-resolved 1.7.10/server archives=1 active=1 scan=195 ms report=<local-path>",
+        "[LayerPort] linked 1.7.10/server archives=1 active=1 scan=195 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.MinecraftServer in 1791 ms",
+        "[LayerPort] exit after 4876 ms, inspected=4 modified=4 transform=7.94 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 51,
+      "markers": {
+        "LP_LOOPBACK_5": 1
+      },
+      "sha256": "c97b88a6d525c295f14bf13366b61871d657bfe852bb0fc8e3c87ab58b854515",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.7.10 net.minecraft.server.MinecraftServer, 1 classpath entries, 364 ms",
+        "[LayerPort] metadata-resolved 1.7.10/server archives=1 active=1 scan=334 ms report=<local-path>",
+        "[LayerPort] linked 1.7.10/server archives=1 active=1 scan=334 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.MinecraftServer in 3740 ms",
+        "[LayerPort] exit after 6160 ms, inspected=4 modified=4 transform=22.77 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "editor-0": {
+      "disk": {
+        "chest_id": 54,
+        "gold": 36,
+        "iron": [
+          [
+            -2,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            -1,
+            1
+          ],
+          [
+            -2,
+            0,
+            -1
+          ],
+          [
+            -2,
+            0,
+            0
+          ],
+          [
+            -2,
+            0,
+            1
+          ],
+          [
+            -2,
+            1,
+            -1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1
+          ],
+          [
+            -1,
+            -2,
+            -1
+          ],
+          [
+            -1,
+            -2,
+            0
+          ],
+          [
+            -1,
+            -2,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -2
+          ],
+          [
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1,
+            2
+          ],
+          [
+            -1,
+            0,
+            -2
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            2
+          ],
+          [
+            -1,
+            1,
+            -2
+          ],
+          [
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            -1,
+            1,
+            2
+          ],
+          [
+            -1,
+            2,
+            -1
+          ],
+          [
+            -1,
+            2,
+            0
+          ],
+          [
+            -1,
+            2,
+            1
+          ],
+          [
+            0,
+            -2,
+            -1
+          ],
+          [
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            1
+          ],
+          [
+            0,
+            -1,
+            -2
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            0,
+            -1,
+            2
+          ],
+          [
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            -2
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            -2,
+            -1
+          ],
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            1,
+            -1,
+            -2
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            2
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            -2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            2,
+            -1,
+            1
+          ],
+          [
+            2,
+            0,
+            -1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          -16,
+          -1520
+        ]
+      },
+      "plate": 36,
+      "protected": "chest",
+      "redo": true,
+      "restart": false,
+      "sphere": 81,
+      "undo": true
+    },
+    "editor-1": {
+      "disk": {
+        "chest_id": 54,
+        "gold": 36,
+        "iron": [
+          [
+            -2,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            -1,
+            0
+          ],
+          [
+            -2,
+            -1,
+            1
+          ],
+          [
+            -2,
+            0,
+            -1
+          ],
+          [
+            -2,
+            0,
+            0
+          ],
+          [
+            -2,
+            0,
+            1
+          ],
+          [
+            -2,
+            1,
+            -1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1
+          ],
+          [
+            -1,
+            -2,
+            -1
+          ],
+          [
+            -1,
+            -2,
+            0
+          ],
+          [
+            -1,
+            -2,
+            1
+          ],
+          [
+            -1,
+            -1,
+            -2
+          ],
+          [
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            0
+          ],
+          [
+            -1,
+            -1,
+            1
+          ],
+          [
+            -1,
+            -1,
+            2
+          ],
+          [
+            -1,
+            0,
+            -2
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            2
+          ],
+          [
+            -1,
+            1,
+            -2
+          ],
+          [
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            -1,
+            1,
+            1
+          ],
+          [
+            -1,
+            1,
+            2
+          ],
+          [
+            -1,
+            2,
+            -1
+          ],
+          [
+            -1,
+            2,
+            0
+          ],
+          [
+            -1,
+            2,
+            1
+          ],
+          [
+            0,
+            -2,
+            -1
+          ],
+          [
+            0,
+            -2,
+            0
+          ],
+          [
+            0,
+            -2,
+            1
+          ],
+          [
+            0,
+            -1,
+            -2
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            0,
+            -1,
+            2
+          ],
+          [
+            0,
+            0,
+            -2
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            -2
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            -1
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            -2,
+            -1
+          ],
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            1,
+            -1,
+            -2
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            2
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            -2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            2,
+            -1,
+            1
+          ],
+          [
+            2,
+            0,
+            -1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          -16,
+          -1520
+        ]
+      },
+      "plate": 36,
+      "protected": "chest",
+      "redo": false,
+      "restart": true,
+      "sphere": 81,
+      "undo": true
+    },
+    "status-0": {
+      "ping_ms": 0.419,
+      "players": 0,
+      "version": {
+        "name": "1.7.10",
+        "protocol": 5
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.469,
+      "players": 0,
+      "version": {
+        "name": "1.7.10",
+        "protocol": 5
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "3a9d1496e092ae2c4180e7facfd3a95451822a0eb8adc132cd4b1f5a8cb63ec6",
+    "discoveryMs": 334,
+    "errors": [],
+    "order": [
+      "worldedit"
+    ],
+    "sha256": "06309f25878d80a6c57eb0479355fd591f84acc35ce7f5e8cf58cc53c41e86d5",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "editor.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "08b39fef300522300e3fddd2413a979c10f457e27f7b662bcca2cf1fb3aaf5d8",
+      "ready_s": 3.422,
+      "total_s": 5.594
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "dbfef6333725b9e2c24de2d7e25aebaa1af918e526c98107f88a1ec67a66c0c9",
+      "ready_s": 5.375,
+      "total_s": 7.125
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "使用 WorldEdit 原包的 EditSession 实际构造 81 格球体、撤销、重做、36 格平台填充及替换、保护箱子、存盘后重开。在旧式 Anvil 区块中检查 81 个坐标、方块元数据和箱子方块实体。",
+  "source_trial_sha256": "c78a0657f484d317b994864834537eb90400083f8a7c69c643d866fffeddd480",
+  "status": "passed",
+  "target": "1.7.10"
+}

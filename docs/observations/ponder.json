@@ -1,0 +1,148 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=0ed21e04fb8dbe98b6a9aee053696f457560a372a09496334da5e3e76b0d2395",
+    "SCREEN net.createmod.ponder.foundation.ui.PonderUI",
+    "SCENE id=create:mechanical_press location=create:mechanical_press total=471 keys=3",
+    "SAMPLE 2 tick=100 held=minecraft:air stroke=0.000 cycles=0",
+    "FRAME ingot tick=162 854x480 colors=4096 delta=102480 sha256=3410e75704c7b9e533abb09bd83ba3ec8b63e4c66b365e4ded9c9c4e08e96d48",
+    "SAMPLE 3 tick=176 held=minecraft:copper_ingot stroke=0.002 cycles=0",
+    "FRAME stroke tick=195 854x480 colors=4096 delta=18536 sha256=724ea1bd54863966c5e4e202bcd2dc7b0c4d45f777c82d1af8d40d13a7122bf3",
+    "DOWN tick=200 offset=0.770",
+    "FRAME sheet tick=202 854x480 colors=4096 delta=12083 sha256=743137cfb40d469638c4400da78db95c449e59dc9d94a1582a1d9e3774f4ce62",
+    "UP tick=232 offset=0.025",
+    "SAMPLE 5 tick=257 held=create:copper_sheet stroke=0.000 cycles=1",
+    "SAMPLE 5 tick=326 held=create:copper_sheet stroke=0.000 cycles=1",
+    "DOWN tick=395 offset=0.770",
+    "SAMPLE 5 tick=399 held=create:copper_sheet stroke=1.000 cycles=1",
+    "UP tick=427 offset=0.000",
+    "DOWN tick=455 offset=0.770",
+    "SAMPLE 5 tick=470 held=create:copper_sheet stroke=0.875 cycles=2",
+    "UP tick=471 offset=0.025",
+    "FRAME belts tick=471 854x480 colors=4096 delta=33890 sha256=304b273fec0028172c88058804d4b87fc31de4c63711430e0c34bed2e3399255",
+    "RESULT rendered ticks=471 frames=625 cycles=3 maxStroke=1.000"
+  ],
+  "exit": 0,
+  "id": "ponder",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "0e6d8926a1fcc780be71371d1eb692a91e0442bc72214f7ccf722405df4ab4ea"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-ponder",
+  "limitations": "场景由 Ponder 的原始教学脚本驱动。未登录账号。Intel HD 4600 在两种客户端均有 GLSL 460、450 编译调试消息，已保留。兼容层将两个旧格式的可选空位转换为空复合标签。",
+  "loader_sha256": "3631a7ac141c14679ccffebadbf88349e13538b22578a0ec0c2e46dffd0f4bea",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 331,
+      "markers": {},
+      "sha256": "8f334e85633b1f412fb6eccf69395ae3919a9a68e76542c3b99e8580e99289e6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 214 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=5 active=5 scan=643 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=5 active=5 scan=643 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 5410 ms",
+        "[LayerPort] exit after 103216 ms, inspected=9646 modified=715 transform=3091.77 ms",
+        "[LayerPort] mixin audit applications=100 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:09:27] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[21:09:28] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[21:09:28] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[21:09:53] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "a66c11d12522ea06780eb72a28bfaf93e7656c4b345a51b2111129cd70ea9a89",
+      "migrated_legacy_air": 2,
+      "survival": true,
+      "time": 91
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "0260941bbcc410c1c3c61b01162efc5987abd78deb1f170cf8b11cf42260f3d8",
+    "discoveryMs": 643,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "61c5bbd8ed39d548469b84e6abffc012a15f3fd4e6346e577ffe210f1e5c8f52",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "通过试玩入口进入原版内置单人世界，在真实 PonderUI 播放机械动力冲压教学。核对铜锭、压头、铜板、三次往返、471 刻、五个不同帧缓冲区摘要与退出后的 level.dat。",
+  "source_trial_sha256": "ea53f125ebd4c32aa2049ad58f139220f329306ed75308f7099d13c6060b7826",
+  "status": "verified-ponder",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "ingot",
+    "stroke",
+    "sheet",
+    "belts"
+  ]
+}

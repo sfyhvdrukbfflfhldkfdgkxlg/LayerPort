@@ -1,0 +1,617 @@
+{
+  "id": "towns-26-loot-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 原生对照。对应一组特定的 Towns and Towers 和 Cristel Lib 原包。未测试可选的 Waystones 或 Cloth Config 集成。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        6142
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 127,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "9eb1f67eafbef66548cd940fa7d2ab1ea6d387015cd05c6ae9201ce5088c0194",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:10:27] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[23:10:53] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 6142ms or 122 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 113,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "ccf68f6964d1ad72cb6122f000710496988b0299e54111b7de0631fb31bc7313",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:11:09] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [
+              [
+                1,
+                14,
+                2
+              ],
+              [
+                2,
+                14,
+                2
+              ],
+              [
+                4,
+                14,
+                2
+              ],
+              [
+                8,
+                14,
+                2
+              ],
+              [
+                10,
+                14,
+                2
+              ],
+              [
+                12,
+                14,
+                2
+              ],
+              [
+                13,
+                14,
+                2
+              ],
+              [
+                17,
+                14,
+                2
+              ],
+              [
+                18,
+                14,
+                2
+              ],
+              [
+                23,
+                14,
+                2
+              ],
+              [
+                26,
+                14,
+                2
+              ],
+              [
+                27,
+                14,
+                2
+              ],
+              [
+                29,
+                14,
+                2
+              ],
+              [
+                30,
+                14,
+                2
+              ],
+              [
+                31,
+                14,
+                2
+              ],
+              [
+                34,
+                14,
+                2
+              ],
+              [
+                38,
+                14,
+                2
+              ],
+              [
+                40,
+                14,
+                2
+              ],
+              [
+                43,
+                14,
+                2
+              ],
+              [
+                44,
+                14,
+                2
+              ],
+              [
+                48,
+                14,
+                2
+              ],
+              [
+                49,
+                14,
+                2
+              ],
+              [
+                52,
+                14,
+                2
+              ],
+              [
+                60,
+                14,
+                2
+              ],
+              [
+                62,
+                14,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "locations-1": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.38,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.138,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            19
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-1": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            19
+          ]
+        ]
+      ],
+      "forest": true,
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-disk": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ],
+          [
+            "minecraft:salmon",
+            6
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            11
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:dried_kelp",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            19
+          ]
+        ]
+      ],
+      "table": "minecraft:chests/village/village_plains_house"
+    }
+  },
+  "probe": "towns.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "04ef054a4f9a1fdd60d2ed79379c5abe8313fc9f48e151cd6df78b0df8166d47",
+      "ready_s": 22.062,
+      "total_s": 41.422
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "03bba74ebff67908b93b0205edb8bffe0229aeee2e8248856f9290a554b50250",
+      "ready_s": 20.031,
+      "total_s": 24.468
+    }
+  ],
+  "runtime": "neo26",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。另行放置 1.13.13 修正过的白桦林小屋，在区块文件检查箱子战利品键和 8 个木桶的物品数量。",
+  "source_trial_sha256": "bc0c18e1a96855e4869601b72e6a578fe1ca9a8d19583226351c2d3772c7646c",
+  "status": "passed",
+  "target": "26.4"
+}

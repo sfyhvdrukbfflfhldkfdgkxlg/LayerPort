@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,5)"
+license="MIT"
+
+[[mods]]
+modId="layerport_menutest"
+displayName="LayerPort isolated menu test"
+version="1.0.0"
+
+[[mixins]]
+config="layerport_menu.mixins.json"
+
+[[dependencies.layerport_menutest]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="CLIENT"
+
+[[dependencies.layerport_menutest]]
+modId="create"
+type="required"
+versionRange="[6.0.10]"
+ordering="AFTER"
+side="CLIENT"

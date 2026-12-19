@@ -1,0 +1,244 @@
+{
+  "id": "wire-26-f18",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.18",
+        "1.18.1",
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.18-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.18.x",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "1.9.0",
+      "key": "ac18",
+      "name": "alternate-current-mc1.18-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "bCj5orh2",
+      "role": "original",
+      "sha256": "3254eee7b94dab3bdb9250cc22ed6a7d33b3baaf6d3572ed094e051262fbdca3"
+    }
+  ],
+  "java": 25,
+  "limitations": "默认红石规则。与 26.4 版同一模组在 LayerPort 的实测对照，未测多人同步、实验性红石及所有电路。",
+  "loader_sha256": "fb7ef1924d4a7793ba5c70df6be246faa48492649c64fb6541c31f5cb50c63a0",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 290,
+      "markers": {
+        "LP_GAP_CLOSED": 1,
+        "LP_GAP_DARK": 1,
+        "LP_GAP_LIGHT": 1,
+        "LP_GAP_OPEN": 1,
+        "LP_GAP_SOURCE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPEATER_OFF_0": 1,
+        "LP_REPEATER_OFF_1": 1,
+        "LP_REPEATER_OFF_2": 1,
+        "LP_REPEATER_ON_0": 1,
+        "LP_REPEATER_ON_1": 1,
+        "LP_REPEATER_ON_2": 1,
+        "LP_WIRE_OFF_0": 1,
+        "LP_WIRE_OFF_1": 1,
+        "LP_WIRE_OFF_2": 1,
+        "LP_WIRE_POWER_12_0": 1,
+        "LP_WIRE_POWER_12_1": 1,
+        "LP_WIRE_POWER_12_2": 1,
+        "LP_Y_OFF_": 1,
+        "LP_Y_OFF_281": 1,
+        "LP_Y_OFF_70": 1,
+        "LP_Y_ON_": 1,
+        "LP_Y_ON_281": 1,
+        "LP_Y_ON_70": 1,
+        "LP_Y_SENTINEL_UNCHANGED": 1
+      },
+      "sha256": "de7c8afb3f7a49d5dabfebd9ebd7c1290b1d7d06fed69712e10b03b9238ab096",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 568 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=54 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=54 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2974 ms",
+        "[LayerPort] mixin audit applications=4 unvisited=0",
+        "[LayerPort] exit after 20426 ms, inspected=5212 modified=33 transform=304.51 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:58:46] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 275,
+      "markers": {
+        "LP_GAP_CLOSED": 1,
+        "LP_GAP_DARK": 1,
+        "LP_GAP_LIGHT": 1,
+        "LP_GAP_OPEN": 1,
+        "LP_GAP_SOURCE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPEATER_OFF_0": 1,
+        "LP_REPEATER_OFF_1": 1,
+        "LP_REPEATER_OFF_2": 1,
+        "LP_REPEATER_ON_0": 1,
+        "LP_REPEATER_ON_1": 1,
+        "LP_REPEATER_ON_2": 1,
+        "LP_WIRE_OFF_0": 1,
+        "LP_WIRE_OFF_1": 1,
+        "LP_WIRE_OFF_2": 1,
+        "LP_WIRE_POWER_12_0": 1,
+        "LP_WIRE_POWER_12_1": 1,
+        "LP_WIRE_POWER_12_2": 1,
+        "LP_WIRE_RELOAD": 1,
+        "LP_Y_OFF_": 1,
+        "LP_Y_OFF_281": 1,
+        "LP_Y_OFF_70": 1,
+        "LP_Y_ON_": 1,
+        "LP_Y_ON_281": 1,
+        "LP_Y_ON_70": 1,
+        "LP_Y_RELOAD_": 1,
+        "LP_Y_RELOAD_281": 1,
+        "LP_Y_RELOAD_70": 1,
+        "LP_Y_SENTINEL_RELOADED": 1,
+        "LP_Y_SENTINEL_UNCHANGED": 1
+      },
+      "sha256": "97f4d0538ffa5d7ade84969b8b2d17ac7d9ce10d9dec6187d92b60d4b84edf96",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 554 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=55 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=55 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2483 ms",
+        "[LayerPort] mixin audit applications=4 unvisited=0",
+        "[LayerPort] exit after 20717 ms, inspected=5185 modified=33 transform=335.64 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:59:07] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "wire-order-0": {
+      "horizontal_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "horizontal_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ],
+      "vanilla": [
+        "copper_ingot",
+        "iron_ingot",
+        "gold_ingot",
+        "diamond",
+        "emerald"
+      ],
+      "vertical_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "vertical_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ]
+    },
+    "wire-order-1": {
+      "horizontal_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "horizontal_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ],
+      "vanilla": [
+        "copper_ingot",
+        "iron_ingot",
+        "gold_ingot",
+        "diamond",
+        "emerald"
+      ],
+      "vertical_first_inward": [
+        "iron_ingot",
+        "diamond",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot"
+      ],
+      "vertical_first_outward": [
+        "iron_ingot",
+        "gold_ingot",
+        "emerald",
+        "copper_ingot",
+        "diamond"
+      ]
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "d10308741f476388ddf6d44ed66c07534c64589b01f111f220adef0bc3554a5e",
+    "discoveryMs": 55,
+    "errors": [],
+    "order": [
+      "alternate-current"
+    ],
+    "sha256": "03c2a50150ceebd0b3fa0cde59b2dac7c5bddb6e54991180336a92b7e49ed336",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.order",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "af36851384583cbdd644fed48ede722acb7ed0459f13f665e6fd329a7187fa02",
+      "ready_s": 14.234,
+      "total_s": 21.015
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "0d7b31d13e4e16dd31b4be16d38bae7821a1f2102bf7c235f87bf572618ff458",
+      "ready_s": 15.5,
+      "total_s": 21.266
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "26.4 使用 Y = −25、70 和 281 的三层红石线。测试带电断线、接回、中继器、灯和重启。切换原版与四种更新顺序，比较五个投掷器向同一木桶投料的顺序，存盘后复查。",
+  "source_trial_sha256": "06a45f33deaf2d36c840abdcfb45ef31f3e7ccf6fc29b5e4d98eef8d1c1ca97b",
+  "status": "passed",
+  "target": "26.4"
+}

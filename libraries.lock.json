@@ -1,0 +1,58 @@
+{
+  "com.google.code.gson:gson:2.12.1": {
+    "sha256": "ebee13d5fb7477cd7f1cc010e0c356df8ca80709715248da97f79e35ccb4fbec",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.12.1/gson-2.12.1.jar"
+  },
+  "io.github.llamalad7:mixinextras-common:0.5.5": {
+    "sha256": "6aca5ce982d7924413c0a65fb8709735c09a59cc2354fc0430932549b5ca24ce",
+    "url": "https://repo.maven.apache.org/maven2/io/github/llamalad7/mixinextras-common/0.5.5/mixinextras-common-0.5.5.jar"
+  },
+  "net.fabricmc:class-tweaker:0.3.0": {
+    "sha256": "83bf284909d13c7b4ae953c3fe141628dfedbe56120217f61891c341f0be2f1f",
+    "url": "https://maven.fabricmc.net/net/fabricmc/class-tweaker/0.3.0/class-tweaker-0.3.0.jar"
+  },
+  "net.fabricmc:mapping-io:0.9.2": {
+    "sha256": "da2195f6c85463c7ece951fffb211c7ffda8d2d29cf2a887fe76bcc4f1a2c5ec",
+    "url": "https://maven.fabricmc.net/net/fabricmc/mapping-io/0.9.2/mapping-io-0.9.2.jar"
+  },
+  "net.fabricmc:sponge-mixin:0.16.4+mixin.0.8.7": {
+    "sha256": "921a2ca066d82d15d2939efd5eb22754e308db74b1e4277130a76625c3638dfd",
+    "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar"
+  },
+  "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7": {
+    "sha256": "03f0065023bfc3045d71bfb99872451d9ad5a0800a5a0dac34ab8c7d5c134f5d",
+    "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+  },
+  "org.antlr:antlr4-runtime:4.11.1": {
+    "sha256": "e06c6553c1ccc14d36052ec4b0fc6f13b808cf957b5b1dc3f61bf401996ada59",
+    "url": "https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.11.1/antlr4-runtime-4.11.1.jar"
+  },
+  "org.apache.maven:maven-artifact:3.9.11": {
+    "sha256": "0bfd1c121f907642344311d81e4dfd93eba6c24dc712cc0aeae273eb22833022",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.9.11/maven-artifact-3.9.11.jar"
+  },
+  "org.ow2.asm:asm-analysis:9.11.1": {
+    "sha256": "3a91769287d0a186333d6e384e5d4eec37e4b8f705dcf920ff4aea4cc452fac2",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-analysis/9.11.1/asm-analysis-9.11.1.jar"
+  },
+  "org.ow2.asm:asm-commons:9.11.1": {
+    "sha256": "6a5095ec53726156a78b2cd2efd45bc4e877754eca7c234f61224a53d6bfa661",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.11.1/asm-commons-9.11.1.jar"
+  },
+  "org.ow2.asm:asm-tree:9.11.1": {
+    "sha256": "2b15c3c1b288a9fad3bb2cd6d988ba9521554914ed1f2a2029141fa3f483154a",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.11.1/asm-tree-9.11.1.jar"
+  },
+  "org.ow2.asm:asm-util:9.11.1": {
+    "sha256": "23fdffacdfc38f447cbd8b80e058f462451fa5d4709e437067d530fa6513579d",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm-util/9.11.1/asm-util-9.11.1.jar"
+  },
+  "org.ow2.asm:asm:9.11.1": {
+    "sha256": "ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.11.1/asm-9.11.1.jar"
+  },
+  "org.tomlj:tomlj:1.1.1": {
+    "sha256": "383b7c66966c42ee4913ec977a7b6573631866bddc5318ec4a6215b688dd0d6c",
+    "url": "https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.1.1/tomlj-1.1.1.jar"
+  }
+}

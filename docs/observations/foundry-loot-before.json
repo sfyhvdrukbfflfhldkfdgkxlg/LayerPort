@@ -1,0 +1,111 @@
+{
+  "id": "foundry-loot-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史问题。旧战利品表含有需要迁移的物品标签。",
+  "loader_sha256": "555b3f6a02b6ccd8b897aec87d7a343d26710d69f9f0b5766d8d0b138e6f35d7",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [],
+      "error_samples": [
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_hall/illager_hall_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":\"m",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/desert_garden_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":3,\"minecraft:fire_aspect\":5}}}",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_weaponry - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:entities/plane_pilot - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/desert_pyramid\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/de",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/tribal_house - Unknown element name:addition; No key id in MapLike[{\"attribute\":\"minecraft:generic.max_health\",\"name\":\"\",\"amount\":{\"min\":2,\"max\":4},\"operation\":\"addition\",\"slot\":\"chest\"}]",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fortress_big - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fade_colors\":[16",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fortress_medium - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fade_colors\":",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fort/illager_fort_treasure - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fa",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_corridors - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/pillager_palace_supply - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"name\":\"minecra"
+      ],
+      "errors": 16,
+      "lines": 93,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "c80ee2023fd6ac0d667d8c61b562f1d1be086b959b578f5529152ac5e0fed47e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 459 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=190 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=190 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3268 ms",
+        "[LayerPort] exit after 24208 ms, inspected=4641 modified=245 transform=893.77 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "b3870ebd2ccda8218cb22fc61a84d09d3aca1b819fe37b48a7741c47e07260c6",
+    "discoveryMs": 190,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "51b2c0ffd8ee38bf8aa7f98742176d6e4de7039a48c4402e40125322ff9904b0",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_hall/illager_hall_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":\"m",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/desert_garden_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":3,\"minecraft:fire_aspect\":5}}}",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_weaponry - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:entities/plane_pilot - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/desert_pyramid\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/de",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/tribal_house - Unknown element name:addition; No key id in MapLike[{\"attribute\":\"minecraft:generic.max_health\",\"name\":\"\",\"amount\":{\"min\":2,\"max\":4},\"operation\":\"addition\",\"slot\":\"chest\"}]",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fortress_big - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fade_colors\":[16",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fortress_medium - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fade_colors\":",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fort/illager_fort_treasure - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fa",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_corridors - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/pillager_palace_supply - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"name\":\"minecra",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_hall/illager_hall_bridges - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"nam",
+        "[07:43:01] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/pillager_palace_treasure - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:s",
+        "[07:43:02] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_castle/illager_hall_bridges - Failed to parse either. First: No key type in MapLike[{\"function\":\"minecraft:set_loot_table\",\"name\":\"minecraft:chests/end_city_treasure\"}]; Second: Not a json array: {\"function\":\"minecraft:set_loot_table\",\"n",
+        "[07:43:02] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_fort/illager_fort_barrels - Not a boolean: 1; Not a boolean: 1; Not a boolean: 1 missed input: {\"minecraft:fireworks\":{\"explosions\":[{\"fade_colors\":[16711680],\"shape\":\"small_ball\",\"colors\":[10685337],\"has_twinkle\":1},{\"shape\":\"star\",\"fad",
+        "[07:43:02] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:dungeons_arise:chests/illager_hall/illager_hall_weaponry - Not a boolean: 0 missed input: {\"minecraft:enchantments\":{\"show_in_tooltip\":0,\"levels\":{\"minecraft:sharpness\":8,\"minecraft:knockback\":3}}}; Failed to parse either. First: No key type in MapLike[{\"function\":\"m"
+      ],
+      "exit": 0,
+      "level_sha256": "3260edefe0d06d83cd3a108a405199f67d43302d26e4a50410b9103332082ec9",
+      "ready_s": 22.062,
+      "total_s": 24.875
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "58454d382c59e1bd8fd62ba771f404d0672a0466d31198b9bf526e8a142896e9",
+  "status": "inspect",
+  "target": "1.21.1"
+}

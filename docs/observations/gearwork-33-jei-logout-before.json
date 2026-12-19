@@ -1,0 +1,1065 @@
+{
+  "errors": [
+    "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+    "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+    "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+    "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+    "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=47",
+    "RENDER world chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=378f9dd1d21296887d8eae0f55d58e864056e26331a69157a95788072d701019",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-55 y=101 z=75",
+    "RENDER running chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME running tick=25 854x480 colors=4096 delta=88343 sha256=fe2011559e5191105f8c4204b9b80c37ed41cf2c947c81aef754c2b19f74ce7c",
+    "CLIENT rpm=128 gear=-128 visuals=7",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "RENDER ingot chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME ingot tick=32 854x480 colors=4096 delta=49590 sha256=e3f16e5b5db679265f9f96065501faf7d6a1f6982af2f4fe04a4d1b7d84f6f82",
+    "RENDER stroke chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME stroke tick=36 854x480 colors=4096 delta=44047 sha256=ec1caedd97fb16b051d4cdb4eb8b4ec85ac85d949c331bb01a703ff3af6b0984",
+    "MADE item=create:iron_sheet ticks=12",
+    "RENDER sheet chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME sheet tick=56 854x480 colors=4096 delta=70246 sha256=bc0d3201ecd0e2f62b3c53b4fc1a35c2b112822038acd4a0aae83dfd8946fc42",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "RENDER stopped chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME stopped tick=80 854x480 colors=4096 delta=56038 sha256=8b48bd8bb8789d6ab2d4e8fcfa84ba2831b4e59e56fe60e77b06d23974b11a33",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "EXTRUDER rpm=128 recipes=6 samples=104 min=0.0000 max=1.0000 item=minecraft:basalt",
+    "RENDER restored chunks=8 iris=true shader=false marks=0 heads=0",
+    "FRAME restored tick=104 854x480 colors=4096 delta=69262 sha256=61f524c465addd9ec19e7c56758c7004731999c9420f1fbda91cfbb4c65d9620",
+    "RESULT rpm=128 frames=104 peak=1.000 visuals=7",
+    "JEI create_mechanical_extruder:extruding/scoria in=create:chocolate*1000,minecraft:lava*1000 out=create:scoria*1 colors=2048 sha256=a5f660dc7749a4a84616363944702ce05532d27d0036c789b7dddc5033da9629",
+    "JEI create_mechanical_extruder:extruding/cobblestone in=minecraft:lava*1000,minecraft:water*1000 out=minecraft:cobblestone*1 colors=2048 sha256=d947aad82cdea9c03525590e09679fed37861329a710bfc1e720d51e87b8ba4a",
+    "JEI create_mechanical_extruder:extruding/stone in=minecraft:lava*1000,minecraft:water*1000 out=minecraft:stone*1 colors=2048 sha256=f8c5a99a1a3952d4c46c21867655141b6534912bf6341b0a30732d856cf69214",
+    "JEI create_mechanical_extruder:extruding/basalt in=minecraft:blue_ice*1,minecraft:lava*1000,minecraft:soul_soil*1 out=minecraft:basalt*1 colors=2048 sha256=3831947179abc03da5314275e77e2b75a925fbc0ecfd782cea700c3bd1b7fbd5",
+    "JEI create_mechanical_extruder:extruding/limestone in=create:honey*1000,minecraft:lava*1000 out=create:limestone*1 colors=2048 sha256=97a09659e6d1da42d790619e73f0736d3c53c3eee01348481971e2b8a675ecd4",
+    "TX_PLACED x=-53 y=102 z=71",
+    "TX_USE hand=main phase=0",
+    "TX_SCREEN channel=0 colors=2048 sha256=0c9076bd654a15abf1bb9a84e9385d44641321a421be10ac2c5cbaa7d3e312fd",
+    "TX_CONFIRM channel=3",
+    "TX_APPLIED channel=3",
+    "TX_USE hand=main phase=2",
+    "TX_SCREEN channel=3 colors=2048 sha256=8f7b448ffcc2c3d9d6cea656336aa8c33346454a6a7f00062e1a73da7edfb052",
+    "TX_RELEASED maps=30",
+    "CLICK menu.returnToMenu",
+    "TX_RETURN title"
+  ],
+  "exit": 0,
+  "id": "gearwork-33-jei-logout-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    },
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.3.4",
+      "detected_id": "farmersdelight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.3.4",
+      "key": "fd21",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "project": "Farmer's Delight",
+      "release": "XTVZDOol",
+      "role": "original",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "detected_id": "incendium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.4.3",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.1.1-neoforge-1.21.1",
+      "detected_id": "moogs_structures",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.2)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "4.1.1",
+      "key": "msl21",
+      "name": "MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "lS90J0dm",
+      "role": "original",
+      "sha256": "d06ea87e128bd3654025a7caf3d83bd9e57b466d062da3f277ce12e1adcea44f"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    },
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "2.5.4",
+      "detected_id": "terralith",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.5.4",
+      "key": "terralith",
+      "name": "Terralith_1.20.x_v2.5.4.jar",
+      "project": "Terralith",
+      "release": "WeYhEb5d",
+      "role": "original",
+      "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.2.0+mc1.21.1",
+      "detected_id": "create_new_age",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.2.0+mc1.21.1",
+      "key": "newage",
+      "name": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "project": "Create: New Age",
+      "release": "IwtuwMZy",
+      "role": "original",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "create_jetpack",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "jet",
+      "name": "create_jetpack-forge-5.2.1.jar",
+      "project": "Create Jetpack",
+      "release": "sCwiqLqq",
+      "role": "original",
+      "sha256": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "7.0.3-neoforge",
+      "detected_id": "ferritecore",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "7.0.3",
+      "key": "ferrite",
+      "name": "ferritecore-7.0.3-neoforge.jar",
+      "project": "FerriteCore",
+      "release": "x7kQWVju",
+      "role": "original",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.8.14-beta.1+1.21.1-neoforge",
+      "detected_id": "iris",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.8.14-beta.1+mc1.21.1",
+      "key": "irisN",
+      "name": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "project": "Iris Shaders",
+      "release": "KduFYu4t",
+      "role": "original",
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "catalog_games": [
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.13.0",
+      "detected_id": "embedded-1aa52c3e992d8ee4d1b9",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "kff",
+      "name": "kotlinforforge-5.13.0-all.jar",
+      "project": "Kotlin for Forge",
+      "release": "9ZlVvei8",
+      "role": "original",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "89bb24905b097449130f231c5ceec9b16e8e0c1e846bb014a1666a108f190bc6"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.1.6",
+      "detected_id": "mechanicals",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.1.6",
+      "key": "mechanical",
+      "name": "mechanicals-1.21.1-1.1.6.jar",
+      "project": "Mechanicals Lib",
+      "release": "GBSlpwLT",
+      "role": "original",
+      "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "detected_id": "refinedstorage",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.3.4",
+      "detected_id": "sliceanddice",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "4.3.4",
+      "key": "slice",
+      "name": "sliceanddice-4.3.4-neoforge.jar",
+      "project": "Create Slice & Dice",
+      "release": "D6mQaFRW",
+      "role": "original",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.8.13-neoforge",
+      "detected_id": "embedded-575d187b15328d7bddd8",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "sodiumI",
+      "name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "uMOpc5uV",
+      "role": "original",
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.1",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "6.1.1",
+      "key": "we7",
+      "name": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+      "project": "WorldEdit",
+      "release": "CW7JWsgU",
+      "role": "original",
+      "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "正常返回主菜单后，JEI 初次写入时发现世界已卸载，五个配方历史条目均未写入。",
+  "loader_sha256": "dd8e2fb6851f40f36f453d580df0ce14fe232bf5870f84fe832517d99f344bee",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: com/simibubi/create/foundation/ponder/PonderWorld",
+        "java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "java.lang.ClassNotFoundException: dev/ryanhcode/sable/mixinhelpers/sublevel_render/vanilla/VanillaSubLevelBlockEntityRenderer",
+        "java.lang.ClassNotFoundException: com/portingdeadmods/cable_facades/events/GameClientEvents$2",
+        "java.lang.ClassNotFoundException: com/direwolf20/justdirethings/client/renderers/OurRenderTypes",
+        "java.lang.ClassNotFoundException: blusunrize/immersiveengineering/client/utils/IEGLShaders",
+        "java.lang.ClassNotFoundException: io/github/cotrin8672/cem/content/block/harvester/EnchantableHarvesterMovementBehaviour",
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.NullPointerException: Cannot invoke \"net.minecraft.client.multiplayer.ClientLevel.getRecipeManager()\" because \"level\" is null",
+        "java.lang.NullPointerException: Cannot invoke \"net.minecraft.client.multiplayer.ClientLevel.getRecipeManager()\" because \"level\" is null",
+        "java.lang.NullPointerException: Cannot invoke \"net.minecraft.client.multiplayer.ClientLevel.getRecipeManager()\" because \"level\" is null",
+        "java.lang.NullPointerException: Cannot invoke \"net.minecraft.client.multiplayer.ClientLevel.getRecipeManager()\" because \"level\" is null"
+      ],
+      "error_samples": [
+        "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+        "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+        "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+        "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>",
+        "[13:31:50] [Render thread/ERROR] [me.je.gu.co.LookupHistoryJsonConfig/]: Encountered an exception when saving the lookup history config to file <local-path>"
+      ],
+      "errors": 5,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 1891,
+      "markers": {},
+      "sha256": "9561b9f09fb8231bcd037b01a238fd1f29039b8541f0a28106695441c418d37b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 202 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=74 active=64 scan=3308 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, atmosphere, computercraft, create_jetpack, create_new_age, createaddition, createendertransmission, cristellib, esl, fabric_api_base, fabric_block_view_api_v2, fabric_renderer_api_v1, fabric_rendering_data_attachment_v1, farmersdelight, ferritecore, flightlib, flywheel, guideme, incendium, i",
+        "[LayerPort] linked 1.21.1/client archives=74 active=64 scan=3308 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 15379 ms",
+        "[LayerPort] mixin audit applications=637 unvisited=0",
+        "[LayerPort] exit after 144405 ms, inspected=19235 modified=1352 transform=7462.50 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[13:29:40] [main/WARN] [Sodium-Workarounds/]: Sodium has applied one or more workarounds to prevent crashes or other issues on your system: [INTEL_FRAMEBUFFER_BLIT_CRASH_WHEN_UNFOCUSED, INTEL_DEPTH_BUFFER_COMPARISON_UNRELIABLE]",
+        "[13:29:40] [main/WARN] [Sodium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.",
+        "[13:29:40] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[13:29:40] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 53
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "ee73e969f0954199b86d6bdb24a3640861f0c22084a3a577676a6bfd670e3f0a",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 369
+    },
+    "machine": {
+      "depot": [
+        -55,
+        101,
+        75
+      ],
+      "extruder": {
+        "count": 10,
+        "product": "minecraft:basalt",
+        "rpm": 128.0
+      },
+      "gear_rpm": -128.0,
+      "history": {
+        "entries": [],
+        "sha256": "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+      },
+      "press_rpm": 128.0,
+      "region_sha256": "dc2b768e3bf6c9cbab54c59124312f2f3228b009aeeef03aae4d755a63952f63",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      },
+      "transmitter": {
+        "channel": 3,
+        "position": [
+          -53,
+          102,
+          71
+        ]
+      }
+    }
+  },
+  "plan": {
+    "archives": 74,
+    "backports": {
+      "cristellib": {
+        "bytecode": 69,
+        "method": "archive26",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "原始 Java 25 类和两个 Mixin 配置转换到 Java 21，链接 21.1 资源包、模组查询、颜色与文本接口",
+          "26.4 -> 1.21.1 cristellib classes=96 mixins=2 convertedJson=0 originalTemplates=0",
+          "目标类路径预链接 96 个类，环境 client"
+        ],
+        "source": "26.4"
+      },
+      "embedded-7a71dd9c4ac20cea37ce": {
+        "bytecode": 52,
+        "method": "portableLibrary",
+        "notes": [
+          "跨版本链接 26.4 → 1.21.1，原约束 *",
+          "解析父包声明的原版 Jankson 1.2.3，字节码可直接在 Java 21 执行"
+        ],
+        "source": "26.4"
+      },
+      "t_and_t": {
+        "bytecode": 0,
+        "method": "structures26",
+        "notes": [
+          "同一 JAR 含多生态描述，只激活一个入口",
+          "跨版本链接 26.4 → 1.21.1，原约束 [26.3,)",
+          "将 26.4 结构、处理器、战利品和草丛分布转换为 1.21.1 数据格式，保留原始结构模板",
+          "26.4 -> 1.21.1 t_and_t classes=0 mixins=0 convertedJson=71 originalTemplates=837"
+        ],
+        "source": "26.4"
+      }
+    },
+    "digest": "1d96dac768307a74697887310997452e501138156403ba7f2caa364f3b14243d",
+    "discoveryMs": 3308,
+    "errors": [],
+    "order": [
+      "additionalstructures",
+      "ae2",
+      "atmosphere",
+      "carpet",
+      "chunky",
+      "computercraft",
+      "create_jetpack",
+      "create_new_age",
+      "createaddition",
+      "createendertransmission",
+      "cristellib",
+      "ctov",
+      "dungeons_arise",
+      "embedded-0d55650fb8e58dad25b7",
+      "embedded-1238f179da55360725ec",
+      "embedded-1aa52c3e992d8ee4d1b9",
+      "embedded-389b0dd9b4b952db889c",
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-446936d38f43d4ef9e35",
+      "embedded-50437e4a4f83b2723e46",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-575d187b15328d7bddd8",
+      "embedded-6fce867d4c24c92a8b64",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "embedded-7c9e8bda3cafa85b6569",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9822e773bd9f42d36ed5",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "embedded-bd8250210584cb659847",
+      "embedded-d1d75aa01dffbb4d1c52",
+      "embedded-db2eb98f585a408970ce",
+      "embedded-e47d785bff4d116bf522",
+      "embedded-eb83cbc07ee68fcd5f22",
+      "esl",
+      "fabric_api_base",
+      "fabric_block_view_api_v2",
+      "fabric_renderer_api_v1",
+      "fabric_rendering_data_attachment_v1",
+      "farmersdelight",
+      "ferritecore",
+      "flightlib",
+      "flywheel",
+      "guideme",
+      "incendium",
+      "iris",
+      "kotlinforforge",
+      "mekanism",
+      "mezz_config",
+      "jei",
+      "mechanicals",
+      "moogs_structures",
+      "mvs",
+      "nullscape",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_menutest",
+      "refinedstorage",
+      "sablecompanion",
+      "sliceanddice",
+      "sodium",
+      "t_and_t",
+      "terralith",
+      "worldedit"
+    ],
+    "sha256": "b62ae957d74f74380c15a6f2bc7dc2e9d6552a476d756d7cb0ac3941d29a8c41",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "iris FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21,1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-1aa52c3e992d8ee4d1b9 FMLModType LIBRARY，按 JarJar 声明发现内嵌模块",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块",
+      "embedded-575d187b15328d7bddd8 FMLModType LIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "集成服务端与客户端，实际冲压铁板、挤出玄武岩，检查同步配方、动画行程和保存后的产品。本机试玩打开原版末影传输器界面，更改频道并点击确认，检查客户端同步、重新打开及存档。在集成服务器实际打开 JEI，逐页读取五条机械挤出配方的可见材料、液量、产物和帧摘要。",
+  "shaders": false,
+  "source_trial_sha256": "335e370b343cb69e0ecd0cbef78d10387b507702855fcd799b55eeccd73f7284",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

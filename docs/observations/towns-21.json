@@ -1,0 +1,358 @@
+{
+  "id": "towns-21",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-3.1.7",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "3.1.7",
+      "key": "crl21",
+      "name": "cristellib-neoforge-1.21.1-3.1.7.jar",
+      "project": "Cristel Lib",
+      "release": "Sduz0AWP",
+      "role": "original",
+      "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.11",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.13.11",
+      "key": "tt21",
+      "name": "t_and_t-fabric-neoforge-1.13.11.jar",
+      "project": "Towns and Towers",
+      "release": "DZxwgj6V",
+      "role": "original",
+      "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f"
+    }
+  ],
+  "java": 21,
+  "limitations": "对应一组特定的 Towns and Towers 和 Cristel Lib 原包。未测试可选的 Waystones 或 Cloth Config 集成。",
+  "loader_sha256": "fa9185b8653db17c3b8e3a46fe6c1fd6ea010ac14079d99f5df72f9beee47ed2",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        12813
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 107,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "fdb01cbbe84c2edd326f9475cecda1c08598b4eeb42e9fe6d80fa4bce912a6e3",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 465 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=3 active=3 scan=235 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/server archives=3 active=3 scan=235 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3191 ms",
+        "[LayerPort] exit after 119809 ms, inspected=4941 modified=249 transform=950.59 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:59:51] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 12813ms or 256 ticks behind"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 81,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "f95e5ff899172dfc4fd0303b1ef53cf9a8b0fc001a77c1f6631003fff067d164",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 454 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=3 active=3 scan=203 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, cristellib, t_and_t]",
+        "[LayerPort] linked 1.21.1/server archives=3 active=3 scan=203 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3498 ms",
+        "[LayerPort] exit after 29905 ms, inspected=4847 modified=246 transform=928.17 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [
+              [
+                1,
+                14,
+                2
+              ],
+              [
+                2,
+                14,
+                2
+              ],
+              [
+                4,
+                14,
+                2
+              ],
+              [
+                8,
+                14,
+                2
+              ],
+              [
+                10,
+                14,
+                2
+              ],
+              [
+                12,
+                14,
+                2
+              ],
+              [
+                13,
+                14,
+                2
+              ],
+              [
+                17,
+                14,
+                2
+              ],
+              [
+                18,
+                14,
+                2
+              ],
+              [
+                23,
+                14,
+                2
+              ],
+              [
+                26,
+                14,
+                2
+              ],
+              [
+                27,
+                14,
+                2
+              ],
+              [
+                29,
+                14,
+                2
+              ],
+              [
+                30,
+                14,
+                2
+              ],
+              [
+                31,
+                14,
+                2
+              ],
+              [
+                34,
+                14,
+                2
+              ],
+              [
+                38,
+                14,
+                2
+              ],
+              [
+                40,
+                14,
+                2
+              ],
+              [
+                43,
+                14,
+                2
+              ],
+              [
+                44,
+                14,
+                2
+              ],
+              [
+                48,
+                14,
+                2
+              ],
+              [
+                49,
+                14,
+                2
+              ],
+              [
+                52,
+                14,
+                2
+              ],
+              [
+                60,
+                14,
+                2
+              ],
+              [
+                62,
+                14,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "locations-1": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_forest": {
+            "blocks": {
+              "matched": 70,
+              "materials": [
+                "minecraft:cobblestone",
+                "minecraft:grass_block",
+                "minecraft:mossy_cobblestone"
+              ]
+            },
+            "bounds": [
+              128,
+              65,
+              216,
+              136,
+              68,
+              224
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/forest_ruins/town_centers/forest_meeting_point_2",
+            "layout_sha256": "ade961ad651e37e49b42f58855199847b7797418c99c41515fe5b3cca526ebf8",
+            "pieces": 72
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": 224
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.3,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.73,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 3,
+    "digest": "92aea32442707e0cef62e8c497366ae1161dc17009963b8ea310a43e49b21781",
+    "discoveryMs": 203,
+    "errors": [],
+    "order": [
+      "cristellib",
+      "embedded-16bae7b779763248f5ca",
+      "t_and_t"
+    ],
+    "sha256": "94c86accf6e1bc6ff1f3b1b48ea0f6f77d9a260e8a098b8afa96a6d3b1a17047",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "terrain_versions.town",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "371df195ea221d211546eeed5fd607d498162bf23fa8d833a08c6cc4840f816d",
+      "ready_s": 102.375,
+      "total_s": 120.469
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e4bea5d7e55e8ce6d1861b02efd7300321a426bb0acf805bff25a3b8d05f7199",
+      "ready_s": 26.282,
+      "total_s": 30.532
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。",
+  "source_trial_sha256": "4a8cfeafa4cf1086b770bc145996c13f110ea16e07bf22b1e9c8890c8e87c9b1",
+  "status": "passed",
+  "target": "1.21.1"
+}

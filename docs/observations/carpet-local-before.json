@@ -1,0 +1,176 @@
+{
+  "id": "carpet-local-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.1-1.21.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.1.1-1.21.1",
+      "key": "ender",
+      "name": "createendertransmission-2.1.1-1.21.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "eI9pk5JC",
+      "role": "original",
+      "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。补丁后的活塞路径在捕获点多出一个方块状态。",
+  "loader_sha256": "89a6b9648938e37b8c64985146fe2ff5c029d6a211a6912f8d504927dbd9752d",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [
+        "[14:09:38] [mixin/ERROR] Critical injection failure: LVT in net/minecraft/world/level/block/piston/PistonStructureResolver::addBlockLine(Lnet/minecraft/core/BlockPos;Lnet/minecraft/core/Direction;)Z has incompatible changes at opcode 99 in callback carpet.mixins.json:PistonStructureResolver_customStickyMixin from mod (unknown)->@Inject::captureBlockLinePositions(Lnet/minecraft/core/BlockPos;Lnet/m",
+        "[14:09:38] [Server thread/INFO] [minecraft/MinecraftServer]: An unexpected error occurred trying to execute that command"
+      ],
+      "errors": 2,
+      "lines": 472,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_WIRELESS_POWER": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_SCARPET_BREAK": 1,
+        "LP_SCARPET_SHAFT": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 1
+      },
+      "sha256": "35d0c902bc040667288fd1febbec202352a9b64fbe5b15fce0fba1615d70c7c4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 456 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=626 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=626 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6627 ms",
+        "[LayerPort] exit after 56737 ms, inspected=6899 modified=921 transform=3818.99 ms",
+        "[LayerPort] mixin audit applications=212 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:09:09] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[14:09:09] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[14:09:09] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 0.944,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "transmission-0": {
+      "disconnected": 0.0,
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 0,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 0
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "6c6bc419be2e47963c231eb36450c08d61b507e12994a796583f0f7860353e73",
+    "discoveryMs": 626,
+    "errors": [],
+    "order": [
+      "carpet",
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "c002196003ebd9ce75e537a3a4d648bb9ef4b065fa176f7eb0b9b355bab75491",
+    "side": "server",
+    "status": "api121-linked",
+    "version_decisions": [
+      "createendertransmission FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21,1.21.1) 匹配 1.21，当前版本 1.21.1"
+    ]
+  },
+  "probe": "fabric_rules.coupled",
+  "reason": "boot-0: missing Changed the block | [LayerPort] API121 piston adhesion boundaries: 3 state queries, 2 two-way checks\n[LayerPort] mixin carpet.mixins.json:PistonStructureResolver_pushLimitMixin from mod (unknown) -> net.minecraft.world.level.block.piston.PistonStructureResolver\n[LayerPort] mixin carpet.mixins.json:PistonStructureResolver_customStickyMixin from mod (unknown) -> net.minecraft.world.l",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "Scarpet 算术，关闭方块更新移除火把支撑，恢复更新后重复同一操作，检查悬浮和掉落两种结果。Fabric 脚本实际读到机械压床、拆轴停机，重建传动轴并复核 128 RPM，重启重复测试。六组活塞动作，交叉测试链条规则开关、轴向、黏液块及蜂蜜块双向排斥。",
+  "source_trial_sha256": "e188248e9d98a6afc230e8d52006326977d8f778e98ccee3e19bbd298febb00b",
+  "status": "failed",
+  "target": "1.21.1"
+}

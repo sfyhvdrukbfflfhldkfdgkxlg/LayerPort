@@ -1,0 +1,200 @@
+{
+  "id": "extruder-20-upgrade",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    }
+  ],
+  "java": 21,
+  "limitations": "1.21.1 使用机械动力 6.0.10 和 NeoForge API 21.1.268。对照 Forge 47.4.29 和机械动力 6.0.8。产量随命令耗时和实际刻数波动。只测试随包配方。不覆盖 KubeJS、离线数据生成、其他挤出机版本或旧存档迁移。",
+  "loader_sha256": "cca72901d21e3bb8d84427aff056ac4a1288772f443626190e8916873601e275",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 267,
+      "markers": {
+        "LP_IDLE_110": 1,
+        "LP_IDLE_116": 1,
+        "LP_IDLE_122": 1,
+        "LP_IDLE_128": 1,
+        "LP_IDLE_134": 1,
+        "LP_IDLE_140": 1,
+        "LP_IDLE_146": 1,
+        "LP_MISSING_SOUL_SOIL": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "4decfb2276c2c0867d52aa50fbcf017ea3763e6c949406f74cd150313361c0a8",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 656 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=775 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=775 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6171 ms",
+        "[LayerPort] exit after 32170 ms, inspected=6373 modified=497 transform=1945.43 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:15:14] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:15:14] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:15:15] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[03:15:15] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 208,
+      "markers": {
+        "LP_HOPPER_DRAINED": 1,
+        "LP_MISSING_SOUL_SOIL": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "b12fc3c22d4fc2bf82f4ef50e16b129c1b9221bcf3c67714ba95861a56541155",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 465 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=585 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=585 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6070 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0",
+        "[LayerPort] exit after 26107 ms, inspected=6363 modified=497 transform=1701.60 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:15:47] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:15:47] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:15:47] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[03:15:47] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "extrusion-0": {
+      "default": "minecraft:stone",
+      "disk": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "extracted": 0,
+      "items": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "no_catalyst": true,
+      "rpm": 128,
+      "stopped": true
+    },
+    "extrusion-1": {
+      "default": "minecraft:stone",
+      "disk": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "extracted": 23,
+      "items": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "no_catalyst": true,
+      "rpm": 128,
+      "stopped": true
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "869c2d3c593cf70150e9417679d4351d8029893fd7c88567dd39d7e333396214",
+    "discoveryMs": 585,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder"
+    ],
+    "sha256": "317955c37f23967c8ea1f5ff7416b37c302ed606b7e8e9b47800c7e32cd1f9c4",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2c3e40374d6a18e9c7e3947b30ec5ab54dded64b2eb166afba7de82c9758f4d4",
+      "ready_s": 27.375,
+      "total_s": 32.859
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a1a28d4980433c1569668ace404072ee780813b981c47125cbd58e82f8fafda3",
+      "ready_s": 24.89,
+      "total_s": 26.765
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "1.20.1 Forge 机械挤出机原包。五台设备测试水、岩浆、蜂蜜、巧克力、蓝冰与灵魂土，另设缺催化剂对照与未指定过滤器的机器。128 RPM，停机、保存、重启、漏斗取料与区块核对。",
+  "source_trial_sha256": "9cb5454e2e12767f928fb77c1929d26ab1885c2565fd2e4f6e930e7ca6707b4e",
+  "status": "passed",
+  "target": "1.21.1"
+}

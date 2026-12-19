@@ -1,0 +1,130 @@
+{
+  "id": "voyager-26-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.1.1-neoforge-26.4",
+      "detected_id": "moogs_structures",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,26.4]",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "4.1.1",
+      "key": "msl26",
+      "name": "MoogsStructureLib-neoforge-26.4-4.1.1.jar",
+      "project": "Moog's Structure Lib (moogs_structures)",
+      "release": "flqDXUSp",
+      "role": "original",
+      "sha256": "634be424a788f7c9316887ef13d815a5d5604e0f9e2267adbf0de37899ad03f0"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10",
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "mvs",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "mvs",
+      "name": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+      "project": "MVS - Moog's Voyager Structures",
+      "release": "HR51fyq3",
+      "role": "original",
+      "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+    }
+  ],
+  "java": 25,
+  "limitations": "历史失败。独立 26.4 运行时尚不能处理这个结构库的所有接口。",
+  "loader_sha256": "1a0fd8b5eb48aaf703e70543c8addcfc12c090ad89077845367dbadab6151b32",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: 跨版本 overlays/filter 需要专用转换",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 44,
+      "markers": {},
+      "sha256": "0c22f6ae0db4c7cd5cb85231e643da130d3730b03eb9db9707ebd9f39460b611",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 660 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=3 active=3 scan=284 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 3,
+    "digest": "b994f18fd6fbafee9a5d7e973ea9dfa1466ef6e6b15a477e19638137b6c2d6d5",
+    "discoveryMs": 284,
+    "errors": [
+      "moogs_structures 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← com/finndog/moogs_structures/config/neoforge/PlatformConfigImpl.getModName",
+      "moogs_structures 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← com/finndog/moogs_structures/config/neoforge/PlatformConfigImpl.dependsOn",
+      "moogs_structures 缺成员 io/layerport/Bridge$Container.getModInfo()Lnet/neoforged/neoforgespi/language/IModInfo; ← com/finndog/moogs_structures/config/neoforge/PlatformConfigImpl.lambda$dependsOn$0",
+      "moogs_structures 缺成员 io/layerport/Bridge$Container.getModInfo()Lnet/neoforged/neoforgespi/language/IModInfo; ← com/finndog/moogs_structures/config/neoforge/PlatformConfigImpl.lambda$getModName$0",
+      "moogs_structures 未实现调用 net/neoforged/api/distmarker/Dist.CLIENT:Lnet/neoforged/api/distmarker/Dist;",
+      "moogs_structures 未实现调用 net/neoforged/fml/jarcontents/JarContents.containsFile(Ljava/lang/String;)Z",
+      "moogs_structures 未实现调用 net/neoforged/fml/jarcontents/JarContents.readFile(Ljava/lang/String;)[B",
+      "moogs_structures 未实现调用 net/neoforged/fml/jarcontents/JarContents.visitContent(Ljava/lang/String;Lnet/neoforged/fml/jarcontents/JarResourceVisitor;)V",
+      "moogs_structures 未实现调用 net/neoforged/fml/jarcontents/JarResource.readAllBytes()[B",
+      "moogs_structures 未实现调用 net/neoforged/fml/loading/FMLEnvironment.isProduction()Z",
+      "moogs_structures 未实现调用 net/neoforged/neoforge/data/event/GatherDataEvent$Server.getGenerator()Lnet/minecraft/data/DataGenerator;",
+      "moogs_structures 未实现调用 net/neoforged/neoforge/data/event/GatherDataEvent$Server.getResourceManager(Lnet/minecraft/server/packs/PackType;)Lnet/minecraft/server/packs/resources/ResourceManager;"
+    ],
+    "order": [
+      "embedded-f0c3e3c1ad835b80e70c",
+      "moogs_structures",
+      "mvs"
+    ],
+    "sha256": "5c8b02bc88b6cb9444616dfb6603456f883613e3d015773c5921f39c52b223eb",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "terrain_versions.voyager",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! mvs 资源转换 MoogsVoyagerStructures-universal-1.21-5.2.1.jar 失败 java.io.IOException: 跨版本 overlays/filter 需要专用转换\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:190)\n\tat io.laye",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "自然生成并定位水井，读取方块与结构存档，重启复核。",
+  "source_trial_sha256": "0f63fd822e538c4ff365fc9849067b86f6a753bdc5c923daa48b99e15714e36e",
+  "status": "failed",
+  "target": "26.4"
+}

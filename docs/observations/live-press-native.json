@@ -1,0 +1,132 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=baa6f5dbc51fef5db40ffeffe6c86e8453ac07a0424252b6b71e3301b29f831c",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-38 y=67 z=69",
+    "FRAME running tick=27 854x480 colors=944 delta=102480 sha256=1dbab7a75b03af854bb2fd30c99f080c5c5bb7df8a55918cc64671040432fb94",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=30 854x480 colors=4096 delta=102480 sha256=8f35abb8fe6b1276399f812601f498d59eb1d003237985b6a3705ec6b8a5c82d",
+    "FRAME stroke tick=34 854x480 colors=4096 delta=29711 sha256=5d7e6e0f80cfd81059b494a435476419c9af31f4b5520ca63280f97519f93894",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME sheet tick=48 854x480 colors=758 delta=99296 sha256=326417ddf5709235fe2e9a83fac9f60d66b8c955fea07e4945276c4de8b83e77",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=72 854x480 colors=4096 delta=99273 sha256=7a52f352cd3b3eea8f34214391cd7e880284021f6858f5b2bdffeedaed5a8c0c",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "FRAME restored tick=94 854x480 colors=621 delta=98621 sha256=0ca6ffc0d18c382bd0e8cad62c422c599104563d252f1f75915b3c49009de49c",
+    "RESULT rpm=128 frames=94 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "live-press-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "1189f67dd4f5d1ac3c188edbb591b0723d0a323c3e9dacdbd8c10285628c2fdf"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "由测试模组放置输入，未操作外部账户和多人服务器。七帧仅保留统计和散列。两端加工和存档正确，显卡调试通道出现 GL_INVALID_OPERATION。初始测试未计入 INFO 级别的 GL 错误，二次核对标为需复核。",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 368,
+      "markers": {},
+      "sha256": "a5a9473fc2d4c8ce8de475438134c8fd8ac79c673e1efadd1aa11d680394622d",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:17:31.305] [main/WARN] [loading.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting ",
+        "[21:17:31.311] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false ",
+        "[21:17:31.312] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1 ",
+        "[21:17:31.312] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [versionCheck] was corrected from null to true "
+      ],
+      "warnings": 21
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 186,
+      "gl_callers": [],
+      "gl_errors": 188,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "0f3a09c49b4d9547c0b90eac2152dbdab1aaef3cf3a3938e8765aae91b615317",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 181
+    },
+    "machine": {
+      "depot": [
+        -38,
+        67,
+        69
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "54ab96ffcd248a27c237701b4ad8437a0772c75d0fffbfc0d5a8689554025fe0",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "raw_status": "verified-live",
+  "runtime": "neo",
+  "scope": "新建单人试玩世界，内置服务端在空气中放置机械动力装置并投入一个铁锭。核对客户端复制的物品、压头运动、Flywheel、断轴停转、恢复、退出与落盘区块。",
+  "source_trial_sha256": "84e999e4484d21ba3c8f91f18d4d7db26198b2484fd80d464cf04761cab13cb6",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

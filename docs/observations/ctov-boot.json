@@ -1,0 +1,84 @@
+{
+  "id": "ctov-boot",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    }
+  ],
+  "java": 21,
+  "limitations": "仅启动与保存测试。",
+  "loader_sha256": "cd71b95f01fd8faadcebce5d8a60d4ad59a40d39a0278f5dd08af59ea66231f4",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 77,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "bdec87e864f49a954acdac579d4de451925a57fc0906382b6b7c1b64a9f1107a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 488 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=185 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=185 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3512 ms",
+        "[LayerPort] exit after 19065 ms, inspected=4607 modified=246 transform=1007.47 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "0da9e7466bb7511b48dff4316e1ba2a3f7297504210beeeed3d6146754e0c4b4",
+    "discoveryMs": 185,
+    "errors": [],
+    "order": [
+      "ctov"
+    ],
+    "sha256": "7688def6c27b289cddaad151dd5077c1fb3bb6930b41f5b30ad9f1643ecfc096",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2dba4f99962ff17f19cf25eda3b90b04b51e8491b5fe733ecf090a32302cfc30",
+      "ready_s": 17.125,
+      "total_s": 19.734
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查旧版模组的注册表加载、世界创建、标记和保存。",
+  "source_trial_sha256": "c07006d6d8ebe340c8414b6668eb1966364a0a84fd9abb08928f7ed7644ada73",
+  "status": "passed",
+  "target": "1.21.1"
+}

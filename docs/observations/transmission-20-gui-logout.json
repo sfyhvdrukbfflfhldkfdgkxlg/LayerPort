@@ -1,0 +1,172 @@
+{
+  "errors": [
+    "[12:59:24] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Live press server check failed",
+    "[12:59:24] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception",
+    "[12:59:24] [Server thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID f6eda96d-db55-4ebb-9ee9-1f2db9f19533",
+    "[12:59:24] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: <local-path>"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=808214d299a774939c8c76647537513979ccc6080f46805303b278ff31945370",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-55 y=68 z=59",
+    "FRAME running tick=25 854x480 colors=4096 delta=102480 sha256=96bfb6701f7d43bcf4fb8351778f9e33e08f7437878d49dcf3dd6056ae249673",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=31 854x480 colors=4096 delta=60595 sha256=3e67e3780aaf36972936fdbc09823f24f8be1b7d273c8fa9922bc1a70a33b3a4",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=33 854x480 colors=4096 delta=57890 sha256=088dbd0f22afb1e1d7c6053b1881a9edbb4e53cdac4bced28e1bc385ad73c9c1",
+    "FRAME sheet tick=44 854x480 colors=4096 delta=87954 sha256=c74c034886d357f662c9c4e5dea974ca115739421c957085667cca3607db19a8",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=46 854x480 colors=4096 delta=57809 sha256=416135c96f18964438e362aec527c56d4eaea34398102c0a9a3796de6cf9fbf9",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "FRAME restored tick=62 854x480 colors=4096 delta=67678 sha256=076cfd2cf29a57b191aa0f1ea483befabd2720044e46ec3641c1d9e7e8461ce6",
+    "RESULT rpm=128 frames=62 peak=1.000 visuals=5",
+    "TX_PLACED x=-50 y=69 z=55",
+    "TX_USE hand=main phase=0",
+    "TX_SCREEN channel=0 colors=2048 sha256=6b2fa69b078336e7f06271ba21367a13296d2ef15ea481a94877794804fbb431",
+    "TX_CONFIRM channel=3",
+    "TX_APPLIED channel=3",
+    "TX_USE hand=main phase=2",
+    "TX_SCREEN channel=3 colors=2048 sha256=1258d54fc824be19dbd25b28ea6745442eeb402eae3a2df54444dd13273d3bff"
+  ],
+  "exit": 4294967295,
+  "id": "transmission-20-gui-logout",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "c3b0456c356c916203784f41d6f54d91240f71a59d8790c95fa15b6a74f222b5"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "重开界面后退出时，测试辅助错误地要求玩家仍在线。存档完成后仅余 Flywheel 非守护工作线程等待，已结束该隔离 JVM。",
+  "loader_sha256": "9f66c79bfa42f11cec283d1d8a2768e372ba7356d10b57cf1cf60a6e0d95e0ad",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.IllegalStateException: Live press server check failed",
+        "Caused by: java.lang.AssertionError: Expected local integrated demo only",
+        "java.lang.IllegalStateException: Live press server check failed",
+        "Caused by: java.lang.AssertionError: Expected local integrated demo only"
+      ],
+      "error_samples": [
+        "[12:59:24] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Live press server check failed",
+        "[12:59:24] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception",
+        "[12:59:24] [Server thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID f6eda96d-db55-4ebb-9ee9-1f2db9f19533",
+        "[12:59:24] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: <local-path>"
+      ],
+      "errors": 4,
+      "lines": 393,
+      "markers": {},
+      "sha256": "aed45328beb4a34059c53f70990b2cdff22ba0908a7b742e93303b109e844947",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 186 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=691 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=691 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6827 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:58:03] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:58:03] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:58:03] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[12:58:28] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 6,
+    "digest": "abb35d25f56ef366c8823af931c27c485e127fc0a0037e52786888634123c81e",
+    "discoveryMs": 691,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "031379223e15d1662b6b06e9cbe7067c522efd4ca003c4f092f91cb33112a670",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "本机试玩打开原版末影传输器界面，更改频道并点击确认，检查客户端同步、重新打开及存档。",
+  "shaders": false,
+  "source_trial_sha256": "dede098c0af9dff60595d6c4cd7a4d27be0419cac7a57b4200ad8d7012393811",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

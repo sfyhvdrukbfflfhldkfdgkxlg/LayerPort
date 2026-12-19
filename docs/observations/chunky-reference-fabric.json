@@ -1,0 +1,125 @@
+{
+  "id": "chunky-reference-fabric",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.5.120",
+      "key": "chunk26f",
+      "name": "Chunky-Fabric-1.5.120.jar",
+      "project": "Chunky",
+      "release": "TixXfsPc",
+      "role": "original",
+      "sha256": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 参考运行，区块坐标从最终存档独立核对。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 168,
+      "markers": {
+        "LP_LOOPBACK_778": 1
+      },
+      "sha256": "e5384e0206ff63dac5f698bca1a65ca8c7be619d2de55b12935a862d391f88c6",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:49:03] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 112,
+      "markers": {
+        "LP_LOOPBACK_778": 1
+      },
+      "sha256": "224a0296274351ad738dace8330af8340d502e654de36a7c077efb6da2991730",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:49:26] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "observations": {
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "status-0": {
+      "ping_ms": 3.006,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.274,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "probe": "__main__.ch",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9b84303554f84957f0ef0e1d9a16775f0ce291c40b010ab1c87579ede5e2987d",
+      "metrics": {
+        "cpu_s": 45.484,
+        "peak_rss_mib": 764.7,
+        "rss_mib": 764.7
+      },
+      "ready_s": 19.75,
+      "total_s": 23.141
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "65b4ac71ee05e74462c43fe2dbc862ee3c3842a4c1be9f1ce74cea92a8843354",
+      "metrics": {
+        "cpu_s": 40.406,
+        "peak_rss_mib": 555.9,
+        "rss_mib": 554.0
+      },
+      "ready_s": 19.391,
+      "total_s": 20.453
+    }
+  ],
+  "runtime": "fabric26",
+  "scope": "以 (2648,2392) 为中心预生成方形范围，核对 25 个 FULL 区块和坐标摘要。",
+  "source_trial_sha256": "6ae7094c3ab17732376c9bdc507ac200412e15d4cfc08b7a532c124c0076d8a0",
+  "status": "passed",
+  "target": "26.4"
+}

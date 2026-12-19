@@ -1,0 +1,99 @@
+{
+  "id": "incendium-26-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "detected_id": "incendium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.4.3",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 不再提供多个原版旧特征类型，世界生成受阻。",
+  "loader_sha256": "a4a9f48762983b1fff0ebab708db212afaebc55c729b734d24749296c8539271",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/feature]: [incendium:feature_pool/crimson_stem_pile, incendium:feature_pool/stripped_crimson_stem_pile, incendium:feature_pool/stripped_warped_stem_pile, incendium:feature_pool/twisting_vines, incendium:feature_pool/warped_stem_pile, minecraft:glowstone_extra, minecraft:large_basalt_columns,",
+        "java.lang.IllegalStateException: Unbound values in registry ResourceKey[minecraft:root / minecraft:worldgen/placed_feature]: [incendium:inverted_forest/trees_vines]",
+        "java.lang.IllegalStateException: Failed to parse incendium:feature_pool/crimson_stem_pile from pack file/layerport-000-incendium.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:worldgen/block_state_provider_type]: minecraft:rotated_block_provider; No key id in MapLike[{\"type\":\"minecraft:rotated_block_provider\",\"state\":{\"id\":\"minecraft:crimson_stem\",\"properties\":{\"axis\":\"y\"}}}]",
+        "java.lang.IllegalStateException: Failed to parse incendium:feature_pool/stripped_crimson_stem_pile from pack file/layerport-000-incendium.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:worldgen/block_state_provider_type]: minecraft:rotated_block_provider; No key id in MapLike[{\"type\":\"minecraft:rotated_block_provider\",\"state\":{\"id\":\"minecraft:stripped_crimson_stem\",\"properties\":{\"axis\":\"y\"}}}]",
+        "java.lang.IllegalStateException: Failed to parse incendium:feature_pool/stripped_warped_stem_pile from pack file/layerport-000-incendium.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:worldgen/block_state_provider_type]: minecraft:rotated_block_provider; No key id in MapLike[{\"type\":\"minecraft:rotated_block_provider\",\"state\":{\"id\":\"minecraft:stripped_warped_stem\",\"properties\":{\"axis\":\"y\"}}}]",
+        "java.lang.IllegalStateException: Failed to parse incendium:feature_pool/twisting_vines from pack file/layerport-000-incendium.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:worldgen/feature_type]: minecraft:twisting_vines",
+        "java.lang.IllegalStateException: Failed to parse incendium:feature_pool/warped_stem_pile from pack file/layerport-000-incendium.zip",
+        "Caused by: java.lang.IllegalStateException: Unknown registry key in ResourceKey[minecraft:root / minecraft:worldgen/block_state_provider_type]: minecraft:rotated_block_provider; No key id in MapLike[{\"type\":\"minecraft:rotated_block_provider\",\"state\":{\"id\":\"minecraft:warped_stem\",\"properties\":{\"axis\":\"y\"}}}]"
+      ],
+      "error_samples": [
+        "[02:28:08] [Worker-Main-1/ERROR]: Couldn't load tag incendium:other as it is missing following references: minecraft:boat (from file/layerport-000-incendium.zip), minecraft:chest_boat (from file/layerport-000-incendium.zip), minecraft:potion (from file/layerport-000-incendium.zip)",
+        "[02:28:09] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 2,
+      "lines": 339,
+      "markers": {},
+      "sha256": "8a68108171c089e0a955dcd95ebc083187cc523f53049ffaac9e7c51617fc9f9",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 542 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=164 ms report=<local-path>",
+        "[LayerPort] converted 18 legacy density functions (16 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=164 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2053 ms",
+        "[LayerPort] exit after 11218 ms, inspected=7 modified=7 transform=16.84 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:28:01] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:28:10] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "11a6f5a803bbb35dce4974b6ebcae9f3bed18dafba55e56a6909bb2b22b712e9",
+    "discoveryMs": 164,
+    "errors": [],
+    "order": [
+      "incendium"
+    ],
+    "sha256": "8c162c8829fe388f06346608727e7841af0001a41e17424f612583d75bf2365a",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "inferno.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "Incendium 的辅助实体、函数、特殊掉落和下界自然高塔。",
+  "source_trial_sha256": "f121f50f007fd89d782ef9a9645a6c346e0adb53bba29c919e5b762bc3ffad25",
+  "status": "failed",
+  "target": "26.4"
+}

@@ -1,0 +1,131 @@
+{
+  "errors": [],
+  "events": [
+    "DRIVER Intel / Intel(R) HD Graphics 4600 / 3.2.0 - Build 20.19.15.4963",
+    "TEXTURE item/iron_sheet 16x16 exact",
+    "TEXTURE block/mechanical_press_side 16x16 exact",
+    "TEXTURE block/mechanical_press_head 16x16 exact",
+    "TEXTURE block/cogwheel_axis 16x16 exact",
+    "TEXTURE block/large_cogwheel 32x32 exact",
+    "MODEL cogwheel elements=7 faces=42",
+    "BAKED cogwheel faces=42 textures=3 pixels=2892 colors=40 delta=2355 sha256=e4fa2d16e7d5a498661669ac6f4b72566fb5ecd92783d1ce6714adf7af82b277",
+    "MODEL large_cogwheel elements=16 faces=92",
+    "BAKED large_cogwheel faces=92 textures=3 pixels=6568 colors=54 delta=5673 sha256=32bcb2f9f347430135c8558fc363573256fc5bccb55f20c5a1ab2d1b56c089cc",
+    "MODEL mechanical_press/block elements=4 faces=19",
+    "BAKED mechanical_press/block faces=19 textures=5 pixels=6130 colors=51 delta=6079 sha256=86c876cd40b11fe461ce75efc5079eb2185bc5eda4183a3cb920a31cc344112d",
+    "MODEL mechanical_press/head elements=7 faces=29",
+    "BAKED mechanical_press/head faces=29 textures=2 pixels=4051 colors=62 delta=3973 sha256=ed8fdb7d12fb812fb2ae8b3ca6156c1b9978923177276d8ca583618c055ccc75",
+    "MODEL depot/block elements=2 faces=11",
+    "BAKED depot/block faces=11 textures=3 pixels=5831 colors=69 delta=5920 sha256=5c39dea9a3b2815502bc5ef03636d0e7b3c71f1cd7cc7d5851d8528b54d84e43",
+    "RESULT exact"
+  ],
+  "exit": 0,
+  "id": "create-gpu",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 21,
+  "kind": "client-hidden-window",
+  "limitations": "未启动登录会话，未测世界渲染、Flywheel 帧、Ponder 教程或 GUI 交互。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 207,
+      "markers": {
+        "LP_GPU_BAKED": 5,
+        "LP_GPU_DRIVER": 1,
+        "LP_GPU_MODEL": 5,
+        "LP_GPU_RESULT": 1,
+        "LP_GPU_TEXTURE": 5
+      },
+      "sha256": "6ffeb91bb6c025e1585fd29ccbef6f139dbff9b07d7e0f297a31f1e61d23cc00",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 56 classpath entries, 254 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=4 active=4 scan=685 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/client archives=4 active=4 scan=685 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=87 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:09:55] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:09:55] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:09:55] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 4,
+    "digest": "0e616e6f163a4cef44927b3b3e0ce432d454ff06076a94792adb81fbe6f4380c",
+    "discoveryMs": 685,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "2a1198ad72306508f05d52b687d6bcca57d2acae8fba08e49edbea073f384603",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "probe": "org.layerport.tests.CreateGraphics",
+  "registries": {
+    "BLOCK": "create=643, minecraft=1060",
+    "BLOCK_ENTITY_TYPE": "create=114, minecraft=44",
+    "ENTITY_TYPE": "create=9, minecraft=130",
+    "ITEM": "create=699, minecraft=1333",
+    "MENU": "create=14, minecraft=25",
+    "RECIPE_TYPE": "create=17, minecraft=7"
+  },
+  "runtime": "layerport121",
+  "scope": "客户端注册、隐藏 OpenGL 3.2 上下文、逐像素读回 5 张原包纹理。游戏烘焙器生成 193 个四边形，5 个离屏模型分别验证重复渲染和旋转差异。",
+  "source_trial_sha256": "3422ca6896e7dc3b06deda3495875018055124de5850a5193ae8bf6ce08c1c5b",
+  "status": "verified-graphics-probe",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

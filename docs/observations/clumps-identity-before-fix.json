@@ -1,0 +1,83 @@
+{
+  "id": "clumps-identity-before-fix",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    }
+  ],
+  "java": 25,
+  "limitations": "历史失败。Entity.is 调用在合并时发生链接错误。",
+  "loader_sha256": "4be5ce9263bf3864ee8c5c638dc088f47dc1e413284986a624cdf38f3477b9ea",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: java.lang.NoSuchMethodError: 'boolean net.minecraft.world.entity.ExperienceOrb.is(net.minecraft.world.entity.Entity)'"
+      ],
+      "error_samples": [
+        "[14:43:14] [Server thread/ERROR]: Encountered an unexpected exception",
+        "[14:43:14] [Server thread/ERROR]: This crash report has been saved to: <local-path>"
+      ],
+      "errors": 2,
+      "lines": 129,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "21f6e09e7aedf60cb34f54006e115653b68deb19c24a8c79df984a921be46754",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 780 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=231 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=231 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3550 ms",
+        "[LayerPort] exit after 24633 ms, inspected=5203 modified=12 transform=255.19 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:42:55] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[14:42:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "b2668f23d90d3df14962eb47e5f477d2d1734747f0c160f7f2d0d7db0b9dc415",
+    "discoveryMs": 231,
+    "errors": [],
+    "order": [
+      "clumps"
+    ],
+    "sha256": "7d339b431fa18829ccdec1c5817d537c92114b5b59260724944015851677296b",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "reason": "boot-0: unexpected exit before Summoned | \t... 6 more\n[14:43:14] [Server thread/ERROR]: This crash report has been saved to: <local-path>\n[14:43:14] [Server thread/INFO]: Stopping server\n[14:43:14] [Server thread/INFO]: Saving players\n[14:43:14] [Server thread/INFO]: Saving worlds\n[14:43:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld\n[14:43:16] [Server t",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 转换同步值与读写接口后的经验球合并检查。",
+  "source_trial_sha256": "7aee74eea3c4213d16dd2b12e06c6c5d551bd3c4e3a8aeec1191013faee58e9c",
+  "status": "failed",
+  "target": "26.4"
+}

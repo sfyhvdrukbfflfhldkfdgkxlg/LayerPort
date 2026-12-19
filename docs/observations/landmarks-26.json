@@ -1,0 +1,202 @@
+{
+  "id": "landmarks-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    }
+  ],
+  "java": 25,
+  "limitations": "只覆盖这个种子的样本区块。村庄道路预留空间按原始模板核对。仅测试一个小型自然地标。",
+  "loader_sha256": "682c23cc0632e9ed16a6dbbe54083c06e1071d0f991e45ead6312d2b6ef7b61a",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2310
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 98,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "6b4d5e39ad825c9a1dfb7fca3a8ec8ed0f944576ff3f3fe41ee71c2db90555c7",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 552 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=66 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=66 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1663 ms",
+        "[LayerPort] exit after 31085 ms, inspected=5 modified=5 transform=34.96 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:45:09] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[22:45:35] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2310ms or 46 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 96,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "5fcc2b1c434ef3064dcf6d8b6e40417082c758357c83c29a573fa14db705d47a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 624 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=116 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=116 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2773 ms",
+        "[LayerPort] exit after 39095 ms, inspected=5 modified=5 transform=35.80 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:45:44] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 7,
+              "materials": [
+                "minecraft:oak_leaves"
+              ]
+            },
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      }
+    },
+    "locations-1": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 7,
+              "materials": [
+                "minecraft:oak_leaves"
+              ]
+            },
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.274,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.065,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "dff4bcc88823cee8d9e86efdaadf945f82c3b6ada030c8c596dc9190974b29e8",
+    "discoveryMs": 116,
+    "errors": [],
+    "order": [
+      "additionalstructures"
+    ],
+    "sha256": "eca382ea6288ee89ab4a017d2773428548748c90a54cbddb5590a69f004d40fc",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.legacy",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7ecd2704ebf9447bdfa6bc7e3a970a1adc6b30033e809d05046d91b5113bc9d0",
+      "ready_s": 26.25,
+      "total_s": 31.782
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "81de0c66f9772b7250a1a29efe6361a6a65fd90e60801cc7ac6778a5381e0e29",
+      "ready_s": 35.563,
+      "total_s": 39.781
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "移植 1.12.2 的散布结构，核对自然地标与原版模板的叶片坐标。",
+  "source_trial_sha256": "268ecd3418b82e193b47da53886c1381b3819911dc7a54ce2faa2f2f374eb2bf",
+  "status": "passed",
+  "target": "26.4"
+}

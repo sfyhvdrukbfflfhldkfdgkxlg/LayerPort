@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>八代工坊 · LayerPort 兼容性实测</title>
+<style>
+:root{--ink:#172e31;--sub:#506364;--green:#00675b;--line:#d5dfdc;--paper:#f4f6f3;--bronze:#995415;--wine:#a13031;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei UI",sans-serif}
+button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}button{background:white;border:1px solid var(--line);border-radius:7px;padding:7px 14px}button:hover,select:hover{border-color:var(--green)}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:3px solid #e29b31;outline-offset:3px}
+header{background:#152c31;color:#f6faf8;border-bottom:4px solid #e4a95c}
+.wrap{width:min(1220px,93%);margin:auto}
+header .wrap{padding:21px 0 25px}
+.bar,.title,.tools,.statusline,.tags,.numbers,.links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar,.title,.statusline{justify-content:space-between}
+.brand{font-weight:750;letter-spacing:2px;color:#99e3c9;display:flex;align-items:center;gap:11px;font-size:14px}
+.brand svg{height:36px;width:42px}
+header .links a{color:#c9e8e2;font-size:14px}
+.title{padding-top:19px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.28;letter-spacing:.6px}
+header p{margin-top:9px;color:#c5d6d5}
+.numbers{gap:26px}
+.numbers div{border-left:1px solid #466166;padding-left:22px}
+.numbers span{display:block;color:#c5d6d5;font-size:13px}
+.numbers strong{font:600 29px/1.4 "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{padding:20px 0 50px}
+details{border:1px solid var(--line);border-radius:10px;background:white}
+summary{font-weight:650;padding:13px 17px;color:var(--green)}
+summary small{font-weight:400;color:var(--sub);padding-left:12px}
+#pack{border-top:1px solid var(--line);padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+#pack button{text-align:left;overflow-wrap:anywhere;line-height:1.4;padding:12px}
+#pack span{display:block;font-size:13px;color:var(--sub)}
+.tools{margin:20px 0 15px;align-items:flex-end;gap:10px}
+.tools label{flex:1;font-size:13px;font-weight:600;white-space:nowrap;min-width:120px;color:var(--sub)}
+.tools label:first-child{flex:2.1;min-width:200px}
+input,select{display:block;width:100%;height:40px;border-radius:6px;border:1px solid #bdceca;background:#fff;margin-top:4px;padding:0 10px;color:var(--ink);font-weight:400;font-size:14px}
+.tools button{height:40px;background:transparent}
+.tags button{font-size:14px;color:var(--sub);border:1px solid #c9d7d4}
+.tags button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+.statusline{margin:17px 0 11px;font-size:13px;color:var(--sub)}#count{color:var(--ink);font-weight:700;font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;align-items:start}
+section,article{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:11px}
+#list{max-height:min(840px,72vh);overflow-y:auto;scrollbar-color:#97b6ae #f1f5f4}
+.heading,.row{display:grid;grid-template-columns:minmax(0,1fr) 77px 93px;gap:9px;padding:13px 15px;text-align:left;align-items:center;width:100%}
+.heading{font-size:13px;color:var(--sub);font-weight:600;background:#edf2f0}
+.row{border:0;border-top:1px solid #e1e9e6;border-radius:0;line-height:1.45;position:relative}
+.row b{font-size:15px;overflow-wrap:anywhere}
+.row small,.quiet{display:block;color:var(--sub);font-size:13px;overflow-wrap:anywhere}
+.row[aria-pressed=true]{box-shadow:inset 4px 0 var(--green);background:#e5f4ee}
+.row:hover{background:#f0f7f4}
+.row:focus-visible{outline-offset:-4px}
+.chip{display:inline-block;width:fit-content;padding:3px 8px;border-radius:5px;font-weight:600;font-size:13px;background:#d9f3e7;color:#055944;white-space:nowrap}
+.chip.failed{background:#fae3e1;color:var(--wine)}.chip.inspect{background:#fff0d9;color:var(--bronze)}
+.chip.basic{background:#e3ebf7;color:#304e76}
+article{padding:20px 22px;overflow-wrap:anywhere;line-height:1.68}
+article h2{line-height:1.35;font-size:22px;margin:9px 0}
+article h3{margin:18px 0 4px;font-size:14px;color:var(--green)}
+article .links{margin-top:14px}
+article .links a{font-weight:650}
+article .facts{margin:15px 0 5px;padding:10px 13px;border-left:3px solid #399781;background:#eef7f3}
+article .limit{color:#6e441e;background:#fff6e9;border-radius:7px;padding:12px 14px;margin-top:14px}
+article .limit b{display:block;margin-bottom:3px}
+.trend{margin:18px 0 12px;font-variant-numeric:tabular-nums}
+.trend p{font-size:13px;color:var(--sub)}
+.trend .key{display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:600}
+.trend .key span:first-child{color:var(--green)}
+.trend .key span:last-child{color:var(--bronze)}
+.trend svg{width:100%;display:block;cursor:crosshair;margin-top:8px;overflow:visible}
+.trend input{width:100%;margin:8px 0;accent-color:var(--green);cursor:pointer}
+.trend output{font-size:14px;display:block;padding:9px 11px;background:var(--paper);border-radius:5px}
+article details{margin-top:15px}
+article summary{font-size:14px}
+.material{padding:12px 14px;border-top:1px solid #eaefed}
+.material p{font-size:13px;color:var(--sub)}
+code{font:12px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+.blank{padding:30px 18px;font-size:15px}
+footer{padding:16px 0 24px;color:var(--sub);font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:100%}#list{max-height:42vh}.numbers{gap:19px}.numbers div{padding:0;border:0}.numbers strong{font-size:24px}.title{gap:18px}article{padding:18px}.tools label:first-child{min-width:100%}}
+@media(max-width:510px){.tools label{flex:1 1 43%}.tools button{flex:1 1 43%}.heading,.row{grid-template-columns:minmax(0,1fr) 54px 70px;gap:7px;padding:11px}.row b{font-size:14px}.chip{padding:3px 6px;font-size:12px}summary small{display:block;padding:0}.tags{gap:6px}.tags button{font-size:13px;padding:7px 10px}#pack{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="bar"><span class="brand"><svg viewBox="0 0 90 76" aria-hidden="true"><g fill="none" stroke="#90dbc2"><circle cx="32" cy="44" r="20" stroke-width="16"/><circle cx="32" cy="44" r="27" stroke-width="11" stroke-dasharray="11.5 9.7"/></g><g fill="none" stroke="#ffc277"><circle cx="69" cy="19" r="11" stroke-width="10"/><circle cx="69" cy="19" r="15" stroke-width="9" stroke-dasharray="7 6.46"/></g></svg>LAYERPORT</span>
+<nav class="links"><a href="Gearwork.md">安装与玩法</a><a href="Performance.md">性能记录</a><a href="compatibility.csv">导出表格</a><a href="compatibility.json">数据索引</a></nav></div>
+<div class="title"><div><h1>八代工坊 · 兼容性实测</h1><p>对照原包、复核存档，逐项记录测试条件和局限。</p></div><div class="numbers" id="stats"></div></div>
+</div></header>
+<main class="wrap">
+<noscript><p class="blank">请启用本地 JavaScript 查看，或使用上方的表格和数据索引。</p></noscript>
+<details id="manifest"><summary id="pack-title">安装清单</summary><div id="pack"></div></details>
+<div class="tools">
+<label>搜索记录<input id="search" type="search" placeholder="机械动力、模组名、文件名、场景…" autocomplete="off"></label>
+<label>来源版号<select id="source"><option value="">全部发行版本</option></select></label>
+<label>原包生态<select id="loader"><option value="">全部生态</option></select></label>
+<label>目标版本<select id="target"><option value="">全部游戏版本</option></select></label>
+<label>实测环境<select id="engine"><option value="">全部运行时</option></select></label>
+<button id="clear" type="button">重置</button>
+</div>
+<div class="tags" id="groups" aria-label="按实测范围查看"></div>
+<div class="statusline"><span id="count" role="status"></span><span>来源按作者标注的发行范围筛选。结果只适用于所列场景，包含历史构建和原生对照。</span></div>
+<div class="grid">
+<section aria-label="测试记录"><div class="heading"><span>场景与环境</span><span>目标</span><span>结果</span></div><div id="list"></div></section>
+<article id="detail" aria-label="记录详情" tabindex="-1"></article>
+</div>
+<footer>本地报告无需联网。选择模组名可前往发布页。仅做类型检查或注册的记录单独标注。多个历史构建可能测试同一模组，记录数不代表兼容模组数。</footer>
+</main>
+<script type="application/json" id="payload">%%CATALOG%%</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('payload').textContent);
+const {pack,mods,records}=data;
+const q=id=>document.getElementById(id);
+function el(tag,txt='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=txt;return e}
+function link(text,href){const a=el('a',text);a.href=href;return a}
+function button(txt,action){const b=el('button',txt);b.type='button';b.onclick=action;return b}
+function option(id,key,label=key){const o=el('option',label);o.value=key;q(id).append(o)}
+const states={'verified-exploration':'实机探索',passed:'场景通过',failed:'失败',inspect:'待核查','verified-types':'类型检查','verified-registries':'注册验证','verified-graphics-probe':'离屏绘制','verified-live':'实机冲压','verified-ponder':'思索教程','verified-menus':'菜单交互'};
+const origins={forge:'原生 Forge',layerport:'LayerPort',layerport121:'LayerPort + API 1.21.1',neo:'原生 NeoForge',neo26:'原生 NeoForge 26.4',fabric:'原生 Fabric',fabric26:'原生 Fabric 26.4'};
+const allowed=['26.4','1.21.1','1.20.1','1.19.2','1.18.2','1.16.5','1.12.2','1.7.10'];
+const alias={extruder20:'机械挤出机',ender20:'末影传输',incend21:'下界重塑',tt26:'城镇与高塔',crl26:'村镇配置库',cr21:'机械动力',mek:'通用机械',ae:'应用能源',rs:'精致存储',cc:'电脑',fd21:'农夫乐事',chunk26:'区块预生成',we7:'创世神',arise16:'地牢',rex12:'更多结构',ctov18:'村庄',null19:'末地',irisN:'光影',sodiumI:'钠',terralith:'地形',c21:'地毯'};
+const packMatches=r=>r.target==='1.21.1' && [pack.client,pack.server].some(items=>items.length===r.originals.length&&items.every(k=>r.originals.includes(k)));
+const isProblem=r=>r.status==='failed'||r.status==='inspect';
+const filters={'所有记录':r=>true,'当前整包':packMatches,'服务端通过':r=>r.status==='passed','客户端':r=>r.kind||r.status.startsWith('verified-'),'原生对照':r=>!r.runtime.startsWith('layerport'),'失败与待核查':isProblem};
+const fields=['search','source','loader','target','engine'];
+let active='所有记录',choice=null,selected=location.hash.slice(1);
+const priority=[pack.name,'setup-dedicated-'+pack.client.length,'setup-demo-press-'+pack.client.length,pack.name+'-tests',pack.name+'-protocol','shader-'+pack.name,'hour-'+pack.client.length];
+function rank(r){const i=priority.indexOf(r.id);return i>=0?i:packMatches(r)?20:r.status==='passed'?30:isProblem(r)?50:40}
+records.sort((a,b)=>rank(a)-rank(b)||a.id.localeCompare(b.id,'en'));
+for(const [v,k] of [[records.length,'场景记录'],[new Set(records.map(r=>r.target)).size,'目标版本'],[Object.keys(mods).length,'原包版本'],[records.filter(isProblem).length,'失败或待核查']]){
+ const d=el('div');d.append(el('strong',v),el('span',k));q('stats').append(d)
+}
+for(const v of allowed){option('target',v);option('source',v)}
+for(const v of ['neoforge','fabric','forge','quilt'])option('loader',v,{neoforge:'NeoForge',forge:'Forge',fabric:'Fabric',quilt:'Quilt'}[v]);
+for(const [k,v] of Object.entries(origins))if(records.some(r=>r.runtime===k))option('engine',k,v);
+q('pack-title').textContent='安装清单 · 1.21.1';
+q('pack-title').append(el('small','客户端 '+pack.client.length+' 个原包，独立服务端 '+pack.server.length+' 个。展开后选择模组查看相关记录。'));
+for(const k of pack.client){
+ const m=mods[k],b=button('',()=>{reset();choice=k;q('manifest').open=false;refresh()});
+ b.append(el('b',m.name),el('span',m.version+' · '+(pack.server.includes(k)?'两端':'仅客户端')));q('pack').append(b)
+}
+for(const label of Object.keys(filters))q('groups').append(button(label,()=>{active=label;refresh()}));
+function reset(){active='所有记录';choice=null;selected='';for(const id of fields)q(id).value=''}
+q('clear').onclick=()=>{reset();refresh()};
+for(const id of fields)q(id).oninput=()=>{if(id==='search')choice=null;refresh()};
+function chip(s){return el('span',states[s]||s,'chip '+(isProblem({status:s})?s:/types|registries|graphics-probe/.test(s)?'basic':''))}
+function trend(windows){
+ const box=el('section','','trend'),key=el('p','','key');
+ key.append(el('span','━ 进程常驻内存'),el('span','┄ 最近一次回收后的堆'));
+ box.append(el('h3','第一进程 · '+windows.length+' 个观测窗口'),key);
+ const make=(tag,attrs)=>{
+  const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));return e
+ };
+ const ceiling=Math.ceil(Math.max(...windows.flatMap(w=>[w.rss,w.heap]))/500)*500;
+ const graph=make('svg',{viewBox:'0 0 454 148',role:'img','aria-label':'两项内存观测，以 MiB 计。可用下方滑块逐轮读取。'});
+ const x=i=>48+394*i/(windows.length-1),y=v=>128-116*v/ceiling;
+ for(const v of [0,ceiling/2,ceiling]){
+  graph.append(make('line',{x1:48,x2:442,y1:y(v),y2:y(v),stroke:'var(--line)'}));
+  const t=make('text',{x:40,y:y(v)+4,'text-anchor':'end',fill:'var(--sub)','font-size':13});
+  t.textContent=v;graph.append(t)
+ }
+ const pen=make('line',{y1:9,y2:132,stroke:'#718782','stroke-width':1});
+ graph.append(pen);
+ const dots=[];
+ for(const [field,color] of [['rss','var(--green)'],['heap','var(--bronze)']]){
+  graph.append(make('polyline',{points:windows.map((w,i)=>x(i)+','+y(w[field])).join(' '),
+   stroke:color,fill:'none','stroke-width':2.5,'stroke-linejoin':'round','stroke-dasharray':field==='heap'?'6 4':'none'}));
+  const dot=make('circle',{fill:color,r:4,stroke:'white','stroke-width':1.5});
+  graph.append(dot);dots.push([field,dot])
+ }
+ const slider=el('input'),readout=el('output');
+ slider.type='range';slider.min=1;slider.max=windows.length;slider.value=windows.length;
+ slider.setAttribute('aria-label','选择观测窗口');slider.id='window-index';readout.setAttribute('for',slider.id);
+ function selectWindow(){
+  const i=slider.valueAsNumber-1,w=windows[i];
+  for(const k of ['x1','x2'])pen.setAttribute(k,x(i));
+  for(const [field,dot] of dots){dot.setAttribute('cx',x(i));dot.setAttribute('cy',y(w[field]))}
+  readout.textContent='第 '+(i+1)+' 轮 · '+w.seconds.toFixed(3)+' 秒内 '+w.ticks+' 刻 · '+w.tps.toFixed(3)+' TPS';
+  readout.append(el('p','常驻 '+w.rss.toFixed(1)+' MiB · 回收后堆 '+w.heap+' MiB · 累计暂停 '+w.gc+' 次'))
+ }
+ slider.oninput=selectWindow;
+ graph.onclick=e=>{
+  const bounds=graph.getBoundingClientRect();
+  slider.value=1+Math.round((((e.clientX-bounds.left)/bounds.width)*454-48)/394*(windows.length-1));
+  selectWindow()
+ };
+ selectWindow();
+ box.append(graph,slider,readout,el('p','横轴为观测顺序，纵轴为 MiB。点击曲线或拖动滑块查看每次采样。'));
+ return box
+}
+function detail(r){
+ const root=q('detail');root.replaceChildren();
+ if(!r){root.append(el('p','调整来源版号或搜索词即可继续查看。','blank'));return}
+ const bar=el('div','','bar');bar.append(chip(r.status),el('span',r.target+' · Java '+r.java+' · '+origins[r.runtime],'quiet'));
+ root.append(bar,el('h2',r.id),el('p',r.scope));
+ const stats=[...r.metrics];
+ if(r.ready.length)stats.push('就绪用时 '+r.ready.join(' / ')+' 秒');
+ if(r.lags.length)stats.push('日志中最大落后 '+(Math.max(...r.lags)/1000).toFixed(2)+' 秒');
+ stats.push('日志含 '+r.warnings+' 条警告和 '+r.errors+' 条错误标记');
+ const facts=el('div','','facts');for(const line of stats)facts.append(el('p',line));root.append(facts);
+ if(r.windows)root.append(trend(r.windows));
+ const limit=el('div','','limit');limit.append(el('b','适用范围与已知问题'),el('p',r.limitations));root.append(limit);
+ const links=el('div','','links');links.append(link('查看原始测量 JSON ↗',r.file));root.append(links);
+ const list=el('details');list.append(el('summary',r.originals.length+' 个原包 · 发行版本与摘要'));
+ for(const k of r.originals){
+  const m=mods[k],src=r.origins[k],row=el('div','','material');
+  const a=link(m.name+' '+m.version,'https://modrinth.com/mod/'+encodeURIComponent(m.slug)+'/version/'+encodeURIComponent(m.release));a.rel='noreferrer';a.target='_blank';
+  row.append(a,el('p',m.filename),el('p','发行生态 '+m.loaders.join(' · ')+'　'+m.license),el('p','作者标注 '+m.game_versions.join(' / ')));
+  if(src[0]||src[1])row.append(el('p','加载器检测 '+src.filter(x=>typeof x==='string').join(' · ')+(src[2]?' · 已跳过':'')));
+  row.append(el('code','SHA-256 '+m.sha256));list.append(row)
+ }
+ if(r.originals.length)root.append(list);
+ const hash=el('details');hash.append(el('summary','记录校验值'));
+ const box=el('div','','material');box.append(el('p','JSON 文件 SHA-256'),el('code',r.sha256));
+ if(r.loader_sha256)box.append(el('p','加载器 SHA-256'),el('code',r.loader_sha256));hash.append(box);root.append(hash)
+}
+function select(r,btn){
+ selected=r.id;for(const b of q('list').children)b.setAttribute('aria-pressed',String(b===btn));
+ detail(r);
+ if(location.hash!=='#'+r.id)history.pushState(null,'','#'+r.id);
+ if(matchMedia('(max-width:900px)').matches)q('detail').focus()
+}
+function refresh(){
+ const [text,source,loader,target,engine]=fields.map(id=>q(id).value.trim().toLowerCase());
+ for(const b of q('groups').children)b.setAttribute('aria-pressed',String(b.textContent===active));
+ const rows=records.filter(r=>{
+  if(!filters[active](r)||target&&r.target!==target||engine&&r.runtime!==engine)return false;
+  const inputs=r.originals.filter(k=>(!source||mods[k].game_versions.includes(source))&&(!loader||mods[k].loaders.includes(loader))&&(!choice||choice===k));
+  if((source||loader||choice)&&!inputs.length)return false;
+  const terms=[r.id,r.target,r.scope,r.limitations,origins[r.runtime],...inputs.flatMap(k=>[mods[k].filename,mods[k].name,alias[k]||'',mods[k].version])].join(' ').toLowerCase();
+  return text.split(/\s+/).every(t=>terms.includes(t))
+ });
+ q('count').textContent=(choice?mods[choice].name+' · ':'')+rows.length+' / '+records.length+' 条';
+ const list=q('list');list.replaceChildren();list.scrollTop=0;
+ const row=rows.find(r=>r.id===selected)||rows[0];selected=row?row.id:'';
+ for(const r of rows){
+  const b=button('',()=>select(r,b));b.className='row';b.setAttribute('aria-pressed',String(r===row));
+  const title=el('span');title.append(el('b',r.id),el('small',origins[r.runtime]+' · '+r.originals.length+' 个原包'));
+  b.append(title,el('span',r.target),chip(r.status));list.append(b)
+ }
+ if(!rows.length)list.append(el('p','当前条件没有匹配的记录。','blank'));
+ detail(row);
+ const pressed=list.querySelector('[aria-pressed=true]');
+ if(pressed&&pressed.getBoundingClientRect().bottom>list.getBoundingClientRect().bottom)list.scrollTop=pressed.getBoundingClientRect().top-list.getBoundingClientRect().top;
+}
+window.addEventListener('hashchange',()=>{if(selected!==location.hash.slice(1)){reset();selected=location.hash.slice(1);refresh()}});
+refresh();
+</script>
+</body>
+</html>

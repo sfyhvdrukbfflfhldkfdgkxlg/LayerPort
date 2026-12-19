@@ -1,0 +1,240 @@
+{
+  "id": "create-ferrite",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "7.0.3-neoforge",
+      "detected_id": "ferritecore",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "7.0.3",
+      "key": "ferrite",
+      "name": "ferritecore-7.0.3-neoforge.jar",
+      "project": "FerriteCore",
+      "release": "x7kQWVju",
+      "role": "original",
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
+    }
+  ],
+  "java": 21,
+  "limitations": "FerriteCore 的 NeoForge 包共存。未测其内存节省比例。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 230,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "a7607170a6925ba6a22f93289f19cfc9aceb0dbabd9b02ee0f07cb798ad8da50",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 550 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=854 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ferritecore, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=854 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5686 ms",
+        "[LayerPort] exit after 30915 ms, inspected=6492 modified=487 transform=2379.80 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:24:23] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:23] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:23] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.mrl.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:23] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.dedupmultipart.mixin.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 13
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 212,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "a0146d85e6472377fbcfe7967080549fe67b8dc2b471fe51f279f288d38b880a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 647 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=879 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ferritecore, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=879 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5359 ms",
+        "[LayerPort] exit after 28133 ms, inspected=6457 modified=487 transform=2609.79 ms",
+        "[LayerPort] mixin audit applications=55 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:24:54] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.predicates.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:54] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.fastmap.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:54] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.mrl.mixin.json could not be read. If this is a development environment you can ignore this message",
+        "[08:24:54] [mixin/WARN] Reference map '${refmap_target}refmap.json' for ferritecore.dedupmultipart.mixin.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 13
+    }
+  },
+  "natural": false,
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "status-0": {
+      "ping_ms": 1.226,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.925,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 313,
+      "level_sha256": "879daf4eafcd096f3390376bbb2c8a11ec14323fbcd81c59edb90ff86ee2f7c0",
+      "press_rpm": 128.0,
+      "region_sha256": "526c3eb4dcc9201a7d3be434a26f9fbb03a5e2e2fd033259bfe601ff0611f903",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    },
+    "storage-1": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 437,
+      "level_sha256": "fdb0644376f1baec203b247355579ffe1482c57e4679c52b6023677cb092e598",
+      "press_rpm": 128.0,
+      "region_sha256": "ec4c7f9a168bd6af859a90dfd68791aae579a7df94396a4437d59cd96aaf33d1",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "e253d0e386a02591e30896bed050f038fa1a1a115119fd71d860f18c4b65bcc9",
+    "discoveryMs": 879,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "ferritecore",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "dddf90aa1011b90e04a64a237306780f2b105f03e67c4b7aa4884dc357ea5667",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "879daf4eafcd096f3390376bbb2c8a11ec14323fbcd81c59edb90ff86ee2f7c0",
+      "ready_s": 27.109,
+      "total_s": 31.828
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fdb0644376f1baec203b247355579ffe1482c57e4679c52b6023677cb092e598",
+      "ready_s": 26.75,
+      "total_s": 28.813
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。",
+  "source_trial_sha256": "beea6c6e3ae528bc05b4dd2e2d3c34bd72f50d438674c809f7e5c9eba9c0e528",
+  "status": "passed",
+  "target": "1.21.1"
+}

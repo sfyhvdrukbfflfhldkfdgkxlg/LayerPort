@@ -1,0 +1,2817 @@
+{
+  "ac16": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc1.16-1.9.0",
+    "release": "eCfaPr1x",
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc1.16-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/eCfaPr1x/alternate-current-mc1.16-1.9.0.jar",
+    "sha256": "34d1b79157e0bd09b1b8420e355f690b10f0402d72230b1930862780ee03f4e2",
+    "sha512": "dbc9867f5872ef580d5895ee41b3ce1d90a3f6cd5d83e6995dab9c3cce470518cef102ce936c80e2228e9192ad970681bed4c77f469a46543c49d5db28744d41",
+    "size": 52787
+  },
+  "ac18": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc1.18-1.9.0",
+    "release": "bCj5orh2",
+    "game_versions": [
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc1.18-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/bCj5orh2/alternate-current-mc1.18-1.9.0.jar",
+    "sha256": "3254eee7b94dab3bdb9250cc22ed6a7d33b3baaf6d3572ed094e051262fbdca3",
+    "sha512": "df8abeacabcb0c93d61e84414b9e105f1f1d16124f2d72c86cbbc71450c90580fdd90aeccfd0ed56198b64ab40dbf7f3e56bd70b644009a3bf1a2136addaff46",
+    "size": 51654
+  },
+  "ac19": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc1.19-1.9.0",
+    "release": "J9KWRYnZ",
+    "game_versions": [
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc1.19-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/J9KWRYnZ/alternate-current-mc1.19-1.9.0.jar",
+    "sha256": "5b280b119bc74be3c0e199fdd2c0d028e8e5a7c91f3f96707f713285f782c5cf",
+    "sha512": "debe8696cc389e3bbe6c9d0bfcd28f3e553ac580e0bac56c3909a6cb0110cb5851e3361c0ad13a03305402f70d6df1c03eb76d98dcced8b14cce2519db66762d",
+    "size": 51589
+  },
+  "ac20": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc1.20-1.9.0",
+    "release": "ckuIQWvo",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc1.20-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/ckuIQWvo/alternate-current-mc1.20-1.9.0.jar",
+    "sha256": "cbecb4abf4aa734a7617fa7ad771af118cd06cfac7ea7f26f43e9ff6ef6eb515",
+    "sha512": "9818c421ccd24f46d74985c17e4c04165abe68f8491f9afa73317651c162586c800f4ca073401623bab2e8bf6316d7fc4c7ac1d66ad6f0887f1775da7a5e6ccd",
+    "size": 51875
+  },
+  "ac20g": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "forge-mc1.20-1.7.0",
+    "release": "kC6SY4Zp",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "alternate_current-mc1.20-1.7.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/kC6SY4Zp/alternate_current-mc1.20-1.7.0.jar",
+    "sha256": "9dfa5365ef170323612d6ada820b7cac12e05135f00f16d0f627488426f59565",
+    "sha512": "d9ae21a3a389c63466bf22b36d4a78c859f30c901397622f1f1438737901a2c67e4d911c83831e0d4f1edabf0b86b58f4192d9980ecef8278393fd4af64a9585",
+    "size": 36703
+  },
+  "ac21": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc1.21-1.9.0",
+    "release": "78P98rac",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc1.21-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/78P98rac/alternate-current-mc1.21-1.9.0.jar",
+    "sha256": "75520a1ba75b7f1fb13508a111828c3406c509a0557c64b5b1f29862ab10d606",
+    "sha512": "8b2899de60af229e911bf45d10f71e624910e8df555aad94cb4e590f052ca5dae102f366a883a0c17a3821fbb086c587b5b9286b70502c09d51f4d60dd02ab77",
+    "size": 51836
+  },
+  "ac21n": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "neoforge-mc1.21-1.9.0",
+    "release": "PCNyL6v4",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "alternate_current-mc1.21-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/PCNyL6v4/alternate_current-mc1.21-1.9.0.jar",
+    "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5",
+    "sha512": "e7715d92987ad902f316ae657558a58e647b4f076d6962e6ac5b6bdb802755f1a37c2380b69002ce930b29dc02fe96989d41818462f7bc236c4ad709b0842480",
+    "size": 50425
+  },
+  "ac26": {
+    "name": "Alternate Current",
+    "slug": "alternate-current",
+    "project_id": "r0v8vy1s",
+    "version": "mc26.4-1.9.0",
+    "release": "oqoFJCjs",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "alternate-current-mc26.4-1.9.0.jar",
+    "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/oqoFJCjs/alternate-current-mc26.4-1.9.0.jar",
+    "sha256": "d61dc0730ac4c6c2ecd235aa447a1c1419a95a98c1624e37497f7ca13070e346",
+    "sha512": "a03bf7b7e301f791c2b21a08e2fb7e7d66068d82f9216bcb21a151db484a684ded883bcdfae8b742a92b42f63d8bc1c9a4bcfd29079b23be90cd331494d4ea94",
+    "size": 51796
+  },
+  "ae": {
+    "name": "Applied Energistics 2",
+    "slug": "ae2",
+    "project_id": "XxWD5pD3",
+    "version": "19.2.20",
+    "release": "7Ac6mXbf",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Multiple",
+    "filename": "appliedenergistics2-19.2.20.jar",
+    "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/7Ac6mXbf/appliedenergistics2-19.2.20.jar",
+    "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
+    "sha512": "5caab83d4f4134d0161f22307aaf642c6ba89756490a2170986b236efca9ce2b2aa95a1ba82d483227702369bc3cac7aaa4e45fec885059f8b5da4f0d30205b9",
+    "size": 8242323
+  },
+  "api20": {
+    "name": "Fabric API",
+    "slug": "fabric-api",
+    "project_id": "P7dR8mSH",
+    "version": "0.92.13+1.20.1",
+    "release": "yrEIcolH",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "Apache-2.0",
+    "filename": "fabric-api-0.92.13+1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/yrEIcolH/fabric-api-0.92.13%2B1.20.1.jar",
+    "sha256": "a3800ddf4f17e659702a3dd3df7cf8422d7362be257bbe56770b530487f682ca",
+    "sha512": "fbb0b2f252a5495a65a14f0a12ae850584b0504b0690aaf10442a22c518e1563456605b892889f334ac3b5c78d215c70ddb50483a463f59682689ad8997bf3ff",
+    "size": 2137259
+  },
+  "api21": {
+    "name": "Fabric API",
+    "slug": "fabric-api",
+    "project_id": "P7dR8mSH",
+    "version": "0.116.19+1.21.1",
+    "release": "xAFIszFy",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "Apache-2.0",
+    "filename": "fabric-api-0.116.19+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+    "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+    "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+    "size": 2453994
+  },
+  "api26": {
+    "name": "Fabric API",
+    "slug": "fabric-api",
+    "project_id": "P7dR8mSH",
+    "version": "0.169.4+26.4",
+    "release": "7GNp109z",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "Apache-2.0",
+    "filename": "fabric-api-0.169.4+26.4.jar",
+    "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar",
+    "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7",
+    "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb",
+    "size": 1839181
+  },
+  "arise16": {
+    "name": "When Dungeons Arise",
+    "slug": "when-dungeons-arise",
+    "project_id": "8DfbfASn",
+    "version": "1.16.5-2.1.47-forge",
+    "release": "OGv8ukkd",
+    "game_versions": [
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "DungeonsArise-1.16.5-2.1.47-release.jar",
+    "url": "https://cdn.modrinth.com//data/8DfbfASn/versions/1.16.5-2.1.47-forge/DungeonsArise-1.16.5-2.1.47-release.jar",
+    "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343",
+    "sha512": "1a162cbb28834e21e3e2662a5633f69815c98355e643f04ce15e46b5e83b5b5022d06344dcbd5eaf3efd061ba314bf0ecf225e0c73a38dac8e42fb7aea0e30bc",
+    "size": 4676349
+  },
+  "c21": {
+    "name": "Carpet",
+    "slug": "carpet",
+    "project_id": "TQTTVgYE",
+    "version": "1.4.147",
+    "release": "f2mvlGrg",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "fabric-carpet-1.21-1.4.147+v240613.jar",
+    "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/f2mvlGrg/fabric-carpet-1.21-1.4.147%2Bv240613.jar",
+    "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9",
+    "sha512": "e6f33d13406796a34e7598d997113f25f7bea3e55f9d334b73842adda52b2c5d0a86b7b12ac812d7e758861e3f468bf201c6c710c40162bb79d6818938204151",
+    "size": 1525027
+  },
+  "c26": {
+    "name": "Carpet",
+    "slug": "carpet",
+    "project_id": "TQTTVgYE",
+    "version": "26.4",
+    "release": "njLz4gX0",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "fabric-carpet-26.4+v261209.jar",
+    "url": "https://cdn.modrinth.com/data/TQTTVgYE/versions/njLz4gX0/fabric-carpet-26.4%2Bv261209.jar",
+    "sha256": "fee2a4e4671e6eb259698990bb52aa86ff0c9add2416f842146c9b6b595a79ba",
+    "sha512": "527932f802bcc5398a4b9163109f51d6b09a4441dbad737a9ec23fca381bc29a86372128fb4fa42169133d0d0026f08d5e1784c0f5bd2f72cb3511d581e0f4c9",
+    "size": 1721178
+  },
+  "cc": {
+    "name": "CC: Tweaked",
+    "slug": "cc-tweaked",
+    "project_id": "gu7yAYhd",
+    "version": "1.122.0",
+    "release": "2jhB1Ii4",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-CCPL",
+    "filename": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/2jhB1Ii4/cc-tweaked-1.21.1-forge-1.122.0.jar",
+    "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0",
+    "sha512": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1",
+    "size": 3220921
+  },
+  "cc7": {
+    "name": "ComputerCraft",
+    "slug": "computercraft",
+    "project_id": "r7tyeVvQ",
+    "version": "1.75",
+    "release": "tc473jXB",
+    "game_versions": [
+      "1.7.10"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-ComputerCraft-Public-License",
+    "filename": "ComputerCraft1.75.jar",
+    "url": "https://cdn.modrinth.com/data/r7tyeVvQ/versions/tc473jXB/ComputerCraft1.75.jar",
+    "sha256": "8b69b73e2a7095ada0c11ad1e98c5a75cc377f1bcd5fec83ca6963bc12290d87",
+    "sha512": "40556600281eb375586cc95280feeb622928e2ad1365018a45af96111efc31c81016e6049629739f6213a04a703b65bbb5b8dcae1230af47326bd446ca661204",
+    "size": 1397415
+  },
+  "cca21": {
+    "name": "Create Crafts & Additions",
+    "slug": "createaddition",
+    "project_id": "kU1G12Nn",
+    "version": "neoforge-1.21.1-1.7.2",
+    "release": "hsjVajlP",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "createaddition-1.7.2.jar",
+    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+    "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+    "sha512": "f3a3ddb5600189da818fc71ea659d17f0d1097c5ad664433eed400b3ecc67d0f9305b348e5b7c5fd872d7a6e51330c7158b3181e77192c576c205a74dd0298ff",
+    "size": 1772844
+  },
+  "chunk26": {
+    "name": "Chunky",
+    "slug": "chunky",
+    "project_id": "fALzjamp",
+    "version": "1.5.120",
+    "release": "clZl7fXX",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "GPL-3.0-only",
+    "filename": "Chunky-NeoForge-1.5.120.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/clZl7fXX/Chunky-NeoForge-1.5.120.jar",
+    "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb",
+    "sha512": "0face8ff1fbf96701a45a602a0b1d1e2cea9b53911244b4b674fd28848076421cd4db42ca735c17d18e63b33a48c2092adfec757b653fe2748aea118ec9fecf9",
+    "size": 458500
+  },
+  "chunk26f": {
+    "name": "Chunky",
+    "slug": "chunky",
+    "project_id": "fALzjamp",
+    "version": "1.5.120",
+    "release": "TixXfsPc",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "GPL-3.0-only",
+    "filename": "Chunky-Fabric-1.5.120.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/TixXfsPc/Chunky-Fabric-1.5.120.jar",
+    "sha256": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c",
+    "sha512": "a851c730b1b7bcbbd7a15c67acad6ad4fd7033831bdac95b84f0b59b8f44c7e1a5717fc3c1d4d86e917264d94ddbb8ac3040ef938c805883c5a8e66f43085da3",
+    "size": 455545
+  },
+  "cinder": {
+    "name": "Scyap's Charcoal Block Mod",
+    "slug": "charcoal-block-mod",
+    "project_id": "wnY9q3d2",
+    "version": "1.0.0-1.21.1",
+    "release": "1ML5Y1gM",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "cinder-1.0.0-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/wnY9q3d2/versions/1ML5Y1gM/cinder-1.0.0-1.21.1.jar",
+    "sha256": "7607c9cbce475121e8ff432cd2e10da646a6fadd85e527922f2283ee89184a89",
+    "sha512": "47039ee742b40b82c5b2f1c5cc688714444fc1107edadfd5a3092e43f77a5ce0c46b73d2aad2279dd372d5d4d02ee3419d93e4743497a11046074fa1ed19a910",
+    "size": 270166
+  },
+  "cl12": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "3.1.2",
+    "release": "nZvGITpT",
+    "game_versions": [
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-3.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nZvGITpT/Clumps-3.1.2.jar",
+    "sha256": "f3ce670e0087f4c6b770fd05ae5c3dfd8462f74c62397932ea72954d1c6c8df4",
+    "sha512": "2a72aa558da9a214e209bd7d8903aa9cbc7e9d54665097b2770ae9cb4113f101ff52d04b9459510cede3aa33ed535111a1e9b26e38f334b7fa768e5ab59ce0ad",
+    "size": 13792
+  },
+  "cl16g": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "6.0.0.28",
+    "release": "UutzgwbZ",
+    "game_versions": [
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-6.0.0.28.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/UutzgwbZ/Clumps-6.0.0.28.jar",
+    "sha256": "f69abc1d44277b495004fd6d67d0f95f2574581bb26e55543f2dcd2153cd92d0",
+    "sha512": "f38e416c613c2686b458ab9b18c9db3ae14ed1cd887ebd26e4f8914ae16c6dea64bc9210f48b744d8aef598236bdf3673a13536c2681cc4eecc72aabe3b3eb0a",
+    "size": 18397
+  },
+  "cl18f": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "8.0.0+17",
+    "release": "hwWceR4m",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-fabric-1.18.2-8.0.0+17.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/hwWceR4m/Clumps-fabric-1.18.2-8.0.0%2B17.jar",
+    "sha256": "f6678a4c7fdcf8f34c029e72f7eed241705c3fa5b5c1359251f323aad6f52173",
+    "sha512": "f39aba1a76aba518a4416b2a174d485c2f975a3639bd1582b25cd89b5d847068fc78f7b50d2cc27b881ea93027c64042d07b9b01e2be4556910c21783034dda1",
+    "size": 20369
+  },
+  "cl18g": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "8.0.0+17",
+    "release": "t18CfscF",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-forge-1.18.2-8.0.0+17.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/t18CfscF/Clumps-forge-1.18.2-8.0.0%2B17.jar",
+    "sha256": "8e5586c4f85f7dafab0942933de124e232f5368d2745bf2d17bc06b5054654fa",
+    "sha512": "93fb282bb852563e3a1ed7188e6dd9039fc3ac461ed6ce74b92b05f3eebb5071ff3cc37c4d942786f3d9ee60f3a78b0036fe3fe410028103d53810eb4f09a85a",
+    "size": 19070
+  },
+  "cl19f": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "9.0.0+14",
+    "release": "pu9hcKsp",
+    "game_versions": [
+      "1.19.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-fabric-1.19.2-9.0.0+14.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/pu9hcKsp/Clumps-fabric-1.19.2-9.0.0%2B14.jar",
+    "sha256": "1b76528421cedf69b27f70a4a49f79ab7b2c3832f629102e98336c173e5d637d",
+    "sha512": "5b2cf482b703fdd5f460ac03c82cbce8161439046fdbbd5fbb602ed9c6cb5d6e68e87659ef81c24412a62f6da85b0b1a61b3d2f33ef929011fee5683309219dd",
+    "size": 20377
+  },
+  "cl19g": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "9.0.0+14",
+    "release": "3GURrv52",
+    "game_versions": [
+      "1.19.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-forge-1.19.2-9.0.0+14.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3GURrv52/Clumps-forge-1.19.2-9.0.0%2B14.jar",
+    "sha256": "ca3441d5f84212a9f7262afc5ea7521257b8b9b378e5882afa845448fe674421",
+    "sha512": "a0a53e450da757d61898d99b0f28d33483e57882212b0f29c0e8e66ada6a6b4b79fd55f5ffbd69329a488924269926c7405f945481ffe1ae2cfc97dcad7bbcf7",
+    "size": 19083
+  },
+  "cl20": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "12.0.0.4",
+    "release": "nAHGB5ls",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-forge-1.20.1-12.0.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar",
+    "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0",
+    "sha512": "ffd8ff2438e9f9d260d3926ccdd0cccc4772c6f99f29715690aed4f6e97a76035f3aeaa78168e2a458bc4cccf521e97ebdb6e0b61c819facb04af9ebb3638383",
+    "size": 20300
+  },
+  "cl20f": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "12.0.0.4",
+    "release": "hefSwtn6",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-fabric-1.20.1-12.0.0.4.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/hefSwtn6/Clumps-fabric-1.20.1-12.0.0.4.jar",
+    "sha256": "2eb70931dee86cef68c8538b8284c684225964632cd10e636ea938af6f66e6f7",
+    "sha512": "2235d29b1239d5526035bffd547d35fe33b9e737d3e75cd341f6689d9cd834d0a7dc03ed80748772162cd9595ba08e7a0ab51221bc145a8fd979d596c3967544",
+    "size": 21987
+  },
+  "cl21": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "19.0.0.1",
+    "release": "jo7lDoK4",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+    "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+    "sha512": "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc",
+    "size": 18382
+  },
+  "cl21f": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "19.0.0.1",
+    "release": "3ene3W1l",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-fabric-1.21.1-19.0.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/3ene3W1l/Clumps-fabric-1.21.1-19.0.0.1.jar",
+    "sha256": "49e406cb2872e24a2d2dbe461b93f0c8fbee1748d14c2a941e54f785e3a1e1a7",
+    "sha512": "0aa8e3508d0a40ef814d4064c0b6cadba6326128dd878fe69f30677c889cec4ccb8f639c22bdd7083a73ae8fa76e1c115b5e4b1885904dc1244b02ab2f728e78",
+    "size": 20723
+  },
+  "cl26": {
+    "name": "Clumps",
+    "slug": "clumps",
+    "project_id": "Wnxd13zP",
+    "version": "26.4.1",
+    "release": "se0wfKJ6",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "Clumps-neoforge-26.4-26.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/se0wfKJ6/Clumps-neoforge-26.4-26.4.1.jar",
+    "sha256": "7d8f97dcbf9a538d74774a4319848b4319a000b1ac2103e170eb79e4229abfa7",
+    "sha512": "2e7d8e85b7336c0e322b1aab455414cbfb92063270838391aaf7dddded676eb0afc789725a0ab2e158d8609ba8190b2e1f092e24804635687e701ca1ae209ca1",
+    "size": 20143
+  },
+  "coalf": {
+    "name": "Charcoal Blocks",
+    "slug": "charcoal-blocks",
+    "project_id": "xoBTgZsD",
+    "version": "1.21.1-0.3",
+    "release": "Ht3YT5rH",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "CharcoalBlock-1.21.1-0.3.jar",
+    "url": "https://cdn.modrinth.com/data/xoBTgZsD/versions/Ht3YT5rH/CharcoalBlock-1.21.1-0.3.jar",
+    "sha256": "8a6550470e479573678713344f87a058e2121cca6a096738c392d44649bccb70",
+    "sha512": "06af707f60a90a650d4a249c5b55616ba3c550e3f129f7af7518678aaa8f0fbd50f431d043f47d1e6a0ef5bec6aebb10fd819f4bc3cb89b7288d3da4ff4b4345",
+    "size": 10182
+  },
+  "coalg": {
+    "name": "Charcoal Blocks",
+    "slug": "charcoal-blocks",
+    "project_id": "xoBTgZsD",
+    "version": "1.20.1-0.1",
+    "release": "pI8FFXqs",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "charcoalblock-1.20.1-0.1.jar",
+    "url": "https://cdn.modrinth.com/data/xoBTgZsD/versions/pI8FFXqs/charcoalblock-1.20.1-0.1.jar",
+    "sha256": "0fc50118e21dbe2f2d48e0e14248fa4af62dc431a24fd507a062515b5dc4abc6",
+    "sha512": "582098fe38d03659bdd490dc12b7a3f2921eece95e45144374ca62e490f2442a01c872e249117368c833f6703186f58076b3ef9a8834c34531c718bb70c017e0",
+    "size": 12961
+  },
+  "coaln": {
+    "name": "Charcoal Blocks",
+    "slug": "charcoal-blocks",
+    "project_id": "xoBTgZsD",
+    "version": "1.21.1-0.1",
+    "release": "aJPnihNw",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "charcoalblock-1.21.1-0.1.jar",
+    "url": "https://cdn.modrinth.com/data/xoBTgZsD/versions/aJPnihNw/charcoalblock-1.21.1-0.1.jar",
+    "sha256": "85b0db3d3a412279d157562bb427bb61bd67367cda4f38d39de47b69c2676084",
+    "sha512": "ca590e78471db64298f34d3b436ce03c9949def5c96c48800ed897629ebb9947ed27e1b7be49e0b92b2a131f951e705eef617a63edf11328a2097742be95a22c",
+    "size": 11799
+  },
+  "connected": {
+    "name": "Create: Connected",
+    "slug": "create-connected",
+    "project_id": "Vg5TIO6d",
+    "version": "1.3.4-mc1.21.1",
+    "release": "nu0SRAzo",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "AGPL-3.0-or-later",
+    "filename": "create_connected-1.3.4-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+    "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
+    "sha512": "05dd0871ae5813b4cc395be5a667e93ffd85e50a86543744331257dd65ea9ba3b801486c557d1687bf114fe446e5265ab10fce606c499f25b313d8af561641f4",
+    "size": 6806594
+  },
+  "connected20": {
+    "name": "Create: Connected",
+    "slug": "create-connected",
+    "project_id": "Vg5TIO6d",
+    "version": "1.2.4-mc1.20.1",
+    "release": "WVKJEmNH",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "AGPL-3.0-or-later",
+    "filename": "create_connected-1.2.4-mc1.20.1-all.jar",
+    "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar",
+    "sha256": "f7819e5e2e2e8f2c11284b4fadfaa10f9c05e637f056a8a60e21e9e50661de73",
+    "sha512": "81ff2aec14b0d1d988789e259504c378049efaf8ed1b68d2e5eb8cbd6c89456de6ada5a56fc25a363689b13c7d6ea72f976167b201b3288aabedef2e97e39a95",
+    "size": 6791080
+  },
+  "cr21": {
+    "name": "Create",
+    "slug": "create",
+    "project_id": "LNytGWDc",
+    "version": "6.0.10+mc1.21.1",
+    "release": "UjX6dr61",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Create-Mod-License",
+    "filename": "create-1.21.1-6.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar",
+    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "sha512": "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b",
+    "size": 19123767
+  },
+  "create": {
+    "name": "Create",
+    "slug": "create",
+    "project_id": "LNytGWDc",
+    "version": "mc1.20.1-6.0.8",
+    "release": "8amzvn9x",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "LicenseRef-Create-Mod-License",
+    "filename": "create-1.20.1-6.0.8.jar",
+    "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar",
+    "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+    "sha512": "5b51f5d31437d9bfbf221b67459abd87260d284874e1e23b7ed1d522b23a48059a3b1d2c1c541428da35dc6be15561b4f3c7f36aac6df3a0e8db6a278f6b0316",
+    "size": 19170905
+  },
+  "createadd": {
+    "name": "Create Crafts & Additions",
+    "slug": "createaddition",
+    "project_id": "kU1G12Nn",
+    "version": "forge-1.20.1-1.3.3",
+    "release": "9LgyB6Yb",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "createaddition-1.20.1-1.3.3.jar",
+    "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar",
+    "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db",
+    "sha512": "a34f5c3b0226069d2882a3e23ba0e364a78bc5d26983b0cecea8d998718f454d3238ab7c5b4b3ef1749b6f2b26a4e427839c7c32468558fa7a8edb0edc727d10",
+    "size": 1577313
+  },
+  "creeper": {
+    "name": "No Creeper Explosions",
+    "slug": "no-creeper-explosions",
+    "project_id": "W6bUG06V",
+    "version": "1.0.0+fabric-1.20-1.21.10",
+    "release": "heHqVQQT",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "nocreeperexplosions-1.0.0+fabric-1.20-1.21.10.jar",
+    "url": "https://cdn.modrinth.com/data/W6bUG06V/versions/heHqVQQT/nocreeperexplosions-1.0.0%2Bfabric-1.20-1.21.10.jar",
+    "sha256": "cdd0fd3cfb5166c4f6ebdd7ddd413cc8a6abe59821bc8f80f938a633d23f6765",
+    "sha512": "6fe4b6b6706a5f4be7e22335ed3a17616c468f4bd3fec87f5b747118fd26cf326aa1dd3b10c798b48c2b4dd13c8c39ebf22abbefe3eaab9e82bda0f5f4ce8277",
+    "size": 3376
+  },
+  "crl21": {
+    "name": "Cristel Lib",
+    "slug": "cristel-lib",
+    "project_id": "cl223EMc",
+    "version": "neoforge-1.21.1-3.1.7",
+    "release": "Sduz0AWP",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "filename": "cristellib-neoforge-1.21.1-3.1.7.jar",
+    "url": "https://cdn.modrinth.com/data/cl223EMc/versions/Sduz0AWP/cristellib-neoforge-1.21.1-3.1.7.jar",
+    "sha256": "11e05dbc97bd3fe1790bd6361747240e314c1dbf40b590ea20cc691dc8396c38",
+    "sha512": "6d21ceb6cd91e63a248251ded3812208ed5ea4f36abb11e8c6e16aa119a95b0e714f59ec7689ae1b1248c9831e5e3e63aa681aa7dfa9b220d93741118466cbd6",
+    "size": 583525
+  },
+  "crl26": {
+    "name": "Cristel Lib",
+    "slug": "cristel-lib",
+    "project_id": "cl223EMc",
+    "version": "neoforge-26.3-3.1.13",
+    "release": "v197aEhs",
+    "game_versions": [
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "filename": "cristellib-neoforge-26.3-3.1.13.jar",
+    "url": "https://cdn.modrinth.com/data/cl223EMc/versions/v197aEhs/cristellib-neoforge-26.3-3.1.13.jar",
+    "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031",
+    "sha512": "efb06f8c5cdc8ec4852e705fab68fb6f1668be0b226058a24d7ae9d511d8eb77800d128f314fb5d7652fc56faef81c430d8becb376d54991fb14ec1ebeb1dea3",
+    "size": 581558
+  },
+  "cs12": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.5",
+    "release": "ELJmCM6c",
+    "game_versions": [
+      "1.12",
+      "1.12.1",
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable-Saddles-[1.12]-1.5.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/ELJmCM6c/Craftable-Saddles-%5B1.12%5D-1.5.jar",
+    "sha256": "fa5e90f7c38f42b276bc2b5287568387503e79d98ed3fc4b0418bf636af1ae3f",
+    "sha512": "a3e00f788185ca18782c311e9ef67dbc2dc66a106f2e21554825993fd81086dd04113e13997f960ae93aa0a97895a3b9c4d845bfb8cf79f3be8ec5436d2a85b1",
+    "size": 5303
+  },
+  "cs16": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.8",
+    "release": "rcQatDid",
+    "game_versions": [
+      "1.16",
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable-Saddles-[1.16]-1.8.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/rcQatDid/Craftable-Saddles-%5B1.16%5D-1.8.jar",
+    "sha256": "3eaaf86d98bc107ce0ab03c5d98187f49dafc2529e402b071003a667bc433126",
+    "sha512": "27bead9c3c2a6c9535c416e8b8bd439203edc344318fac5d7ec290ac788b95e6a9e42cfde81a1add4b0816e5cc673dcee8f0e6ca36e63c870a7f004b613b4f5f",
+    "size": 4995
+  },
+  "cs18": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.10",
+    "release": "WZnBdDeW",
+    "game_versions": [
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable-Saddles-[1.18]-1.10.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/WZnBdDeW/Craftable-Saddles-%5B1.18%5D-1.10.jar",
+    "sha256": "6069bcf9a8673f76b4b3f3e494d71265eedae2a4ead85e579a5f7d5dffe06cc8",
+    "sha512": "80efd21e99159f1d39c78b7339b04a7b54467215206c7f2063096bbaf5d66a40daaca82b7b421ba041559b02ad20d78d61b239896c01be14b2041ddbd4c05b30",
+    "size": 4994
+  },
+  "cs19": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.11",
+    "release": "eCCiVOCG",
+    "game_versions": [
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable-Saddles-[1.19]-1.11.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/eCCiVOCG/Craftable-Saddles-%5B1.19%5D-1.11.jar",
+    "sha256": "51d5c518f95b744ea8aa847249e1c916ce939c85984401831066cff0444594df",
+    "sha512": "610904ab228553b6470d0318ed41f6b5b5001e3f9f2781cfc1ae208fffa4369f1f04e15bfc7539f70b74392b8d6be3fc9bbb44aaa066a47a9603ac3b48ac3f83",
+    "size": 4996
+  },
+  "cs20": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.12",
+    "release": "P58WBovf",
+    "game_versions": [
+      "1.20",
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable Saddles [1.20 All]-1.4.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/P58WBovf/Craftable%20Saddles%20%5B1.20%20All%5D-1.4.jar",
+    "sha256": "a7bdd80a0f37c9420b0705d2ff64028cef8726db578879848a1738d6adb45f16",
+    "sha512": "c3f48a8995faea7abf34e37d36de43f06df1870558b882ee2fe03f4a82b7fe1ad901c6213fd723776e10fde7d1eca2809db088be7bc17182ef664616b9cf5554",
+    "size": 4995
+  },
+  "cs7": {
+    "name": "Craftable Saddles",
+    "slug": "craftable-saddles",
+    "project_id": "8DgZF23T",
+    "version": "1.0",
+    "release": "tleliro4",
+    "game_versions": [
+      "1.7.10"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "Unlicense",
+    "filename": "Craftable-Saddles-[1.7.10]-1.0.jar",
+    "url": "https://cdn.modrinth.com/data/8DgZF23T/versions/tleliro4/Craftable-Saddles-%5B1.7.10%5D-1.0.jar",
+    "sha256": "4ade404668bf70204ad65795ee45e0192488872299ec48dd58b7264536cc6103",
+    "sha512": "731bfe84ad377ea6aad5b0eb8f1152faf51693ccf1b70730ef9db29126b368a0b174826220eab699ee4ca56025ed3f94440a0f6a52494d31a58e618b86b3261b",
+    "size": 2367
+  },
+  "ctov18": {
+    "name": "ChoiceTheorem's Overhauled Village",
+    "slug": "ct-overhaul-village",
+    "project_id": "fgmhI8kH",
+    "version": "2.9.4",
+    "release": "mL9oaPkZ",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "license": "CC-BY-NC-ND-4.0",
+    "filename": "ctov-2.9.4.jar",
+    "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/mL9oaPkZ/ctov-2.9.4.jar",
+    "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588",
+    "sha512": "eba4881c63ccdac9c99a89acea24322006c59491a1eb996b2f6dbc2982be7a6da1c6450b1524b80ed59f425da2c302a1d9f43bb0085fb510a3ee338cb1113c9a",
+    "size": 2679099
+  },
+  "deco": {
+    "name": "Create Deco",
+    "slug": "create-deco",
+    "project_id": "sMvUb4Rb",
+    "version": "2.1.3",
+    "release": "qrcMVoBD",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "createdeco-2.1.3.jar",
+    "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+    "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+    "sha512": "c536662f9d47ad57a37419165ded14835b23ad6c3e82a920298ecd7ee074244b0b6062ef9cc7ea4501ddd35919a840faccd7fc64e43eb8df31e12076681c3c0d",
+    "size": 3328498
+  },
+  "diesel": {
+    "name": "Create: Diesel Generators",
+    "slug": "create-diesel-generators",
+    "project_id": "ZM3tt6p1",
+    "version": "1.21.1-1.3.16",
+    "release": "yzsE99E2",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "createdieselgenerators-1.21.1-1.3.16.jar",
+    "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar",
+    "sha256": "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd",
+    "sha512": "af43bdbceb4b3443833ee8e97ff7b516516c3bd785efb7e4fd6befb436f65964e53ead3bec77a45ef86ebb2d8057f9cd6c85fda2eff87707c2c7becd0e3c85fb",
+    "size": 3155795
+  },
+  "dnt": {
+    "name": "Dungeons and Taverns",
+    "slug": "dungeons-and-taverns",
+    "project_id": "tpehi7ww",
+    "version": "v4.4.4+mod",
+    "release": "BYUUUeZA",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "dungeons-and-taverns-v4.4.4.jar",
+    "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar",
+    "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05",
+    "sha512": "83069dc336bcc212059f753923373d9522aa5953bf4b4fe2a8cfa666b4e28d2d017daa66c4b35e315c3be8d1ad60c2872879dd47cc1f47665ebbfd102da76976",
+    "size": 24859622
+  },
+  "dnt20": {
+    "name": "Dungeons and Taverns",
+    "slug": "dungeons-and-taverns",
+    "project_id": "tpehi7ww",
+    "version": "3.0.3.f+mod",
+    "release": "ojHpWOrz",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "dungeons-and-taverns-3.0.3.f.jar",
+    "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/ojHpWOrz/dungeons-and-taverns-3.0.3.f.jar",
+    "sha256": "251b531ff2882c61a4c2eba3bd7b1683aa22b6c2d459e27bfde04a2948c99e1e",
+    "sha512": "66008a7439fde95270350433adbff7b74944ad97e216ad165d11b3a023647a8cd18c17aa12ded2a58fa793ff29433e9bcbbd55e6ffd5a3af44f72c1ea12c1089",
+    "size": 13161907
+  },
+  "dragon": {
+    "name": "Create: Dragons Plus",
+    "slug": "create-dragons-plus",
+    "project_id": "dzb1a5WV",
+    "version": "1.11.9",
+    "release": "b0u9vk8C",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-or-later",
+    "filename": "CreateDragonsPlus-1.11.9.jar",
+    "url": "https://cdn.modrinth.com/data/dzb1a5WV/versions/b0u9vk8C/CreateDragonsPlus-1.11.9.jar",
+    "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a",
+    "sha512": "43299e49afe7132515aa8ad545b8c9566d90f12cfb39456b3d6e1ebc8e03f05787fbc420e7cc9495df4d6b585d13e7a4c4c7385f82f20aeb829c9491b725af53",
+    "size": 1085674
+  },
+  "eg20": {
+    "name": "No Enderman Grief",
+    "slug": "no-enderman-grief",
+    "project_id": "ss02V75k",
+    "version": "v3.1.0+mc1.16.2-1.20.1+mod",
+    "release": "XKJm9wws",
+    "game_versions": [
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5",
+      "1.17",
+      "1.17.1",
+      "1.18",
+      "1.18.1",
+      "1.18.2",
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.16.1",
+      "1.16"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "no-enderman-grief-v3.1.0+mc1.16.2-1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/ss02V75k/versions/XKJm9wws/no-enderman-grief-v3.1.0%2Bmc1.16.2-1.20.1.jar",
+    "sha256": "6a2d98259d15580ab7ee099bd5758286ecde6c03216f5b901c9787da91c119ae",
+    "sha512": "2c39cd5826daa307e1d867ba4e3b4e5ea7e1eb1af50d29bde11e14a51df7bfeee39ea1e639f58501f7ff79cd3062893f4b0a83a5c788a788a3b4aff28a6ff046",
+    "size": 89654
+  },
+  "enchant": {
+    "name": "Create: Enchantment Industry",
+    "slug": "create-enchantment-industry",
+    "project_id": "JWGBpFUP",
+    "version": "2.4.2",
+    "release": "qUpvzZ83",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-or-later",
+    "filename": "create-enchantment-industry-2.4.2.jar",
+    "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar",
+    "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef",
+    "sha512": "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436",
+    "size": 1283517
+  },
+  "ender": {
+    "name": "Create: Ender Transmission",
+    "slug": "create-ender-transmission",
+    "project_id": "wtW8g4TG",
+    "version": "2.1.1-1.21.1",
+    "release": "eI9pk5JC",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "createendertransmission-2.1.1-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/wtW8g4TG/versions/eI9pk5JC/createendertransmission-2.1.1-1.21.1.jar",
+    "sha256": "13f237796ba51312a385ebd55b252c55598d49bcf677ea68f0bfb9bd88c23b63",
+    "sha512": "6b2ec688b73cd65edf8d0f76a509b71ec8ffbf10bb663c2fcd5334a264e2fdef40cd81f7a148690eb25db71714f418635afaf0fd7f17f2af045d88892756286f",
+    "size": 84366
+  },
+  "ender20": {
+    "name": "Create: Ender Transmission",
+    "slug": "create-ender-transmission",
+    "project_id": "wtW8g4TG",
+    "version": "2.1.1-1.20.1",
+    "release": "c1qVA71x",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "createendertransmission-2.1.1-1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/wtW8g4TG/versions/c1qVA71x/createendertransmission-2.1.1-1.20.1.jar",
+    "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e",
+    "sha512": "5d64db6dcb554cc186b5a595e37342dbab103ba97afb1838742fb9cdbfa99bbf085515448e81d2bc716cab2d2abe09d095e23f16828140f0b808ce989ef42ca6",
+    "size": 84234
+  },
+  "extruder": {
+    "name": "Create Mechanical Extruder",
+    "slug": "create-mechanical-extruder",
+    "project_id": "hGAlcCDJ",
+    "version": "1.21.1-2.2.2-6.0.10",
+    "release": "fFDOEXAA",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+    "url": "https://cdn.modrinth.com/data/hGAlcCDJ/versions/fFDOEXAA/create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+    "sha256": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139",
+    "sha512": "efeb01312cb00800cc11e7765759b31058719e6a7c62744b453d242c4da7b75091b68eef2f489054a1244244a63672a46f4822a580eb8d8c64045a189e671827",
+    "size": 523501
+  },
+  "extruder20": {
+    "name": "Create Mechanical Extruder",
+    "slug": "create-mechanical-extruder",
+    "project_id": "hGAlcCDJ",
+    "version": "1.20.1-1.6.11-6.0.6",
+    "release": "hXjb2B03",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+    "url": "https://cdn.modrinth.com/data/hGAlcCDJ/versions/hXjb2B03/create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+    "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4",
+    "sha512": "fb6ecea7e74ef52ec86d5a89b40e9c650761f5bbc89aad525070bdcdf68185e2bdf6d276821266a431840587ca6b1761ccec30516212a33b44c589da93493f5b",
+    "size": 513561
+  },
+  "farm": {
+    "name": "No Farm Griefing",
+    "slug": "no-farm-griefing",
+    "project_id": "SPz6N94l",
+    "version": "2.0.0",
+    "release": "YlWMU4Hb",
+    "game_versions": [
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "BSD-2-Clause",
+    "filename": "nofarmgriefing-1.21.1-fabric-v2.0.0.jar",
+    "url": "https://cdn.modrinth.com/data/SPz6N94l/versions/YlWMU4Hb/nofarmgriefing-1.21.1-fabric-v2.0.0.jar",
+    "sha256": "ee154b735253bbd4c1d0352c3203910630bf6f867d876c429fc12320a3039688",
+    "sha512": "8758bda78e94431fc9f152f005de27089e0360cb048c116cc278f41336fd053452d8139e4303e4c9fd316ef3f8dcea7c243b8c4f04213c2dcc7a8ed2f8911549",
+    "size": 30345
+  },
+  "farmers": {
+    "name": "Farmer's Delight",
+    "slug": "farmers-delight",
+    "project_id": "R2OftAxM",
+    "version": "1.20.1-1.3.4",
+    "release": "SiIpcZzM",
+    "game_versions": [
+      "1.20",
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "FarmersDelight-1.20.1-1.3.4.jar",
+    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+    "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+    "sha512": "932ae0ab95fa0755bb5a79fbf1d1e31d0e86f3c0f5186796ed06973a3019a618ee8c66a4eae5b901909aed6232abb2bd3b1ff0e1905f74fc70644fada94a80b5",
+    "size": 3311051
+  },
+  "fd21": {
+    "name": "Farmer's Delight",
+    "slug": "farmers-delight",
+    "project_id": "R2OftAxM",
+    "version": "1.21.1-1.3.4",
+    "release": "XTVZDOol",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "FarmersDelight-1.21.1-1.3.4.jar",
+    "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+    "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+    "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
+    "size": 3160490
+  },
+  "ferrite": {
+    "name": "FerriteCore",
+    "slug": "ferrite-core",
+    "project_id": "uXXizFIs",
+    "version": "7.0.3-neoforge",
+    "release": "x7kQWVju",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "ferritecore-7.0.3-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+    "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+    "sha512": "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417",
+    "size": 121559
+  },
+  "guideme": {
+    "name": "GuideME",
+    "slug": "guideme",
+    "project_id": "Ck4E7v7R",
+    "version": "21.1.22",
+    "release": "QeYKsstN",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Multiple-OSS-Licenses",
+    "filename": "guideme-21.1.22.jar",
+    "url": "https://cdn.modrinth.com/data/Ck4E7v7R/versions/QeYKsstN/guideme-21.1.22.jar",
+    "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d",
+    "sha512": "2a7b29143c1bef18375f221c337c6e744d04b79bc3cc10cadac46b7d6bb217ad78c51a3c33cd802b221cc7b38ff04a3f7064bd63d292e53bf9f3e09047eeda24",
+    "size": 9332340
+  },
+  "incend18": {
+    "name": "Incendium Legacy",
+    "slug": "incendium",
+    "project_id": "ZVzW5oNS",
+    "version": "5.0.8",
+    "release": "QzTAZ3vy",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Incendium_1.18.2_v5.0.8.jar",
+    "url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/QzTAZ3vy/Incendium_1.18.2_v5.0.8.jar",
+    "sha256": "eba6d60b1ce59aa114cc0b8b3b8b9844a60ba6a51bcf5487fc705ba76b04f757",
+    "sha512": "d5944ee67cfebac20063bc2863596b77ed3ea1c7256b681e581e9470c1b4fca005cc703909853b00caddfc6ccb7191e1e9844a2f1bab768dba50e52f64963ae5",
+    "size": 5039557
+  },
+  "incend21": {
+    "name": "Incendium Legacy",
+    "slug": "incendium",
+    "project_id": "ZVzW5oNS",
+    "version": "5.4.4",
+    "release": "7mVvV9Th",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Incendium_1.21.x_v5.4.4.jar",
+    "url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/7mVvV9Th/Incendium_1.21.x_v5.4.4.jar",
+    "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4",
+    "sha512": "ca897be9059ea691860715dac6c0ccd934720d7d42c8af45b95257e8f91a6c9470f506bfb9ef3c770e6a6c57e58885add2126150a35927848817433fd227ce0e",
+    "size": 4267528
+  },
+  "iris": {
+    "name": "Iris Shaders",
+    "slug": "iris",
+    "project_id": "YL57xq9U",
+    "version": "1.8.14-beta.1+1.21.1-fabric",
+    "release": "bAo1Qhte",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+    "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+    "sha512": "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93ef1f14e505d262897d8cf9505b1126396429ad4056bff969c8674e52",
+    "size": 2791343
+  },
+  "iris12": {
+    "name": "Iris Shaders",
+    "slug": "iris",
+    "project_id": "YL57xq9U",
+    "version": "1.8.12+1.21.1-neoforge",
+    "release": "t3ruzodq",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "iris-neoforge-1.8.12+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar",
+    "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
+    "sha512": "57b8026a3c3c433cf6123d63dc6ce7e11f6d480a72926370db1fc7f2b06059bc16a753ecd7e7af659c19e90b592103196b0e89585ce4f0744a4ca433f59bcf1a",
+    "size": 2438548
+  },
+  "irisN": {
+    "name": "Iris Shaders",
+    "slug": "iris",
+    "project_id": "YL57xq9U",
+    "version": "1.8.14-beta.1+1.21.1-neoforge",
+    "release": "KduFYu4t",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+    "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5",
+    "size": 2540723
+  },
+  "jei": {
+    "name": "Just Enough Items (JEI)",
+    "slug": "jei",
+    "project_id": "u6dRKJwZ",
+    "version": "4.24.0.1043",
+    "release": "fngRPeT1",
+    "game_versions": [
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "jei_1.12.2-4.24.0.1043.jar",
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/fngRPeT1/jei_1.12.2-4.24.0.1043.jar",
+    "sha256": "eb65563002f7b148154275dfbafe76270e889568394a067a60dbed0a410e657d",
+    "sha512": "15422d219e6c0c0143e0ce785b9b8f2150064fa9effa62c3f7805cc8c326f557ca821280d178d494f7e0cda982d54d412e44c3f65188475a80667203361d4eb2",
+    "size": 743469
+  },
+  "jei21": {
+    "name": "Just Enough Items (JEI)",
+    "slug": "jei",
+    "project_id": "u6dRKJwZ",
+    "version": "19.76.1.484",
+    "release": "Eynzc0hl",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "jei-1.21.1-neoforge-19.76.1.484.jar",
+    "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+    "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+    "sha512": "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8",
+    "size": 7104181
+  },
+  "jet": {
+    "name": "Create Jetpack",
+    "slug": "create-jetpack",
+    "project_id": "UbFnAd4l",
+    "version": "5.2.1",
+    "release": "sCwiqLqq",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Custom",
+    "filename": "create_jetpack-forge-5.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/UbFnAd4l/versions/sCwiqLqq/create_jetpack-forge-5.2.1.jar",
+    "sha256": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081",
+    "sha512": "dd9856cf9f84d58174bcdb097f405a107d86d0947ab3d67f090994ed3a4939cc9d52bab0f56f988cd290b1e8f68d534c3e9155e33a1d67983d80923f3b67f4f3",
+    "size": 495109
+  },
+  "kff": {
+    "name": "Kotlin for Forge",
+    "slug": "kotlin-for-forge",
+    "project_id": "ordsPcFz",
+    "version": "5.13.0",
+    "release": "9ZlVvei8",
+    "game_versions": [
+      "1.20.6",
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "LGPL-2.1-only",
+    "filename": "kotlinforforge-5.13.0-all.jar",
+    "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+    "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+    "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+    "size": 7364729
+  },
+  "kitchen": {
+    "name": "Create: Central Kitchen",
+    "slug": "create-central-kitchen",
+    "project_id": "btq68HMO",
+    "version": "2.6.2b",
+    "release": "qZxkZR8W",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-or-later",
+    "filename": "create-central-kitchen-2.6.2b.jar",
+    "url": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar",
+    "sha256": "5b9ad4df5b53a6c2450f52dfacd58ad51d77ca5ca562547aeec7601c9f9ec192",
+    "sha512": "d4d0a383b5288a7272392ae475d67bc947cd019bc627612bd01992f5ecd702bda078fe75302b83c9619eb26a754195e9ef5f2212cb200eef802bb7d49c255358",
+    "size": 511818
+  },
+  "kry": {
+    "name": "Krypton",
+    "slug": "krypton",
+    "project_id": "fQEb0iXm",
+    "version": "0.2.3",
+    "release": "jiDwS0W1",
+    "game_versions": [
+      "1.20",
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "krypton-0.2.3.jar",
+    "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/jiDwS0W1/krypton-0.2.3.jar",
+    "sha256": "69ad1810206ce12181b1b083640f044e7e250781c36c96c655eac36209057698",
+    "sha512": "92b73a70737cfc1daebca211bd1525de7684b554be392714ee29cbd558f2a27a8bdda22accbe9176d6e531d74f9bf77798c28c3e8559c970f607422b6038bc9e",
+    "size": 185895
+  },
+  "le16": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "2.0.0",
+    "release": "n5NOWteE",
+    "game_versions": [
+      "1.16.1",
+      "1.16.2",
+      "1.16.3",
+      "1.16.4",
+      "1.16.5"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "leathercraft-2.0.0-forge-1.16.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/n5NOWteE/leathercraft-2.0.0-forge-1.16.x.jar",
+    "sha256": "888fa40c4ced44d6e4cc455786d3e277632a3886359a792dc3ceb2e7b8704ade",
+    "sha512": "4d35078bb88273823406530b6bfc0191e6048ae7490c8042a20b53b033bc0c191c8f36231867c42d399b57e6380e37e1f0ba4db199c55aa18536d6c0b5e200c2",
+    "size": 76279
+  },
+  "le19": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "2.0.0",
+    "release": "5cVapY38",
+    "game_versions": [
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "leathercraft-2.0.0-forge-1.19.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/5cVapY38/leathercraft-2.0.0-forge-1.19.x.jar",
+    "sha256": "5d9fca45e5554447c96d56ca1cb79f9c6269b55ce8ba66f4219104d718bcc427",
+    "sha512": "cb3b65b8b6aaf75bdae09567762b19fa14dae40d8305c1d1a569b4480c4b2a49f60c492c02d749dec5840d6402645cff3c3cb95321ce8ef891e0b0d2a30cf6ff",
+    "size": 76844
+  },
+  "le20": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "3.0.0",
+    "release": "C27VtKCM",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "leather_craft-3.0.0-forge-1.20.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/C27VtKCM/leather_craft-3.0.0-forge-1.20.x.jar",
+    "sha256": "7af149704fc14333c4b0e5266bfe62555c7b553ffc783d0950c9612ef03fa0e7",
+    "sha512": "a84728e857a27b8bc169510ee3b6a6dcd6189b86b44146ca0367c6376308dede09eae0a51ec2974a34c77f033cb023b5c38f179c2943574b61c7572d409b57ac",
+    "size": 75354
+  },
+  "le20f": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "3.0.0",
+    "release": "hQiufor7",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "leathercraft-3.0.0-fabric-1.20.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/hQiufor7/leathercraft-3.0.0-fabric-1.20.x.jar",
+    "sha256": "204de5afd0df3a0922a6c2e5c2f551575e39673ec9788350fb09db24524596fd",
+    "sha512": "bed2cf5cc2660344936415e98067cc37b5b584472946a6009306799e10297fcd6e8e18f0c0ffdaeaf3ce04ebda466fe6bd3ad29852e5743c5b1c073793e00477",
+    "size": 76231
+  },
+  "le21f": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "3.0.0",
+    "release": "jFr77eP5",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "leathercraft-3.0.0-fabric-1.21.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/jFr77eP5/leathercraft-3.0.0-fabric-1.21.x.jar",
+    "sha256": "6536c77cedce0965405fe1170db45b707603bee84f1f3b462937684a1e0b2b4c",
+    "sha512": "4f5d57e43009869aa88efafb138eda094dc15e00a7bf3be7c74a9a169f96eed96478108daa65f9a995f68db1829c568b0b04dc4ecb9ac7fdf8e17a72904b52a3",
+    "size": 76245
+  },
+  "le21n": {
+    "name": "Leather Craft",
+    "slug": "leather-craft",
+    "project_id": "etWvIXet",
+    "version": "3.0.0",
+    "release": "f7KO1lPp",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.10",
+      "1.21.11",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "leathercraft-3.0.0-neoforge-1.21.x.jar",
+    "url": "https://cdn.modrinth.com/data/etWvIXet/versions/f7KO1lPp/leathercraft-3.0.0-neoforge-1.21.x.jar",
+    "sha256": "0dcbb5b119ea9f9be27cb71e33ea433ca8bd4892467b04946067e261fecf5122",
+    "sha512": "259af22abbced87eb81ed1216eb1d80e56db01680cbad51d76abc6d5d5e6eaf1f093bb2b33c26566c5c11fe2b670a5ffb096f985c687fbab20c4077d198eb82a",
+    "size": 74905
+  },
+  "lith": {
+    "name": "Lithium",
+    "slug": "lithium",
+    "project_id": "gvQqBUqZ",
+    "version": "mc1.21.1-0.15.4-fabric",
+    "release": "N08Z8wog",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "lithium-fabric-0.15.4+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+    "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+    "sha512": "182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6",
+    "size": 797454
+  },
+  "mantle": {
+    "name": "Mantle",
+    "slug": "mantle",
+    "project_id": "Cg6Uc79H",
+    "version": "1.11.128",
+    "release": "WWRIIbP8",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "Mantle-1.20.1-1.11.128.jar",
+    "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar",
+    "sha256": "7006205556fef70b0d8c3dc96f6bc98707168e0b74f580d83a97857580d0c49d",
+    "sha512": "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d",
+    "size": 1668148
+  },
+  "mechanical": {
+    "name": "Mechanicals Lib",
+    "slug": "mechanicals-lib",
+    "project_id": "ProvjTA7",
+    "version": "1.21.1-1.1.6",
+    "release": "GBSlpwLT",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "mechanicals-1.21.1-1.1.6.jar",
+    "url": "https://cdn.modrinth.com/data/ProvjTA7/versions/GBSlpwLT/mechanicals-1.21.1-1.1.6.jar",
+    "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549",
+    "sha512": "84bfcd2cbd061eb1516fc2adbca0e599a38372b80ef9f5713de70be48d072243b1c5cb84c13177c35f333b6bcf16aa1f70dbd0964ed18e14c2bff733c531c6bc",
+    "size": 2022181
+  },
+  "mek": {
+    "name": "Mekanism",
+    "slug": "mekanism",
+    "project_id": "Ce6I4WUE",
+    "version": "10.7.19.85",
+    "release": "5KzzycBT",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "Mekanism-1.21.1-10.7.19.85.jar",
+    "url": "https://cdn.modrinth.com/data/Ce6I4WUE/versions/5KzzycBT/Mekanism-1.21.1-10.7.19.85.jar",
+    "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "sha512": "66745825330a98f3e4a5ea3a44aff8b00870f715c144edc38dd2f61b4240589600b58ae89efac3b54dbb5aa430b1059dac1a28fd71cac5cc9002bbeb5ba3f22b",
+    "size": 11976009
+  },
+  "mes": {
+    "name": "MES - Moog's End Structures",
+    "slug": "mes-moogs-end-structures",
+    "project_id": "r4PuRGfV",
+    "version": "2.2.1",
+    "release": "dhC9IOqq",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10",
+      "1.21.11",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "MoogsEndStructures-universal-1.21-2.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/dhC9IOqq/MoogsEndStructures-universal-1.21-2.2.1.jar",
+    "sha256": "cd6c217a9fba06d417274dab549b7578b6ffba0bb92f0a929857b31f922f4ddf",
+    "sha512": "a7c8f9ee1e9bd4abb6a3ac8e74b7b23b23a511b4df6e576d742ca3933f93e2ea1d802f1af71ee3a05cd4b9dbb33f54d8d7b07a005463aab0e7231643810b6ee5",
+    "size": 3362389
+  },
+  "mezz": {
+    "name": "MezzConfig",
+    "slug": "mezzconfig",
+    "project_id": "7tEfOcA7",
+    "version": "0.7.4",
+    "release": "EhHegHg5",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+    "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8",
+    "sha512": "ed1f44d0e87f5a29b1f8af4b24a93346c5377ae01849d1ec3b5ff9017ea23c2325fd589a9b133b630be73c1fd255f64852f96827d938bc682b9d7ed3fc24cfc3",
+    "size": 347845
+  },
+  "modern": {
+    "name": "ModernFix",
+    "slug": "modernfix",
+    "project_id": "nmDcB62a",
+    "version": "5.28.9+mc1.20.1",
+    "release": "bN1zN6sT",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "modernfix-forge-5.28.9+mc1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar",
+    "sha256": "2f328aac0c3f1610cb09ee1d995d20b744b0fecf2b213502bb64a179ba7bb23a",
+    "sha512": "3030c924c9b059fe7154c06d4c6c061eb152c5c543207cdf1e884775aac34842b8c2d279abf13e97a077a2835b845efddc717f11d6f134c99d5335d120754026",
+    "size": 1045690
+  },
+  "mos": {
+    "name": "MOS - Moog's Ocean Structures",
+    "slug": "mos-moogs-ocean-structures",
+    "project_id": "ZKBkklMv",
+    "version": "1.2.1",
+    "release": "9VKzGoRD",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10",
+      "1.21.11",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "license": "LicenseRef-LGPL-3.0-only-with-structures-ARR",
+    "filename": "MoogsOceanStructures-universal-1.21-1.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/ZKBkklMv/versions/9VKzGoRD/MoogsOceanStructures-universal-1.21-1.2.1.jar",
+    "sha256": "4de4a693bbad5d9dabbd87978944f35303147a6bd989eab5f6e9c1c0046fbf24",
+    "sha512": "79cd3b7ff4fa4cd1965126b496ec361ff651ae2e1c56cafe951f26448d037e68342ebbde1fbde801ee4edadd095a8aa925c055daac55091a3a08b12896ba441a",
+    "size": 1791725
+  },
+  "msl21": {
+    "name": "Moog's Structure Lib (moogs_structures)",
+    "slug": "moogs-structure-lib",
+    "project_id": "1oUDhxuy",
+    "version": "4.1.1-neoforge-1.21.1",
+    "release": "lS90J0dm",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/lS90J0dm/MoogsStructureLib-neoforge-1.21.1-4.1.1.jar",
+    "sha256": "d06ea87e128bd3654025a7caf3d83bd9e57b466d062da3f277ce12e1adcea44f",
+    "sha512": "3b4b40300775ef3e66fcf2053090fa7b50878bcd7ce3b0415e6f6b36248a274b367b1cb0885f21777492ea0e00aca18a4d50cf00053f7a2c5fa7a3904b0954a7",
+    "size": 1185512
+  },
+  "msl26": {
+    "name": "Moog's Structure Lib (moogs_structures)",
+    "slug": "moogs-structure-lib",
+    "project_id": "1oUDhxuy",
+    "version": "4.1.1-neoforge-26.4",
+    "release": "flqDXUSp",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "MoogsStructureLib-neoforge-26.4-4.1.1.jar",
+    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/flqDXUSp/MoogsStructureLib-neoforge-26.4-4.1.1.jar",
+    "sha256": "634be424a788f7c9316887ef13d815a5d5604e0f9e2267adbf0de37899ad03f0",
+    "sha512": "7a7949edc4e0ef1d76054a23c3446ea9d2a4a0cfaa8d250baa4ab672fad029a26ed93fd3f59740f651dd046f643df9398b404e16446c6fd9322e415ebe04d45b",
+    "size": 1193747
+  },
+  "msl26f": {
+    "name": "Moog's Structure Lib (moogs_structures)",
+    "slug": "moogs-structure-lib",
+    "project_id": "1oUDhxuy",
+    "version": "4.1.1-fabric-26.4",
+    "release": "1yvaBW8b",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "MoogsStructureLib-fabric-26.4-4.1.1.jar",
+    "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/1yvaBW8b/MoogsStructureLib-fabric-26.4-4.1.1.jar",
+    "sha256": "5a5ce5c30449b0a3fc2c4c6d5b2be6ff0423232f09e50e480ab4259522e60506",
+    "sha512": "974213e5d6e48de6ac8230ee92b54f9d251af537068e3a9632a31d4c75638dcf5ff3c700c1b909a660b0f447f7aaf77aead509bfeb4e9ac959e5e882d68794e8",
+    "size": 1191183
+  },
+  "mvs": {
+    "name": "MVS - Moog's Voyager Structures",
+    "slug": "moogs-voyager-structures",
+    "project_id": "OQAgZMH1",
+    "version": "5.2.1",
+    "release": "HR51fyq3",
+    "game_versions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10",
+      "1.21.11",
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+    "url": "https://cdn.modrinth.com/data/OQAgZMH1/versions/HR51fyq3/MoogsVoyagerStructures-universal-1.21-5.2.1.jar",
+    "sha256": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
+    "sha512": "62709546b44966bd3e1ace4d2659c1852af0db2c74a5bd02ec8883e88b41867aeccac13aee0d7f27ef5106d071fda73397e7c42dc77ec85653a8245407458c09",
+    "size": 2346700
+  },
+  "newage": {
+    "name": "Create: New Age",
+    "slug": "create-new-age",
+    "project_id": "FTeXqI9v",
+    "version": "1.2.0+mc1.21.1",
+    "release": "IwtuwMZy",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "BSD-3-Clause",
+    "filename": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/IwtuwMZy/create-new-age-1.2.0%2Bneoforge-mc1.21.1.jar",
+    "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717",
+    "sha512": "5075c6482b800af7044b594ad694855e7d56f386cb0354967eafe99d77e84b4e26ee7f880d287672d24d84ea8086fd074b7695e46632f32f215b31ce859ada72",
+    "size": 1644485
+  },
+  "newage20": {
+    "name": "Create: New Age",
+    "slug": "create-new-age",
+    "project_id": "FTeXqI9v",
+    "version": "1.2.0+mc1.20.1",
+    "release": "7vnwbouk",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "BSD-3-Clause",
+    "filename": "create-new-age-1.2.0+forge-mc1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/FTeXqI9v/versions/7vnwbouk/create-new-age-1.2.0%2Bforge-mc1.20.1.jar",
+    "sha256": "4020388be67c4f13e2fcf28f630f5cb66e04421f0373deea6732423604f2d80e",
+    "sha512": "2a24913624febc797275654dd31a6ef0aeb63da71d243b5ab9c58b7fc8e51455f24645bed87ec430bd166c69e23df044dcfcf5fc2bde1d8b7c1c3206724a7a07",
+    "size": 1206077
+  },
+  "noisium": {
+    "name": "Noisium",
+    "slug": "noisium",
+    "project_id": "KuNKN7d2",
+    "version": "2.3.0+mc1.21-1.21.1",
+    "release": "4sGQgiu2",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "noisium-fabric-2.3.0+mc1.21-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/KuNKN7d2/versions/4sGQgiu2/noisium-fabric-2.3.0%2Bmc1.21-1.21.1.jar",
+    "sha256": "c32c163861e936b7786995ebe1209eb7a4c6e7bb493e7cc75747ddac3340cf85",
+    "sha512": "606ba78cf7f30d99e417c96aa042f600c1b626ed9c783919496d139de650013f1434fcf93545782e3889660322837ce6e85530d9e1a5cc20f9ad161357ede43e",
+    "size": 216183
+  },
+  "noitem": {
+    "name": "No Item Merge",
+    "slug": "no-item-merge",
+    "project_id": "Mssclnvk",
+    "version": "1.0.0",
+    "release": "7spvNOJ6",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "noitemmerge-1.0.0.jar",
+    "url": "https://cdn.modrinth.com/data/Mssclnvk/versions/7spvNOJ6/noitemmerge-1.0.0.jar",
+    "sha256": "0c0b5af4f27c5b3d4323834b3d4439e335234d3ae222fb93ba3b3b5318733074",
+    "sha512": "4800a8ce552a9b6c8cac6f95c91ef659c9b6514c47f760116bf0525ea283f6645d204602d5ea0c48dd0ce58b1aa82d3642c31967f31cb702db7b2357b9c9d5c3",
+    "size": 9087
+  },
+  "nug21": {
+    "name": "Coal Nuggets",
+    "slug": "coal-nuggets",
+    "project_id": "iINPdcjW",
+    "version": "1.1.0+1.21.1",
+    "release": "zV6a5Gnw",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "coalnuggets-fabric-1.1.0+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/iINPdcjW/versions/zV6a5Gnw/coalnuggets-fabric-1.1.0%2B1.21.1.jar",
+    "sha256": "6c39ece5caaeda45c4f1ab3d17985622de19f6416b26244341428b91915e6897",
+    "sha512": "a10fe7c2bd560b6d68defeb4f281a8a8807eb45b94e6544728152c6ed50519b3bc6716dbc5046c754d7f7dfa999ff464c10431605da089e257a39116fd43e494",
+    "size": 116362
+  },
+  "nug26": {
+    "name": "Coal Nuggets",
+    "slug": "coal-nuggets",
+    "project_id": "iINPdcjW",
+    "version": "1.1.0+26.4",
+    "release": "QM7Y1W6M",
+    "game_versions": [
+      "26.4"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "coalnuggets-fabric-1.1.0+26.4.jar",
+    "url": "https://cdn.modrinth.com/data/iINPdcjW/versions/QM7Y1W6M/coalnuggets-fabric-1.1.0%2B26.4.jar",
+    "sha256": "54b842fe8337d491770256b3d911143522b719221a0fbd18799fbd82cd7dda2e",
+    "sha512": "19946809223842559cb6552ce2170094bfdac59c59a924aee6593079785c671d873a7bbab39d89d15833950e5e5d842baf9dd9033385234cc7bbe389a468ea34",
+    "size": 116383
+  },
+  "null19": {
+    "name": "Nullscape",
+    "slug": "nullscape",
+    "project_id": "LPjGiSO4",
+    "version": "1.2.2",
+    "release": "M1tAEtbt",
+    "game_versions": [
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Nullscape_1.19.3_v1.2.2.jar",
+    "url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/M1tAEtbt/Nullscape_1.19.3_v1.2.2.jar",
+    "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42",
+    "sha512": "294ad7871bdef3e0c45da3fc5e811d2ab40340209b1cfda79a90e672255606e308f1d05925087fff2447440066532530a5e0931f93a0b892ba2ee99b05e0bc45",
+    "size": 367819
+  },
+  "null20": {
+    "name": "Nullscape",
+    "slug": "nullscape",
+    "project_id": "LPjGiSO4",
+    "version": "1.2.8",
+    "release": "QsRKydVt",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Nullscape_1.20.x_v1.2.8.jar",
+    "url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/QsRKydVt/Nullscape_1.20.x_v1.2.8.jar",
+    "sha256": "32ccc5beb6ad0215e06082620903e1825a1b0df51777f3f31801b4a17e6ebcc5",
+    "sha512": "fcd11f20ab1b374a219e915156c8439f2d6fcabb060406f4d0a11392f945228e1c6e375f8e9e3048ac01c3a351c88bde4327e1f958bfd5ef4ab81c178f9e35da",
+    "size": 399214
+  },
+  "rails20": {
+    "name": "Create: Steam 'n' Rails",
+    "slug": "create-steam-n-rails",
+    "project_id": "ZzjhlDgM",
+    "version": "1.7.4-beta+forge-mc1.20.1",
+    "release": "1rO7LsFK",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "Steam_Rails-1.7.4-beta+forge-mc1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/ZzjhlDgM/versions/1rO7LsFK/Steam_Rails-1.7.4-beta%2Bforge-mc1.20.1.jar",
+    "sha256": "38fa83557c607ead66b8aeeabe5519ab22e46fbdcf1d2e73144d8a1c265d4536",
+    "sha512": "72524b279c9ca42f338864c15d4d1ddd0cb1dddb67487ba5b26afd9b0692a42e84ef074887441135a4167346ae98fdcde7ae5f17fc047f5f23b4fb3fcecd3e44",
+    "size": 17068424
+  },
+  "rex12": {
+    "name": "Additional Structures",
+    "slug": "additional-structures",
+    "project_id": "TWsbC6jW",
+    "version": "v.2.5.0",
+    "release": "stoSMZ1p",
+    "game_versions": [
+      "1.12",
+      "1.12.1",
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-ARR-Expanded",
+    "filename": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+    "url": "https://cdn.modrinth.com/data/TWsbC6jW/versions/stoSMZ1p/Rex%27s-AdditionalStructures-1.12.x%28v.2.5.0%29.jar",
+    "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694",
+    "sha512": "f884f8c81cbdc83133691f399fdec248fd474f9095ed252d3f81145a967c4ae53076939fae763e54bed5f1e04c2e2dad226e352c8406a48f382c1fc3ec446da8",
+    "size": 840681
+  },
+  "rs": {
+    "name": "Refined Storage",
+    "slug": "refined-storage",
+    "project_id": "KDvYkUg3",
+    "version": "2.0.9",
+    "release": "lHHiI26k",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "refinedstorage-neoforge-2.0.9.jar",
+    "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/lHHiI26k/refinedstorage-neoforge-2.0.9.jar",
+    "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab",
+    "sha512": "b98a938b8af859f1952bfb35fb6db712835a7dead88fa15258ac0f4f06b26b08ebfa49fd9a35b2c81f7a745b3cd4370ced98c242d0fe7473ba019d92da8f6c57",
+    "size": 4360871
+  },
+  "scalable": {
+    "name": "ScalableLux",
+    "slug": "scalablelux",
+    "project_id": "Ps1zyz6x",
+    "version": "0.1.0.1+fabric.d0d58ab",
+    "release": "Yx1tgJMI",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LGPL-3.0-only",
+    "filename": "ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Yx1tgJMI/ScalableLux-0.1.0.1%2Bfabric.d0d58ab-all.jar",
+    "sha256": "f32ed8d825c7af90b14ab9f7bbe1293818bcf411fea104ae20d18ecde30f8387",
+    "sha512": "bbfe02184c3bf3b0da28175574a5a236ce7c9acc00069addd69770857f2ac572924893f3eb033bbbc965afa9779c7a7f8fc54168f9e90481a40de92f6ee3645f",
+    "size": 177266
+  },
+  "secure": {
+    "name": "Secure Crops",
+    "slug": "secure-crops",
+    "project_id": "G89SpEyJ",
+    "version": "2.0.1",
+    "release": "a4GFylMy",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "securecrops-2.0.1+1.21-1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/G89SpEyJ/versions/a4GFylMy/securecrops-2.0.1%2B1.21-1.21.1.jar",
+    "sha256": "ee9edb624791498375a5395085f2de02e548d55116951c6f41fe04673dd3402f",
+    "sha512": "7bafaaf680b7883125ac96c5b60b6ab0988030498faa2889f1d4cb5dcd9d2b61310fa66e14f9a9feb36967cba59282c0a2259f336759a911ecc28765f4946bbb",
+    "size": 164856
+  },
+  "slice": {
+    "name": "Create Slice & Dice",
+    "slug": "slice-and-dice",
+    "project_id": "GmjmRQ0A",
+    "version": "4.3.4",
+    "release": "D6mQaFRW",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Custom",
+    "filename": "sliceanddice-4.3.4-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+    "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+    "sha512": "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3",
+    "size": 1356389
+  },
+  "slime": {
+    "name": "Craftable Slime Balls",
+    "slug": "craftable-slime-balls",
+    "project_id": "HvHkzF5V",
+    "version": "1.0.0",
+    "release": "y9o6k90Q",
+    "game_versions": [
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "MIT",
+    "filename": "craftableslimeballs-1.0.0.jar",
+    "url": "https://cdn.modrinth.com/data/HvHkzF5V/versions/y9o6k90Q/craftableslimeballs-1.0.0.jar",
+    "sha256": "f058cdf0d81a319080fd60b9893ce4bbce0a3a99b5b143c252534df36268420b",
+    "sha512": "a5fb26a843755af4988ab0a30a41cda600839354646f1804fd60423fbf012240ca6d26ccd5c3a4eb734cc9b8554e64616e65e2f0d010519783f60cfcd46572da",
+    "size": 3724
+  },
+  "sodium": {
+    "name": "Sodium",
+    "slug": "sodium",
+    "project_id": "AANobbMI",
+    "version": "mc1.21.1-0.8.15-fabric",
+    "release": "P6SEPTir",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "filename": "sodium-fabric-0.8.15+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+    "sha256": "242208ce6717cc0e1a6b5ea0b920d5db8f44daeefa5b6983b7db2b5905a803f9",
+    "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0",
+    "size": 1578370
+  },
+  "sodium6": {
+    "name": "Sodium",
+    "slug": "sodium",
+    "project_id": "AANobbMI",
+    "version": "mc1.21.1-0.6.13-neoforge",
+    "release": "Pb3OXVqC",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "filename": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar",
+    "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+    "sha512": "ce58f34d05d96c0a109a5cea23c741f6bdb2e6be31fc087c5989274cefca5f10ba0c08c62083cf554a51f2c7667bf46e4164383f675c844e77633aef2659996b",
+    "size": 1162994
+  },
+  "sodiumI": {
+    "name": "Sodium",
+    "slug": "sodium",
+    "project_id": "AANobbMI",
+    "version": "mc1.21.1-0.8.13-neoforge",
+    "release": "uMOpc5uV",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+    "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+    "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+    "size": 1292934
+  },
+  "sodiumN": {
+    "name": "Sodium",
+    "slug": "sodium",
+    "project_id": "AANobbMI",
+    "version": "mc1.21.1-0.8.15-neoforge",
+    "release": "npJ9iftz",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Polyform-Shield-1.0.0",
+    "filename": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+    "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+    "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
+    "size": 1298426
+  },
+  "structory": {
+    "name": "Structory",
+    "slug": "structory",
+    "project_id": "aKCwCJlY",
+    "version": "1.3.5",
+    "release": "FkaSuQb0",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Structory_1.20.x_v1.3.5.jar",
+    "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/FkaSuQb0/Structory_1.20.x_v1.3.5.jar",
+    "sha256": "f13e9f54fa5b7cdf09c3110bda9b79f8f60bd5bb0476fc5626c5e590dd46e6e1",
+    "sha512": "2239b6232b32b1358f56c8095b855b7ad3032cc872e2089359682b31dc16b7cad316ba601bfcfe314ab32a51f26cb5a4eb12d27d62a8c879eeda45a251d5839a",
+    "size": 1286462
+  },
+  "tav26": {
+    "name": "Dungeons and Taverns",
+    "slug": "dungeons-and-taverns",
+    "project_id": "tpehi7ww",
+    "version": "6.2.0+mod",
+    "release": "xIZY0Uqm",
+    "game_versions": [
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "dungeons-and-taverns-6.2.0.jar",
+    "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/xIZY0Uqm/dungeons-and-taverns-6.2.0.jar",
+    "sha256": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
+    "sha512": "cb817d2cbd00b86e06bcf34adbf83652eef840295127fc53c04c567b4f9086e102de4acca57281e1ce07a9e6bc3feaffdd30521f9f2191c22136106d763432d6",
+    "size": 42569406
+  },
+  "tc": {
+    "name": "Tinkers' Construct",
+    "slug": "tinkers-construct",
+    "project_id": "rxIIYO6c",
+    "version": "3.11.2.166",
+    "release": "kJ9LD194",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "TConstruct-1.20.1-3.11.2.166.jar",
+    "url": "https://cdn.modrinth.com/data/rxIIYO6c/versions/kJ9LD194/TConstruct-1.20.1-3.11.2.166.jar",
+    "sha256": "653b49d73481a1325ba78adc7273dee6c765a51bafdf264a7510576d6ef91c43",
+    "sha512": "69da7399162b4de18b3eedf701f6013727ec4ae14b1b746265513bea6c4e88ad64ccb1187d3abca2387aafd37a91c21c56ce9b6fa7b0c26df17dfc1ac8d6a916",
+    "size": 21572031
+  },
+  "tectonic18": {
+    "name": "Tectonic",
+    "slug": "tectonic",
+    "project_id": "lWDHr9jE",
+    "version": "2.3.5a",
+    "release": "FxnYII7v",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric",
+      "quilt"
+    ],
+    "license": "MIT",
+    "filename": "tectonic-fabric-1.18-2.3.5a.jar",
+    "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/FxnYII7v/tectonic-fabric-1.18-2.3.5a.jar",
+    "sha256": "5da8a4429cebe11a2d4979c3716e2a8b576b24a702dde8979e25cbaf80c57f24",
+    "sha512": "5c9ecfb7352f14e68c28798b3a76655b94b36efeac8414ef1347e891f592d96795ab7ef6e97fe7e6c941562861be056dcfb3fc592047202eac9f22c290650d92",
+    "size": 312644
+  },
+  "terra18": {
+    "name": "Terralith",
+    "slug": "terralith",
+    "project_id": "8oi3bsk5",
+    "version": "2.2.6",
+    "release": "6DoFR4md",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Terralith_1.18.2_v2.2.6.jar",
+    "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/6DoFR4md/Terralith_1.18.2_v2.2.6.jar",
+    "sha256": "233d770af274c4b48ab65833dc3dfb23e7a1f11879e44976be1b76f51646b143",
+    "sha512": "8f04e43220e606659da4c4077425855e550262c6eba4797e31081120620b769b09e687a087ca8da16e1a380458f830f96941250c0745504fd7012926d69221af",
+    "size": 3157707
+  },
+  "terralith": {
+    "name": "Terralith",
+    "slug": "terralith",
+    "project_id": "8oi3bsk5",
+    "version": "2.5.4",
+    "release": "WeYhEb5d",
+    "game_versions": [
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.3",
+      "1.20.4",
+      "1.20.5",
+      "1.20.6"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "LicenseRef-Stardust-Labs-License",
+    "filename": "Terralith_1.20.x_v2.5.4.jar",
+    "url": "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar",
+    "sha256": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+    "sha512": "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d",
+    "size": 3156901
+  },
+  "tiny20": {
+    "name": "Tiny Coal",
+    "slug": "tiny-coal",
+    "project_id": "6Ezzuwck",
+    "version": "1.1.5",
+    "release": "VsmnG1Qv",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "TinyCoal-fabric-1.20.1-1.1.5.jar",
+    "url": "https://cdn.modrinth.com/data/6Ezzuwck/versions/VsmnG1Qv/TinyCoal-fabric-1.20.1-1.1.5.jar",
+    "sha256": "9a7fe2c4c8a8584d49ddaf3e198bda0fb2dfe11baebc9fdda26f49b7b43feba7",
+    "sha512": "684d4420b751600aeddf7b975d7dfe716d45a29dc50b0750393a420eedf41729dcbdb52e1c20ee49c906028ca0e3f13e95db65b0c3556190ef70aa9d4f8321fa",
+    "size": 29208
+  },
+  "tiny9": {
+    "name": "Tiny Coal & Tiny Charcoal",
+    "slug": "tinycoal",
+    "project_id": "Y5bC6Ftg",
+    "version": "1.21.1-0.3",
+    "release": "qREiFwZU",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "tinycoal-1.21.1-0.3.jar",
+    "url": "https://cdn.modrinth.com/data/Y5bC6Ftg/versions/qREiFwZU/tinycoal-1.21.1-0.3.jar",
+    "sha256": "1c5a534a6ab4b054ae3147fdac3f40055c1b491dfc0183807c65aba839ab5983",
+    "sha512": "64134a358b8c6bb121f082c6ef237b9b8e8734bd720b2414f83635097dbe48bb0c71daed8f1b9484bcd41e9354a2dd0ba7dc71c27324635766e0093bd52436ca",
+    "size": 17558
+  },
+  "tinyf": {
+    "name": "Tiny Coal",
+    "slug": "tiny-coal",
+    "project_id": "6Ezzuwck",
+    "version": "1.0.3",
+    "release": "kRC9vcUB",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "MIT",
+    "filename": "tinycoal-fabric-1.21.1-1.0.3.jar",
+    "url": "https://cdn.modrinth.com/data/6Ezzuwck/versions/kRC9vcUB/tinycoal-fabric-1.21.1-1.0.3.jar",
+    "sha256": "bd276692c9c0dff36c7dba80ac46b7b31be4acee927c65286d72bb53c266d4a0",
+    "sha512": "88f00cdd3dabdd018b710358deedab7c158e3e4b7e3d7a5dfd8286c7b0caa4634825c559ebe5889b51f1a73de16ef79d1f50dbf385ab84d53d7c758b42443cf8",
+    "size": 26053
+  },
+  "tinyg": {
+    "name": "Tiny Coal",
+    "slug": "tiny-coal",
+    "project_id": "6Ezzuwck",
+    "version": "1.1.5",
+    "release": "B4SHKp0P",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "TinyCoal-forge-1.20.1-1.1.5.jar",
+    "url": "https://cdn.modrinth.com/data/6Ezzuwck/versions/B4SHKp0P/TinyCoal-forge-1.20.1-1.1.5.jar",
+    "sha256": "ebf2216676042281255725bc45219de9bd11fc5039c4f4f39447acf6d0c6f22a",
+    "sha512": "c6fc89931cd21884eaaabdb5b31121e100190baac29ff9ddcfcc35d233a8021991603857da23d99f7a2fff730f9e404d2b51a923437b2f1f270319529c13a2cc",
+    "size": 26194
+  },
+  "tinyn": {
+    "name": "Tiny Coal",
+    "slug": "tiny-coal",
+    "project_id": "6Ezzuwck",
+    "version": "1.0.3",
+    "release": "UpKNWvGc",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "tinycoal-neoforge-1.21.1-1.0.3.jar",
+    "url": "https://cdn.modrinth.com/data/6Ezzuwck/versions/UpKNWvGc/tinycoal-neoforge-1.21.1-1.0.3.jar",
+    "sha256": "cbc482adbe5a3083c980bcdc215772b17115f5a688e95824bf93cc6432d29547",
+    "sha512": "335f0ea35f9ed78118d8fc41e98181a8ed9c3166bdeacd999b128a2f33fa8a1c180b55cc29f64a8231b2072f5d039b5a5399b7386cc7ff416b8bd9be4ff5fb3e",
+    "size": 25791
+  },
+  "totems": {
+    "name": "Stackable Totems",
+    "slug": "stackable-totems",
+    "project_id": "kB37Er7a",
+    "version": "1.3.0+mod",
+    "release": "BGGIV63l",
+    "game_versions": [
+      "26.4",
+      "26.3",
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9"
+    ],
+    "loaders": [
+      "fabric",
+      "forge",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "stackable-totems-1.3.0.jar",
+    "url": "https://cdn.modrinth.com/data/kB37Er7a/versions/BGGIV63l/stackable-totems-1.3.0.jar",
+    "sha256": "4616e18ef13e68c9f3b1c2a77d29062dddec686dc03621a82d2340595206daea",
+    "sha512": "47595f8ce76a7ac44af3991c182fdeac6abbef12c19fb468677cfbfefa698a220eb0e5736f896dd356f37e1c2437f86b5cabc57ca97813bcc606efa0df6577a2",
+    "size": 19657
+  },
+  "towns18": {
+    "name": "Towns and Towers",
+    "slug": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version": "1.10.0.1",
+    "release": "HkbknuHF",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "filename": "towns_and_towers_forge-1.10.0.1+1.18.2.jar",
+    "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/HkbknuHF/towns_and_towers_forge-1.10.0.1%2B1.18.2.jar",
+    "sha256": "d5bc06244cf4d71076c0a9936f0503ef0b4b40246cb15b7928dcf128521ae0a8",
+    "sha512": "4c32037661a3819be48d07686072acd46e53997bb6e9b3220facbe9f1fe0aac22354bd30a8549ff5b4afcdfd370af0c3e9da8b425d2cc60039eafbfd45f55631",
+    "size": 2722418
+  },
+  "towns18f": {
+    "name": "Towns and Towers",
+    "slug": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version": "1.10.0.1",
+    "release": "OW3d0dmB",
+    "game_versions": [
+      "1.18.2"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "filename": "towns_and_towers_fabric-1.10.0.1+1.18.2.jar",
+    "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/OW3d0dmB/towns_and_towers_fabric-1.10.0.1%2B1.18.2.jar",
+    "sha256": "5fe096922bcf3f3b8f82f70e9f1746516c120809a7a13c97e559912b6db91662",
+    "sha512": "72883be56f7930c2200075ee91c40c396bf18c7db3adb2df19edfa63637ac0a8a423440a9b424a793dcc74134cf391f6937176ffff90699c64a894ff48667304",
+    "size": 2725873
+  },
+  "tt21": {
+    "name": "Towns and Towers",
+    "slug": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version": "1.13.11",
+    "release": "DZxwgj6V",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
+    "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar",
+    "sha256": "270fc0d1c99e54bc15f43d64bdaac60a90cb896efc357af624988e677136440f",
+    "sha512": "7464b1556250ceee25b4b531e07f65568c98a9d26f97232c1f6016be63ff243891de8283e072981deb968ea7d8b83bdc1579ee842b6b792446f4c26a43af4b62",
+    "size": 3553006
+  },
+  "tt26": {
+    "name": "Towns and Towers",
+    "slug": "towns-and-towers",
+    "project_id": "DjLobEOy",
+    "version": "1.13.13",
+    "release": "vHZIKy6e",
+    "game_versions": [
+      "26.3",
+      "26.4"
+    ],
+    "loaders": [
+      "fabric",
+      "neoforge",
+      "quilt"
+    ],
+    "license": "CC-BY-NC-SA-4.0",
+    "filename": "t_and_t-fabric-neoforge-1.13.13.jar",
+    "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/vHZIKy6e/t_and_t-fabric-neoforge-1.13.13.jar",
+    "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
+    "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d",
+    "size": 3194933
+  },
+  "voice": {
+    "name": "Simple Voice Chat",
+    "slug": "simple-voice-chat",
+    "project_id": "9eGKb6K1",
+    "version": "fabric-1.21.1-2.6.22",
+    "release": "VS5X7jZd",
+    "game_versions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "loaders": [
+      "fabric"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "voicechat-fabric-1.21.1-2.6.22.jar",
+    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+    "sha256": "972a01592f670aa57f2dc2e3587a656b798106037468c61e4bfb49eba7d6ae36",
+    "sha512": "c44e69400ac7349ad6d4699263bde4d87359e03233c31a872eb02542658cfc73a185b46e4361c54cb1ac029a2991bd8eb4d4ea59b1c3e3b43f234087520b325a",
+    "size": 5369475
+  },
+  "we12": {
+    "name": "WorldEdit",
+    "slug": "worldedit",
+    "project_id": "1u6JkXh5",
+    "version": "6.1.10",
+    "release": "GaGvu76z",
+    "game_versions": [
+      "1.12.2"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "GPL-3.0-only",
+    "filename": "worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+    "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/GaGvu76z/worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+    "sha256": "cd4768ded9e2b527e3fc093fdf4ce07f058187de7961bdc0d7fa821c1b756f75",
+    "sha512": "5075aa1b4a968cd87031070ac33bbe19e9951522dcaf51c19ad6f4ee933e173f684266c64157e5b8017eb0a826c29edcea321e0d03f3c8252a7819cebff8a7c3",
+    "size": 1479535
+  },
+  "we7": {
+    "name": "WorldEdit",
+    "slug": "worldedit",
+    "project_id": "1u6JkXh5",
+    "version": "6.1.1",
+    "release": "CW7JWsgU",
+    "game_versions": [
+      "1.7.10"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "GPL-3.0-only",
+    "filename": "worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+    "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/CW7JWsgU/worldedit-forge-mc1.7.10-6.1.1-dist.jar",
+    "sha256": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b",
+    "sha512": "c14ee9c0f10add6d152f498d36e23cbbc0afd1a7449bbd5951ded27e460ad179438831a9097d389244591a8d755aca520abca7fe8d2ba74982375094c016ad57",
+    "size": 1461467
+  }
+}

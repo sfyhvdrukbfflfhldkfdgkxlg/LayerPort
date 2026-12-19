@@ -1,0 +1,83 @@
+{
+  "id": "ctov-26-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.18.2"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "2.9.4",
+      "detected_id": "ctov",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.18.2,1.18.2]",
+      "detected_skipped": false,
+      "detected_source": "1.18.2",
+      "detected_version": "2.9.4",
+      "key": "ctov18",
+      "name": "ctov-2.9.4.jar",
+      "project": "ChoiceTheorem's Overhauled Village",
+      "release": "mL9oaPkZ",
+      "role": "original",
+      "sha256": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588"
+    }
+  ],
+  "java": 25,
+  "limitations": "ServerStarting 仍指向旧平台的服务端启动事件。",
+  "loader_sha256": "3683b7aa8057f2f6f27d81956a212d61a9190c16fab2bf60f8730d75af2dac4c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: 入口失败 ctov-2.9.4.jar phase=construct",
+        "Caused by: java.lang.reflect.InvocationTargetException",
+        "Caused by: java.lang.NoClassDefFoundError: net/minecraftforge/event/server/ServerStartingEvent",
+        "Caused by: java.lang.ClassNotFoundException: net.minecraftforge.event.server.ServerStartingEvent"
+      ],
+      "error_samples": [
+        "[21:30:02] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 93,
+      "markers": {},
+      "sha256": "c78f2d8a0cb41be623d854275977dfb80670b7cd039609f16bcf4247ac758927",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 547 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=171 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=171 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1989 ms",
+        "[LayerPort] exit after 8755 ms, inspected=6 modified=6 transform=16.60 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:29:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "0e48667b0fcd0ae36194912e0adbf59e8c9c73b4e9e93720521d30743baf4d7f",
+    "discoveryMs": 171,
+    "errors": [],
+    "order": [
+      "ctov"
+    ],
+    "sha256": "d700bcabf9328118a9ebb95946cdbcccc6124db1ff0328d9d16bbeb871ec1bde",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.village",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat com.choicetheorem.ctov.ctov.<init>(ctov.java:35)\n\t... 19 more\nCaused by: java.lang.ClassNotFoundException: net.minecraftforge.event.server.ServerStartingEvent\n\tat java.base/java.net.URLClassLoader.findClass(Unknown Source)\n\tat io.layerport.GameLoader.findClass(GameLoader.java:106)\n\tat java.base/java.lang.ClassLoader.loadClass(Unk",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "移植 1.18.2 的 CTOV，原版地形自然生成村庄，复核结构布局、中心建筑和海滩铁匠战利品。",
+  "source_trial_sha256": "b1fc668319c748c3192dfdc5f17112033d27b877581eb0b0de218c364bcaaa9c",
+  "status": "failed",
+  "target": "26.4"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "extruder-20-native-filter",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    }
+  ],
+  "java": 17,
+  "limitations": "水和岩浆可匹配两条配方。测试器错误假定未设置过滤时产出圆石，实际是石头。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 333,
+      "markers": {
+        "LP_IDLE_110": 1,
+        "LP_IDLE_116": 1,
+        "LP_IDLE_122": 1,
+        "LP_IDLE_128": 1,
+        "LP_IDLE_134": 1,
+        "LP_IDLE_140": 1,
+        "LP_MISSING_SOUL_SOIL": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "02289c1273480b68ec5ee21b6fd1cd37e96ea53fc87722316ac15f72890130b2",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:07:53] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[03:07:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:07:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:07:53] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 199
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "probe": "extrusion.probe",
+  "reason": "(110, 'minecraft:cobblestone', '[03:08:48] [Server thread/INFO] [minecraft/MinecraftServer]: 3, 110, 4 has the following block data: {Speed: 0.0f, Finished: 1b, OutputInventory: {Size: 1, Items: [{Slot: 0, id: \"minecraft:stone\", Count: 23b}]}, Ticks: 30, FilterAmount: 64, Timer: 0, Filter: {id: \"minecraft:air\", Count: 0b}, Running: 1b, x: 3, y: 110, z: 4, id: \"create_mechanical_extruder:mechanical",
+  "runs": [],
+  "runtime": "forge",
+  "scope": "原生 Forge 1.20.1 挤出机。",
+  "source_trial_sha256": "e27727dd4238c23115c2a93a6cd235c9697bb364680af4b81aaa58ad60f6b89b",
+  "status": "failed",
+  "target": "1.20.1"
+}

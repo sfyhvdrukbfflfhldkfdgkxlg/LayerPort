@@ -1,0 +1,738 @@
+{
+  "id": "towns-config-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 原生对照。对应一组特定的 Towns and Towers 和 Cristel Lib 原包。未测试可选的 Waystones 或 Cloth Config 集成。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        7755
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 128,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "e71ead3f013d92e7ff3806cd5e49f5937e01ce11fa142f36fe971a6cd1e0730a",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:28:30] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[23:29:09] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 7755ms or 155 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        2282
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 121,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_TOWNS_26_VERIFIED": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "8df013f9516a323cabbaeacdcd6b504cb302fd1e2f2c79a82ddd4138a6e70f2c",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:29:33] [main/WARN] [os.ff.ut.pl.wi.Advapi32UtilFFM/]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[23:30:14] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2282ms or 45 ticks behind"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_jungle": {
+            "blocks": {
+              "matched": 80,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:campfire",
+                "minecraft:coarse_dirt",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:dirt",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:podzol",
+                "minecraft:spruce_trapdoor",
+                "minecraft:stone",
+                "minecraft:stone_slab"
+              ]
+            },
+            "bounds": [
+              118,
+              72,
+              -496,
+              128,
+              77,
+              -486
+            ],
+            "expanded": [
+              [
+                3,
+                8,
+                2
+              ],
+              [
+                5,
+                24,
+                2
+              ],
+              [
+                6,
+                24,
+                2
+              ],
+              [
+                10,
+                24,
+                2
+              ],
+              [
+                11,
+                24,
+                2
+              ],
+              [
+                15,
+                24,
+                2
+              ],
+              [
+                17,
+                24,
+                2
+              ],
+              [
+                20,
+                24,
+                2
+              ],
+              [
+                23,
+                8,
+                2
+              ],
+              [
+                26,
+                8,
+                2
+              ],
+              [
+                35,
+                24,
+                2
+              ],
+              [
+                38,
+                24,
+                2
+              ],
+              [
+                46,
+                24,
+                2
+              ],
+              [
+                48,
+                24,
+                2
+              ],
+              [
+                58,
+                24,
+                2
+              ],
+              [
+                76,
+                24,
+                2
+              ],
+              [
+                78,
+                24,
+                2
+              ],
+              [
+                83,
+                24,
+                2
+              ],
+              [
+                84,
+                24,
+                2
+              ],
+              [
+                87,
+                8,
+                2
+              ],
+              [
+                93,
+                24,
+                2
+              ],
+              [
+                97,
+                24,
+                2
+              ],
+              [
+                113,
+                24,
+                2
+              ],
+              [
+                117,
+                24,
+                2
+              ],
+              [
+                124,
+                24,
+                2
+              ],
+              [
+                126,
+                24,
+                2
+              ],
+              [
+                128,
+                8,
+                2
+              ],
+              [
+                132,
+                8,
+                2
+              ]
+            ],
+            "first": "kaisyn:village/jungle_tribal/town_centers/jungle_meeting_point_1",
+            "layout_sha256": "073409d9165ea4c5e776dffc2105e494477e5bee7b703701ba1c9a3bafa0c9c2",
+            "pieces": 181
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": -496
+      }
+    },
+    "locations-1": {
+      "towns_and_towers": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "#towns_and_towers:town",
+        "starts": {
+          "towns_and_towers:village_jungle": {
+            "blocks": {
+              "matched": 80,
+              "materials": [
+                "minecraft:bell",
+                "minecraft:campfire",
+                "minecraft:coarse_dirt",
+                "minecraft:cobblestone",
+                "minecraft:cobblestone_slab",
+                "minecraft:dirt",
+                "minecraft:hay_block",
+                "minecraft:lantern",
+                "minecraft:podzol",
+                "minecraft:spruce_trapdoor",
+                "minecraft:stone",
+                "minecraft:stone_slab"
+              ]
+            },
+            "bounds": [
+              118,
+              72,
+              -496,
+              128,
+              77,
+              -486
+            ],
+            "expanded": [],
+            "first": "kaisyn:village/jungle_tribal/town_centers/jungle_meeting_point_1",
+            "layout_sha256": "073409d9165ea4c5e776dffc2105e494477e5bee7b703701ba1c9a3bafa0c9c2",
+            "pieces": 181
+          }
+        },
+        "status": "minecraft:full",
+        "x": 128,
+        "y": null,
+        "z": -496
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.509,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.67,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "towns-0": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ]
+      ],
+      "forest": false,
+      "placement": {
+        "salt": 9321785,
+        "separation": 14,
+        "spacing": 34
+      },
+      "settings_sha256": "eeb47241bbc8e596f22e3194cd767f81c1a0c032703a4244156aada38df9845b",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-1": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ]
+      ],
+      "forest": false,
+      "placement": {
+        "salt": 9321785,
+        "separation": 14,
+        "spacing": 34
+      },
+      "settings_sha256": "eeb47241bbc8e596f22e3194cd767f81c1a0c032703a4244156aada38df9845b",
+      "table": "minecraft:chests/village/village_plains_house",
+      "template_sha256": "fd0690c1ccc3c201fd3b73a43d438a1dcee3f0d18afe45b336bcd74a93856b35"
+    },
+    "towns-disk": {
+      "barrels": [
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            7
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            9
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            4
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:cod",
+            2
+          ],
+          [
+            "minecraft:dried_kelp",
+            2
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            10
+          ],
+          [
+            "minecraft:dried_kelp",
+            3
+          ],
+          [
+            "minecraft:salmon",
+            3
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            9
+          ],
+          [
+            "minecraft:cod",
+            3
+          ],
+          [
+            "minecraft:dried_kelp",
+            6
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            8
+          ],
+          [
+            "minecraft:dried_kelp",
+            4
+          ],
+          [
+            "minecraft:salmon",
+            7
+          ]
+        ],
+        [
+          [
+            "minecraft:cocoa_beans",
+            12
+          ],
+          [
+            "minecraft:dried_kelp",
+            5
+          ],
+          [
+            "minecraft:salmon",
+            8
+          ]
+        ]
+      ],
+      "table": "minecraft:chests/village/village_plains_house"
+    }
+  },
+  "probe": "towns.changed",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "20aaa3120a90adec84016c5ae1120b6008a85f067237e0792b105361d63e4d1b",
+      "ready_s": 33.64,
+      "total_s": 62.328
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8d5d122abd9b57900499b83ac3840c805fbede4c733a56582f9db18005956df2",
+      "ready_s": 37.0,
+      "total_s": 51.375
+    }
+  ],
+  "runtime": "neo26",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。另行放置 1.13.13 修正过的白桦林小屋，在区块文件检查箱子战利品键和 8 个木桶的物品数量。自定义间距和盐值，关闭森林村庄，核对丛林村庄及 181 个部件。",
+  "source_trial_sha256": "7491be35db6f79ebdd10b85e65d23d02ea58fcbec713a7de4251a94a39e067aa",
+  "status": "passed",
+  "target": "26.4"
+}

@@ -1,0 +1,523 @@
+{
+  "id": "excavation-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    },
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    }
+  ],
+  "java": 25,
+  "limitations": "旧式群系判定采用目标版标签适配。铸造厂原包有两个引用未定义装饰池的连接点。只覆盖这个种子的样本区块。村庄道路预留空间按原始模板核对。",
+  "loader_sha256": "60841b9a549cc12b6675b70222f45f9158bd5643c08ef7c4121f3691122d13a5",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2002,
+        6425
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 176,
+      "markers": {
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_HIVE_11_5": 1,
+        "LP_HIVE_11_7": 1,
+        "LP_HIVE_11_9": 1,
+        "LP_HIVE_5_5": 1,
+        "LP_HIVE_5_7": 1,
+        "LP_HIVE_5_9": 1,
+        "LP_HIVE_7_5": 1,
+        "LP_HIVE_9_5": 1,
+        "LP_LOOPBACK_778": 1,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "1a6543556370f4645e636b5285980c710b7cbb31b11c81440ec72a61b483e536",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 560 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=198 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=198 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2057 ms",
+        "[LayerPort] exit after 57610 ms, inspected=9 modified=9 transform=30.74 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:08:08] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[23:08:36] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2002ms or 40 ticks behind",
+        "[23:08:52] [Worker-Main-1/WARN]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[23:08:52] [Worker-Main-1/WARN]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears"
+      ],
+      "warnings": 7
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 134,
+      "markers": {
+        "LP_ANCIENT_TEMPLE": 1,
+        "LP_FOUNDRY_TREASURE": 1,
+        "LP_LOOPBACK_778": 1,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "761193bd2f36c155cfd2def431c2b1e41ec691d06c7d84f9891ba4dc41e81ebd",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 605 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=264 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=264 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2203 ms",
+        "[LayerPort] exit after 31994 ms, inspected=9 modified=9 transform=29.81 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:09:06] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "excavation-0": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:crying_obsidian",
+          3
+        ],
+        [
+          "minecraft:diamond_block",
+          4
+        ],
+        [
+          "minecraft:diamond_chestplate",
+          1
+        ],
+        [
+          "minecraft:diamond_leggings",
+          1
+        ],
+        [
+          "minecraft:diamond_spear",
+          1
+        ],
+        [
+          "minecraft:gold_ingot",
+          25
+        ],
+        [
+          "minecraft:iron_block",
+          4
+        ],
+        [
+          "minecraft:netherite_scrap",
+          8
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:spectral_arrow",
+          18
+        ]
+      ]
+    },
+    "excavation-1": {
+      "block_entities": {
+        "minecraft:chest": 4,
+        "minecraft:dispenser": 1,
+        "minecraft:mob_spawner": 3,
+        "minecraft:skull": 5,
+        "minecraft:trapped_chest": 2
+      },
+      "loot_tables": [
+        "minecraft:chests/buried_treasure",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple",
+        "minecraft:chests/jungle_temple"
+      ],
+      "treasure": [
+        [
+          "minecraft:crying_obsidian",
+          3
+        ],
+        [
+          "minecraft:diamond_block",
+          4
+        ],
+        [
+          "minecraft:diamond_chestplate",
+          1
+        ],
+        [
+          "minecraft:diamond_leggings",
+          1
+        ],
+        [
+          "minecraft:diamond_spear",
+          1
+        ],
+        [
+          "minecraft:gold_ingot",
+          25
+        ],
+        [
+          "minecraft:iron_block",
+          4
+        ],
+        [
+          "minecraft:netherite_scrap",
+          8
+        ],
+        [
+          "minecraft:netherite_upgrade_smithing_template",
+          1
+        ],
+        [
+          "minecraft:spectral_arrow",
+          18
+        ]
+      ]
+    },
+    "hives-0": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-1": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-disk": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      }
+    },
+    "illusioner-0": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-1": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:gravity": 0.08,
+        "minecraft:movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-disk": {
+      "minecraft:gravity": 0.08,
+      "minecraft:movement_speed": 0.5
+    },
+    "locations-0": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 7,
+              "materials": [
+                "minecraft:oak_leaves"
+              ]
+            },
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "locations-1": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "blocks": {
+              "matched": 7,
+              "materials": [
+                "minecraft:oak_leaves"
+              ]
+            },
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      },
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.799,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.211,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 2,
+    "digest": "98675891e184f8f271f3ac48fd91e8b358a42e0dbcc1ffa449d086947def09d5",
+    "discoveryMs": 264,
+    "errors": [],
+    "order": [
+      "additionalstructures",
+      "dungeons_arise"
+    ],
+    "sha256": "c1e435c31393fc29634f367ba03aff048d7a304ad81ed32a6fe312998e98dad8",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "gearwork.excavation",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8e1a51c9540f12dad3e23bebc6bd6b91e21a84059408470b23f2226b4ee5db3a",
+      "ready_s": 28.922,
+      "total_s": 58.265
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "601487d4cb698a9a0685ca08cbd3d7d4dab7312d82d571b8cad87b5ba80b04db",
+      "ready_s": 29.359,
+      "total_s": 32.672
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "从 1.16.5 原包构建拼图结构，定位自然生成的铸造厂并核对组成与实际建筑。移植 1.12.2 的散布结构，核对自然地标与原版模板的叶片坐标。从地牢模板生成幻术师，校验原始标签、游戏内基础属性读数、存盘及重启。放置原始塔楼模板，读取 8 个蜂箱中的 6 只蜜蜂和旧版重力属性。放置玛雅神庙并读出机关、刷怪笼和箱子的战利品表。",
+  "source_trial_sha256": "d5a4191b538f995cde5ef6f39c2da609b75aefa5f6ec1d98664f3cfb5fa38076",
+  "status": "passed",
+  "target": "26.4"
+}

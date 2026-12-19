@@ -1,0 +1,156 @@
+{
+  "id": "extruder-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    }
+  ],
+  "java": 17,
+  "limitations": "对照 Forge 47.4.29 和机械动力 6.0.8。产量随命令耗时和实际刻数波动。只测试随包配方。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 358,
+      "markers": {
+        "LP_IDLE_110": 1,
+        "LP_IDLE_116": 1,
+        "LP_IDLE_122": 1,
+        "LP_IDLE_128": 1,
+        "LP_IDLE_134": 1,
+        "LP_IDLE_140": 1,
+        "LP_IDLE_146": 1,
+        "LP_MISSING_SOUL_SOIL": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "b8c561556c91ef335e4f734bd30b3446fd87326b4d3e424459e1226cd6f50b6d",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:09:25] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[03:09:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:09:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:09:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 199
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 106,
+      "markers": {
+        "LP_HOPPER_DRAINED": 1,
+        "LP_MISSING_SOUL_SOIL": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "f01acf0eaeab779db78093ec48437c695236523fbadcec61f3334c3503164e43",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:10:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:10:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:10:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[03:10:26] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 6
+    }
+  },
+  "natural": false,
+  "observations": {
+    "extrusion-0": {
+      "default": "minecraft:stone",
+      "disk": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "extracted": 0,
+      "items": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "no_catalyst": true,
+      "rpm": 128,
+      "stopped": true
+    },
+    "extrusion-1": {
+      "default": "minecraft:stone",
+      "disk": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "extracted": 23,
+      "items": {
+        "create:limestone": 23,
+        "create:scoria": 23,
+        "minecraft:basalt": 23,
+        "minecraft:cobblestone": 23,
+        "minecraft:stone": 23
+      },
+      "no_catalyst": true,
+      "rpm": 128,
+      "stopped": true
+    }
+  },
+  "probe": "extrusion.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "c787590cf752dc77240559d3edcc108c440e18a6c1f3aa1d966a8f375a0edde3",
+      "ready_s": 31.593,
+      "total_s": 60.0
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "c179f9f10dce8e0f89f6221d0c020c2c4c818b4a6b4f64ec14fef27bc2aa7e3d",
+      "ready_s": 30.625,
+      "total_s": 61.078
+    }
+  ],
+  "runtime": "forge",
+  "scope": "1.20.1 Forge 机械挤出机原包。五台设备测试水、岩浆、蜂蜜、巧克力、蓝冰与灵魂土，另设缺催化剂对照与未指定过滤器的机器。128 RPM，停机、保存、重启、漏斗取料与区块核对。",
+  "source_trial_sha256": "5e476fd24841d3de4ab01586e41d4a8306620587827bf13f7a79cdab5e78e4b3",
+  "status": "passed",
+  "target": "1.20.1"
+}

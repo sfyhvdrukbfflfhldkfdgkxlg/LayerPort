@@ -1,0 +1,124 @@
+{
+  "id": "clumps-empty",
+  "inputs": [],
+  "java": 25,
+  "limitations": "未使用 Clumps。",
+  "loader_sha256": "bcac3a474bd1b2a03d91b390547943084e9d801cb58c3fb10955c36dc9ee8e07",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 92,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "93ad3fede52f1d0bd9d7e513aa79a5d1236a1ea286f9d2b2ae0001cba2adf944",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 996 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=34 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=34 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3719 ms",
+        "[LayerPort] exit after 27689 ms, inspected=3 modified=3 transform=42.36 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:47:37] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 84,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_CONTROL_23": 1
+      },
+      "sha256": "6e6ce1f9ab83daacc0d5e09997a23651b628cbbd63a90389fe0cf87acee11bc6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 1918 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=33 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=33 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3721 ms",
+        "[LayerPort] exit after 25634 ms, inspected=3 modified=3 transform=86.71 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[14:48:06] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "orbs-0": {
+      "disk": {
+        "region_sha256": "90a1b0568f834f5225d4bebab8c80dc967238daebce77299083b759148e6314c",
+        "total": 23,
+        "values": [
+          3,
+          7,
+          13
+        ]
+      },
+      "modded": false,
+      "values": [
+        3,
+        7,
+        13
+      ]
+    },
+    "orbs-1": {
+      "disk": {
+        "region_sha256": "2a99feb681eb35e9ff459978986cb5d859ddb9736ec1dba69bcc647d2d096016",
+        "total": 23,
+        "values": [
+          3,
+          7,
+          13
+        ]
+      },
+      "modded": false,
+      "values": [
+        3,
+        7,
+        13
+      ]
+    }
+  },
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 33,
+    "errors": [],
+    "order": [],
+    "sha256": "8a741ff04465a83693ae7a903bcbb47905e1eb28523f3d0d3c3081dffe355152",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "orbs.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "4992e8e87c10815086ff212cd2d2194f0080ad85b8ba933a8cd083c605d4dff6",
+      "ready_s": 20.969,
+      "total_s": 28.609
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "53b8d9cbeda9a5cbbafb2b3a6ac5bbef6efe086dcf80bbe22f69023ebe845633",
+      "ready_s": 22.828,
+      "total_s": 27.0
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "同一试验区原版对照，检查三个独立经验球分别保存并重载。",
+  "source_trial_sha256": "f886707959c0f69083af0c8c6f60f269fd0726c56d1e90cab1e2973cc56c5b14",
+  "status": "passed",
+  "target": "26.4"
+}

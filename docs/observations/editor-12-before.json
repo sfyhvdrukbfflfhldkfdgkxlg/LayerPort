@@ -1,0 +1,78 @@
+{
+  "id": "editor-12-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.10",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "6.1.10",
+      "key": "we12",
+      "name": "worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+      "project": "WorldEdit",
+      "release": "GaGvu76z",
+      "role": "original",
+      "sha256": "cd4768ded9e2b527e3fc093fdf4ce07f058187de7961bdc0d7fa821c1b756f75"
+    }
+  ],
+  "java": 21,
+  "limitations": "原版平台适配器使用 we6 命令。有限方块和操作，不含旧 Forge 界面。历史失败。旧 Forge 界面的群系字段访问规则无法解析。",
+  "loader_sha256": "ee8197c916f4458be19f8f534216f1854c13b2e63d8e89afdaff5979d0332b7a",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalArgumentException: 1.12.2 没有发布 client_mappings.txt",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 31,
+      "markers": {},
+      "sha256": "3fed5f811137f31311619ad3ae47dc29a8ac8838b9c9521ab06404bc854e6d9f",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 484 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=136 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "bfa98f63835a4d0793ee025728c64da41449b6613f3910ce9aa8934af734ccc4",
+    "discoveryMs": 136,
+    "errors": [
+      "worldedit 访问规则 worldedit-forge-mc1.12.2-6.1.10-dist.jar 失败 java.lang.IllegalArgumentException: 1.12.2 没有发布 client_mappings.txt"
+    ],
+    "order": [
+      "worldedit"
+    ],
+    "sha256": "01311ae3052b9153287751c412904f3d978c2dcc319e1c81a3fdeb815dfe42be",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "editor.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! worldedit 访问规则 worldedit-forge-mc1.12.2-6.1.10-dist.jar 失败 java.lang.IllegalArgumentException: 1.12.2 没有发布 client_mappings.txt\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.ja",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "使用 WorldEdit 原包的 EditSession 实际构造 81 格球体、撤销、重做、36 格平台填充及替换、保护箱子、存盘后重开。",
+  "source_trial_sha256": "9be7db95d7ada11bc826b928c84a22b7c5ea572712786d7916792281e2b2a6b8",
+  "status": "failed",
+  "target": "1.21.1"
+}

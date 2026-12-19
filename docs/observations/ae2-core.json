@@ -1,0 +1,111 @@
+{
+  "id": "ae2-core",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    }
+  ],
+  "java": 21,
+  "limitations": "压印器配方和游戏 API 缺失。可选 API 路径另测。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: appliedenergistics2-19.2.20.jar!data/ae2/recipe/inscriber/engineering_processor_press.json 未移植的配方序列化器 ae2:inscriber",
+        "Caused by: java.lang.IllegalArgumentException: 未移植的配方序列化器 ae2:inscriber",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 73,
+      "markers": {},
+      "sha256": "d547dcac4c1c2d79f8244bd7c233f2ac55a88e6089df3f5ed8b8ca8110b9ddff",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 546 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=2 active=2 scan=749 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 2,
+    "digest": "9aa2ee03dcc45f6ae30b1d435d0e4f6135f1fda1e1baede625a4ab75045b28ef",
+    "discoveryMs": 749,
+    "errors": [
+      "ae2 资源转换 appliedenergistics2-19.2.20.jar 失败 java.io.IOException: appliedenergistics2-19.2.20.jar!data/ae2/recipe/inscriber/engineering_processor_press.json 未移植的配方序列化器 ae2:inscriber",
+      "ae2 缺成员 io/layerport/Bridge$Container.registerConfig(Lnet/neoforged/fml/config/ModConfig$Type;Lnet/neoforged/fml/config/IConfigSpec;)V ← appeng/core/AEConfig.<init>",
+      "ae2 缺成员 io/layerport/Registers$Registration.getRegistry(Lakq;)Ljz; ← appeng/core/AppEngBase.lambda$new$0",
+      "ae2 缺成员 io/layerport/Bridge$Container.registerExtensionPoint(Ljava/lang/Class;Lnet/neoforged/fml/IExtensionPoint;)V ← appeng/core/AppEngClient.<init>",
+      "ae2 缺成员 io/layerport/Registers$Deferred.create(Ljz;Ljava/lang/String;)Lio/layerport/Registers$Deferred; ← appeng/core/definitions/AEAttachmentTypes.<clinit>",
+      "ae2 缺成员 io/layerport/Registers$Deferred.registerItem(Ljava/lang/String;Ljava/util/function/Function;)Lio/layerport/Registers$Holder; ← appeng/core/definitions/AEItems.item",
+      "ae2 缺成员 io/layerport/Registers$Deferred.getEntries()Ljava/util/Collection; ← appeng/datagen/providers/tags/DataComponentTypeTagProvider.a",
+      "ae2 缺成员 io/layerport/Registers$Holder.getKey()Lakq; ← appeng/datagen/providers/tags/DataComponentTypeTagProvider.a",
+      "ae2 缺成员 io/layerport/Loading.getAllScanData()Ljava/util/List; ← appeng/server/testplots/TestPlots.findAllTestPlotClasses",
+      "ae2 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← appeng/util/Platform.getModName",
+      "ae2 缺成员 io/layerport/Bridge$Container.getModInfo()Lnet/neoforged/neoforgespi/language/IModInfo; ← appeng/util/Platform.lambda$getModName$0",
+      "ae2 未实现调用 net/neoforged/api/distmarker/Dist.isClient()Z"
+    ],
+    "order": [
+      "ae2",
+      "guideme"
+    ],
+    "sha256": "c8b96d04bc6019e5ae9fd8101f221c9b8790dc3c12458eddb1a2fc5da0fc8bd0",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! guideme 共 68 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:125)\n\tat io.layerport.Main.dispatch(Main.java",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.21.1 纯核心加载 AE2。",
+  "source_trial_sha256": "22ecb38618a1ab15b6b069aad462d46b307f6b3cc38bf3398cff6caae27d01ff",
+  "status": "failed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,339 @@
+{
+  "id": "inferno-21-after",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "detected_id": "incendium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.4.3",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    }
+  ],
+  "java": 21,
+  "limitations": "1.21.1 API 模式，修正展示框坐标后重启。没有测试所有战斗、函数与奖励。",
+  "loader_sha256": "d90b6f2816f387d7ec7295c3237845d43e084fba4c9f0ec076182deeb16a8acf",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2243
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 112,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_INFERNO_VERIFIED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_SINGLE_HELPER": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "773111afb968a0b696bdadfacc7761e6431a671a6f4b6f60a614cb4c91a4726c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 426 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=150 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, incendium]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=150 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2911 ms",
+        "[LayerPort] exit after 58286 ms, inspected=4998 modified=249 transform=874.84 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:42:41] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2243ms or 44 ticks behind"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        3465
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 89,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_INFERNO_VERIFIED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_SINGLE_HELPER": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "0b14512a307a5d4d895886fa856db1635af510efc22ee7285b93d4c97da514d4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 427 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=155 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, incendium]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=155 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2901 ms",
+        "[LayerPort] exit after 28444 ms, inspected=4888 modified=247 transform=769.05 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:43:30] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3465ms or 69 ticks behind"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "inferno-0": {
+      "artifacts": {
+        "hefty_pickaxe": {
+          "item": "minecraft:diamond_pickaxe",
+          "lore": 3,
+          "model": 1450500
+        },
+        "infernal_wings": {
+          "item": "minecraft:elytra",
+          "lore": 5,
+          "model": 1450201,
+          "modifiers": {
+            "minecraft:armor": [
+              6.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:armor_toughness": [
+              1.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:movement_speed": [
+              -0.05000000074505806,
+              "add_multiplied_base",
+              "chest"
+            ]
+          }
+        }
+      },
+      "constant": 1000,
+      "helper_count": 1
+    },
+    "inferno-1": {
+      "artifacts": {
+        "hefty_pickaxe": {
+          "item": "minecraft:diamond_pickaxe",
+          "lore": 3,
+          "model": 1450500
+        },
+        "infernal_wings": {
+          "item": "minecraft:elytra",
+          "lore": 5,
+          "model": 1450201,
+          "modifiers": {
+            "minecraft:armor": [
+              6.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:armor_toughness": [
+              1.0,
+              "add_value",
+              "chest"
+            ],
+            "minecraft:movement_speed": [
+              -0.05000000074505806,
+              "add_multiplied_base",
+              "chest"
+            ]
+          }
+        }
+      },
+      "constant": 1000,
+      "helper_count": 1
+    },
+    "locations-0": {
+      "incendium": {
+        "biomes": [
+          "incendium:quartz_flats"
+        ],
+        "dimension": "the_nether",
+        "kind": "structure",
+        "selector": "incendium:abandoned_tower",
+        "starts": {
+          "incendium:abandoned_tower": {
+            "blocks": {
+              "matched": 3625,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:blackstone",
+                "minecraft:bone_block",
+                "minecraft:chain",
+                "minecraft:chest",
+                "minecraft:chiseled_quartz_block",
+                "minecraft:cobweb",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:ladder",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_button",
+                "minecraft:polished_blackstone_slab",
+                "minecraft:polished_blackstone_wall",
+                "minecraft:quartz_block",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:sea_lantern",
+                "minecraft:smooth_quartz",
+                "minecraft:soul_lantern",
+                "minecraft:stripped_warped_hyphae",
+                "minecraft:warped_fence",
+                "minecraft:warped_planks",
+                "minecraft:warped_slab",
+                "minecraft:warped_stairs",
+                "minecraft:warped_trapdoor"
+              ]
+            },
+            "bounds": [
+              -583,
+              32,
+              43,
+              -560,
+              75,
+              64
+            ],
+            "first": "incendium:quartz_flats/quartz_tower3",
+            "layout_sha256": "946597ea5d25c995851ffcce4a4afcdb096a78c6c2a847c30182ba5f6e3bc122",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": -560,
+        "y": null,
+        "z": 64
+      }
+    },
+    "locations-1": {
+      "incendium": {
+        "biomes": [
+          "incendium:quartz_flats"
+        ],
+        "dimension": "the_nether",
+        "kind": "structure",
+        "selector": "incendium:abandoned_tower",
+        "starts": {
+          "incendium:abandoned_tower": {
+            "blocks": {
+              "matched": 3625,
+              "materials": [
+                "minecraft:barrel",
+                "minecraft:blackstone",
+                "minecraft:bone_block",
+                "minecraft:chain",
+                "minecraft:chest",
+                "minecraft:chiseled_quartz_block",
+                "minecraft:cobweb",
+                "minecraft:cyan_stained_glass_pane",
+                "minecraft:ladder",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_button",
+                "minecraft:polished_blackstone_slab",
+                "minecraft:polished_blackstone_wall",
+                "minecraft:quartz_block",
+                "minecraft:quartz_slab",
+                "minecraft:quartz_stairs",
+                "minecraft:sea_lantern",
+                "minecraft:smooth_quartz",
+                "minecraft:soul_lantern",
+                "minecraft:stripped_warped_hyphae",
+                "minecraft:warped_fence",
+                "minecraft:warped_planks",
+                "minecraft:warped_slab",
+                "minecraft:warped_stairs",
+                "minecraft:warped_trapdoor"
+              ]
+            },
+            "bounds": [
+              -583,
+              32,
+              43,
+              -560,
+              75,
+              64
+            ],
+            "first": "incendium:quartz_flats/quartz_tower3",
+            "layout_sha256": "946597ea5d25c995851ffcce4a4afcdb096a78c6c2a847c30182ba5f6e3bc122",
+            "pieces": 13
+          }
+        },
+        "status": "minecraft:full",
+        "x": -560,
+        "y": null,
+        "z": 64
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.168,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 9.694,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "f40771cc32af4d07f80096f32f9fec05bfaff4e148eede331e8321026ea96087",
+    "discoveryMs": 155,
+    "errors": [],
+    "order": [
+      "incendium"
+    ],
+    "sha256": "64b5e53a7a9945ad5110af781acdfaef4dff40b54073875111b4a87d99428ffa",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "inferno.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d2e79f397b995395860ba8ee405858c05704df3ce188f021bd221e18ddcc346f",
+      "ready_s": 34.078,
+      "total_s": 58.969
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "dfe9fb3b11279813571e37813554cbac8931d69426defc3fae3a43991a709bbd",
+      "ready_s": 23.531,
+      "total_s": 29.093
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "检查下界自然结构、配置函数、战利品、物品组件和存档。",
+  "source_trial_sha256": "48518852ee1bf93157fca5b6ea5da42802f97421b094241fb5d106356be79c88",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,204 @@
+{
+  "id": "chunky-26-fabric",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=26.4",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26f",
+      "name": "Chunky-Fabric-1.5.120.jar",
+      "project": "Chunky",
+      "release": "TixXfsPc",
+      "role": "original",
+      "sha256": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c"
+    },
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "0.169.4+26.4",
+      "detected_id": "fabric-api",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~26.4-",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "0.169.4+26.4",
+      "key": "api26",
+      "name": "fabric-api-0.169.4+26.4.jar",
+      "project": "Fabric API",
+      "release": "7GNp109z",
+      "role": "original",
+      "sha256": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 Fabric 版，使用原生命令与真实 Fabric API。",
+  "loader_sha256": "2b312f0e5419b320b0cc4dedd5cc9ec8983aceeab362c8334ad09e7401ad36b2",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 506,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "0dda4ae166488d90a6bae30d5256f70d0cc0291b5bd355fd727b4360548318a0",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 606 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=47 active=40 scan=439 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=47 active=40 scan=439 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4628 ms",
+        "[LayerPort] mixin audit applications=286 unvisited=0",
+        "[LayerPort] exit after 24370 ms, inspected=5861 modified=967 transform=2095.14 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:56:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 496,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "723fc301a3ae1e47c86bd045dba5153b2f9b6f50eae56853c73a6446af2eddb5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 598 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=47 active=40 scan=401 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=47 active=40 scan=401 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4428 ms",
+        "[LayerPort] mixin audit applications=278 unvisited=0",
+        "[LayerPort] exit after 21539 ms, inspected=5776 modified=975 transform=2101.67 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:57:23] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "pregen-disk": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb"
+    },
+    "status-0": {
+      "ping_ms": 2.379,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.261,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 47,
+    "digest": "bb8bc410d147ae17fe4376c239a17d734139066c864b43992434c6fd75a4d850",
+    "discoveryMs": 401,
+    "errors": [],
+    "order": [
+      "fabric-api",
+      "chunky",
+      "fabric-api-base",
+      "fabric-block-api-v1",
+      "fabric-block-getter-api-v2",
+      "fabric-command-api-v2",
+      "fabric-crash-report-info-v1",
+      "fabric-dimensions-v1",
+      "fabric-entity-events-v1",
+      "fabric-game-rule-api-v1",
+      "fabric-lifecycle-events-v1",
+      "fabric-api-lookup-api-v1",
+      "fabric-convention-tags-v2",
+      "fabric-message-api-v1",
+      "fabric-networking-api-v1",
+      "fabric-events-interaction-v0",
+      "fabric-menu-api-v1",
+      "fabric-mod-protocol-api-v1",
+      "fabric-particles-v1",
+      "fabric-permission-api-v1",
+      "fabric-recipe-api-v1",
+      "fabric-registry-sync-v0",
+      "fabric-biome-api-v1",
+      "fabric-debug-api-v1",
+      "fabric-rendering-fluids-v1",
+      "fabric-resource-conditions-api-v1",
+      "fabric-resource-loader-v1",
+      "fabric-advancement-api-v1",
+      "fabric-creative-tab-api-v1",
+      "fabric-item-api-v1",
+      "fabric-content-registries-v0",
+      "fabric-loot-api-v3",
+      "fabric-resource-loader-v0",
+      "fabric-serialization-api-v1",
+      "fabric-tag-api-v1",
+      "fabric-data-generation-api-v1",
+      "fabric-transfer-api-v1",
+      "fabric-transitive-access-wideners-v1",
+      "fabric-object-builder-api-v1",
+      "fabric-data-attachment-api-v1"
+    ],
+    "sha256": "a6739ea94f2eb33922e3cc915c150747af845eddf8b8958bbf348f94a8f41312",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "chunky.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "5651bc040b9dace1952f7b2550a3f28a35e8fc6e0dc9be192260b93aa0f200c4",
+      "ready_s": 21.438,
+      "total_s": 24.953
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fada6381e0c09adfdf5f71f12e5f7df8d564d46b26865446aa0f79315fb3a42f",
+      "ready_s": 21.094,
+      "total_s": 22.125
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "以 (2648,2392) 为中心预生成方形范围，核对 25 个 FULL 区块和坐标摘要。重启后在相同位置重复任务。",
+  "source_trial_sha256": "dab157a27e8515bf3fe507b38f198e36b39370edabb9412aeb4321f6093aa416",
+  "status": "passed",
+  "target": "26.4"
+}

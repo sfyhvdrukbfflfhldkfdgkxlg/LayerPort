@@ -1,0 +1,111 @@
+{
+  "id": "carpet-removal-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。破坏方块的调用点和局部变量捕获位置发生了变化。",
+  "loader_sha256": "dd4b68084c7f4a88c3c13d522421699d027e5ad0ab7faf1ed80bbc644194cb63",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[LayerPort] FAILED org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered",
+        "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered",
+        "Caused by: org.spongepowered.asm.mixin.injection.throwables.InjectionError: Critical injection failure: Callback method onBlockBroken(Lnet/minecraft/core/BlockPos;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lnet/minecraft/world/level/block/entity/BlockEntity;Lnet/minecraft/world/level/block/Block;Lnet/minecraft/world/level/block/state/BlockState;)V in carpet.mixins.json:"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered"
+      ],
+      "errors": 1,
+      "lines": 292,
+      "markers": {},
+      "sha256": "2f3882d8cba41ef0890676fe116385d3a957e4a060e52c67b4e1d17d0ac994ee",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 515 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=749 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=749 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 7549 ms",
+        "[LayerPort] mixin audit applications=165 unvisited=0",
+        "[LayerPort] exit after 24717 ms, inspected=5426 modified=658 transform=3411.45 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:23:17] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:23:17] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:23:17] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "f3ef17197251c1387a42f00568d47bf76f1d05d3b3775b753f4be45c4d493818",
+    "discoveryMs": 749,
+    "errors": [],
+    "order": [
+      "carpet",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "6af9fb84a099171625938d3698175e107f1deebfdfcc8e1f0fc040dc3e988060",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyInjections(MixinApplicatorStandard.java:752)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyMixin(MixinApplicatorStandard.java:330)\n\tat org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:2",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "在命名 API 上迁移方块更新和载荷工厂注入。",
+  "source_trial_sha256": "7bf9a6a2e1c6a5fa64d913481895f5abf88047d8f103c45350e1d033df1976dc",
+  "status": "failed",
+  "target": "1.21.1"
+}

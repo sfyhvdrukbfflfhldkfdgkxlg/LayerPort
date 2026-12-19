@@ -1,0 +1,62 @@
+name: Build and verify LayerPort
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        java: ['21', '25']
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '${{ matrix.java }}'
+      - run: python build.py --test
+      - run: python tests/installation.py dist/layerport-*.jar
+      - run: python -m compileall -q tests
+      - run: python tests/matrix.py list
+      - run: python tests/evidence.py
+      - run: python tests/receipt.py
+      - run: python tests/dashboard.py --check
+      - run: python tests/perfreport.py --check
+      - name: Check repeatable build
+        run: |
+          cp dist/*.jar first.jar
+          python build.py --offline
+          cmp first.jar dist/layerport-*.jar
+
+  adapter:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: python3 build.py
+      - name: Prepare the 1.21.1 API under its supported Java runtime
+        run: java -jar dist/layerport-*.jar prepare-api --target 1.21.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Prepare 26.4 without starting a game
+        run: java -jar dist/layerport-*.jar prepare --target 26.4
+      - run: python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache --test
+      - run: python3 tests/installation.py dist/layerport-*.jar
+      - name: Confirm repeatable complete executable
+        run: |
+          cp dist/layerport-*.jar first.jar
+          python3 build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache
+          cmp first.jar dist/layerport-*.jar

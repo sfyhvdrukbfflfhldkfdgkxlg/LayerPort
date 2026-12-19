@@ -1,0 +1,117 @@
+{
+  "id": "extruder-20-before-private",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    }
+  ],
+  "java": 21,
+  "limitations": "资源 ID 构造器已设为私有，注册回滚。",
+  "loader_sha256": "269d34a334ed1a9b6792bfb6c590c81cc32dd6bd0b23cfb55b313d9f18cb5d0c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.IllegalAccessError: class com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Serializer tried to access private method 'void net.minecraft.resources.ResourceLocation.<init>(java.lang.String, java.lang.String)' (com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Serializer and net.minecraft.resources.ResourceLocation are in unn",
+        "java.lang.IllegalAccessError: class com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Serializer tried to access private method 'void net.minecraft.resources.ResourceLocation.<init>(java.lang.String, java.lang.String)' (com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Serializer and net.minecraft.resources.ResourceLocation are in unn",
+        "java.lang.RuntimeException: null",
+        "java.lang.RuntimeException: null"
+      ],
+      "error_samples": [
+        "[03:12:50] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: class com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Serializer tried to access private method 'void net.minecraft.resources.ResourceLocation.<init>(java.lang.String, java.lang.String)' (com.oierbravo.createmechanicalextruder.components.extruder.recipe.ExtrudingRecipe$Seri",
+        "[03:12:50] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@714aec56 dispatch for modid create_mechanical_extruder",
+        "[03:12:50] [main/ERROR] [ne.ne.ne.re.GameData/]: Failed to register some entries, see suppressed exceptions for details",
+        "[03:12:50] [main/ERROR] [ne.ne.ne.re.GameData/]: Rolling back to VANILLA state",
+        "[03:12:52] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server"
+      ],
+      "errors": 5,
+      "lines": 265,
+      "markers": {},
+      "sha256": "1ea2b0a0469e47a625083a79d06a9202b06ede793652d53c62aca19083e260a7",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 452 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=591 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=591 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5422 ms",
+        "[LayerPort] exit after 18751 ms, inspected=5068 modified=449 transform=1755.17 ms",
+        "[LayerPort] mixin audit applications=41 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[03:12:38] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:12:38] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[03:12:38] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[03:12:38] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "869c2d3c593cf70150e9417679d4351d8029893fd7c88567dd39d7e333396214",
+    "discoveryMs": 591,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder"
+    ],
+    "sha256": "8d3719ddadb398dbb3ee1e52891210c05cdd448a112c9b52cdef3de2279b2ba5",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \t\tat net.minecraft.server.Main.main(Main.java:124) [neoforge-21.1.268-server.jar:?] {}\n\t\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?] {}\n\t\tat java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?] {}\n\t\tat io.layerport.Main.dispatch(Main.java:92) [0f3c1f1856a69e6bb9affd236daf3329",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "1.20.1 Forge 挤出机搭配 1.21.1 机械动力。",
+  "source_trial_sha256": "69fcb1e82bad29cb811db4b16e2c42c90b36eadeb29b04835c2f9f0c86b6bbd4",
+  "status": "failed",
+  "target": "1.21.1"
+}

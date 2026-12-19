@@ -1,0 +1,167 @@
+{
+  "id": "pickup-forge-20-on-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "12.0.0.4",
+      "detected_id": "clumps",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "12.0.0.4",
+      "key": "cl20",
+      "name": "Clumps-forge-1.20.1-12.0.0.4.jar",
+      "project": "Clumps",
+      "release": "nAHGB5ls",
+      "role": "original",
+      "sha256": "8af01712c0dc32cebaff31795ca6d223fddff2ea9b1f5efbd9c3a586a0dacbc0"
+    },
+    {
+      "key": "_mending",
+      "name": "layerport-mending-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "f8db9387444ddcfefce41937cf6dd036e9cfd7add732705b3bcc0b7cb407c182"
+    }
+  ],
+  "java": 25,
+  "limitations": "使用仅限隔离世界的观测模组，玩家对象未登录。1.21.1 的编译类路径使用命名 API，运行时使用基础加载器。",
+  "loader_sha256": "78fbbcaff775546f49f0b5e2dc241ce21cf9d336b5fe9dc4f78f29586c166771",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 108,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 1
+      },
+      "sha256": "1f2ce1e551e46cfa7fdf0c9ab3c291ff78b8121dcdc0c7a3f33fe3983b162103",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 738 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=218 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=218 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4369 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 30061 ms, inspected=5225 modified=12 transform=308.00 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:04:00] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 127,
+      "markers": {
+        "LP_EMPTY_ORB_CELL": 3,
+        "LP_MEND": 3,
+        "LP_PERSISTED": 1,
+        "LP_XP_OK_MERGED_23": 3
+      },
+      "sha256": "e53ed099be3c6b7eaa3cda80306ed6f917e408c82ec82279b0a13e6fc4f1da87",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 1001 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=2 active=2 scan=213 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=2 active=2 scan=213 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4102 ms",
+        "[LayerPort] mixin audit applications=3 unvisited=0",
+        "[LayerPort] exit after 30327 ms, inspected=5267 modified=21 transform=298.47 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:04:31] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {
+    "mending-1": [
+      {
+        "enchanted": true,
+        "initial": 100,
+        "remaining": 54,
+        "removed": true,
+        "xp": 0
+      },
+      {
+        "enchanted": true,
+        "initial": 10,
+        "remaining": 0,
+        "removed": true,
+        "xp": 18
+      },
+      {
+        "enchanted": false,
+        "initial": 100,
+        "remaining": 100,
+        "removed": true,
+        "xp": 23
+      }
+    ],
+    "orbs-0": {
+      "disk": {
+        "denominations": {
+          "13": 1,
+          "3": 1,
+          "7": 1
+        },
+        "key": "clumpedMap",
+        "region_sha256": "13bb09267a140c8fcc19e2039505301e1365f027bd0bde5c911c7bb758dc2668",
+        "total": 23,
+        "values": [
+          23
+        ]
+      },
+      "modded": true,
+      "values": [
+        23
+      ]
+    }
+  },
+  "plan": {
+    "archives": 2,
+    "digest": "f77f7e8ebcf0170e52dbd315e66c68fa17da139dd9b618f25b2a6059b5e09d55",
+    "discoveryMs": 213,
+    "errors": [],
+    "order": [
+      "clumps",
+      "layerport_mending"
+    ],
+    "sha256": "072c14288e56f0daf1cdbc09c16544e74eb05757d294d8afc981f2190875d96e",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "mending.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a46c0bd8c24b9f67919fb775b88384877232383076b78f02ae3e3ce5ab8de3c8",
+      "ready_s": 23.562,
+      "total_s": 30.875
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b673f30f55af70d0b8d23062b068e35c7c36649b0549055ab0dc60527bb45b65",
+      "ready_s": 20.094,
+      "total_s": 31.391
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在隔离区放入 3、7、13 点经验。检查合成一球共 23 点、面值表、保存后的实体区块和重启后再次计数。重启后由服务端玩家对象拾取。实测修补 46 点、修补 10 点余 18 经验、无附魔时得到 23 经验，逐次检查实体移除。",
+  "source_trial_sha256": "04993f9c75bb59fa85da8b2e7b39a5930923bdf35c9806ad2ab4a1ff0d5f7c38",
+  "status": "passed",
+  "target": "26.4"
+}

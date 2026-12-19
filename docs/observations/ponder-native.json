@@ -1,0 +1,124 @@
+{
+  "errors": [
+    "[21:08:34] [Render thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Item must not be minecraft:air'",
+    "[21:08:34] [Render thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Item must not be minecraft:air'"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=af9cb566d8718fb31c522d821a137f437467bf42252da813e4f6495ccb58e735",
+    "SCREEN net.createmod.ponder.foundation.ui.PonderUI",
+    "SCENE id=create:mechanical_press location=create:mechanical_press total=471 keys=3",
+    "SAMPLE 2 tick=90 held=minecraft:air stroke=0.000 cycles=0",
+    "FRAME ingot tick=162 854x480 colors=4096 delta=102458 sha256=0516fd2be56b4d5c29716d326280409a55a16b5b34d14827d2715e79dcdd8a7d",
+    "SAMPLE 3 tick=163 held=minecraft:copper_ingot stroke=0.000 cycles=0",
+    "FRAME stroke tick=195 854x480 colors=4096 delta=18475 sha256=180120e7bc574906ee006d59933dd2efe18941f5077ce844a7dffde961a16fc1",
+    "DOWN tick=200 offset=0.770",
+    "FRAME sheet tick=202 854x480 colors=4096 delta=11924 sha256=085cd746fe47f91d3bf86d8333ad6ed629373440737e943201c28830fb868c5b",
+    "UP tick=232 offset=0.025",
+    "SAMPLE 5 tick=242 held=create:copper_sheet stroke=0.000 cycles=1",
+    "SAMPLE 5 tick=311 held=create:copper_sheet stroke=0.000 cycles=1",
+    "SAMPLE 5 tick=379 held=create:copper_sheet stroke=0.056 cycles=1",
+    "DOWN tick=395 offset=0.770",
+    "UP tick=427 offset=0.000",
+    "SAMPLE 5 tick=447 held=create:copper_sheet stroke=0.275 cycles=2",
+    "DOWN tick=455 offset=0.770",
+    "UP tick=471 offset=0.025",
+    "FRAME belts tick=471 854x480 colors=4096 delta=33879 sha256=903dc925ba1083451a530d008edb8fb701d04dc457fd485b6d72cb7aa533250e",
+    "RESULT rendered ticks=471 frames=659 cycles=3 maxStroke=1.000"
+  ],
+  "exit": 0,
+  "id": "ponder-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "0e6d8926a1fcc780be71371d1eb692a91e0442bc72214f7ccf722405df4ab4ea"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-ponder",
+  "limitations": "场景由 Ponder 的原始教学脚本驱动。未登录账号。Intel HD 4600 在两种客户端均有 GLSL 460、450 编译调试消息，已保留。漏斗和搅拌盆的旧空过滤器各触发一次无效物品错误。",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [],
+      "error_samples": [
+        "[21:08:34] [Render thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Item must not be minecraft:air'",
+        "[21:08:34] [Render thread/ERROR] [minecraft/ItemStack]: Tried to load invalid item: 'Item must not be minecraft:air'"
+      ],
+      "errors": 2,
+      "lines": 205,
+      "markers": {},
+      "sha256": "d8ba0bb0941f3f2a47916fd31754b38458e473794032ec2131b364a35c8be119",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:07:28.427] [main/WARN] [loading.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting ",
+        "[21:07:28.428] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [disableConfigWatcher] was corrected from null to false ",
+        "[21:07:28.429] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [maxThreads] was corrected from null to -1 ",
+        "[21:07:28.429] [main/WARN] [loading.FMLConfig/CORE]: Incorrect key [versionCheck] was corrected from null to true "
+      ],
+      "warnings": 21
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 2,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 2,
+      "level_sha256": "ff29b90d9b88a33c46b2e4fb7271a5675d37017b115b3d1a6d8fd15c342b5dcd",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 79
+    }
+  },
+  "runtime": "neo",
+  "scope": "通过试玩入口进入原版内置单人世界，在真实 PonderUI 播放机械动力冲压教学。核对铜锭、压头、铜板、三次往返、471 刻、五个不同帧缓冲区摘要与退出后的 level.dat。",
+  "source_trial_sha256": "a8dcf609d2dc1dcf444a497b0563e85948918c215c8638af23a2fdda63d0235d",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "ingot",
+    "stroke",
+    "sheet",
+    "belts"
+  ]
+}

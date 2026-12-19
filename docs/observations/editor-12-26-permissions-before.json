@@ -1,0 +1,78 @@
+{
+  "id": "editor-12-26-permissions-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "6.1.10",
+      "detected_id": "worldedit",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "6.1.10",
+      "key": "we12",
+      "name": "worldedit-forge-mc1.12.2-6.1.10-dist.jar",
+      "project": "WorldEdit",
+      "release": "GaGvu76z",
+      "role": "original",
+      "sha256": "cd4768ded9e2b527e3fc093fdf4ce07f058187de7961bdc0d7fa821c1b756f75"
+    }
+  ],
+  "java": 25,
+  "limitations": "旧版 Brigadier 参数或权限谓词没有匹配 26.4 的命令权限系统，启动失败。",
+  "loader_sha256": "3683b7aa8057f2f6f27d81956a212d61a9190c16fab2bf60f8730d75af2dac4c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.util.concurrent.ExecutionException: java.lang.UnsupportedOperationException: Invalid argument type: integer(1, 14)",
+        "Caused by: java.lang.UnsupportedOperationException: Invalid argument type: integer(1, 14)"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 97,
+      "markers": {},
+      "sha256": "7da32b872798dedce41b942fa945fcc6171ab926dabf8579c4a7aa754a3c958a",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 548 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=128 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=128 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1755 ms",
+        "[LayerPort] exit after 11634 ms, inspected=3 modified=3 transform=5.71 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:29:23] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[21:29:32] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "c8ef54fd40d8191115016fb3cf56b163410962742b001667a74ebe9380f53c93",
+    "discoveryMs": 128,
+    "errors": [],
+    "order": [
+      "worldedit"
+    ],
+    "sha256": "3c46caf341ced4212144224754d7afada19139cb31d49720097a91910dd5e410",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "editor.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat net.minecraft.server.ReloadableServerResources.lambda$loadResources$2(ReloadableServerResources.java:89)\n\tat java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture.postComplete(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Asy",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "命令创建与权限检查。",
+  "source_trial_sha256": "908361140b86cffa6d5c74fcf04a18466a9a331e5f0edd0dfb8bad2e190d952b",
+  "status": "failed",
+  "target": "26.4"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "transmission-chunks-owner",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 21,
+  "limitations": "观察程序预期坐标为整数数组，目标存储实际使用 X、Y 和 Z 字段，测试中止。",
+  "loader_sha256": "38f4cfaf7c434556d6a14160aa0c2e45b7eeca8d8b53a2c8d7d20ebd685dab45",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 188,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "5f27ca8a106bf81ff289e3bbec0c373b613826bcf6fbb91773f1769430d58e6d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 473 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=556 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=556 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5537 ms",
+        "[LayerPort] mixin audit applications=46 unvisited=0",
+        "[LayerPort] exit after 28898 ms, inspected=6373 modified=502 transform=2315.97 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[13:01:20] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[13:01:20] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[13:01:20] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "2644a2439ce686dfac60e3ddfb559dacff8da73c55718b7503b789d6f9b8e2e0",
+    "discoveryMs": 556,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "ec0eb1aee97bdfbfdabe39b52964df76120821c4f21a35627c225da3daabae85",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "transmission.chunks",
+  "reason": "{'Chunk': 0, 'TickingBlocks': [{'X': 8, 'Y': 81, 'Z': 8}]}",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "旋转区块加载器，停车与 64、128、256 RPM，下次开服复核，断开与拆除。从区块存储读取实际坐标和控制者。",
+  "source_trial_sha256": "c21540ed3ed23ee53a9859742602e0a9fd5157960d3a3e4730877ff4c429c817",
+  "status": "failed",
+  "target": "1.21.1"
+}

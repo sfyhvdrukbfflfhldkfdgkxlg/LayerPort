@@ -1,0 +1,242 @@
+{
+  "id": "create-current",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-mc1.21-1.9.0",
+      "detected_id": "alternate_current",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.9.0",
+      "key": "ac21n",
+      "name": "alternate_current-mc1.21-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "PCNyL6v4",
+      "role": "original",
+      "sha256": "d23731fcb31cf561544fd7a97b0076b3abb42a0ece0631f86de9a1425fe046f5"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 21,
+  "limitations": "核对 Alternate Current 的 NeoForge 包共存。红石电路另在混合组合中检查。",
+  "loader_sha256": "ffa82d743207547c13bf06cb3af91395bcd4fa1f016928783ea9bd0f5c35efb5",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 213,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "9a7d0f9d6ddc68080c46db6227ba63c9fe960355024c227cdb5fc57162ce66e6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 556 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=686 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, alternate_current, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=686 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5242 ms",
+        "[LayerPort] exit after 34113 ms, inspected=6463 modified=479 transform=2359.53 ms",
+        "[LayerPort] mixin audit applications=48 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:22:53] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:22:53] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:22:53] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 195,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "d66a182b9c9257cd5714158ed8d52e1a3dcfd8f538bafb37db5c92432cc6add5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 515 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=694 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, alternate_current, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=694 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5020 ms",
+        "[LayerPort] mixin audit applications=48 unvisited=0",
+        "[LayerPort] exit after 27518 ms, inspected=6429 modified=479 transform=2174.37 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:23:27] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:23:28] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[08:23:28] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "status-0": {
+      "ping_ms": 0.88,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 3.691,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 314,
+      "level_sha256": "fa94e12cfb7a435f78e86dd78a937bd04827ea80dee2ab5f5d935ff4fa3cc870",
+      "press_rpm": 128.0,
+      "region_sha256": "68369c2c89c8a1fdd31a10a3a956e4f2216444ea22e4c9358b82512ba27f92f9",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    },
+    "storage-1": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 437,
+      "level_sha256": "8d3b1af89ca8241bf47231ce3dc3d184c399215a9b373d80f06c4dc8a208d34a",
+      "press_rpm": 128.0,
+      "region_sha256": "4850b0d0150a35d82822463279a6f5939354608cba15060bedb9f49c0b5b6202",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "fad73f33bf835ef245e10893e800ff2aed99d7f8b4101a17f7e7aaccea777d05",
+    "discoveryMs": 694,
+    "errors": [],
+    "order": [
+      "alternate_current",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "949573dd4c6421a7d812410243f0cd565235c6e8f661e941332ae066b3bbb131",
+    "side": "server",
+    "status": "api121-linked",
+    "version_decisions": [
+      "alternate_current FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21,1.21.1) 匹配 1.21，当前版本 1.21.1"
+    ]
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fa94e12cfb7a435f78e86dd78a937bd04827ea80dee2ab5f5d935ff4fa3cc870",
+      "ready_s": 30.093,
+      "total_s": 34.797
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8d3b1af89ca8241bf47231ce3dc3d184c399215a9b373d80f06c4dc8a208d34a",
+      "ready_s": 25.921,
+      "total_s": 28.218
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。",
+  "source_trial_sha256": "68a5d66f5a6d47b0bb883017600e7fb59c1d523ceb2246bcfe6dc8f2bbf6d6de",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,1606 @@
+{
+  "id": "create-tests-24",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.0.0.1",
+      "detected_id": "clumps",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.0.0.1",
+      "key": "cl21",
+      "name": "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+      "project": "Clumps",
+      "release": "jo7lDoK4",
+      "role": "original",
+      "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e"
+    },
+    {
+      "catalog_games": [
+        "1.7.10"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0",
+      "detected_id": "csaddle",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.7.10",
+      "detected_version": "1.2",
+      "key": "cs7",
+      "name": "Craftable-Saddles-[1.7.10]-1.0.jar",
+      "project": "Craftable Saddles",
+      "release": "tleliro4",
+      "role": "original",
+      "sha256": "4ade404668bf70204ad65795ee45e0192488872299ec48dd58b7264536cc6103"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.3.4",
+      "detected_id": "farmersdelight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.3.4",
+      "key": "fd21",
+      "name": "FarmersDelight-1.21.1-1.3.4.jar",
+      "project": "Farmer's Delight",
+      "release": "XTVZDOol",
+      "role": "original",
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.1.5",
+      "detected_id": "tinycoal",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.1.5",
+      "key": "tinyg",
+      "name": "TinyCoal-forge-1.20.1-1.1.5.jar",
+      "project": "Tiny Coal",
+      "release": "B4SHKp0P",
+      "role": "original",
+      "sha256": "ebf2216676042281255725bc45219de9bd11fc5039c4f4f39447acf6d0c6f22a"
+    },
+    {
+      "catalog_games": [
+        "1.16",
+        "1.16.1",
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.16-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.16.x",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "1.9.0",
+      "key": "ac16",
+      "name": "alternate-current-mc1.16-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "eCfaPr1x",
+      "role": "original",
+      "sha256": "34d1b79157e0bd09b1b8420e355f690b10f0402d72230b1930862780ee03f4e2"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-0.1",
+      "detected_id": "charcoalblock",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-0.1",
+      "key": "coaln",
+      "name": "charcoalblock-1.21.1-0.1.jar",
+      "project": "Charcoal Blocks",
+      "release": "aJPnihNw",
+      "role": "original",
+      "sha256": "85b0db3d3a412279d157562bb427bb61bd67367cda4f38d39de47b69c2676084"
+    },
+    {
+      "catalog_games": [
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.0.0",
+      "detected_id": "craftableslimeballs",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "1.0.0",
+      "key": "slime",
+      "name": "craftableslimeballs-1.0.0.jar",
+      "project": "Craftable Slime Balls",
+      "release": "y9o6k90Q",
+      "role": "original",
+      "sha256": "f058cdf0d81a319080fd60b9893ce4bbce0a3a99b5b143c252534df36268420b"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.2.0+mc1.21.1",
+      "detected_id": "create_new_age",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.2.0+mc1.21.1",
+      "key": "newage",
+      "name": "create-new-age-1.2.0+neoforge-mc1.21.1.jar",
+      "project": "Create: New Age",
+      "release": "IwtuwMZy",
+      "role": "original",
+      "sha256": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "5.2.1",
+      "detected_id": "create_jetpack",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.2.1",
+      "key": "jet",
+      "name": "create_jetpack-forge-5.2.1.jar",
+      "project": "Create Jetpack",
+      "release": "sCwiqLqq",
+      "role": "original",
+      "sha256": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-2.2.2-6.0.10",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-2.2.1-6.0.10",
+      "key": "extruder",
+      "name": "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "fFDOEXAA",
+      "role": "original",
+      "sha256": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    },
+    {
+      "catalog_games": [
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "5.13.0",
+      "detected_id": "embedded-1aa52c3e992d8ee4d1b9",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0",
+      "key": "kff",
+      "name": "kotlinforforge-5.13.0-all.jar",
+      "project": "Kotlin for Forge",
+      "release": "9ZlVvei8",
+      "role": "original",
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+    },
+    {
+      "key": "_reporter",
+      "name": "layerport-gametests-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "11066b42e532b71586ba11d1314d13b603b01e1c5c7a0183e3528947b0370cee"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "3.0.0",
+      "detected_id": "leather_craft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "3.0.0",
+      "key": "le21n",
+      "name": "leathercraft-3.0.0-neoforge-1.21.x.jar",
+      "project": "Leather Craft",
+      "release": "f7KO1lPp",
+      "role": "original",
+      "sha256": "0dcbb5b119ea9f9be27cb71e33ea433ca8bd4892467b04946067e261fecf5122"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-1.1.6",
+      "detected_id": "mechanicals",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.1.6",
+      "key": "mechanical",
+      "name": "mechanicals-1.21.1-1.1.6.jar",
+      "project": "Mechanicals Lib",
+      "release": "GBSlpwLT",
+      "role": "original",
+      "sha256": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549"
+    },
+    {
+      "catalog_games": [
+        "1.16.2",
+        "1.16.3",
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.16.1",
+        "1.16"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "v3.1.0+mc1.16.2-1.20.1+mod",
+      "detected_id": "no_enderman_grief",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1-v3.1.0+mc1.16.2-1.20.1",
+      "key": "eg20",
+      "name": "no-enderman-grief-v3.1.0+mc1.16.2-1.20.1.jar",
+      "project": "No Enderman Grief",
+      "release": "XKJm9wws",
+      "role": "original",
+      "sha256": "6a2d98259d15580ab7ee099bd5758286ecde6c03216f5b901c9787da91c119ae"
+    },
+    {
+      "catalog_games": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "1.21.10"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "1.0.0+fabric-1.20-1.21.10",
+      "detected_id": "nocreeperexplosions",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">=1.20 <=1.21.10",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.0.0+fabric-1.20-1.21.10",
+      "key": "creeper",
+      "name": "nocreeperexplosions-1.0.0+fabric-1.20-1.21.10.jar",
+      "project": "No Creeper Explosions",
+      "release": "heHqVQQT",
+      "role": "original",
+      "sha256": "cdd0fd3cfb5166c4f6ebdd7ddd413cc8a6abe59821bc8f80f938a633d23f6765"
+    },
+    {
+      "catalog_games": [
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "2.0.0",
+      "detected_id": "nofarmgriefing",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "~1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.0",
+      "key": "farm",
+      "name": "nofarmgriefing-1.21.1-fabric-v2.0.0.jar",
+      "project": "No Farm Griefing",
+      "release": "YlWMU4Hb",
+      "role": "original",
+      "sha256": "ee154b735253bbd4c1d0352c3203910630bf6f867d876c429fc12320a3039688"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "detected_id": "refinedstorage",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "4.3.4",
+      "detected_id": "sliceanddice",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "4.3.4",
+      "key": "slice",
+      "name": "sliceanddice-4.3.4-neoforge.jar",
+      "project": "Create Slice & Dice",
+      "release": "D6mQaFRW",
+      "role": "original",
+      "sha256": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
+    }
+  ],
+  "java": 21,
+  "limitations": "另有一个本地编译的测试辅助模组。没有实际玩家，也未覆盖菜单或渲染。",
+  "loader_sha256": "5d942ab53fb979484fbf01285f4f6fe47a0fc71189e8f1b77fa5646e2063efc7",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 696,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "46d8dc674a44985272ba0ae45ffc6cc318876792bad0b53a4288c249237f371c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 529 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=51 active=46 scan=3238 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, atmosphere, charcoalblock, clumps, computercraft, create_jetpack, create_new_age, createaddition, esl, farmersdelight, flightlib, flywheel, guideme, kotlinforforge, leather_craft, mechanicals, mekanism, ponder, create, create_mechanical_extruder, layerport_gametests, refinedstorage, sablecom",
+        "[LayerPort] converted section bounds/index via LevelHeightAccessor in setWireState(Lnet/minecraft/server/level/ServerLevel;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Z)Z",
+        "[LayerPort] linked 1.21.1/server archives=51 active=46 scan=3238 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 12065 ms",
+        "[LayerPort] mixin audit applications=93 unvisited=0",
+        "[LayerPort] exit after 92513 ms, inspected=11046 modified=623 transform=4162.33 ms"
+      ],
+      "test_reports": {
+        "PASS": 64
+      },
+      "warning_samples": [
+        "[07:53:00] [mixin/WARN] Reference map 'clumps.refmap.json' for clumps.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:53:00] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:53:00] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[07:53:00] [mixin/WARN] Reference map 'multiloader.refmap.json' for tinycoal.forge.mixins.json could not be read. If this is a development environment you can ignore this message"
+      ],
+      "warnings": 17
+    }
+  },
+  "observations": {
+    "gametests": {
+      "TestContraptions.arrowDispenser": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6057,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/arrow_dispenser",
+        "ticks": 200
+      },
+      "TestContraptions.controls": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4157,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/controls",
+        "ticks": 200
+      },
+      "TestContraptions.cropFarming": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2465,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/crop_farming",
+        "ticks": 200
+      },
+      "TestContraptions.dispensersDontFight": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2306,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/dispensers_dont_fight",
+        "ticks": 100
+      },
+      "TestContraptions.dispensersRefill": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2299,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/dispensers_refill",
+        "ticks": 100
+      },
+      "TestContraptions.elevator": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2638,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/elevator",
+        "ticks": 100
+      },
+      "TestContraptions.mountedFluidDrain": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2526,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/mounted_fluid_drain",
+        "ticks": 200
+      },
+      "TestContraptions.mountedItemExtract": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 11916,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/mounted_item_extract",
+        "ticks": 400
+      },
+      "TestContraptions.ploughing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 119,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/ploughing",
+        "ticks": 100
+      },
+      "TestContraptions.redstoneContacts": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1458,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/redstone_contacts",
+        "ticks": 100
+      },
+      "TestContraptions.rollerFilling": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2884,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/roller_filling",
+        "ticks": 100
+      },
+      "TestContraptions.rollerPavingAndClearing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7873,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/roller_paving_and_clearing",
+        "ticks": 200
+      },
+      "TestContraptions.vaultsProtectFuel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 787,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/contraptions/vaults_protect_fuel",
+        "ticks": 100
+      },
+      "TestFluids.hosePulleyTransfer": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 13805,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/hose_pulley_transfer",
+        "ticks": 400
+      },
+      "TestFluids.inWorldPumpingIn": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1096,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/in_world_pumping_in",
+        "ticks": 100
+      },
+      "TestFluids.inWorldPumpingOut": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1098,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/in_world_pumping_out",
+        "ticks": 100
+      },
+      "TestFluids.largeWaterwheel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2536,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/large_waterwheel",
+        "ticks": 200
+      },
+      "TestFluids.openPipes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 651,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/open_pipes",
+        "ticks": 100
+      },
+      "TestFluids.smallWaterwheel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1051,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/small_waterwheel",
+        "ticks": 200
+      },
+      "TestFluids.smartObserverPipes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 1607,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/smart_observer_pipes",
+        "ticks": 100
+      },
+      "TestFluids.spouting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6220,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/spouting",
+        "ticks": 200
+      },
+      "TestFluids.steamEngine": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 590,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/steam_engine",
+        "ticks": 100
+      },
+      "TestFluids.threePipeCombine": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 11717,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/3_pipe_combine",
+        "ticks": 400
+      },
+      "TestFluids.threePipeSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5712,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/3_pipe_split",
+        "ticks": 200
+      },
+      "TestFluids.thresholdSwitch": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 16302,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/threshold_switch",
+        "ticks": 400
+      },
+      "TestFluids.waterwheelMaterials": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5799,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/fluids/waterwheel_materials",
+        "ticks": 300
+      },
+      "TestItems.andesiteTunnelSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 867,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/andesite_tunnel_split",
+        "ticks": 100
+      },
+      "TestItems.armMultiOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2396,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/arm_multi_output",
+        "ticks": 200
+      },
+      "TestItems.armPurgatory": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3685,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/arm_purgatory",
+        "ticks": 200
+      },
+      "TestItems.attributeFilters": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2962,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/attribute_filters",
+        "ticks": 200
+      },
+      "TestItems.beltCoaster": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5000,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/belt_coaster",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelFiltering": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3624,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_filtering",
+        "ticks": 100
+      },
+      "TestItems.brassTunnelPreferNearest": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4469,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_prefer_nearest",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelRoundRobin": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 5067,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_round_robin",
+        "ticks": 200
+      },
+      "TestItems.brassTunnelSplit": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2202,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_split",
+        "ticks": 100
+      },
+      "TestItems.brassTunnelSyncInput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7609,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/brass_tunnel_sync_input",
+        "ticks": 200
+      },
+      "TestItems.depotComparatorOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 0,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/depot_comparator_output",
+        "ticks": 100
+      },
+      "TestItems.depotDisplay": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4175,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/depot_display",
+        "ticks": 200
+      },
+      "TestItems.fanProcessing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8073,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/fan_processing",
+        "ticks": 200
+      },
+      "TestItems.smartObserverBeltAndFunnel": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8483,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_belt_and_funnel",
+        "ticks": 200
+      },
+      "TestItems.smartObserverChutes": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 529,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_chutes",
+        "ticks": 100
+      },
+      "TestItems.smartObserverCounting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_counting",
+        "ticks": 100
+      },
+      "TestItems.smartObserverFilteredStorage": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 360,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_filtered_storage",
+        "ticks": 100
+      },
+      "TestItems.smartObserverStorage": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 359,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/smart_observer_storage",
+        "ticks": 100
+      },
+      "TestItems.storages": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8463,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/storages",
+        "ticks": 200
+      },
+      "TestItems.thresholdSwitch": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 54,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/threshold_switch",
+        "ticks": 100
+      },
+      "TestItems.vaultComparatorOutput": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2819,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/items/vault_comparator_output",
+        "ticks": 100
+      },
+      "TestMisc.netheriteBacktank": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8456,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/netherite_backtank",
+        "ticks": 200
+      },
+      "TestMisc.schematicannon": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 11055,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/schematicannon",
+        "ticks": 300
+      },
+      "TestMisc.shearing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 8,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/shearing",
+        "ticks": 100
+      },
+      "TestMisc.smartObserverBlocks": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 197,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/smart_observer_blocks",
+        "ticks": 100
+      },
+      "TestMisc.thresholdSwitchPulley": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2744,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/misc/threshold_switch_pulley",
+        "ticks": 100
+      },
+      "TestProcessing.brassMixing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9248,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/brass_mixing",
+        "ticks": 200
+      },
+      "TestProcessing.brassMixing2": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 12345,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/brass_mixing_2",
+        "ticks": 400
+      },
+      "TestProcessing.crushingWheelCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7130,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/crushing_wheel_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.potionBrewing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 19622,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/potion_brewing",
+        "ticks": 600
+      },
+      "TestProcessing.precisionMechanismCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 6216,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/precision_mechanism_crafting",
+        "ticks": 400
+      },
+      "TestProcessing.sandWashing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9411,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/sand_washing",
+        "ticks": 200
+      },
+      "TestProcessing.spoutCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 4611,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/spout_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.stoneCobbleSandCrushing": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 7567,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/stone_cobble_sand_crushing",
+        "ticks": 200
+      },
+      "TestProcessing.trackCrafting": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 9386,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/track_crafting",
+        "ticks": 200
+      },
+      "TestProcessing.waterFillingBottle": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 2781,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/water_filling_bottle",
+        "ticks": 100
+      },
+      "TestProcessing.wheatMilling": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3929,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/processing/wheat_milling",
+        "ticks": 100
+      },
+      "TestRegressions.issue9615_efficientDeployers": {
+        "attempts": 1,
+        "manual": false,
+        "reports": [
+          {
+            "duration_ms": 3725,
+            "reason": "",
+            "result": "PASS"
+          }
+        ],
+        "required": true,
+        "template": "create:gametest/regressions/issue9615_efficient_deployers",
+        "ticks": 200
+      }
+    },
+    "status-0": {
+      "ping_ms": 4.699,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 51,
+    "digest": "034207223e20619f9f11758e70af0e2874689870a7cba930aa00316b53bfd8a2",
+    "discoveryMs": 3238,
+    "errors": [],
+    "order": [
+      "ae2",
+      "alternate-current",
+      "atmosphere",
+      "charcoalblock",
+      "clumps",
+      "computercraft",
+      "craftableslimeballs",
+      "create_jetpack",
+      "create_new_age",
+      "createaddition",
+      "csaddle",
+      "embedded-1238f179da55360725ec",
+      "embedded-1aa52c3e992d8ee4d1b9",
+      "embedded-389b0dd9b4b952db889c",
+      "embedded-446936d38f43d4ef9e35",
+      "embedded-50437e4a4f83b2723e46",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-6fce867d4c24c92a8b64",
+      "embedded-7c9e8bda3cafa85b6569",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "embedded-bd8250210584cb659847",
+      "embedded-d1d75aa01dffbb4d1c52",
+      "embedded-db2eb98f585a408970ce",
+      "embedded-eb83cbc07ee68fcd5f22",
+      "embedded-ec9092a6945e66b04afa",
+      "esl",
+      "farmersdelight",
+      "flightlib",
+      "flywheel",
+      "guideme",
+      "kotlinforforge",
+      "leather_craft",
+      "mechanicals",
+      "mekanism",
+      "no_enderman_grief",
+      "nocreeperexplosions",
+      "nofarmgriefing",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_gametests",
+      "refinedstorage",
+      "sablecompanion",
+      "sliceanddice",
+      "tinycoal"
+    ],
+    "sha256": "f4f03c07da96edd56f1c1266179bbcc050f8ed2cbacfe1b1a7075425403d54a5",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "create_suite.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "42001d4b960e74703440b05dbd5bdc11393ee916d08686115f755073354c67a0",
+      "ready_s": 48.688
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "调用原包的 GameTest 注册方法，核对 64 个测试及结构、实际判定、退出和本机状态。",
+  "source_trial_sha256": "aa0e74caf46fadda6a619daecc573cc2eb117120334ea6e8ce563bf631baee7e",
+  "status": "passed",
+  "target": "1.21.1"
+}

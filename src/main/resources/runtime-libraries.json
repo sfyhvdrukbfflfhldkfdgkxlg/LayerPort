@@ -1,0 +1,14 @@
+{
+  "com.electronwill.night-config:core:3.8.2": {
+    "file": "core-3.8.2.jar",
+    "sha256": "389d9b25bbaa794dd31c8c3e6e00f1a229d638333521b8ac0b4ec5a28a4e9bf3",
+    "size": 380967,
+    "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/core/3.8.2/core-3.8.2.jar"
+  },
+  "com.electronwill.night-config:toml:3.8.2": {
+    "file": "toml-3.8.2.jar",
+    "sha256": "7e9aa218d9ed156fb6c621a4a3c66bef3a7ec351757527590aa994d019bb36fd",
+    "size": 39516,
+    "url": "https://repo.maven.apache.org/maven2/com/electronwill/night-config/toml/3.8.2/toml-3.8.2.jar"
+  }
+}

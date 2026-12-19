@@ -1,0 +1,114 @@
+{
+  "id": "towns-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-26.3-3.1.13",
+      "detected_id": "cristellib",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "3.1.13",
+      "key": "crl26",
+      "name": "cristellib-neoforge-26.3-3.1.13.jar",
+      "project": "Cristel Lib",
+      "release": "v197aEhs",
+      "role": "original",
+      "sha256": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031"
+    },
+    {
+      "catalog_games": [
+        "26.3",
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "1.13.13",
+      "detected_id": "t_and_t",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.3,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.13.13",
+      "key": "tt26",
+      "name": "t_and_t-fabric-neoforge-1.13.13.jar",
+      "project": "Towns and Towers",
+      "release": "vHZIKy6e",
+      "role": "original",
+      "sha256": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+    }
+  ],
+  "java": 25,
+  "limitations": "26.4 独立核心的模组发现与资源查询 API 不完整。",
+  "loader_sha256": "fa9185b8653db17c3b8e3a46fe6c1fd6ea010ac14079d99f5df72f9beee47ed2",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 45,
+      "markers": {},
+      "sha256": "3677c8af963eb9b52a5b827c50c720210e19c7392b7c674378014bd85655982a",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 617 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=3 active=3 scan=224 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 3,
+    "digest": "e18c50fb790f39b8bd62e162afea88c9e7a2444fdba9ab60f7a18abae4d9f236",
+    "discoveryMs": 224,
+    "errors": [
+      "cristellib 缺成员 io/layerport/Loading.getAllScanData()Ljava/util/List; ← de/cristelknight/cristellib/extraapiutil/APIFinder.scanForAPIs",
+      "cristellib 缺成员 io/layerport/Loading.getCurrent()Lio/layerport/Loading; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.getModIds",
+      "cristellib 静态属性不符 io/layerport/Loading.getLoadingModList()Lio/layerport/Loading; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.getModIds",
+      "cristellib 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.compare",
+      "cristellib 缺成员 io/layerport/Bridge$Container.getModInfo()Lnet/neoforged/neoforgespi/language/IModInfo; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.compare",
+      "cristellib 缺成员 io/layerport/Loading.getCurrent()Lio/layerport/Loading; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.getPreLoadedModInfo",
+      "cristellib 静态属性不符 io/layerport/Loading.getLoadingModList()Lio/layerport/Loading; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.getPreLoadedModInfo",
+      "cristellib 缺成员 io/layerport/Loading$Info.getVersion()Lorg/apache/maven/artifact/versioning/ArtifactVersion; ← de/cristelknight/cristellib/platform/NeoForgeModLoadingUtil.getPreLoadedModVersion",
+      "cristellib 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← de/cristelknight/cristellib/platform/NeoForgePlatformHelper.getModDisplayName",
+      "cristellib 缺成员 io/layerport/Loading.getCurrent()Lio/layerport/Loading; ← de/cristelknight/cristellib/platform/NeoForgePlatformHelper.isDevelopmentEnvironment",
+      "cristellib 静态属性不符 io/layerport/Loading.isProduction()Z ← de/cristelknight/cristellib/platform/NeoForgePlatformHelper.isDevelopmentEnvironment",
+      "cristellib 缺成员 io/layerport/Loading$Info.getOwningFile()Lnet/neoforged/fml/loading/moddiscovery/ModFileInfo; ← de/cristelknight/cristellib/platform/NeoForgePlatformHelper.getModFile"
+    ],
+    "order": [
+      "cristellib",
+      "embedded-7a71dd9c4ac20cea37ce",
+      "t_and_t"
+    ],
+    "sha256": "d38785bd8253e2fac570fd519f4e27c78728aebf00633fd5746b59260ce741b6",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "terrain_versions.town",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   t_and_t 1.13.13 NEOFORGE 26.4 [] t_and_t-fabric-neoforge-1.13.13.jar\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:190)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:1",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "在相同种子定位自然村庄，按原始模板核对建筑，读回两次启动的布局。",
+  "source_trial_sha256": "835416910fa888655f8af8869a49f4e0382d1dbe6a4bb9cba24688701e766f44",
+  "status": "failed",
+  "target": "26.4"
+}

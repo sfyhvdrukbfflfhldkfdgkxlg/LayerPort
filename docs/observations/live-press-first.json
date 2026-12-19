@@ -1,0 +1,163 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=0500b0cb5130ba58147af545b78240c923937c16ea666e34b096df7a076e46c6",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-39 y=67 z=60",
+    "FRAME running tick=26 854x480 colors=4096 delta=102480 sha256=7bbca30a352c854c0ef64c772b67aa5abefa0416a5cc9a23fb5bb0fdf0ebf478",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=33 854x480 colors=4096 delta=102092 sha256=b42423e33a4b7a921e1781197a616f5c4ab134a152061d52b8b702d0794cdda7",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=42 854x480 colors=3256 delta=95786 sha256=eeaf58d47c6ff87be67912285d267b730af9e3f6ed143f8db9f4eaffe0bc1bab",
+    "FRAME sheet tick=60 854x480 colors=4096 delta=76837 sha256=9a81d267a852349c123ce08decd15db247006c262df75560669a1aa151bae17f",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=84 854x480 colors=618 delta=87096 sha256=a6f329fcc23bc385fe9da41c7150f45697245719ce6f9a1b11d866c8cb68f18f",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "FRAME restored tick=107 854x480 colors=4096 delta=102480 sha256=e6c9d39bf2f374f7cebc5c15197dd095d7888b6a433faf0d757f939f90b0041b",
+    "RESULT rpm=128 frames=107 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "live-press-first",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "1189f67dd4f5d1ac3c188edbb591b0723d0a323c3e9dacdbd8c10285628c2fdf"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "由测试模组放置输入，未操作外部账户和多人服务器。七帧仅保留统计和散列。两端加工和存档正确，显卡调试通道出现 GL_INVALID_OPERATION。初始测试未计入 INFO 级别的 GL 错误，二次核对标为需复核。",
+  "loader_sha256": "3631a7ac141c14679ccffebadbf88349e13538b22578a0ec0c2e46dffd0f4bea",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 537,
+      "markers": {},
+      "sha256": "d3e8298635b309889396c31a657dbf4ebad9300389f0aded06a1ee7dec9c3e33",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 229 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=5 active=5 scan=664 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=5 active=5 scan=664 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 5791 ms",
+        "[LayerPort] mixin audit applications=100 unvisited=0",
+        "[LayerPort] exit after 87267 ms, inspected=9620 modified=714 transform=3530.05 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:15:47] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[21:15:48] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[21:15:48] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[21:16:18] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 212,
+      "gl_callers": [],
+      "gl_errors": 214,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "5f4249762c6be823ca950f6c29692e5de786248667a12cb06f5cb12474419cf0",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 187
+    },
+    "machine": {
+      "depot": [
+        -39,
+        67,
+        60
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "6960eb4adf96047dbcb46a54daf8f8d86177732f56ca4645755a1cd499bf5c74",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "a48ec51a8930b058b233419e9b2e3c0abe04ab0e288e339680b2649448ade298",
+    "discoveryMs": 664,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "8a309d3eda41289a4e7868c6b82a11b50d17bdf1539448d12b1a3850bcf6d640",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "raw_status": "verified-live",
+  "runtime": "layerport121",
+  "scope": "新建单人试玩世界，内置服务端在空气中放置机械动力装置并投入一个铁锭。核对客户端复制的物品、压头运动、Flywheel、断轴停转、恢复、退出与落盘区块。",
+  "source_trial_sha256": "3cdd7642d9a2d5379724ee2023dd21535235a37da7d1e58ed19674a2080babf7",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

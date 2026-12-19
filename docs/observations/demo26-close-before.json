@@ -1,0 +1,98 @@
+{
+  "errors": [
+    "[02:39:37] [Download-2/ERROR]: Failed to fetch user properties",
+    "[02:39:38] [Download-2/ERROR]: Failed to fetch Realms feature flags",
+    "[02:39:45] [Download-2/ERROR]: Couldn't connect to realms",
+    "[02:40:16] [Render thread/ERROR]: Reported exception thrown!"
+  ],
+  "events": [
+    "WINDOW hidden",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "BACKEND com.mojang.renderpearl.frontend.FrontendGpuDevice",
+    "FRAME title 854x480 colors=4096 sha256=72d271c45c6208192f41b1c0f4633b0c0abc9adbcbd43fd900910e79f7891055",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "SCREEN net.minecraft.client.gui.components.PopupScreen",
+    "BUTTON translation{key='demo.help.buy', args=[]}",
+    "BUTTON translation{key='demo.help.later', args=[]}",
+    "CLICK demo.help.later",
+    "SCREEN world",
+    "FRAME world 854x480 colors=4096 sha256=294d76cb482df08b518b7653ccc3e0354eb76748fc0c4720415d1401419959a7",
+    "FRAME later 854x480 colors=4096 sha256=f602dfbfab08c20d079212969187bf833cf33dabf07b123d747fc36e1068a316",
+    "WORLD start=32 end=134 player=-40,73,68"
+  ],
+  "exit": 4294967295,
+  "id": "demo26-close-before",
+  "inputs": [
+    {
+      "key": "_explore",
+      "name": "layerport-explore-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "bc5818e5af40377147ec23816d2c629e50a5d290395d94c5a348e61dfc1c4641"
+    }
+  ],
+  "java": 25,
+  "kind": "demo26",
+  "limitations": "测试器在帧循环中提前释放了资源，下一帧出现图集异常。",
+  "loader_sha256": "6e29caa8b423b9e2c13b7bb88483cdd7f5f19bbd2aab62b98489d3e01eaf5bde",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.UnsatisfiedLinkError: Failed to locate library: vulkan-1.dll",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=ErrorResponse[path=/player/attributes, error=null, errorMessage=null, details=null]]",
+        "java.util.concurrent.CompletionException: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]",
+        "Caused by: MinecraftClientHttpException[type=HTTP_ERROR, status=401, response=null]",
+        "Caused by: java.lang.IllegalArgumentException: Invalid atlas id: minecraft:gui",
+        "java.lang.IllegalArgumentException: Invalid atlas id: minecraft:gui"
+      ],
+      "error_samples": [
+        "[02:39:37] [Download-2/ERROR]: Failed to fetch user properties",
+        "[02:39:38] [Download-2/ERROR]: Failed to fetch Realms feature flags",
+        "[02:39:45] [Download-2/ERROR]: Couldn't connect to realms",
+        "[02:40:16] [Render thread/ERROR]: Reported exception thrown!"
+      ],
+      "errors": 4,
+      "lines": 537,
+      "markers": {},
+      "sha256": "da9ba487726fd263b4dc5646c10c727454941c163eba0f071632093bc0526d54",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.client.main.Main, 66 classpath entries, 253 ms",
+        "[LayerPort] metadata-resolved 26.4/client archives=1 active=1 scan=57 ms report=<local-path>",
+        "[LayerPort] linked 26.4/client archives=1 active=1 scan=57 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 1520 ms",
+        "[LayerPort] exit after 53654 ms, inspected=8284 modified=11 transform=305.09 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:39:26] [main/WARN]: Failed to load Vulkan loader",
+        "[02:39:29] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:39:39] [Signaling/WARN]: Signaling authentication rejected; reconnect disabled for this service",
+        "[02:39:42] [Render thread/WARN]: Unable to play unknown or empty soundEvent: minecraft:music.menu"
+      ],
+      "warnings": 5
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "638df8f8d04cc95a93ecf7fc900fa8c9bb18af3a8d9c9be14bb33cf191de32f9",
+    "discoveryMs": 57,
+    "errors": [],
+    "order": [
+      "layerport_explore"
+    ],
+    "sha256": "621e16962191c076f44fb41a094702584fd411bbb62c3f0c0546ad1302a683e7",
+    "side": "client",
+    "status": "linked"
+  },
+  "reason": "('Client returned', 4294967295, ['[02:39:37] [Download-2/ERROR]: Failed to fetch user properties', '[02:39:38] [Download-2/ERROR]: Failed to fetch Realms feature flags'])",
+  "runtime": "layerport",
+  "scope": "26.4 试玩，点击、世界渲染、正常退出检查。",
+  "source_trial_sha256": "5854797e6c6b73c4e92bc9f4d1a4c5494e81f84a5fd78624ff4ee50250d235a0",
+  "status": "failed",
+  "target": "26.4",
+  "verified": false
+}

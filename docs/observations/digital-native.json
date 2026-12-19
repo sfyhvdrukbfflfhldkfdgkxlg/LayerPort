@@ -1,0 +1,201 @@
+{
+  "id": "digital-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    }
+  ],
+  "java": 21,
+  "limitations": "通过命令搭建装置和配置过滤器，程序仅使用游戏电脑的库存与红石 API。未操作图形终端或 RS 网络界面。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 119,
+      "markers": {
+        "LP_CC_EMPTY": 1,
+        "LP_CC_PROCESSED": 1,
+        "LP_CC_RAW": 1,
+        "LP_CC_SHEET": 1,
+        "LP_CC_WAITING": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_RS_NO_OVERFLOW": 1,
+        "LP_RS_REMOVED": 1,
+        "LP_RS_UNPOWERED": 1
+      },
+      "sha256": "29dbe4a18d536b6f4ae3a0d2ac571897b892a41a12d0a3993c7cae90ad8698a0",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:26:44.521] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:26:45.375] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[08:27:07] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[08:27:07] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 97,
+      "markers": {
+        "LP_CC_EMPTY": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_RS_NO_OVERFLOW": 1,
+        "LP_RS_REMOVED": 1,
+        "LP_RS_SHEET_DELIVERED": 1,
+        "LP_RS_WRONG_FILTER": 1
+      },
+      "sha256": "d393217cf4d1ddd7cb7ae6df4809b376e999f3f9003d4a653dcf87f06adb2839",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:27:28.984] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[08:27:29.621] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[08:27:52] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[08:27:52] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    }
+  },
+  "observations": {
+    "digital-0": {
+      "events": [
+        "online 317 create:depot",
+        "empty",
+        "minecraft:iron_ingot 1",
+        "create:iron_sheet 1",
+        "empty"
+      ],
+      "exported": 0,
+      "id": "00a9bd83-1a59-4220-b867-6594ecc88a09",
+      "storage_sha256": "940112bc4d494f69244885be8092bf57318d05ab4973714e86faaafdd1672d6d",
+      "stored": 1
+    },
+    "digital-1": {
+      "events": [
+        "online 317 create:depot",
+        "empty",
+        "minecraft:iron_ingot 1",
+        "create:iron_sheet 1",
+        "empty",
+        "online 317 create:depot",
+        "empty"
+      ],
+      "exported": 1,
+      "id": "00a9bd83-1a59-4220-b867-6594ecc88a09",
+      "storage_sha256": "38810852ccea74e4d0ac1239ce278057a3dfcc2704e8bc80c8c60297f2b275c8",
+      "stored": 0
+    },
+    "status-0": {
+      "ping_ms": 1.364,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.352,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "block_entities": 9,
+      "data_version": 3955,
+      "export": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      },
+      "last_update": 721,
+      "level_sha256": "85fa7fabfb6e97297fdb3507a2a751ad98e2204a3aabd1d77e72c63ecec3af2d",
+      "region_sha256": "f58788ec7f96f477a84a496d61198c274a6fa6aa682c40b5385ce9a48b5200d2",
+      "rs": {
+        "id": "00a9bd83-1a59-4220-b867-6594ecc88a09",
+        "storage_sha256": "38810852ccea74e4d0ac1239ce278057a3dfcc2704e8bc80c8c60297f2b275c8",
+        "stored": 0
+      }
+    }
+  },
+  "probe": "digital.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7a234d3a7b53a20c54bfc817a190618989213c64c87623ec3f82089e2e611844",
+      "metrics": {
+        "cpu_s": 77.641,
+        "peak_rss_mib": 870.8,
+        "rss_mib": 870.0
+      },
+      "ready_s": 35.985,
+      "total_s": 43.656
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "85fa7fabfb6e97297fdb3507a2a751ad98e2204a3aabd1d77e72c63ecec3af2d",
+      "metrics": {
+        "cpu_s": 73.812,
+        "peak_rss_mib": 903.1,
+        "rss_mib": 903.1
+      },
+      "ready_s": 36.688,
+      "total_s": 40.469
+    }
+  ],
+  "runtime": "neo",
+  "scope": "CC:Tweaked 的 Lua 程序读出置物台铁锭和冲压后的铁板，检查红石灯反馈。RS 断电对照、输入、存储、按存储块 UUID 解析磁盘、重启、过滤导出至箱子。",
+  "source_trial_sha256": "b4b21458dc306ce09f99c5f166e6943c96ad341c805a1580aec17409431e353e",
+  "status": "passed",
+  "target": "1.21.1"
+}

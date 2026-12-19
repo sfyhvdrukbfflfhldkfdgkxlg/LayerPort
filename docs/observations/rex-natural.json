@@ -1,0 +1,186 @@
+{
+  "id": "rex-natural",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    }
+  ],
+  "java": 21,
+  "limitations": "仅验证固定种子的自然生成样本。",
+  "loader_sha256": "0e36f75890da89cbe2f57000d74a59b0d1257ced55a98ea69b9b75acdc23c745",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 99,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "0ba2f9b9fc0834948b5d4442e08feeed7a8a03ed4813148378176a21e6c3f95d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 418 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=53 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=53 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2674 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 43467 ms, inspected=4808 modified=250 transform=900.95 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 78,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "3a47233c6763c92a7383cafac17428537587d5be017c6dd4a79d40621a289ad8",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 420 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=57 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=57 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2661 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 30616 ms, inspected=4718 modified=246 transform=837.34 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      }
+    },
+    "locations-1": {
+      "additionalstructures": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "additionalstructures:landmarks",
+        "starts": {
+          "additionalstructures:landmarks": {
+            "bounds": [
+              9,
+              69,
+              49,
+              11,
+              70,
+              51
+            ],
+            "first": "additionalstructures:bush2",
+            "layout_sha256": "3dfe7b2432a75b6abc050857a8250da79d54efaf7e051181d73882f161b8e13d",
+            "pieces": 1
+          }
+        },
+        "status": "minecraft:full",
+        "x": 0,
+        "y": null,
+        "z": 48
+      }
+    },
+    "status-0": {
+      "ping_ms": 0.821,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 2.039,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "a521ea6aed2d42df18064e3b74b9394125b99e7f5b4614d078576d7860b90e33",
+    "discoveryMs": 57,
+    "errors": [],
+    "order": [
+      "additionalstructures"
+    ],
+    "sha256": "5425a3b68a9c8ef3cb2ab205cf9f3baa77678930407a9f01c6d4dd5d5fd58f03",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "terrain_versions.legacy",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "757b1b961505d2e46cffb8aa4e487b925f90611c473a2965d1c5d8fbe647f145",
+      "ready_s": 42.265,
+      "total_s": 44.125
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7d599d3fbc69da78c34ac85f4ac71e600b7cd4b330e2f4e19128a453ba1af357",
+      "ready_s": 30.157,
+      "total_s": 31.266
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "1.12.2 原包的世界生成分支、旧模板转换与重启检查。",
+  "source_trial_sha256": "edbfdb58538eb15d1a5e6c53d0906e929324ec4557b8829713c88952e00b2b83",
+  "status": "passed",
+  "target": "1.21.1"
+}

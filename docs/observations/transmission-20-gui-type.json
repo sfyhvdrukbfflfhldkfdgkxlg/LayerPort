@@ -1,0 +1,170 @@
+{
+  "errors": [
+    "[12:56:52] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Receiver class com.forsteri.createendertransmission.transmitUtil.ConfigureTransmitterPacket does not define or inherit an implementation of the resolved method 'abstract net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type type()' of interface net.minecraft.network.protocol.common.",
+    "[12:56:52] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+    "[12:56:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 7e0d7260-3854-4b18-8c53-c3da9eaaf3b6",
+    "[12:56:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID a7e5b46c-9e64-41ff-a3c9-279a0cafff42"
+  ],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=ac054c0f5e295a4f1a57d94179b97cabffb1ce336408d14e94dd5380e242ce7c",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-55 y=65 z=58",
+    "FRAME running tick=26 854x480 colors=4096 delta=102480 sha256=bef508d61cbfaf798e77bb3a4a9c690b01ee2181e46fe7a1584fa38ee8c3e28a",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=35 854x480 colors=4096 delta=98222 sha256=6142b5b44d9e6afd651cfd1d904640a2eeaa9437f67e280029c4d596d7e95423",
+    "FRAME stroke tick=42 854x480 colors=4096 delta=100523 sha256=ed31c4ae3472c7797f9f821f3ffcb646452b28c8d00e1139da67b5e676d7b7c6",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME sheet tick=62 854x480 colors=4096 delta=74069 sha256=83daf13b897f767ef4e53ad26ce66dbc073969038d233829a44e909de177ac8e",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=79 854x480 colors=4096 delta=72439 sha256=cd3ccad7b66a92df92486b66b70059b19a4415b1c8c9fd2010df489120c76a9a",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "FRAME restored tick=101 854x480 colors=4096 delta=59512 sha256=2cc6e6ddf084ceccec9487fcdea5baa8140d6fab9062058e46201377a2f2c64b",
+    "RESULT rpm=128 frames=101 peak=1.000 visuals=5",
+    "TX_PLACED x=-53 y=66 z=62",
+    "TX_USE hand=main phase=0",
+    "TX_SCREEN channel=0 colors=2048 sha256=ab7380fb7db8acb2e07501be2aed6f844fa353983ceacdeaafe7a23aed910470"
+  ],
+  "exit": 4294967295,
+  "id": "transmission-20-gui-type",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "c3b0456c356c916203784f41d6f54d91240f71a59d8790c95fa15b6a74f222b5"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "打开原界面后，在点击确认时新旧网络载荷类型接口冲突，抛出 AbstractMethodError。",
+  "loader_sha256": "71d412388e7a7fbb7926f97918370a73527479b87d410b7ec0d6ad458d16f7e8",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.AbstractMethodError: Receiver class com.forsteri.createendertransmission.transmitUtil.ConfigureTransmitterPacket does not define or inherit an implementation of the resolved method 'abstract net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type type()' of interface net.minecraft.network.protocol.common.custom.CustomPacketPayload.",
+        "java.lang.AbstractMethodError: Receiver class com.forsteri.createendertransmission.transmitUtil.ConfigureTransmitterPacket does not define or inherit an implementation of the resolved method 'abstract net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type type()' of interface net.minecraft.network.protocol.common.custom.CustomPacketPayload.",
+        "java.lang.AbstractMethodError: Receiver class com.forsteri.createendertransmission.transmitUtil.ConfigureTransmitterPacket does not define or inherit an implementation of the resolved method 'abstract net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type type()' of interface net.minecraft.network.protocol.common.custom.CustomPacketPayload."
+      ],
+      "error_samples": [
+        "[12:56:52] [Render thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Receiver class com.forsteri.createendertransmission.transmitUtil.ConfigureTransmitterPacket does not define or inherit an implementation of the resolved method 'abstract net.minecraft.network.protocol.common.custom.CustomPacketPayload$Type type()' of interface net.minecraft.network.protocol.common.",
+        "[12:56:52] [Render thread/ERROR] [minecraft/Minecraft]: Unreported exception thrown!",
+        "[12:56:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 7e0d7260-3854-4b18-8c53-c3da9eaaf3b6",
+        "[12:56:56] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID a7e5b46c-9e64-41ff-a3c9-279a0cafff42"
+      ],
+      "errors": 4,
+      "lines": 611,
+      "markers": {},
+      "sha256": "59b0fc8b63f57061b92cd5db137cd70d60709ab1607bc10daaf12cabfc7e8dfc",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 184 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=566 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=566 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 6094 ms",
+        "[LayerPort] exit after 79900 ms, inspected=9664 modified=719 transform=2981.53 ms",
+        "[LayerPort] mixin audit applications=103 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:55:42] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:55:42] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:55:42] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[12:56:06] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play"
+      ],
+      "warnings": 6
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 6,
+    "digest": "abb35d25f56ef366c8823af931c27c485e127fc0a0037e52786888634123c81e",
+    "discoveryMs": 566,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "b0fbe12c03da84e5708dedc5ce5dfc1fb5afadd3d5c14ff7a11eae264fc586a6",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "本机试玩打开原版末影传输器界面，更改频道并点击确认，检查客户端同步、重新打开及存档。",
+  "shaders": false,
+  "source_trial_sha256": "a94382efec0555839baea9da241112331939ad83bbb5979727cb085474337291",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

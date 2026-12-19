@@ -1,0 +1,260 @@
+{
+  "26.4": {
+    "java": 25,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/faa9deba72f57f642c728de085bfbc83f7cbf159/26.4.json",
+    "released": "2026-12-08T09:55:40+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar",
+        "sha256": "1b7108022d738aa558ae4834cc361f9fc0082f63b9d4962f21b191866e62465d",
+        "size": 64185881
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/4c2bf9e253762186ec9d85a4583ace96caa2a82e/client.jar",
+        "sha256": "14299f656b8cd21c26192296a43617c345479f7223e7e58b5383c90e3c459bb3",
+        "size": 42626456
+      }
+    }
+  },
+  "1.21.1": {
+    "java": 21,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/0614beae96a61922fc396c3f51a5f9b46895ba6c/1.21.1.json",
+    "released": "2024-08-08T12:24:45+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/59353fb40c36d304f2035d51e7d6e6baa98dc05c/server.jar",
+        "sha256": "e3bc55693e93cda0188f2e60aea28113fc647c5e85a15fa3d1b347349231b4bb",
+        "size": 51627615
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar",
+        "sha256": "499f6897d1837516680f3114072d8106e11c9adcd933fe5cf051b551089b0c99",
+        "size": 26836906
+      },
+      "client_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/2244b6f072256667bcd9a73df124d6c58de77992/client.txt",
+        "sha256": "140c47931cccc8fc9e4c22d7603e2d714d1a953a146f51ea7397d95c955536ec",
+        "size": 9598610
+      },
+      "server_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/03f8985492bda0afc0898465341eb0acef35f570/server.txt",
+        "sha256": "9d0b04bead421c8229aff14b534432bbc927bea642e7c8593d1276b8df8ba53f",
+        "size": 7456063
+      },
+      "intermediary.jar": {
+        "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.1/intermediary-1.21.1-v2.jar",
+        "sha256": "e8bd6a4c39e235ee2dc73063558610775c72a2572fa0c6b32915b149074012a6",
+        "size": 582921
+      }
+    }
+  },
+  "1.20.1": {
+    "java": 17,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/c91cc6917f624154c5984cfb19bf40bb84c43dcc/1.20.1.json",
+    "released": "2023-06-12T13:25:51+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/84194a2f286ef7c14ed7ce0090dba59902951553/server.jar",
+        "sha256": "3af73a9dc5a102e38147946360dd27d4d70bae7055bf91cf2151cd5d121b79e0",
+        "size": 47791053
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/0c3ec587af28e5a785c0b4a7b8a30f9a8f78f838/client.jar",
+        "sha256": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f",
+        "size": 23028853
+      },
+      "client_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/6c48521eed01fe2e8ecdadbd5ae348415f3c47da/client.txt",
+        "sha256": "67bfc33ef0c7103f002d6ac134f8eddd3d67e2ce45d266e83816d1a2e2c9b01d",
+        "size": 8001795
+      },
+      "server_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/0b4dba049482496c507b2387a73a913230ebbd76/server.txt",
+        "sha256": "dca153d20defb32cfac3f069c3bf77b3e13c30ae63847637479d3137e099bb72",
+        "size": 6154195
+      },
+      "intermediary.jar": {
+        "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1-v2.jar",
+        "sha256": "26b60a7dac40e19609cdf095f7124a79ea426d8a84344bc8883c7210f0294799",
+        "size": 508743
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.20.1/mcp_config-1.20.1.zip",
+        "sha256": "f46d1050d8bed9046886b90a0d2fb80b4c6b5120fc35d32e5d37498dbe0a6d2a",
+        "size": 1740711
+      }
+    }
+  },
+  "1.19.2": {
+    "java": 17,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/9ffd2bd611f007a11d9f1429f74b3d01bb8e84eb/1.19.2.json",
+    "released": "2022-08-05T11:57:05+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/f69c284232d7c7580bd89a5a4931c3581eae1378/server.jar",
+        "sha256": "b26727069ef5f61c704add9a378ac90e3d271fd7876c0bd3dcfbe9fd0bec4d96",
+        "size": 45609512
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/055b30d860ead928cba3849ba920c88b6950b654/client.jar",
+        "sha256": "e1ac65de9b471b6916cc457fdcff00c1bafac17027aa79100c4df893b3d956db",
+        "size": 21644740
+      },
+      "client_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/8e8c9be5dc27802caba47053d4fdea328f7f89bd/client.txt",
+        "sha256": "c5db94c44c1ce6c5d3bfce64152831090310c202f4abe4375adbb3454afcec76",
+        "size": 7236064
+      },
+      "server_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/ed5e6e8334ad67f5af0150beed0f3d156d74bd57/server.txt",
+        "sha256": "e3e93dac4d886924ff3b81ce5d210925b9e4112776fdef4d0e6d5fefb062a879",
+        "size": 5584686
+      },
+      "intermediary.jar": {
+        "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.19.2/intermediary-1.19.2-v2.jar",
+        "sha256": "0f5dc71d6d24ec0f573953d005a66b0b2e02a85cc0302231e95c5e1a681f2767",
+        "size": 467472
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.19.2/mcp_config-1.19.2.zip",
+        "sha256": "fd4cf084b96492de87499b49d1ae5896ef14a3f85b5462d2842d7b193fba9135",
+        "size": 1637294
+      }
+    }
+  },
+  "1.18.2": {
+    "java": 17,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/1a561f13f2d007d968f01636e726bbb5aabbf01f/1.18.2.json",
+    "released": "2022-02-28T10:42:45+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/c8f83c5655308435b3dcf03c06d9fe8740a77469/server.jar",
+        "sha256": "57be9d1e35aa91cfdfa246adb63a0ea11a946081e0464d08bc3d36651718a343",
+        "size": 46592587
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/2e9a3e3107cca00d6bc9c97bf7d149cae163ef21/client.jar",
+        "sha256": "1d09e3639644b6b2254499469d0765cc005a286d19f3fa595b0ed8fb07971ec7",
+        "size": 20259661
+      },
+      "client_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/a661c6a55a0600bd391bdbbd6827654c05b2109c/client.txt",
+        "sha256": "a2aa6ee1030bfef79e9b2e08e79de1637fdd7ecb5bf8891cf2e9a4b186042543",
+        "size": 6716693
+      },
+      "server_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/e562f588fea155d96291267465dc3323bfe1551b/server.txt",
+        "sha256": "2a674d9721824beb424337dab39a2ec3553babf0fa4c75fde66706c73c17539a",
+        "size": 5212964
+      },
+      "intermediary.jar": {
+        "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.18.2/intermediary-1.18.2-v2.jar",
+        "sha256": "fc9863bf2f3e93478b24f1c71c2ce316ebd9f768f408ab3a25cd575bf31340df",
+        "size": 432989
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.18.2/mcp_config-1.18.2.zip",
+        "sha256": "f60527297dd4e81e3da93dc95981e426a81d3b03457cf2f94af8281e2db5a8f2",
+        "size": 1513918
+      }
+    }
+  },
+  "1.16.5": {
+    "java": 8,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/fba9f7833e858a1257d810d21a3a9e3c967f9077/1.16.5.json",
+    "released": "2021-01-14T16:05:32+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/1b557e7b033b583cd9f66746b7a9ab1ec1673ced/server.jar",
+        "sha256": "58f329c7d2696526f948470aa6fd0b45545039b64cb75015e64c12194b373da6",
+        "size": 37962360
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/37fd3c903861eeff3bc24b71eed48f828b5269c8/client.jar",
+        "sha256": "00b5ebbc33e95ea88c1ab80601599c9827e9aa861d93ccc2cfcbbfd996e86263",
+        "size": 17547153
+      },
+      "client_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/374c6b789574afbdc901371207155661e0509e17/client.txt",
+        "sha256": "7931ed6d723eceb1d621d05a76e10ddf643bf468c6ecf1c4ecf377bd72cf8b8c",
+        "size": 5746047
+      },
+      "server_mappings.txt": {
+        "url": "https://piston-data.mojang.com/v1/objects/41285beda6d251d190f2bf33beadd4fee187df7a/server.txt",
+        "sha256": "b3732b0f031abce7083cac8e594427e70d2e19674b8de2c682630c39b64228a7",
+        "size": 4400926
+      },
+      "intermediary.jar": {
+        "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.16.5/intermediary-1.16.5-v2.jar",
+        "sha256": "d2e35bbd6aa35c2fe0880e064ea428cb7e2355010903ebad67e4048348bc25a0",
+        "size": 361026
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.16.5/mcp_config-1.16.5.zip",
+        "sha256": "80216a0f4ae79d81a5e11ceccaa97582a1f6a2cf079b7703b88a99a26547b342",
+        "size": 777652
+      },
+      "log4j.xml": {
+        "url": "https://launcher.mojang.com/v1/objects/02937d122c86ce73319ef9975b58896fc1b491d1/log4j2_112-116.xml",
+        "sha256": "29534615b561487bccd3f2ec859b172bc642096cef4f8606754ead7eca5050dd",
+        "size": 1131
+      }
+    }
+  },
+  "1.12.2": {
+    "java": 8,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/832d95b9f40699d4961394dcf6cf549e65f15dc5/1.12.2.json",
+    "released": "2017-09-18T08:39:46+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/886945bfb2b978778c3a0288fd7fab09d315b25f/server.jar",
+        "sha256": "fe1f9274e6dad9191bf6e6e8e36ee6ebc737f373603df0946aafcded0d53167e",
+        "size": 30222121
+      },
+      "client.jar": {
+        "url": "https://piston-data.mojang.com/v1/objects/0f275bc1547d01fa5f56ba34bdc87d981ee12daf/client.jar",
+        "sha256": "8ada07da5ee77dad3527bd7278fbd05ee1fc8a597813b216a871a2d7d64cc64f",
+        "size": 10180113
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp/1.12.2/mcp-1.12.2-srg.zip",
+        "sha256": "bea27218818448851594889bf7d984df614ffc698bbe41599dd6237d627e3782",
+        "size": 653744
+      },
+      "log4j.xml": {
+        "url": "https://launcher.mojang.com/v1/objects/02937d122c86ce73319ef9975b58896fc1b491d1/log4j2_112-116.xml",
+        "sha256": "29534615b561487bccd3f2ec859b172bc642096cef4f8606754ead7eca5050dd",
+        "size": 1131
+      }
+    },
+    "legacyArgs": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userType ${user_type} --versionType ${version_type}"
+  },
+  "1.7.10": {
+    "java": 8,
+    "manifest": "https://piston-meta.mojang.com/v1/packages/ed5d8789ed29872ea2ef1c348302b0c55e3f3468/1.7.10.json",
+    "released": "2014-05-14T17:29:23+00:00",
+    "files": {
+      "server.jar": {
+        "url": "https://launcher.mojang.com/v1/objects/952438ac4e01b4d115c5fc38f891710c4941df29/server.jar",
+        "sha256": "c70870f00c4024d829e154f7e5f4e885b02dd87991726a3308d81f513972f3fc",
+        "size": 9605030
+      },
+      "client.jar": {
+        "url": "https://launcher.mojang.com/v1/objects/e80d9b3bf5085002218d4be59e668bac718abbc6/client.jar",
+        "sha256": "a4fc2284657544e0f4bcc964f927c2fda3e3a205178ed1d5d58883aaf9780cce",
+        "size": 5256245
+      },
+      "mcp.zip": {
+        "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp/1.7.10/mcp-1.7.10-srg.zip",
+        "sha256": "d49df5c445dcf00ada532ab3b0e4283bf4b05ac13f210647658dfd3cec8b34c2",
+        "size": 292626
+      },
+      "log4j.xml": {
+        "url": "https://launcher.mojang.com/v1/objects/4bb89a97a66f350bc9f73b3ca8509632682aea2e/log4j2_17-111.xml",
+        "sha256": "c04eb15a3b6b0cc5642a439793c295172491a86da34c176403752fac61bafd72",
+        "size": 1219
+      }
+    },
+    "legacyArgs": "--username ${auth_player_name} --version ${version_name} --gameDir ${game_directory} --assetsDir ${assets_root} --assetIndex ${assets_index_name} --uuid ${auth_uuid} --accessToken ${auth_access_token} --userProperties ${user_properties} --userType ${user_type}"
+  }
+}

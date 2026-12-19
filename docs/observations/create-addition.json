@@ -1,0 +1,239 @@
+{
+  "id": "create-addition",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    }
+  ],
+  "java": 21,
+  "limitations": "使用 1.21.1 游戏 API。其他内容需单独验证。",
+  "loader_sha256": "d88ad57c3ca59f2d222421f68841e5f4a560f2f17436a1126ac59bcbcf29fc24",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 286,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "e138c84615fab4dd09278be78688cf0a43eb90037aeda5ea21c1be03b7e8c69e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 468 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=816 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] launch net.minecraft.server.Main in 4939 ms",
+        "[LayerPort] exit after 32746 ms, inspected=6567 modified=490 transform=2043.87 ms",
+        "[LayerPort] mixin audit applications=50 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:19:53] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:19:53] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[23:19:53] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[23:19:53] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 264,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "adbd9f851fa306fb64c1ac3400d91ad8b4a4aca84045cf675a985d70f547bf07",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 494 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=842 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] launch net.minecraft.server.Main in 4917 ms",
+        "[LayerPort] mixin audit applications=50 unvisited=0",
+        "[LayerPort] exit after 27816 ms, inspected=6530 modified=490 transform=1979.74 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[23:20:26] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[23:20:26] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "[23:20:26] [mixin/WARN] Error loading class: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity (java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity)",
+        "[23:20:26] [mixin/WARN] @Mixin target dev.simulated_team.simulated.content.blocks.docking_connector.DockingConnectorBlockEntity was not found createaddition.mixins.json:DockingConnectorBEMixin from mod (unknown)"
+      ],
+      "warnings": 9
+    }
+  },
+  "natural": false,
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 44100,
+      "initial_fe": 4140,
+      "paused_fe": 34740,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 34560,
+      "stress": 9216.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 59940,
+      "paused_fe": 51480,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 51300,
+      "stress": 9216.0
+    },
+    "status-0": {
+      "ping_ms": 4.684,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 3.498,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-1": {
+      "block_entities": 8,
+      "data_version": 3955,
+      "last_update": 522,
+      "level_sha256": "c7d007ed0fa7050ae1c7f945304403162b0f4f05406bbdb18798dd880f7bf155",
+      "press_rpm": 128.0,
+      "region_sha256": "eaf4c7b300fe08adab13f40ecccbcb32e62d018bba24a191e82009f62aef7fb3",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "1259e39bde855edd851190e3a5481ec1ceac0e40d45990c4709fcfa66435a575",
+    "discoveryMs": 842,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "91c5d4240ec0556a319288a18267c6300be8760da77a070121a7c32063dd07a5",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f71768d1d9d108493cb88d99c409dc3d1b25b481f47213c650ec7c8a89127f68",
+      "ready_s": 28.312,
+      "total_s": 33.406
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "c7d007ed0fa7050ae1c7f945304403162b0f4f05406bbdb18798dd880f7bf155",
+      "ready_s": 26.172,
+      "total_s": 28.485
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "置物台铁锭冲压、齿轮反转、机械网络应力、断轴停转和恢复、存盘重启、状态协议。加入动力附加的交流发电机和模块化蓄电池，检查断轴、恢复和电量持久化。",
+  "source_trial_sha256": "c3966922789deaf86168484f46d74187227bed86bec3f6c392782e9d42849509",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "foundry-natural",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 21,
+  "limitations": "旧式群系判定采用目标版标签适配。铸造厂原包有两个引用未定义装饰池的连接点。",
+  "loader_sha256": "ffa21eed070f2d93940d0db58cfa2c0ec53cb8aa1f89b6962cffc8dc5137694f",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        17502
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "59c618fb146537eb1398f842d0a0a6934e83abbf4b2a52aaf6ccabb82af0ac34",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 481 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=198 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=198 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3518 ms",
+        "[LayerPort] exit after 65678 ms, inspected=4878 modified=251 transform=1063.62 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:45:25] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[07:45:25] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[07:45:25] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[07:45:25] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears"
+      ],
+      "warnings": 5
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        4131
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 75,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "57119cf2e2c90de59c8bbdafc0836735fff137023a0ef0e04e528d509a9f6ca5",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 465 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=188 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=188 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3415 ms",
+        "[LayerPort] exit after 38534 ms, inspected=4782 modified=248 transform=1117.68 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[07:46:23] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 4131ms or 82 ticks behind"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "locations-1": {
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "status-0": {
+      "ping_ms": 0.898,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 3.819,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "b3870ebd2ccda8218cb22fc61a84d09d3aca1b819fe37b48a7741c47e07260c6",
+    "discoveryMs": 188,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "9caa6316ac98f2729201d231fc4b437fd557095f50fb04ea969150276c008159",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "terrain_versions.dungeons",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8aacd82e2a39aff1450a6c1eec5a395cacc5fad3443267e3bc0cd6480c457f03",
+      "ready_s": 42.609,
+      "total_s": 66.359
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "449f9c5838fe4cf2a1c2bd00f5c704707db71c36b717f02a1de8de281aeafa2e",
+      "ready_s": 31.719,
+      "total_s": 39.187
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "用 1.16.5 原包的间距、起始模板和拼图池自然生成铸造厂，核对结构明细和方块。",
+  "source_trial_sha256": "7a036712d5116f6374a818b8beae419a3d9035c2c190ee0f2b3e136ce05ef4ae",
+  "status": "passed",
+  "target": "1.21.1"
+}

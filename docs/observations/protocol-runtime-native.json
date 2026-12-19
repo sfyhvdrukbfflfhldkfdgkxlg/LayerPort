@@ -1,0 +1,125 @@
+{
+  "id": "protocol-runtime-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "key": "_protocol",
+      "name": "layerport-protocol-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "05d255bd63db449c6588ef89994985e9e7dc7919acea232ae2dbfbacdde6be9c"
+    }
+  ],
+  "java": 21,
+  "limitations": "只比较共同功能，原生环境没有 LayerPort 的旧空位转换。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 87,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_REPORT_SUPPLIERS": 1
+      },
+      "sha256": "0fb7b0c5086d475d6a1364a16209e61a789acad27462bad126733c966c741e20",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[21:11:51.280] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[21:11:51.927] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[21:12:09] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema",
+        "[21:12:09] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 4
+    }
+  },
+  "observations": {
+    "network-0": {
+      "filter": {
+        "blacklist": {
+          "copper": true,
+          "iron": false
+        },
+        "whitelist": {
+          "copper": false,
+          "iron": true
+        }
+      },
+      "packets": [
+        {
+          "bytes": 36,
+          "channel": "create:remove_train",
+          "direction": "CLIENTBOUND",
+          "sha256": "7e69fedf9ba1c0098d301390cc0088ffe0892b0461ed7595507fb8aba5b193ea"
+        },
+        {
+          "bytes": 45,
+          "channel": "create:s_train_prompt",
+          "direction": "CLIENTBOUND",
+          "sha256": "0a962e2bc08f383db0bb5a64004e5efd8ca472e618b1c72d39bed2d638d3371e"
+        },
+        {
+          "bytes": 31,
+          "channel": "create:track_graph_request",
+          "direction": "SERVERBOUND",
+          "sha256": "4898cd823a221f91e33c13300f90544ae1eb91c9acb972528c54ddbccd3d1e42"
+        },
+        {
+          "bytes": 32,
+          "channel": "create:toolbox_equip",
+          "direction": "SERVERBOUND",
+          "sha256": "7f8fd467f1b0310d438cbd338383827d28b26e9c9c83b5fe663dcad3e737404e"
+        },
+        {
+          "bytes": 26,
+          "channel": "create:configure_filter",
+          "direction": "SERVERBOUND",
+          "sha256": "c73c095c7528882fae2deaa2a1257fd7041d9bb04cf25f786e9ef2f2b48bdf86"
+        },
+        {
+          "bytes": 26,
+          "channel": "create:configure_filter",
+          "direction": "SERVERBOUND",
+          "sha256": "bf2945dd026a22645451f3248b0803a1a0ca0caf1471e35b5a6ccd77bbcb1381"
+        }
+      ]
+    },
+    "status-0": {
+      "ping_ms": 1.357,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "probe": "create_suite.packets",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "22047e022a0b7a622bacc81232d61dfd35359980b031e36479598f6135f85681",
+      "ready_s": 31.812
+    }
+  ],
+  "runtime": "neo",
+  "scope": "原生诊断提供器、空位往返、六个包、装备过滤器的原生对照。",
+  "source_trial_sha256": "5042045f71aea737ba05f427ad78324b3fd2f96de8d0aa3c822ad395bddecbe7",
+  "status": "passed",
+  "target": "1.21.1"
+}

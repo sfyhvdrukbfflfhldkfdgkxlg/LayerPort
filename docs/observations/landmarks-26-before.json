@@ -1,0 +1,81 @@
+{
+  "id": "landmarks-26-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    }
+  ],
+  "java": 25,
+  "limitations": "新版移除床方块实体，第一版校验器将此认作丢失。",
+  "loader_sha256": "3bbb5e5f9b68a144cf2f8afee83f6994cd2639aea667e7e0f556d725da3703c1",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: java.io.IOException: Cannot migrate template data/additionalstructures/structure/camp.nbt",
+        "Caused by: java.io.IOException: Invalid tile migration at [2,1,10]"
+      ],
+      "error_samples": [
+        "[02:26:04] [main/ERROR]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 79,
+      "markers": {},
+      "sha256": "610471f3a524c6559e444c7becd53d6e7e4134ab23bb20b7c2cb594cd0faf347",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 555 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=66 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=66 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1632 ms",
+        "[LayerPort] exit after 11794 ms, inspected=3 modified=3 transform=25.53 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:25:54] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "dff4bcc88823cee8d9e86efdaadf945f82c3b6ada030c8c596dc9190974b29e8",
+    "discoveryMs": 66,
+    "errors": [],
+    "order": [
+      "additionalstructures"
+    ],
+    "sha256": "7e62e18a3ddabf07f0993fb604b80f0d176367c82686448357dbfff5787b4ba4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.legacy",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat io.layerport.boot.Boot.main(Boot.java:116)\nCaused by: java.io.IOException: Cannot migrate template data/additionalstructures/structure/camp.nbt\n\tat org.layerport.v121.TemplateUpgrade.upgrade(TemplateUpgrade.java:232)\n\t... 14 more\nCaused by: java.io.IOException: Invalid tile migration at [2,1,10]\n\tat org.layerport.v121.WorldAccess",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "移植 1.12.2 的散布结构，核对自然地标与原版模板的叶片坐标。",
+  "source_trial_sha256": "a9da4820c18969aba6e6544751ec0fc5639b707b09a43d49e4e8762c19161c46",
+  "status": "failed",
+  "target": "26.4"
+}

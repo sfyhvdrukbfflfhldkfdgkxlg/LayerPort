@@ -1,0 +1,93 @@
+{
+  "id": "empty-1.18.2",
+  "inputs": [],
+  "java": 17,
+  "limitations": "空模组对照。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 192,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "4210e7e849b9a69c683e167fc36b75630b303d35fc76ee735cdf3c836ae9ee79",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.18.2 net.minecraft.server.Main, 21 classpath entries, 502 ms",
+        "[LayerPort] metadata-resolved 1.18.2/server archives=0 active=0 scan=19 ms report=<local-path>",
+        "[LayerPort] linked 1.18.2/server archives=0 active=0 scan=19 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1603 ms",
+        "[LayerPort] exit after 98415 ms, inspected=3 modified=3 transform=36.99 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:03:53] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]",
+        "[08:03:53] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]",
+        "[08:03:53] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]",
+        "[08:03:53] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]"
+      ],
+      "warnings": 5
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 64,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "18ea604e4e5a86de21979959f70e2d84bb4a2bd128a3fe36beee82b6ff442311",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.18.2 net.minecraft.server.Main, 21 classpath entries, 459 ms",
+        "[LayerPort] metadata-resolved 1.18.2/server archives=0 active=0 scan=15 ms report=<local-path>",
+        "[LayerPort] linked 1.18.2/server archives=0 active=0 scan=15 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1353 ms",
+        "[LayerPort] exit after 30295 ms, inspected=3 modified=3 transform=38.77 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:05:32] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]",
+        "[08:05:32] [main/WARN]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]",
+        "[08:05:32] [main/WARN]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]",
+        "[08:05:32] [main/WARN]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]"
+      ],
+      "warnings": 5
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 15,
+    "errors": [],
+    "order": [],
+    "sha256": "f162f4fa4ea2e29f73d7d1673f78b9531c0ec7f7c6d7720791770950ecd306ec",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "32e67422f4b20bec03cc7be3a33338f8ed7036211c304b014f6d53d45ee7aa26",
+      "ready_s": 93.312,
+      "total_s": 99.281
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "ffdc55079bb98225d0af739f2ef2db603a3ec0a5974bc50f4b2e3c301c93be9e",
+      "ready_s": 26.047,
+      "total_s": 31.031
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "新建世界、写入金块、存盘、正常退出、第二次启动验证金块。",
+  "source_trial_sha256": "ee61890c9f10de76f2618100c15b522704a27e16996656c59d8b069db9fba121",
+  "status": "passed",
+  "target": "1.18.2"
+}

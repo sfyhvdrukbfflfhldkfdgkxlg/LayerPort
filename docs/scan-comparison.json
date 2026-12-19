@@ -1,0 +1,139 @@
+{
+  "java": 21,
+  "target": "1.21.1",
+  "inputs": {
+    "alternate-current-mc1.16-1.9.0.jar": "34d1b79157e0bd09b1b8420e355f690b10f0402d72230b1930862780ee03f4e2",
+    "appliedenergistics2-19.2.20.jar": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077",
+    "cc-tweaked-1.21.1-forge-1.122.0.jar": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0",
+    "charcoalblock-1.21.1-0.1.jar": "85b0db3d3a412279d157562bb427bb61bd67367cda4f38d39de47b69c2676084",
+    "Clumps-neoforge-1.21.1-19.0.0.1.jar": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+    "Craftable-Saddles-[1.7.10]-1.0.jar": "4ade404668bf70204ad65795ee45e0192488872299ec48dd58b7264536cc6103",
+    "craftableslimeballs-1.0.0.jar": "f058cdf0d81a319080fd60b9893ce4bbce0a3a99b5b143c252534df36268420b",
+    "create-1.21.1-6.0.10.jar": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
+    "create-new-age-1.2.0+neoforge-mc1.21.1.jar": "a217ea21ccc8364e99d86777e519436bc7c94516df9737ad0103047e48a44717",
+    "create_jetpack-forge-5.2.1.jar": "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081",
+    "create_mechanical_extruder-1.21.1-2.2.2-6.0.10.jar": "d192d0e665df0af3a06f65ffe0abad49beed802fdafebfcd8f4e9cf3b6b5c139",
+    "createaddition-1.7.2.jar": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+    "FarmersDelight-1.21.1-1.3.4.jar": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+    "guideme-21.1.22.jar": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d",
+    "kotlinforforge-5.13.0-all.jar": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+    "leathercraft-3.0.0-neoforge-1.21.x.jar": "0dcbb5b119ea9f9be27cb71e33ea433ca8bd4892467b04946067e261fecf5122",
+    "mechanicals-1.21.1-1.1.6.jar": "0ce9bb97a68a2fc7340695eacd5b9898f2dc481dc6384df62bfb10c92c9de549",
+    "Mekanism-1.21.1-10.7.19.85.jar": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43",
+    "no-enderman-grief-v3.1.0+mc1.16.2-1.20.1.jar": "6a2d98259d15580ab7ee099bd5758286ecde6c03216f5b901c9787da91c119ae",
+    "nocreeperexplosions-1.0.0+fabric-1.20-1.21.10.jar": "cdd0fd3cfb5166c4f6ebdd7ddd413cc8a6abe59821bc8f80f938a633d23f6765",
+    "nofarmgriefing-1.21.1-fabric-v2.0.0.jar": "ee154b735253bbd4c1d0352c3203910630bf6f867d876c429fc12320a3039688",
+    "refinedstorage-neoforge-2.0.9.jar": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab",
+    "sliceanddice-4.3.4-neoforge.jar": "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201",
+    "TinyCoal-forge-1.20.1-1.1.5.jar": "ebf2216676042281255725bc45219de9bd11fc5039c4f4f39447acf6d0c6f22a"
+  },
+  "before": {
+    "sha256": "5d942ab53fb979484fbf01285f4f6fe47a0fc71189e8f1b77fa5646e2063efc7",
+    "samples": [
+      {
+        "scan_ms": 2942,
+        "process_s": 3.391
+      },
+      {
+        "scan_ms": 3231,
+        "process_s": 3.672
+      },
+      {
+        "scan_ms": 3482,
+        "process_s": 3.922
+      },
+      {
+        "scan_ms": 3296,
+        "process_s": 3.734
+      },
+      {
+        "scan_ms": 3001,
+        "process_s": 3.453
+      },
+      {
+        "scan_ms": 3036,
+        "process_s": 3.468
+      }
+    ],
+    "median_ms": 3133.5
+  },
+  "after": {
+    "sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+    "samples": [
+      {
+        "scan_ms": 2347,
+        "process_s": 2.797
+      },
+      {
+        "scan_ms": 2670,
+        "process_s": 3.094
+      },
+      {
+        "scan_ms": 2332,
+        "process_s": 2.765
+      },
+      {
+        "scan_ms": 2530,
+        "process_s": 2.938
+      },
+      {
+        "scan_ms": 2559,
+        "process_s": 3.0
+      },
+      {
+        "scan_ms": 2383,
+        "process_s": 2.843
+      }
+    ],
+    "median_ms": 2456.5
+  },
+  "plan_sha256": "afe4fbf86bc24d862107c330b81cbf001cb4bb08897c2bba392e8fad763446ec",
+  "archives": 50,
+  "order": [
+    "ae2",
+    "alternate-current",
+    "atmosphere",
+    "charcoalblock",
+    "clumps",
+    "computercraft",
+    "craftableslimeballs",
+    "create_jetpack",
+    "create_new_age",
+    "createaddition",
+    "csaddle",
+    "embedded-1238f179da55360725ec",
+    "embedded-1aa52c3e992d8ee4d1b9",
+    "embedded-389b0dd9b4b952db889c",
+    "embedded-446936d38f43d4ef9e35",
+    "embedded-50437e4a4f83b2723e46",
+    "embedded-510f4041c41739f1d8ea",
+    "embedded-6fce867d4c24c92a8b64",
+    "embedded-7c9e8bda3cafa85b6569",
+    "embedded-89b1360f407381bf61fd",
+    "embedded-9e7934b6ce1f5c1a6c1a",
+    "embedded-bd8250210584cb659847",
+    "embedded-d1d75aa01dffbb4d1c52",
+    "embedded-db2eb98f585a408970ce",
+    "embedded-eb83cbc07ee68fcd5f22",
+    "embedded-ec9092a6945e66b04afa",
+    "esl",
+    "farmersdelight",
+    "flightlib",
+    "flywheel",
+    "guideme",
+    "kotlinforforge",
+    "leather_craft",
+    "mechanicals",
+    "mekanism",
+    "no_enderman_grief",
+    "nocreeperexplosions",
+    "nofarmgriefing",
+    "ponder",
+    "create",
+    "create_mechanical_extruder",
+    "refinedstorage",
+    "sablecompanion",
+    "sliceanddice",
+    "tinycoal"
+  ]
+}

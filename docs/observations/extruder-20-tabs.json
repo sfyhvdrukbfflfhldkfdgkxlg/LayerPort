@@ -1,0 +1,363 @@
+{
+  "id": "extruder-20-tabs",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "key": "_extrusion",
+      "name": "layerport-extrusion-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "6552688ed43ac89951aa3be368150b94dac63840c2dfe798164acfe4d9b2021a"
+    }
+  ],
+  "java": 21,
+  "limitations": "测试辅助模组调用实际的游戏网络编解码器，未建立远程玩家连接。",
+  "loader_sha256": "030fe496cd80377b2e43be7b2fa018d5ec155761be1f4f03606e44a7c6593ac5",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 192,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "669242ffc9055f484a5166f34b7af275c4a318a272edd05b7a15e9bbf23a4e04",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 659 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=855 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder, layerport_extrusion_test]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=855 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6739 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0",
+        "[LayerPort] exit after 31255 ms, inspected=6371 modified=501 transform=1985.81 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:25:14] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:25:14] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:25:14] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:25:14] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 188,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "60d7a68a9a9fb68f3b9413d1ab24524096588fe2f63d85e5b69ea2f4415e9c27",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 489 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=641 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create, create_mechanical_extruder, layerport_extrusion_test]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=641 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5831 ms",
+        "[LayerPort] exit after 36476 ms, inspected=6355 modified=501 transform=2152.43 ms",
+        "[LayerPort] mixin audit applications=45 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:25:45] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:25:45] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:25:45] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:25:45] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "recipe-packet-0": {
+      "bytes": 1044,
+      "main_tab": 1,
+      "recipes": {
+        "create_mechanical_extruder:crafting/mechanical_extruder": "positive-and-negative",
+        "create_mechanical_extruder:extruding/basalt": {
+          "catalyst": {
+            "id": "minecraft:soul_soil"
+          },
+          "ingredients": [
+            {
+              "item": "minecraft:blue_ice"
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/basalt",
+          "result": {
+            "id": "minecraft:basalt"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/cobblestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/cobblestone",
+          "result": {
+            "id": "minecraft:cobblestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/limestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:honey",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/limestone",
+          "result": {
+            "id": "create:limestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/scoria": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:chocolate",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/scoria",
+          "result": {
+            "id": "create:scoria"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/stone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/stone",
+          "result": {
+            "id": "minecraft:stone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        }
+      },
+      "search_tab": 1
+    },
+    "recipe-packet-1": {
+      "bytes": 1044,
+      "main_tab": 1,
+      "recipes": {
+        "create_mechanical_extruder:crafting/mechanical_extruder": "positive-and-negative",
+        "create_mechanical_extruder:extruding/basalt": {
+          "catalyst": {
+            "id": "minecraft:soul_soil"
+          },
+          "ingredients": [
+            {
+              "item": "minecraft:blue_ice"
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/basalt",
+          "result": {
+            "id": "minecraft:basalt"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/cobblestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/cobblestone",
+          "result": {
+            "id": "minecraft:cobblestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/limestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:honey",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/limestone",
+          "result": {
+            "id": "create:limestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/scoria": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:chocolate",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/scoria",
+          "result": {
+            "id": "create:scoria"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/stone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/stone",
+          "result": {
+            "id": "minecraft:stone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        }
+      },
+      "search_tab": 1
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "0aed9d9e2b819bb1989d12eff733fac666350ee3240ea447e876f58a59035168",
+    "discoveryMs": 641,
+    "errors": [],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_extrusion_test"
+    ],
+    "sha256": "d7f307be795ab78a906845061783aa9cb69c8f4822eeaa1f9f785645aa34827a",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.packets",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fc021b3ea3caa0440623d42fa3d1f7ed9779c9af63e3dd1dfffb0bfdb1d681b8",
+      "ready_s": 28.922,
+      "total_s": 32.094
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d12388c2fcd1117f60a3fcc98ba5b8ed252acc2d0e2e26c563552bede3da8354",
+      "ready_s": 35.157,
+      "total_s": 37.125
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "原版 1.21.1 的配方同步包往返，检查 5 条挤出配方的编号、材料、催化剂、产物，以及工作台合成的正例和缺少传动杆的反例。显式重建创造模式物品栏，在专属标签与全局搜索中确认挤出机分别仅有一项。",
+  "source_trial_sha256": "79baf03122ecfdb1fcfa0d39961390feff23f28f9262ff7d65901b592214746f",
+  "status": "passed",
+  "target": "1.21.1"
+}

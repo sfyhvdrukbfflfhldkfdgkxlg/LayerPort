@@ -1,0 +1,93 @@
+{
+  "id": "create-26-core",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    }
+  ],
+  "java": 25,
+  "limitations": "燃料数据映射、访问规则、游戏 API 和 Mixin 尚未完成跨版迁移。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: AT 目标不存在 net/minecraft/world/item/alchemy/PotionBrewing in create/META-INF/accesstransformer.cfg:18",
+        "java.io.IOException: create-1.21.1-6.0.10.jar!data/neoforge/data_maps/item/furnace_fuels.json 该类数据尚未经过跨版 schema 转换 data/neoforge/data_maps/item/furnace_fuels.json",
+        "Caused by: java.io.IOException: 该类数据尚未经过跨版 schema 转换 data/neoforge/data_maps/item/furnace_fuels.json",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 139,
+      "markers": {},
+      "sha256": "b005ebcd1e6d01efe2901f2fc65c8c4efc17977e7d4510c910dd9cb7c932c94e",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 631 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=4 active=4 scan=635 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 4,
+    "digest": "53fc1c0ae0cafe2ed1890c5046dd57c7a3db5022469be73beb4d0cf6bddafd1f",
+    "discoveryMs": 635,
+    "errors": [
+      "create 访问规则 create-1.21.1-6.0.10.jar 失败 java.io.IOException: AT 目标不存在 net/minecraft/world/item/alchemy/PotionBrewing in create/META-INF/accesstransformer.cfg:18",
+      "create 资源转换 create-1.21.1-6.0.10.jar 失败 java.io.IOException: create-1.21.1-6.0.10.jar!data/neoforge/data_maps/item/furnace_fuels.json 该类数据尚未经过跨版 schema 转换 data/neoforge/data_maps/item/furnace_fuels.json",
+      "create 缺成员 io/layerport/Registers$Deferred.create(Lnet/minecraft/core/Registry;Ljava/lang/String;)Lio/layerport/Registers$Deferred; ← com/simibubi/create/AllAttachmentTypes.<clinit>",
+      "create 缺成员 io/layerport/Registers$Holder.getKey()Lnet/minecraft/resources/ResourceKey; ← com/simibubi/create/AllCreativeModeTabs.lambda$static$3",
+      "create 缺成员 io/layerport/Registers$Deferred.createDataComponents(Lnet/minecraft/resources/ResourceKey;Ljava/lang/String;)Lnet/neoforged/neoforge/registries/DeferredRegister$DataComponents; ← com/simibubi/create/AllDataComponents.<clinit>",
+      "create 缺成员 io/layerport/Registers$Deferred.create(Lnet/minecraft/core/Registry;Ljava/lang/String;)Lio/layerport/Registers$Deferred; ← com/simibubi/create/AllRecipeTypes$Registers.<clinit>",
+      "create 缺成员 io/layerport/Registers$Registration.register(Lnet/minecraft/resources/ResourceKey;Ljava/util/function/Consumer;)V ← com/simibubi/create/AllSoundEvents.register",
+      "create 缺成员 io/layerport/Registers$Holder.create(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lio/layerport/Registers$Holder; ← com/simibubi/create/AllSoundEvents$CustomSoundEntry.prepare",
+      "create 缺成员 io/layerport/Registers$Holder.create(Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/Identifier;)Lio/layerport/Registers$Holder; ← com/simibubi/create/AllSoundEvents$WrappedSoundEntry.prepare",
+      "create 缺成员 io/layerport/Registers$Registration.getRegistry()Lnet/minecraft/core/Registry; ← com/simibubi/create/Create.onRegister",
+      "create 缺成员 io/layerport/Loading.getModFileById(Ljava/lang/String;)Lnet/neoforged/fml/loading/moddiscovery/ModFileInfo; ← com/simibubi/create/compat/Mods.<init>",
+      "create 缺成员 io/layerport/Loading.getModContainerById(Ljava/lang/String;)Ljava/util/Optional; ← com/simibubi/create/content/logistics/item/filter/attribute/attributes/AddedByAttribute.getTranslationParameters"
+    ],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "843d5b639ab6dc7fb86e46ee09c4f4f13898ef48badcd488e4702b46286ce6f7",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! ponder 共 95 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:125)\n\tat io.layerport.Main.dispatch(Main.java:",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 运行 1.21.1 NeoForge Create。",
+  "source_trial_sha256": "8b565c9b3ed30ef02888729ee49ca77669fb98948525e9e6e874f7d841e9c31c",
+  "status": "failed",
+  "target": "26.4"
+}

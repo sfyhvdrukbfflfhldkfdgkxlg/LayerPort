@@ -1,0 +1,89 @@
+{
+  "id": "null-26-before-2",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    }
+  ],
+  "java": 25,
+  "limitations": "进度中的实体位置需要改用实体属性谓词。",
+  "loader_sha256": "9a6b922c6614f6c581e391c09efe04ab6c3b2a19ab27e19a3dbc67a00c563c80",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalStateException: Failed to parse nullscape:root from pack file/layerport-000-nullscape.zip",
+        "Caused by: java.lang.IllegalStateException: No key type in MapLike[{\"location\":{\"biomes\":\"nullscape:void_barrens\"}}]; No key type in MapLike[{\"location\":{\"biomes\":\"nullscape:shadowlands\"}}]; No key type in MapLike[{\"location\":{\"biomes\":\"nullscape:crystal_peaks\"}}] missed input: {\"nullscape:crystal_peaks\":{\"trigger\":\"minecraft:location\",\"conditions\":{\"player\":{\"location\":{\"biomes\":\"nullscape:crysta",
+        "java.util.concurrent.ExecutionException: net.minecraft.ReportedException: Registry Loading",
+        "Caused by: net.minecraft.ReportedException: Registry Loading",
+        "Caused by: java.lang.IllegalStateException: Failed to load registries due to errors"
+      ],
+      "error_samples": [
+        "[02:20:54] [Worker-Main-1/ERROR]: Registry loading errors:"
+      ],
+      "errors": 1,
+      "lines": 118,
+      "markers": {},
+      "sha256": "bf5a0b13d2e21e4eda9186d5cb77afc6c9ab40a9621f45c3b1c44639ad06962f",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 542 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=155 ms report=<local-path>",
+        "[LayerPort] converted 88 legacy density functions (41 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=155 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2688 ms",
+        "[LayerPort] exit after 13185 ms, inspected=12 modified=12 transform=25.04 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:20:44] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[02:20:54] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d0e133385d050c26d5721bc4fdb661411090281a00f74bd729c7ff31b777c8f8",
+    "discoveryMs": 155,
+    "errors": [],
+    "order": [
+      "nullscape"
+    ],
+    "sha256": "ded2ee0ba05dc91038b227b34e2b69b04f500211c2b0f8f6860f380aa4a1b180",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.end",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$Completion.exec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinTask.doExec(Unknown Source)\n\tat java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(Unknown Source)\n\tat ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.19.2 Nullscape 生成末地外岛，定位自定义群系并重读存档。",
+  "source_trial_sha256": "f8c02d016394f2bde4bd4dd0bed6ee55ab3e94769c7d8a114de719916b60c188",
+  "status": "failed",
+  "target": "26.4"
+}

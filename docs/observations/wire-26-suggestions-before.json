@@ -1,0 +1,81 @@
+{
+  "id": "wire-26-suggestions-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "quilt"
+      ],
+      "catalog_version": "mc1.21-1.9.0",
+      "detected_id": "alternate-current",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": "1.21.x",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.9.0",
+      "key": "ac21",
+      "name": "alternate-current-mc1.21-1.9.0.jar",
+      "project": "Alternate Current",
+      "release": "78P98rac",
+      "role": "original",
+      "sha256": "75520a1ba75b7f1fb13508a111828c3406c509a0557c64b5b1f29862ab10d606"
+    }
+  ],
+  "java": 25,
+  "limitations": "启动失败。旧 Brigadier 补全器未转换成 26.4 服务端专用补全器。",
+  "loader_sha256": "6e29caa8b423b9e2c13b7bb88483cdd7f5f19bbd2aab62b98489d3e01eaf5bde",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.util.concurrent.ExecutionException: java.lang.UnsupportedOperationException: Invalid suggestion type: alternate.current.command.AlternateCurrentCommand$$Lambda/0x0000000018015e38@232e45f9",
+        "Caused by: java.lang.UnsupportedOperationException: Invalid suggestion type: alternate.current.command.AlternateCurrentCommand$$Lambda/0x0000000018015e38@232e45f9"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 115,
+      "markers": {},
+      "sha256": "b4d274b6a338432606cc2d614bf27a1ca3cc179b3fcc7a34ccfb7b8d94e2541d",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 516 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=43 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=43 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2339 ms",
+        "[LayerPort] exit after 11303 ms, inspected=4554 modified=19 transform=186.73 ms",
+        "[LayerPort] mixin audit applications=4 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:44:40] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[01:44:48] [main/WARN]: Failed to load datapacks, can't proceed with server load. You can either fix your datapacks or reset to vanilla with --safeMode"
+      ],
+      "warnings": 2
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d280a51909cfaf7e97d0ddfcfe6f86c49d2bef793d1f1ba987ad58398efd70d7",
+    "discoveryMs": 43,
+    "errors": [],
+    "order": [
+      "alternate-current"
+    ],
+    "sha256": "21e7613320fd0a4f33a917fd43fc5e112613d8d3b4f019e562c68cac4bf5e2cf",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "wires.order",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.util.concurrent.CompletableFuture$UniCompose.tryFire(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture.postComplete(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(Unknown Source)\n\tat java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(Unknown So",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "26.4 使用 Y = −25、70 和 281 的三层红石线。测试带电断线、接回、中继器、灯和重启。",
+  "source_trial_sha256": "ac50e0188536857e6c5a9f887bad01171b8b2c8ec1459ebb8485093f308dca72",
+  "status": "failed",
+  "target": "26.4"
+}

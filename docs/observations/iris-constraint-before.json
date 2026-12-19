@@ -1,0 +1,144 @@
+{
+  "errors": [
+    "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+    "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+  ],
+  "events": [],
+  "exit": 1,
+  "id": "iris-constraint-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.8.12+1.21.1-neoforge",
+      "detected_id": "iris",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.8.12-snapshot+mc1.21.1-local",
+      "key": "iris12",
+      "name": "iris-neoforge-1.8.12+mc1.21.1.jar",
+      "project": "Iris Shaders",
+      "release": "t3ruzodq",
+      "role": "original",
+      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "014bd6cda82d53b5efeff41a5c24df9559d7c487a2ef7ac094cc4f1e0d70e4c9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "mc1.21.1-0.6.13-neoforge",
+      "detected_id": "sodium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.6.13+mc1.21.1",
+      "key": "sodium6",
+      "name": "sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "project": "Sodium",
+      "release": "Pb3OXVqC",
+      "role": "original",
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "加载受阻。内嵌 API 实现逐字节相同，两个描述中的 NeoForge 最低版本不同。",
+  "loader_sha256": "0df0fcc431264145ba39d2671873e719d9cf24b35ee371638a6361a6176c917f",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 31,
+      "markers": {},
+      "sha256": "cb0af71ebbfafd00a5be5a25d46ef097d59ae75a0596c395ea3437d0812e13b1",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 202 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 18,
+    "digest": "5d27cf8b307e415dfba98de04c84953d3ee1ec15275b5911ff3e5c468ce45588",
+    "discoveryMs": 854,
+    "errors": [
+      "重复模组 ID fabric_api_base 属于 iris-neoforge-1.8.12+mc1.21.1.jar!/META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar 和 sodium-neoforge-0.6.13+mc1.21.1.jar!/META-INF/jarjar/fabric-api-base-0.4.42+d1308ded19.jar"
+    ],
+    "order": [
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-b8ca5e61b41ae18ddd5d",
+      "embedded-d193494ba040fc4624a1",
+      "embedded-e47d785bff4d116bf522",
+      "fabric_api_base",
+      "fabric_api_base",
+      "fabric_block_view_api_v2",
+      "fabric_renderer_api_v1",
+      "fabric_rendering_data_attachment_v1",
+      "flywheel",
+      "iris",
+      "ponder",
+      "create",
+      "layerport_menutest",
+      "sodium"
+    ],
+    "sha256": "0c657f2c6612c8bfd863b45dee6a15abc7f16f7378689d4790fb83fbb67bfa5a",
+    "side": "client",
+    "status": "blocked",
+    "version_decisions": [
+      "iris FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21,1.21.1) 匹配 1.21，当前版本 1.21.1"
+    ]
+  },
+  "runtime": "layerport121",
+  "scope": "Iris 稳定版与发布页指定的 Sodium 0.6.13。",
+  "source_trial_sha256": "7dba6162b2dae81b54054bc3381e70b795a8115db7de3e0f38e5e42c94c2b099",
+  "status": "failed",
+  "target": "1.21.1",
+  "verified": []
+}

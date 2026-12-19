@@ -1,0 +1,83 @@
+{
+  "id": "rex-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.12",
+        "1.12.1",
+        "1.12.2"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "v.2.5.0",
+      "detected_id": "additionalstructures",
+      "detected_kind": "LEGACY",
+      "detected_minecraft": "[1.12.0,1.12.2]",
+      "detected_skipped": false,
+      "detected_source": "1.12.2",
+      "detected_version": "2.5.0",
+      "key": "rex12",
+      "name": "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar",
+      "project": "Additional Structures",
+      "release": "stoSMZ1p",
+      "role": "original",
+      "sha256": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694"
+    }
+  ],
+  "java": 21,
+  "limitations": "历史失败。旧模板中存在未定义的过滤占位方块。",
+  "loader_sha256": "5569b48e6cec132829757aee481a82b435463bd75744f80e350f46cb85181f48",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "Caused by: java.lang.IllegalStateException: Missing structure template totem_altar3",
+        "java.lang.IllegalStateException: Missing structure template totem_altar3"
+      ],
+      "error_samples": [
+        "[00:40:43] [Worker-Main-1/ERROR] [minecraft/StructureTemplateManager]: Couldn't load structure additionalstructures:totem_altar3",
+        "[00:40:43] [Server thread/ERROR] [minecraft/BlockableEventLoop]: Error executing task on Chunk source main thread executor for minecraft:overworld",
+        "[00:40:44] [Worker-Main-1/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 8510094f-fbc1-4cd4-97bf-806d36e9c65e"
+      ],
+      "errors": 3,
+      "lines": 292,
+      "markers": {},
+      "sha256": "50846329ec3779d22e15295fb46ae15aee94cbe5565b0257337c49584131cb0a",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 451 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=64 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=64 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2980 ms",
+        "[LayerPort] exit after 28180 ms, inspected=4524 modified=245 transform=1023.96 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "a521ea6aed2d42df18064e3b74b9394125b99e7f5b4614d078576d7860b90e33",
+    "discoveryMs": 64,
+    "errors": [],
+    "order": [
+      "additionalstructures"
+    ],
+    "sha256": "be10187c05d06bdd500fc5a1c9488b748c5458a45825a8bfffa00da7a325e3f5",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "terrain_versions.legacy",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tModLauncher launch target: layerportserver\n\tModLauncher services:\n\t\tloader-4.0.45.jar runtimedistcleaner LayerPort transform net.neoforged.fml.common.asm.RuntimeDistCleaner\n\t\tloader-4.0.45.jar runtime_enum_extender LayerPort transform net.neoforged.fml.common.asm.enumextension.RuntimeEnumExtender\n\tFML Language Providers:\n\t\tjavafml@4",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "1.12.2 原包的世界生成分支、旧模板转换与重启检查。",
+  "source_trial_sha256": "5e74a56c8a6aca5122b13ca4d2ed0c1fb631bae9919163f202d1225dbc504fc7",
+  "status": "failed",
+  "target": "1.21.1"
+}

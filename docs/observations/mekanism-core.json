@@ -1,0 +1,90 @@
+{
+  "id": "mekanism-core",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    }
+  ],
+  "java": 21,
+  "limitations": "公共标签、访问规则与游戏 API 未覆盖。可选 API 路径另测。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: AT 目标不存在 net/minecraft/world/level/storage/loot/functions/CopyNbtFunction$Path in mekanism/META-INF/accesstransformer.cfg:112",
+        "java.io.IOException: Mekanism-1.21.1-10.7.19.85.jar!data/mekanism/recipe/antiprotonic_nucleosynthesizer.json 无法解析公共物品标签 #c:pellets/antimatter",
+        "Caused by: java.lang.IllegalArgumentException: 无法解析公共物品标签 #c:pellets/antimatter",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 79,
+      "markers": {},
+      "sha256": "d1a00b916052589fc033265a4bb4a26a7aed634225ce9f4a96312c40034f3c7e",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 531 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=472 ms report=<local-path>"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "d40c51cb247009cd83d0ad01a3cec6426b4e6f30dade4619bb50e78570174891",
+    "discoveryMs": 472,
+    "errors": [
+      "mekanism 访问规则 Mekanism-1.21.1-10.7.19.85.jar 失败 java.io.IOException: AT 目标不存在 net/minecraft/world/level/storage/loot/functions/CopyNbtFunction$Path in mekanism/META-INF/accesstransformer.cfg:112",
+      "mekanism 资源转换 Mekanism-1.21.1-10.7.19.85.jar 失败 java.io.IOException: Mekanism-1.21.1-10.7.19.85.jar!data/mekanism/recipe/antiprotonic_nucleosynthesizer.json 无法解析公共物品标签 #c:pellets/antimatter",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;)Lio/layerport/Registers$Holder; ← mekanism/api/MekanismAPI.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/ChemicalCrystallizerRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/ChemicalDissolutionRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/CombinerRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/ElectrolysisRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/FluidToFluidRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/ItemStackToEnergyRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/MekanismRecipeTypes.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/NucleosynthesizingRecipe.<clinit>",
+      "mekanism 缺成员 io/layerport/Registers$Holder.create(Lakq;Lakr;)Lio/layerport/Registers$Holder; ← mekanism/api/recipes/PressurizedReactionRecipe.<clinit>"
+    ],
+    "order": [
+      "mekanism"
+    ],
+    "sha256": "2d8fba1d25811aa39a0eb1cabb12e4171be01bb5c4e3df5fecb10f66817bcd30",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "status.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! mekanism 共 497 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:179)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:125)\n\tat io.layerport.Main.dispatch(Main.ja",
+  "runs": [],
+  "runtime": "layerport",
+  "scope": "1.21.1 纯核心加载通用机械。",
+  "source_trial_sha256": "00cd376d938a7c8b9181d6b138d2e99ea563c30a057737a084271a6bcd374801",
+  "status": "failed",
+  "target": "1.21.1"
+}

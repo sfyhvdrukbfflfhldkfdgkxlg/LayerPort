@@ -1,0 +1,169 @@
+{
+  "id": "null-26",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ],
+      "catalog_version": "1.2.2",
+      "detected_id": "nullscape",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.19,)",
+      "detected_skipped": false,
+      "detected_source": "1.19.2",
+      "detected_version": "1.2.2",
+      "key": "null19",
+      "name": "Nullscape_1.19.3_v1.2.2.jar",
+      "project": "Nullscape",
+      "release": "M1tAEtbt",
+      "role": "original",
+      "sha256": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42"
+    }
+  ],
+  "java": 25,
+  "limitations": "只覆盖这个种子的样本区块。村庄道路预留空间按原始模板核对。26.4 使用新的噪声采样方式，未要求与旧版地图逐格一致。",
+  "loader_sha256": "682c23cc0632e9ed16a6dbbe54083c06e1071d0f991e45ead6312d2b6ef7b61a",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        3733
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 105,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "aa456aea307900cc9978481f4535a95c3d2cc528d4dc754451f168f26e3d88ce",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 549 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=154 ms report=<local-path>",
+        "[LayerPort] converted 88 legacy density functions (41 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=154 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2836 ms",
+        "[LayerPort] exit after 27337 ms, inspected=14 modified=14 transform=31.09 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:43:07] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter",
+        "[22:43:26] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3733ms or 74 ticks behind"
+      ],
+      "warnings": 2
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 103,
+      "markers": {
+        "LP_LOOPBACK_778": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "303d88e5258c05432c1a4f6376401a2f93940f5bf54aae794de3d671a84209cb",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 551 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=1 active=1 scan=154 ms report=<local-path>",
+        "[LayerPort] converted 88 legacy density functions (41 reachable from supplied routers)",
+        "[LayerPort] linked 26.4/server archives=1 active=1 scan=154 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2703 ms",
+        "[LayerPort] exit after 21103 ms, inspected=13 modified=13 transform=26.22 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:43:34] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "locations-0": {
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      }
+    },
+    "locations-1": {
+      "nullscape": {
+        "biomes": [
+          "nullscape:shadowlands"
+        ],
+        "dimension": "the_end",
+        "kind": "biome",
+        "selector": "#nullscape:all_nullscape_biomes",
+        "status": "minecraft:full",
+        "x": -736,
+        "y": 90,
+        "z": -704
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.403,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    },
+    "status-1": {
+      "ping_ms": 4.704,
+      "players": 0,
+      "version": {
+        "name": "26.4",
+        "protocol": 778
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "d0e133385d050c26d5721bc4fdb661411090281a00f74bd729c7ff31b777c8f8",
+    "discoveryMs": 154,
+    "errors": [],
+    "order": [
+      "nullscape"
+    ],
+    "sha256": "97167949d889e4de96439ea554196c1ef87c9cc882ce70af35ed31e16fe2210e",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "terrain_versions.end",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "5a57cabe02288d5d16f5c0cf485ba8a3b56a80d11ad7c2386896ef1fdaef51ee",
+      "ready_s": 19.844,
+      "total_s": 27.937
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "a85df7e691ff0376443c7cd3e0b80eafe28e43fc1796d464b5b2430ad6f97826",
+      "ready_s": 17.234,
+      "total_s": 21.688
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "1.19.2 Nullscape 生成末地外岛，定位自定义群系并重读存档。",
+  "source_trial_sha256": "b6f9a1b82c1e27ac86d6c8dd4867946c34397d81b5d7cb9fbf517fdeb352e222",
+  "status": "passed",
+  "target": "26.4"
+}

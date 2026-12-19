@@ -1,0 +1,187 @@
+{
+  "dedicated": {
+    "runtime": "layerport",
+    "target": "26.4",
+    "probe": "combined.voyager",
+    "natural": true,
+    "loader_sha256": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+    "mods": {
+      "Chunky-Fabric-1.5.120.jar": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c",
+      "Clumps-neoforge-1.21.1-19.0.0.1.jar": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "cristellib-neoforge-26.3-3.1.13.jar": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031",
+      "ctov-2.9.4.jar": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588",
+      "dungeons-and-taverns-6.2.0.jar": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
+      "DungeonsArise-1.16.5-2.1.47-release.jar": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343",
+      "fabric-api-0.169.4+26.4.jar": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7",
+      "fabric-carpet-26.4+v261209.jar": "fee2a4e4671e6eb259698990bb52aa86ff0c9add2416f842146c9b6b595a79ba",
+      "MoogsStructureLib-fabric-26.4-4.1.1.jar": "5a5ce5c30449b0a3fc2c4c6d5b2be6ff0423232f09e50e480ab4259522e60506",
+      "MoogsVoyagerStructures-universal-1.21-5.2.1.jar": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
+      "Nullscape_1.19.3_v1.2.2.jar": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42",
+      "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694",
+      "Terralith_1.20.x_v2.5.4.jar": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "t_and_t-fabric-neoforge-1.13.13.jar": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
+      "worldedit-forge-mc1.7.10-6.1.1-dist.jar": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b"
+    },
+    "runs": [
+      {
+        "exit": 0,
+        "ready_s": 141.438,
+        "errors": [],
+        "total_s": 272.235,
+        "level_sha256": "41e5bc9ba19e72e7de51afdb46660a0d793267adcb7f624b66a0b5df19aea8fd"
+      },
+      {
+        "exit": 0,
+        "ready_s": 48.5,
+        "errors": [],
+        "total_s": 63.75,
+        "level_sha256": "cf86a7e609aa761151312af414ff7f5d88b913369835a9f36a7250c5249ad4f6"
+      }
+    ],
+    "status": "passed"
+  },
+  "demo": {
+    "target": "26.4",
+    "runtime": "layerport",
+    "kind": "demo26",
+    "status": "verified-exploration",
+    "loader_sha256": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+    "mods": {
+      "Chunky-Fabric-1.5.120.jar": "fb597ab5b601285c3954f766467cdfb135fcab68dc87a02701a1c32938daa16c",
+      "Clumps-neoforge-1.21.1-19.0.0.1.jar": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+      "cristellib-neoforge-26.3-3.1.13.jar": "a53bda007b92ee949009d4202e608b0b7db79ec803fa301831bace2c879b1031",
+      "ctov-2.9.4.jar": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588",
+      "dungeons-and-taverns-6.2.0.jar": "8fad66c4f316cfa26599c6d58e4f4d5049932d19415336d47a767fc1a4c0ec07",
+      "DungeonsArise-1.16.5-2.1.47-release.jar": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343",
+      "fabric-api-0.169.4+26.4.jar": "789eaeb483dc47eb26946550e3df675c44051d92f7c5d1658a585e9c5fcc29a7",
+      "fabric-carpet-26.4+v261209.jar": "fee2a4e4671e6eb259698990bb52aa86ff0c9add2416f842146c9b6b595a79ba",
+      "MoogsStructureLib-fabric-26.4-4.1.1.jar": "5a5ce5c30449b0a3fc2c4c6d5b2be6ff0423232f09e50e480ab4259522e60506",
+      "MoogsVoyagerStructures-universal-1.21-5.2.1.jar": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
+      "Nullscape_1.19.3_v1.2.2.jar": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42",
+      "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694",
+      "t_and_t-fabric-neoforge-1.13.13.jar": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c",
+      "Terralith_1.20.x_v2.5.4.jar": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+      "worldedit-forge-mc1.7.10-6.1.1-dist.jar": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b",
+      "layerport-explore-1.0.0.jar": "2e279bed5415c9ccb2e806315e978355268ed96869bda0aa272040d2d233da29"
+    },
+    "verified": true,
+    "events": [
+      "WINDOW hidden",
+      "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+      "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+      "BACKEND com.mojang.renderpearl.frontend.FrontendGpuDevice",
+      "FRAME title 1068x600 colors=4096 sha256=97203d4de5c803943694579d22ee970fb7d1bfb5f8aa999b8ddfc121f1d6e8dc",
+      "CLICK menu.playdemo",
+      "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+      "SCREEN net.minecraft.client.gui.components.PopupScreen",
+      "BUTTON translation{key='demo.help.buy', args=[]}",
+      "BUTTON translation{key='demo.help.later', args=[]}",
+      "CLICK demo.help.later",
+      "SCREEN world",
+      "FRAME world 1068x600 colors=4096 sha256=6f89eac20ee70e2ee9c62ed59fe05467192bf24ae676d33cc08d4dc48b75a8a2",
+      "FRAME later 1068x600 colors=4096 sha256=072a01f075a90577b2d01a46f9f63b0e72d7db86b76c5a92747cc63a64d23371",
+      "PACKS vanilla|ctov|dungeons_arise|fabric-convention-tags-v2|moogs_structures|mr_dungeons_andtaverns|mvs|nullscape|t_and_t|terralith|file/layerport-000-additionalstructures.zip",
+      "TOWNS spacing=51 separation=12 entries=27 forest=true",
+      "WORLD start=335 end=437 player=-51,96,59"
+    ],
+    "exit": 0,
+    "errors": [],
+    "towns": {
+      "placement": {
+        "salt": 213742069,
+        "separation": 12,
+        "spacing": 51
+      },
+      "forest": true,
+      "settings_sha256": "6a91be84a8ae16fa1951a0a4b5cb1e061ec199211f0dc1883c3a4ffc7876ad38"
+    },
+    "world": {
+      "start": 335,
+      "end": 437,
+      "x": -51,
+      "y": 96,
+      "z": 59,
+      "level_sha256": "0406938992b6cd4cc3677c40ae796f5a6e1ab171465a05a8c6eac3493a34bfa0",
+      "data_version": 5136,
+      "status": "minecraft:full",
+      "packs": [
+        "vanilla",
+        "ctov",
+        "dungeons_arise",
+        "fabric-convention-tags-v2",
+        "moogs_structures",
+        "mr_dungeons_andtaverns",
+        "mvs",
+        "nullscape",
+        "t_and_t",
+        "terralith",
+        "file/layerport-000-additionalstructures.zip"
+      ],
+      "packs_recorded": false,
+      "time": 444,
+      "commands": false
+    }
+  },
+  "profile": {
+    "result": "LP_HMCL_RESOLVED versions=2 entry=io.layerport.boot.Boot game=26.4 libraries=116 layerport=1",
+    "hmcl": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
+    "loader": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654"
+  },
+  "java8_offline": {
+    "installer": "8ff4006c1d40b0590463acc2328f1b1ca0daf6b7532a39325f715fe45ad72215",
+    "mode": "instance",
+    "java": "8",
+    "info": "expedition-26-towns 26.4-LayerPort-0.1.0-alpha.3 1df3b2c5402016c43fd55274051b4ef996e175c88246aa5ec401c21d3b174916 client=15 server=15 files=6271 bytes=1524406072",
+    "manifest": {
+      "pack": "expedition-26-towns",
+      "id": "26.4-LayerPort-0.1.0-alpha.3",
+      "target": "26.4",
+      "loader_sha256": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+      "client": 15,
+      "server": 15
+    },
+    "native": true,
+    "extra_mod_rejected": true,
+    "altered_args_rejected": true,
+    "overwrite_rejected": true,
+    "clean": true
+  },
+  "java21_resume": {
+    "installer": "25899324f86e7856432810448f082c2fa99385c96ba4bf4a7637913c8cbb2653",
+    "mode": "network",
+    "java": "21",
+    "info": "gearwork-33 1.21.1-LayerPort-0.1.0-alpha.3-API121 0e526cc58be9ce383ee5080f567a64e39f3f8968dde86699e06d9628a0d59e5b client=33 server=31 files=4899 bytes=2027366827",
+    "manifest": {
+      "pack": "gearwork-33",
+      "id": "1.21.1-LayerPort-0.1.0-alpha.3-API121",
+      "target": "1.21.1",
+      "loader_sha256": "ec78c72016d20776fa6b504ddd975ed1ae7af0c5a1f790454d36e06e2e8e1654",
+      "client": 33,
+      "server": 31
+    },
+    "native": true,
+    "extra_mod_rejected": true,
+    "altered_args_rejected": true,
+    "overwrite_rejected": true,
+    "clean": true
+  },
+  "java17_cache": {
+    "installer": "3e22bc966d1ce51527a849ab2f289afc694711fa7987c581dfe3625802dcb899",
+    "mode": "cache",
+    "java": "17",
+    "info": "gearwork-32 1.21.1-LayerPort-0.1.0-alpha.2-API121 f0fc5dea331d8837acc107021b2e0ee3778ed34c6c675b5da6b881aa647c91b5 client=32 server=30 files=4897 bytes=2018596168",
+    "manifest": {
+      "pack": "gearwork-32",
+      "id": "1.21.1-LayerPort-0.1.0-alpha.2-API121",
+      "target": "1.21.1",
+      "loader_sha256": "d90b6f2816f387d7ec7295c3237845d43e084fba4c9f0ec076182deeb16a8acf",
+      "client": 32,
+      "server": 30
+    },
+    "native": true,
+    "extra_mod_rejected": true,
+    "altered_args_rejected": true,
+    "overwrite_rejected": true,
+    "clean": true
+  }
+}

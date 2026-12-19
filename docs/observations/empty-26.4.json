@@ -1,0 +1,87 @@
+{
+  "id": "empty-26.4",
+  "inputs": [],
+  "java": 25,
+  "limitations": "空模组对照。",
+  "loader_sha256": "ce074e83df270377b15324048b5877816266159f2cdd1524c2b4aedeb1c91cf3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 81,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "76ee4ae1ef7935f7051c6b22087fc33a245d6a492c071347df9309291d4cdd5b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 686 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=19 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=19 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1873 ms",
+        "[LayerPort] exit after 17909 ms, inspected=3 modified=3 transform=42.00 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:07:57] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 77,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "768d0c2fe4f9813c1fb09a51e9df09f1de5fc2a418c85a4c527c17ce0bc5f63c",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.4 net.minecraft.server.Main, 42 classpath entries, 589 ms",
+        "[LayerPort] metadata-resolved 26.4/server archives=0 active=0 scan=22 ms report=<local-path>",
+        "[LayerPort] linked 26.4/server archives=0 active=0 scan=22 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 1765 ms",
+        "[LayerPort] exit after 15561 ms, inspected=3 modified=3 transform=49.43 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[08:08:15] [main/WARN]: Failed to read registry string array SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\009\\Counter"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 0,
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "discoveryMs": 22,
+    "errors": [],
+    "order": [],
+    "sha256": "01913124873bd137fa541598d182da505c7b4844c306b192d03b81bf8465bfa4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "server.write_marker",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d0e82b6c0f25aa2951a2b05af5d29f8f97299b78206c0e77762bae0db8794b4f",
+      "ready_s": 15.329,
+      "total_s": 18.547
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "bc7e684d4fd9febd2838d452de97236293703a2a9d940593f06dc168cbba18b5",
+      "ready_s": 15.235,
+      "total_s": 16.141
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "新建世界、写入金块、存盘、正常退出、第二次启动验证金块。",
+  "source_trial_sha256": "7db72d657c6e75ff30cd0c888f1da7372423f0f427035e68110aeead41ebfa4a",
+  "status": "passed",
+  "target": "26.4"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "incendium-21-precision-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4"
+      ],
+      "catalog_loaders": [
+        "fabric",
+        "forge",
+        "neoforge",
+        "quilt"
+      ],
+      "catalog_version": "5.4.4",
+      "detected_id": "incendium",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "5.4.3",
+      "key": "incend21",
+      "name": "Incendium_1.21.x_v5.4.4.jar",
+      "project": "Incendium Legacy",
+      "release": "7mVvV9Th",
+      "role": "original",
+      "sha256": "285a4f69fe2391f2175f7fc9316d727a39c79bdd214923c59284d569bce656f4"
+    }
+  ],
+  "java": 21,
+  "limitations": "测试器用精确相等检查单精度扩大后的修饰符数值，已记录失败。",
+  "loader_sha256": "a4a9f48762983b1fff0ebab708db212afaebc55c729b734d24749296c8539271",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2075
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 98,
+      "markers": {
+        "LP_HELPER_REBUILT": 1,
+        "LP_INFERNO_ACTIVE": 1,
+        "LP_SINGLE_HELPER": 1
+      },
+      "sha256": "c8b0d79daf76f63ef7da7f04748350e7c8d3476757ced87a3f0cd1cc35dd183f",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 441 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, incendium]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=160 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 3080 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 39974 ms, inspected=4817 modified=248 transform=867.21 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:27:10] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2075ms or 41 ticks behind"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {},
+  "plan": {
+    "archives": 1,
+    "digest": "f40771cc32af4d07f80096f32f9fec05bfaff4e148eede331e8321026ea96087",
+    "discoveryMs": 160,
+    "errors": [],
+    "order": [
+      "incendium"
+    ],
+    "sha256": "f59bd46144bcf5a88ca0a47f1cc28532f072c9c665427af9b346c9e30e2b5ade",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "inferno.probe",
+  "reason": "{'minecraft:armor': [6.0, 'add_value', 'chest'], 'minecraft:armor_toughness': [1.0, 'add_value', 'chest'], 'minecraft:movement_speed': [-0.05000000074505806, 'add_multiplied_base', 'chest']}",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "Incendium 的辅助实体、函数、特殊掉落和下界自然高塔。",
+  "source_trial_sha256": "0c6f9f6debe195bc892a84e99eb6fff53b292afe56a23a8779d05c56899b56b8",
+  "status": "failed",
+  "target": "1.21.1"
+}

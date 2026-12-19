@@ -1,0 +1,325 @@
+{
+  "id": "foundry-hives",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.16.5"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.16.5-2.1.47-forge",
+      "detected_id": "dungeons_arise",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.16.5,1.17)",
+      "detected_skipped": false,
+      "detected_source": "1.16.5",
+      "detected_version": "2.1.47",
+      "key": "arise16",
+      "name": "DungeonsArise-1.16.5-2.1.47-release.jar",
+      "project": "When Dungeons Arise",
+      "release": "OGv8ukkd",
+      "role": "original",
+      "sha256": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343"
+    }
+  ],
+  "java": 21,
+  "limitations": "旧式群系判定采用目标版标签适配。铸造厂原包有两个引用未定义装饰池的连接点。测试封住了蜂箱出口，未检验离巢行为。",
+  "loader_sha256": "106c46af9e85513cc20115a3a2e5f8ddb0d558f8ea6c944a7cb01acdee377aaf",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        28167
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 171,
+      "markers": {
+        "LP_HIVE_11_5": 1,
+        "LP_HIVE_11_7": 1,
+        "LP_HIVE_11_9": 1,
+        "LP_HIVE_5_5": 1,
+        "LP_HIVE_5_7": 1,
+        "LP_HIVE_5_9": 1,
+        "LP_HIVE_7_5": 1,
+        "LP_HIVE_9_5": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "6271d93c014af509cb697a9a1b8eaf0d28f21c2775442bca3408e9e14bddc6a9",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 748 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=396 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=396 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 8093 ms",
+        "[LayerPort] exit after 132602 ms, inspected=4902 modified=251 transform=1916.46 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[19:59:24] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[19:59:24] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[19:59:24] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears",
+        "[19:59:24] [Worker-Main-1/WARN] [minecraft/JigsawPlacement]: Empty or non-existent pool: dungeons_arise:underworld/foundry/foundry_corridor_gears"
+      ],
+      "warnings": 5
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        6874
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "gravity_attributes": {
+        "dungeons_arise": 35
+      },
+      "lines": 94,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_ORIGINAL_ILLUSIONER": 1,
+        "LP_TEMPLATE_GRAVITY": 1,
+        "LP_WORLDGEN_VERIFIED": 1
+      },
+      "sha256": "f3c64f6a10190c2e02c48512cdedbca2cde736febd6f5ef4d09d5a255018a817",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1003 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=551 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=551 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 10139 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 77658 ms, inspected=4788 modified=248 transform=3355.99 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[20:01:30] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 6874ms or 137 ticks behind"
+      ],
+      "warnings": 1
+    }
+  },
+  "natural": true,
+  "observations": {
+    "hives-0": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-1": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      },
+      "template": "thornborn_towers/thornborn_towers_room_5"
+    },
+    "hives-disk": {
+      "gravity": [
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08,
+        0.08
+      ],
+      "hives": {
+        "11,5": 0,
+        "11,7": 0,
+        "11,9": 1,
+        "5,5": 0,
+        "5,7": 1,
+        "5,9": 1,
+        "7,5": 2,
+        "9,5": 1
+      }
+    },
+    "illusioner-0": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:generic.gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-1": {
+      "original": {
+        "forge:entity_gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "target": {
+        "minecraft:generic.gravity": 0.08,
+        "minecraft:generic.movement_speed": 0.5
+      },
+      "template": "abandoned_temple/illusioner_normal_0"
+    },
+    "illusioner-disk": {
+      "minecraft:generic.gravity": 0.08,
+      "minecraft:generic.movement_speed": 0.5
+    },
+    "locations-0": {
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "locations-1": {
+      "dungeons_arise": {
+        "biomes": [],
+        "dimension": "overworld",
+        "kind": "structure",
+        "selector": "dungeons_arise:foundry",
+        "starts": {
+          "dungeons_arise:foundry": {
+            "blocks": {
+              "matched": 2952,
+              "materials": [
+                "minecraft:crying_obsidian",
+                "minecraft:cyan_terracotta",
+                "minecraft:nether_bricks",
+                "minecraft:polished_blackstone",
+                "minecraft:polished_blackstone_bricks",
+                "minecraft:red_terracotta"
+              ]
+            },
+            "bounds": [
+              -985,
+              12,
+              -1143,
+              -955,
+              59,
+              -1113
+            ],
+            "first": "dungeons_arise:foundry/foundry_crossing_start_0",
+            "layout_sha256": "839f1e14c050ac81c660c68086a765fc115a2f12fe868d1eb9da9bb14e2492f4",
+            "pieces": 225
+          }
+        },
+        "status": "minecraft:full",
+        "x": -992,
+        "y": null,
+        "z": -1120
+      }
+    },
+    "status-0": {
+      "ping_ms": 1.409,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 2.78,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "b3870ebd2ccda8218cb22fc61a84d09d3aca1b819fe37b48a7741c47e07260c6",
+    "discoveryMs": 551,
+    "errors": [],
+    "order": [
+      "dungeons_arise"
+    ],
+    "sha256": "f319713f1111bd973e6cafa04ee4c57479c04a88e5e28362b9873ddd5fdf887e",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "gearwork.dungeons",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "54b84c16d160840f27e78e2069ea9253bb764ed3cf4fb2a289446298078b7741",
+      "ready_s": 78.468,
+      "total_s": 133.859
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "446169246b1e51885e1daf2c0cb09e1d92577c4ba34d11b93eb95e5d8162a2b9",
+      "ready_s": 67.094,
+      "total_s": 79.0
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "从地牢模板生成幻术师，校验原始标签、游戏内基础属性读数、存盘及重启。放置原始塔楼模板，读取 8 个蜂箱中的 6 只蜜蜂和旧版重力属性。存盘并重启复读区块与实体数据。",
+  "source_trial_sha256": "271cbf3c77f30b4183b6dcc103de276c8ef4fdcc57a1ab8946779484fe8ac518",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -1,0 +1,262 @@
+{
+  "id": "transmission-20-before-save",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 21,
+  "limitations": "从存档恢复水箱时原回调提前请求保存，所属对象尚未构造完成，日志记录了读取错误。",
+  "loader_sha256": "21e02c0d0e03ba1a200ab22a0771e9df1a00c1fd7957b7cfbe2f9916d78a42f8",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 260,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_WIRELESS_POWER": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 1,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 1,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 1
+      },
+      "sha256": "200b0a26caa589f51182e9032470a691fac402953fcc8667fd574b8b26ddfdfb",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 500 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=577 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=577 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5886 ms",
+        "[LayerPort] mixin audit applications=46 unvisited=0",
+        "[LayerPort] exit after 34014 ms, inspected=6546 modified=506 transform=2359.83 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:38:46] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:38:46] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:38:46] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.NullPointerException: Cannot invoke \"com.forsteri.createendertransmission.blocks.MatterWorldSavedData.setDirty()\" because \"com.forsteri.createendertransmission.CreateEnderTransmission.savedData\" is null"
+      ],
+      "error_samples": [
+        "[12:39:40] [Server thread/ERROR] [minecraft/DimensionDataStorage]: Error loading saved data: ender_transmission_matter_transmission"
+      ],
+      "errors": 1,
+      "lines": 246,
+      "markers": {
+        "LP_DIFFERENT_CHANNEL": 2,
+        "LP_LOOPBACK_767": 1,
+        "LP_NO_REMOTE_FLOW": 1,
+        "LP_NO_REMOTE_ITEMS": 1,
+        "LP_NO_REMOTE_OVERFLOW": 1,
+        "LP_NO_RESIDUAL_WATER": 1,
+        "LP_ONLY_NINE": 1,
+        "LP_PERSISTED": 1,
+        "LP_REMOTE_IRON_SHEET": 1,
+        "LP_REMOTE_TICKING": 1,
+        "LP_RESERVOIR_5000": 1,
+        "LP_TRANSFERRED_6000": 1,
+        "LP_TRANSFERRED_NINE": 1,
+        "LP_TRANSMITTER_EMPTY_133_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_79_6": 2,
+        "LP_TRANSMITTER_EMPTY_135_80_6": 2,
+        "LP_TRANSMITTER_EMPTY_5_82_6": 2
+      },
+      "sha256": "78921659e6527a8c6b2972eae8742755740e7412c6d6e4671217c0b7e15d6728",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 521 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=923 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createendertransmission, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=923 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 6237 ms",
+        "[LayerPort] exit after 27965 ms, inspected=6493 modified=505 transform=1843.93 ms",
+        "[LayerPort] mixin audit applications=46 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[12:39:21] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[12:39:21] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[12:39:21] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "status-0": {
+      "ping_ms": 1.615,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.175,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "transmission-0": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          9,
+          0,
+          0
+        ],
+        "network_sha256": "3617786ab200a27dbb415ec5d3f523edf3219e1db96fa96ec924c108d675c0b2",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "701f97f879da46973705d70958c648dd9bb85b31979e82fd956be189b75ea1ee",
+        "water_mb": [
+          5000,
+          1000,
+          0
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 0,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 0
+    },
+    "transmission-1": {
+      "disconnected": 0.0,
+      "disk": {
+        "items": [
+          0,
+          0,
+          0,
+          9
+        ],
+        "network_sha256": "178bfbac14e35b329a2d70727ba30dc173bce9c0feb28c8eae4365a4b6b0fb57",
+        "pressed": {
+          "count": 1,
+          "id": "create:iron_sheet"
+        },
+        "region_sha256": "06d5ec7a79dff8ddf6f8ce2491e1612fd6d18ada99c811062747642319634708",
+        "water_mb": [
+          0,
+          0,
+          6000
+        ]
+      },
+      "drive": {
+        "133 82 2": 128.0,
+        "135 82 2": 128.0,
+        "5 82 2": 128.0
+      },
+      "items": 9,
+      "other_channel_items": 0,
+      "restored": 128.0,
+      "span": 128,
+      "water_mb": 6000
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "2644a2439ce686dfac60e3ddfb559dacff8da73c55718b7503b789d6f9b8e2e0",
+    "discoveryMs": 923,
+    "errors": [],
+    "order": [
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "fb3b1acecd80c13e916acf08f02c43a0d4356591bfe84b5333758a48f5a1530b",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "transmission.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2b9b7515751479628b762c3fd3b279a50e6cf03d97220cea2f5784006bd74450",
+      "ready_s": 27.547,
+      "total_s": 34.797
+    },
+    {
+      "errors": [
+        "[12:39:40] [Server thread/ERROR] [minecraft/DimensionDataStorage]: Error loading saved data: ender_transmission_matter_transmission"
+      ],
+      "exit": 0,
+      "level_sha256": "2641bf8117e14fb82e76790e9ed320e2e2b40466a265c5694d7561bee2dc4de0",
+      "ready_s": 25.203,
+      "total_s": 28.609
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "1.20.1 Forge 末影传输跨 128 格带动 128 RPM 冲压机。断开与恢复传动，重启取出 9 张铁板和 6,000 mB 水，异频道隔离。",
+  "source_trial_sha256": "e0a7f2744eb1ca818b4af776f642b6dc94a9ec10880de2f5c885cf8f295c2af1",
+  "status": "inspect",
+  "target": "1.21.1"
+}

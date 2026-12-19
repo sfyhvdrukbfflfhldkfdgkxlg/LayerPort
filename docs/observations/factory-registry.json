@@ -1,0 +1,198 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "factory-registry",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "neoforge-1.21.1-1.7.2",
+      "detected_id": "createaddition",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.7.2",
+      "key": "cca21",
+      "name": "createaddition-1.7.2.jar",
+      "project": "Create Crafts & Additions",
+      "release": "hsjVajlP",
+      "role": "original",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    }
+  ],
+  "java": 21,
+  "kind": "client-registry-check",
+  "limitations": "未启动登录会话，未测世界渲染、Flywheel 帧、Ponder 教程或 GUI 交互。",
+  "loader_sha256": "938dc1af1a410185777d1d3cd2e01c76613bff081817592380ddb861bf50745a",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: com/simibubi/create/foundation/ponder/PonderWorld",
+        "java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity",
+        "java.lang.ClassNotFoundException: dev/ryanhcode/sable/mixinhelpers/sublevel_render/vanilla/VanillaSubLevelBlockEntityRenderer",
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 334,
+      "markers": {},
+      "sha256": "702778edbee7aba7e0c63e28777ac8a85061a7d442632122aa9628ab5572cc0e",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 203 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=9 active=9 scan=1687 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 59 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/client archives=9 active=9 scan=1687 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=98 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[02:09:48] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[02:09:48] [mixin/WARN] Catching java.lang.ClassNotFoundException: com/simibubi/create/foundation/ponder/PonderWorld",
+        "[02:09:48] [mixin/WARN] Error loading class: com/simibubi/create/foundation/ponder/PonderWorld (java.lang.ClassNotFoundException: com/simibubi/create/foundation/ponder/PonderWorld)",
+        "[02:09:48] [mixin/WARN] Catching java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/docking_connector/DockingConnectorBlockEntity"
+      ],
+      "warnings": 11
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 9,
+    "digest": "c0b40b94136cb24a802e314e4ea37177773b2a15268031068ba6c9ab9fc5ddf5",
+    "discoveryMs": 1687,
+    "errors": [],
+    "order": [
+      "ae2",
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "guideme",
+      "mekanism",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "2b5d98678f9b571b7e08d53e3049cc44d134a3379df1c63092adc0889dde2bc0",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "registries": {
+    "BLOCK": "ae2=102, create=643, createaddition=22, mekanism=200, minecraft=1060",
+    "BLOCK_ENTITY_TYPE": "ae2=37, create=114, createaddition=15, mekanism=154, minecraft=44",
+    "ENTITY_TYPE": "ae2=1, create=9, mekanism=2, minecraft=130",
+    "ITEM": "ae2=364, create=699, createaddition=48, guideme=1, mekanism=381, minecraft=1333",
+    "MENU": "ae2=40, create=14, mekanism=71, minecraft=25",
+    "RECIPE_TYPE": "ae2=8, create=17, createaddition=3, mekanism=26, minecraft=7"
+  },
+  "runtime": "layerport121",
+  "scope": "客户端类验证、构造器、注册表冻结，提取六类注册数量。",
+  "source_trial_sha256": "d8f6ac53af4f74476a9129bbd5e616338f4e1738d93076db6ae5e4fa95efed65",
+  "status": "verified-registries",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

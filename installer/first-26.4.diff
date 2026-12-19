@@ -1,0 +1,20 @@
+--- a/installer/java/Install.java
++++ b/installer/java/Install.java
+@@ -214,6 +214,4 @@
+     private void checkMods() throws IOException {
+-        // Maven coordinates such as cpw.mods:modlauncher also contain /mods/.
+-        // Those generated API files need not exist before prepare-api.
+-        List<Path> folders=Arrays.asList(root.resolve("server/mods"),
+-                root.resolve(".minecraft/versions/"+plan.id+"/mods"));
++        Set<Path> folders=new HashSet<>();
++        for (Entry e:plan.files) if (e.path.contains("/mods/")) folders.add(root.resolve(e.path).getParent());
+         for (Path dir:folders) {
+--- a/installer/Installer.cs
++++ b/installer/Installer.cs
+@@ -240,5 +240,3 @@
+         void AssertMods() {
+-            var mods=plan.files.Where(e=>e.path.StartsWith("server/mods/",StringComparison.Ordinal) ||
+-                    e.path.StartsWith(".minecraft/versions/"+plan.id+"/mods/",StringComparison.Ordinal))
+-                    .Select(e=>Dest(e.path)).ToArray();
++            var mods=plan.files.Where(e=>e.path.Contains("/mods/")).Select(e=>Dest(e.path)).ToArray();
+             foreach (var dir in mods.Select(Path.GetDirectoryName).Distinct()) {
