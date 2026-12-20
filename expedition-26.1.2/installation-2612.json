@@ -1,24 +1,24 @@
 {
-  "bytes": 1436601716,
-  "catalog_sha256": "1156471168c6e63c776c83cfbb1100105faa1112d6de167a658fc73a765e472d",
+  "bytes": 1436601780,
+  "catalog_sha256": "d071f6e0d27fd431125301c142a52f71167011c9d9e4b901f93c2a0dbd68a0bf",
   "clean": {
     "files": 5717,
-    "manifest_sha256": "72ef9713ea613c02ccc1edf108dbd62a437c169a812d4882eafba6344be824d6"
+    "manifest_sha256": "e9932a2e2d0fbcc5982259e8242470dbf56caa13168d51bffac00887a50a177c"
   },
-  "exe_sha256": "9ab28e6f74758f78f72611c2221f3d6554e4a3644ec9080258dfc5117d730029",
+  "exe_sha256": "51086209f0d41afc5823d3b025a53acdcf57c44355bc87160df8e0c00d61ef75",
   "files": 5611,
   "instance": {
     "client": 15,
-    "id": "26.1.2-LayerPort-0.1.0-alpha.4",
-    "loader_sha256": "ec0d26c9dea97d8416f6d41db709426613e925adb85f304b1a7fb40e4e8b7794",
+    "id": "26.1.2-LayerPort-0.1.0-alpha.5",
+    "loader_sha256": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
     "pack": "expedition-2612-cross",
     "server": 13,
     "target": "26.1.2"
   },
-  "jar_sha256": "b2dbefe7c36a856ca27ed0415c202337521c29f100ec456678898de4f7d9738e",
+  "jar_sha256": "dd6683eecefbb0cd26b82f7c8c36e4784a3ba4a61e5bd61fc71bb2062a90bd28",
   "launcher": {
     "hmcl": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
-    "loader": "ec0d26c9dea97d8416f6d41db709426613e925adb85f304b1a7fb40e4e8b7794",
+    "loader": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
     "result": "LP_HMCL_RESOLVED versions=2 entry=io.layerport.boot.Boot game=26.1.2 libraries=108 layerport=1"
   },
   "rejected": [

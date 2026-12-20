@@ -1,9 +1,8 @@
 # LayerPort
 
-> **1.21.1 使用提示**
-> alpha.4 是 26.1.2 的候选构建，1.21.1 游戏 API 模式会在注册阶段失败。请继续使用工坊 33 随附的 alpha.3。26.1.2 整合包的实测结果不受影响。
+> **26.1.2 八代远行现已更新至 alpha.5。** 修复了 alpha.4 在 1.21.1 游戏 API 模式的注册故障。已有工坊 33 和 26.4 远行仍使用各自安装器提供的 alpha.3，请保留整套配置。
 
-[源码与说明](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort) · [预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26)
+[源码与说明](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort) · [26.1.2 预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/expedition-26.1.2) · [1.21.1 与 26.4 预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26)
 
 ## 下载
 
@@ -29,12 +28,13 @@ Windows x64 任选一种安装器。JAR 安装器可直接用 Java 8 或更高�
 
 ### 实测边界
 
-两条线路在各自的实例中使用八个来源版本的固定原包。支持范围依赖文件版本和实际功能。1.21.1 的机械动力路径需要指定的 NeoForge 游戏补丁和 API。33 包版本通过 64 项机械动力原包测试，验证了试玩冲压、光影、JEI 重进世界和一小时跨区块生产。26.4 实测了内置试玩、存档与服务端双启动。未实测正版账号多人联机。
+三套主力整合包在各自的实例中使用八个来源版本的固定原包。支持范围依赖文件版本和实际功能。1.21.1 的机械动力路径需要指定的 NeoForge 游戏补丁和 API。33 包版本通过 64 项机械动力原包测试，验证了试玩冲压、光影、JEI 重进世界和一小时跨区块生产。26.4 实测了内置试玩、存档与服务端双启动。未实测正版账号多人联机。
 
 [工坊实测](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/docs/Gearwork.md) · [探索包实测](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/installer/Expedition.md) · [兼容性记录](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/docs/compatibility.csv)
 
 ### 源码与开发记录
 
+- [alpha.5 文件夹](expedition-26.1.2) 包含独立加载器、安装器、源码 ZIP、Git bundle、完整兼容性表和 26.1.2 安装回执。此前的 [alpha.4 快照](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/5059437f4fb843731acd2f6d1aaaa73613e5c290/expedition-26.1.2) 仅供回溯。
 - [layerport-0.1.0-alpha.3.jar](layerport-0.1.0-alpha.3.jar) 是加载器本体。安装整合包请使用文件名含 `-Setup` 的文件。
 - [LayerPort-0.1.0-alpha.3.zip](LayerPort-0.1.0-alpha.3.zip) 含完整工程、构建脚本、加载器、测试和 `docs/Report.html`，收录 360 条实测记录，包括失败项。[alpha.2 的 ZIP](LayerPort-0.1.0-alpha.2.zip) 对应 32 包版本。
 - [Expedition-26.4-Source.zip](Expedition-26.4-Source.zip) 补充探索包和独立 Java 安装器源码，使用同一份 alpha.3 加载器。
