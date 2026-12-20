@@ -1,5 +1,8 @@
 # LayerPort 0.1.0-alpha.4 · 八代远行 26.1.2
 
+> **1.21.1 使用提示**
+> alpha.4 是 26.1.2 的候选构建，1.21.1 游戏 API 模式会在注册阶段失败。请继续使用工坊 33 随附的 alpha.3。26.1.2 整合包的实测结果不受影响。
+
 [下载 JAR 安装器](Expedition-26.1.2-Setup.jar) · [下载 EXE 安装器](Expedition-26.1.2-Setup.exe) · [校验值](SHA256SUMS.txt)
 
 适用于 Windows x64 和 Minecraft Java 版 26.1.2 的实验性探索整合包。请用新目录、新世界。要玩机械动力，请使用[八代工坊 33（1.21.1）](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26)。

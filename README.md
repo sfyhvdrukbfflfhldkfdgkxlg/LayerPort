@@ -1,5 +1,8 @@
 # LayerPort
 
+> **1.21.1 使用提示**
+> alpha.4 是 26.1.2 的候选构建，1.21.1 游戏 API 模式会在注册阶段失败。请继续使用工坊 33 随附的 alpha.3。26.1.2 整合包的实测结果不受影响。
+
 [源码与说明](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort) · [预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26)
 
 ## 下载
