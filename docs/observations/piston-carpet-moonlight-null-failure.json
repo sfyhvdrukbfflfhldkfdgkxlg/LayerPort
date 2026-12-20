@@ -1,0 +1,145 @@
+{
+  "id": "piston-carpet-moonlight-null-failure",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-3.9.6",
+      "detected_id": "moonlight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-3.9.6",
+      "key": "moon21",
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "project": "Moonlight Lib",
+      "release": "RPo9xKin",
+      "role": "original",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-4.1.8",
+      "detected_id": "supplementaries",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-4.1.8",
+      "key": "supp21",
+      "name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "project": "Supplementaries",
+      "release": "MpRgZvM7",
+      "role": "original",
+      "sha256": "ba067ea6bf840b7fe8cf5d5c0085cc771046efa1e1c34023857f6a984ce15451"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "Carpet 替换工厂的空返回值被 Supplementaries 拒绝。服务端中止。",
+  "loader_sha256": "f2c41c612851d2f880e7ed8ec432a09e907c644cd4d7771625e8259b996bf53d",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock",
+        "Caused by: java.lang.IllegalStateException: Another mod passed a null moving-piston BlockEntity into Level.setBlockEntity during PistonBaseBlock.moveBlocks. This is not a Supplementaries bug; some other mod is overriding MovingPistonBlock.newMovingBlockEntity and returning null."
+      ],
+      "error_samples": [
+        "[22:37:50] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception",
+        "[22:37:50] [Server thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID ee0cdf81-0ba7-4739-bdd1-e94236881d58",
+        "[22:37:50] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: <local-path>"
+      ],
+      "errors": 3,
+      "lines": 551,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "b20692e9661034a5ce50427931af756c6885e5f31d7339e8c165c4039e69fae6",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2327 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=7 scan=1618 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, codecui, moonlight, sablecompanion, supplementaries]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=7 scan=1618 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 17550 ms",
+        "[LayerPort] exit after 109695 ms, inspected=6192 modified=765 transform=12171.66 ms",
+        "[LayerPort] mixin audit applications=294 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:36:56] [mixin/WARN] Catching java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock",
+        "[22:36:56] [mixin/WARN] Error loading class: vectorwing/farmersdelight/common/block/TomatoBlock (java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock)",
+        "[22:37:20] [main/WARN] [Moonlight/]: Failed to get mod container for mod moonlight",
+        "[22:37:20] [main/WARN] [Moonlight/]: Failed to get mod container for mod moonlight"
+      ],
+      "warnings": 51
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 8,
+    "digest": "07f4d7c21b4326f986b8bb65bb3eefc3a92464b6fa46c2b85b54061067da3d50",
+    "discoveryMs": 1618,
+    "errors": [],
+    "order": [
+      "carpet",
+      "codecui",
+      "embedded-11a72caf0784531cd994",
+      "embedded-6ca55d34cf2b3ba5330a",
+      "moonlight",
+      "sablecompanion",
+      "supplementaries"
+    ],
+    "sha256": "27462193d975bb285bff64f9815d4bc40c50618917031372094b983ee70c5a75",
+    "side": "server",
+    "status": "api121-linked",
+    "version_decisions": [
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，NeoForge 依赖按内嵌游戏库加载，保留清单中的 Mixin",
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "probe": "fabric_rules.probe",
+  "reason": "boot-0: crash report saved during Sprint completed|sprinting is over|Stopped sprinting",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "恢复 NeoForge 的方向查询后再次驱动链条和活塞。",
+  "source_trial_sha256": "ce2ca3e42041f78ae2ee083cfd191d7a8ce2e42077e8af645666b7dcfcb0379c",
+  "status": "failed",
+  "target": "1.21.1"
+}

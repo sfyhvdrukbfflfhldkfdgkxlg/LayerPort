@@ -31,6 +31,52 @@ def adhesion(s,version):
     return results
 
 
+def carried(s,boot):
+    """Exercise both movers with distinct adjacent inventories, then read them back after restart."""
+    rows=[]
+    for z,rule in ((3,"false"),(10,"true")):
+        cargo=[("copper_ingot",7),("iron_ingot",11)]
+        if not boot:
+            s.command("carpet movableBlockEntities "+rule,r"movableBlockEntities.*"+rule)
+            s.command(f"setblock 4 137 {z} piston[facing=east]",r"Changed the block")
+            for x,(item,count) in enumerate(cargo,5):
+                s.command(f"setblock {x} 137 {z} barrel",r"Changed the block")
+                s.command(f"item replace block {x} 137 {z} container.0 with minecraft:{item} {count}",r"Replaced a slot")
+            s.command(f"setblock 3 137 {z} redstone_block",r"Changed the block")
+            wait_ticks(s,16)
+        expect(s,f"if block 4 137 {z} piston[extended=true] if block 5 137 {z} piston_head "
+               f"unless entity @e[type=item,x=6,y=137,z={z},distance=..2]",f"PISTON_HEAD_{z}")
+        for x,(item,count) in enumerate(cargo,6):
+            at=f"{x} 137 {z}"
+            expect(s,f'if block {at} barrel if data block {at} Items[{{id:"minecraft:{item}",count:{count}}}] '
+                   f'unless data block {at} Items[1]',f"PISTON_CARGO_{x}_{z}")
+            rows.append([x,z,item,count])
+    if not boot:
+        s.command("carpet movableBlockEntities false",r"movableBlockEntities.*false")
+    return rows
+
+
+def carried_disk(world):
+    """Check the final barrel positions and complete inventories in the closed world."""
+    import region
+    part=region.chunk(world,0,0)
+    rows=[]
+    for z in (3,10):
+        if region.block_name(part,5,137,z)!="minecraft:piston_head":
+            raise ValueError("Missing saved piston head")
+        for x in (6,7):
+            if region.block_name(part,x,137,z)!="minecraft:barrel":
+                raise ValueError("Missing moved barrel")
+            barrel,=(e for e in part["block_entities"] if (e["x"],e["y"],e["z"])==(x,137,z))
+            if barrel["id"]!="minecraft:barrel":
+                raise ValueError("Mismatched barrel entity")
+            item,=barrel["Items"]
+            if item["Slot"]!=0 or not item["id"].startswith("minecraft:"):
+                raise ValueError("Unexpected barrel contents")
+            rows.append([x,z,item["id"].split(":")[1],item["count"]])
+    return {"carried":rows,"region":server.sha(region.overworld(world)/"region/r.0.0.mca")}
+
+
 def exercise(s,version,boot,gear=False):
     x,y,z=9,135,12
     pos=f"{x} {y} {z}"
@@ -66,6 +112,8 @@ def exercise(s,version,boot,gear=False):
     expect(s,f"if block {support} air if block {pos} air","TORCH_DROPS")
     row["notified"]=True
     row["piston_x"]=adhesion(s,version)
+    if version=="1.21.1" and (s.path/"mods/supplementaries-1.21.1-4.1.8-neoforge.jar").is_file():
+        row["carried"]=carried(s,boot)
     s.command("save-all flush","Saved the game",90)
     (s.path/f"scarpet-{boot}.json").write_text(json.dumps(row,indent=2),encoding="ascii")
 

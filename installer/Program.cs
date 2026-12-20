@@ -10,7 +10,7 @@ using System.Windows.Forms;
 
 [assembly: System.Reflection.AssemblyTitle("LayerPort • 整合包安装器")]
 [assembly: System.Reflection.AssemblyProduct("LayerPort")]
-[assembly: System.Reflection.AssemblyVersion("0.1.0.2")]
+[assembly: System.Reflection.AssemblyVersion("0.1.0.6")]
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 namespace Gearwork {
     internal static class Program {

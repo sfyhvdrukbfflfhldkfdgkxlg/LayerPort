@@ -145,13 +145,13 @@ def main():
                         help="Seconds allowed for the server to report readiness. GameTest tick limits are unchanged.")
     parser.add_argument("--protocol",action="store_true",
                         help="Exercise actual server packet codecs and filter menu instead of GameTests")
-    parser.add_argument("--include",choices=("create","create-addition","factory","factory-mixed","factory-24","extensions","gearwork-base","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33"),
+    parser.add_argument("--include",choices=("create","create-addition","factory","factory-mixed","factory-24","extensions","gearwork-base","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33","gearwork-34","gearwork-39"),
                         default="create")
     parser.add_argument("--native",type=Path,help="Optional root of the official 21.1.268 NeoForge dedicated install")
     a = parser.parse_args()
     if a.startup_timeout<=0:
         parser.error("--startup-timeout must be positive")
-    if a.native and a.include in ("factory-mixed","factory-24","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33"):
+    if a.native and a.include in ("factory-mixed","factory-24","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33","gearwork-34","gearwork-39"):
         parser.error("Mixed source jars cannot be compared directly on a native-only host")
     import matrix
     import benchmark
@@ -172,14 +172,15 @@ def main():
     for key in keys:
         base=lab/key
         path=a.native.resolve() if key=="neo" else None
-        terrain=a.include in ("gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33")
+        terrain=a.include in ("gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33","gearwork-34","gearwork-39")
         _,cmd=benchmark.prepare(base,"1.21.1",path,key,artifact,cache,mods,a.accept_eula,terrain)
         if terrain:
             cmd[cmd.index("-Xmx1300m")]="-Xmx2500m"
         cmd.insert(1,"-Dlayerport.isolatedProtocol=true" if a.protocol else "-Dlayerport.isolatedGameTest=true")
         if a.offline and key == "layerport121" and "--offline" not in cmd:
             cmd.insert(cmd.index("--"),"--offline")
-        row={"runtime":key, "target":"1.21.1","mods":{p.name:server.sha(p) for p in mods},
+        row={"runtime":key, "target":"1.21.1","java_release":server.java_runtime("1.21.1",cmd[0]),
+             "mods":{p.name:server.sha(p) for p in mods},
              "probe":"create_suite.packets" if a.protocol else "create_suite.probe","runs":[]}
         if key=="layerport121":
             row["loader_sha256"]=server.sha(artifact)

@@ -18,7 +18,6 @@ final class CraftsData implements Opcodes {
     private static final String RESOURCE=MC+"resources/ResourceLocation";
     private static final String LEVEL="L"+MC+"world/level/Level;";
     private static final String TOOLTIP="L"+MC+"world/item/Item$TooltipContext;";
-    private static final String VERTEX="com/mojang/blaze3d/vertex/VertexConsumer";
     private static final String DEFERRED="net/neoforged/neoforge/registries/DeferredHolder";
 
     private static MethodInsnNode call(String name,String desc) {
@@ -33,24 +32,6 @@ final class CraftsData implements Opcodes {
             FrameNode f=(FrameNode)n;
             if (f.local!=null && f.local.size()>2 && f.local.get(2).equals(LEVEL.substring(1,LEVEL.length()-1)))
                 f.local.set(2,TOOLTIP.substring(1,TOOLTIP.length()-1));
-        }
-    }
-
-    private static void vertex(MethodNode m,MethodInsnNode c) throws IOException {
-        switch (c.name) {
-            case "vertex":c.name="addVertex";break;
-            case "color":c.name="setColor";break;
-            case "uv2":c.name="setLight";break;
-            case "endVertex":
-                if (!(c.getPrevious() instanceof MethodInsnNode) ||
-                        !((MethodInsnNode)c.getPrevious()).name.equals("setLight") ||
-                        !((MethodInsnNode)c.getPrevious()).desc.equals("(I)L"+VERTEX+";"))
-                    throw new IOException("Unrecognized wire vertex boundary "+m.name);
-                // The 1.21 builder commits the preceding vertex on addVertex
-                // or build. setLight already wrote the last attribute.
-                m.instructions.set(c,new InsnNode(POP));
-                break;
-            default:throw new IOException("Unconverted vertex attribute "+c.name);
         }
     }
 
@@ -125,7 +106,7 @@ final class CraftsData implements Opcodes {
                 } else if (destroy && c.name.equals("playerWillDestroy") && c.getOpcode()==INVOKESPECIAL) {
                     c.desc=m.desc;
                     m.instructions.insert(c,new VarInsnNode(ASTORE,3));
-                } else if (c.owner.equals(VERTEX)) vertex(m,c);
+                }
             }
         }
     }

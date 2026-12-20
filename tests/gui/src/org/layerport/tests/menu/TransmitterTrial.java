@@ -102,9 +102,27 @@ final class TransmitterTrial {
         System.out.println("LP_LIVE_TX_USE hand=main phase="+phase);
     }
 
+    private int saveReports;
+
+    private void reportSlowSave(long elapsed) {
+        if (saveReports>=3 || elapsed<(30L+60L*saveReports)*1_000_000_000L) return;
+        saveReports++;
+        System.out.println("LP_SAVE_WAIT session="+(joinedAgain?2:1)+" ms="+elapsed/1_000_000L);
+        for (var entry:Thread.getAllStackTraces().entrySet()) {
+            var thread=entry.getKey();
+            String name=thread.getName();
+            if (!name.equals("Server thread") && !name.startsWith("IO-Worker-") &&
+                    !name.startsWith("Worker-Main-")) continue;
+            System.out.println("LP_SAVE_THREAD "+name+" "+thread.getState());
+            for (var frame:entry.getValue()) System.out.println("  at "+frame);
+        }
+    }
+
     boolean advance(Minecraft mc) throws Exception {
         if (started==0) started=System.nanoTime();
-        if (System.nanoTime()-started>(phase>=7 ? 210_000_000_000L : 75_000_000_000L))
+        long elapsed=System.nanoTime()-started;
+        if (phase==6) reportSlowSave(elapsed);
+        if (elapsed>(phase>=7 ? 210_000_000_000L : phase==6 ? 180_000_000_000L : 75_000_000_000L))
             throw new AssertionError("Transmitter timeout at "+phase+" screen "+mc.screen+" server="+applied);
         if (phase==4) {
             // removed() on the previous dialog sends one last settings packet.
@@ -113,7 +131,7 @@ final class TransmitterTrial {
             if (channel(mc.level,at)!=3 || !applied) throw new AssertionError("Final channel changed");
             if (!joinedAgain && Boolean.getBoolean("layerport.rejoin")) {
                 codec=ExtruderPages.connectedCodec(mc);
-                System.out.println("LP_LIVE_TX_CODEC session=1 recipes=5");
+                System.out.println("LP_LIVE_TX_CODEC session=1 recipes="+(Boolean.getBoolean("layerport.liveCrafts20")?10:5));
             }
             mc.pauseGame(false);
             phase=5;
@@ -124,12 +142,17 @@ final class TransmitterTrial {
             if (!(mc.screen instanceof net.minecraft.client.gui.screens.PauseScreen) || ++frames<4) return false;
             leaving=true;
             phase=6;
+            // The disconnect call pumps render frames while waiting for the integrated server.
+            // Time it separately so a slow save cannot consume the next session's budget.
+            saveReports=0;
+            started=System.nanoTime();
             PonderTrial.click(mc.screen,"menu.returnToMenu");
             return false;
         }
         if (phase==6) {
             if (mc.screen instanceof net.minecraft.client.gui.screens.TitleScreen && mc.getSingleplayerServer()==null &&
                     mc.level==null && mc.getConnection()==null) {
+                System.out.println("LP_LIVE_TX_SAVE session="+(joinedAgain?2:1)+" ms="+elapsed/1_000_000L);
                 System.out.println("LP_LIVE_TX_RETURN title");
                 if (codec!=null && !joinedAgain) {
                     phase=7;
@@ -168,7 +191,7 @@ final class TransmitterTrial {
                 throw new AssertionError("Expected a second local demo session");
             if (channel(mc.level,at)!=3) throw new AssertionError("Lost stored transmitter channel");
             if (codec==ExtruderPages.connectedCodec(mc)) throw new AssertionError("Shared JEI codec across worlds");
-            System.out.println("LP_LIVE_TX_CODEC session=2 recipes=5 channel=3");
+            System.out.println("LP_LIVE_TX_CODEC session=2 recipes="+(Boolean.getBoolean("layerport.liveCrafts20")?10:5)+" channel=3");
             codec=null;
             joinedAgain=true;
             phase=4;

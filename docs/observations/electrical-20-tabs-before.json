@@ -1,0 +1,168 @@
+{
+  "id": "electrical-20-tabs-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_extrusion",
+      "name": "layerport-extrusion-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "2fa3b6b735ce0e48771131b06994dbc6207c2f0ed3afa6d97c39b2c7c5ae9301"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "未进入同步检查。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.IllegalArgumentException: Itemstack 1 createaddition:electric_motor already exists in the tab's list",
+        "java.lang.IllegalArgumentException: Itemstack 1 createaddition:electric_motor already exists in the tab's list"
+      ],
+      "error_samples": [
+        "[16:09:24] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Itemstack 1 createaddition:electric_motor already exists in the tab's list",
+        "[16:09:24] [Server thread/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent@3bcd008d dispatch for modid createaddition",
+        "[16:09:24] [Server thread/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Loading errors encountered:",
+        "[16:09:24] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception",
+        "[16:09:24] [Server thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID c07d4eb6-ba9e-46b8-8ed5-cabf794c0da5",
+        "[16:09:24] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: <local-path>"
+      ],
+      "errors": 6,
+      "lines": 388,
+      "markers": {},
+      "sha256": "6e42b6933690d1bc66c6ecd0c3cec5a5119459728f076ddba0f92678a9f84db0",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1650 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=909 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, createendertransmission, flywheel, ponder, create, create_mechanical_extruder, layerport_extrusion_test]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=909 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 13211 ms",
+        "[LayerPort] mixin audit applications=48 unvisited=0",
+        "[LayerPort] exit after 43544 ms, inspected=6406 modified=512 transform=2046.53 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[16:08:54] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[16:08:54] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[16:08:55] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[16:08:55] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 8,
+    "digest": "39b64e98e1d1f51e71cc344411210593af0501fd7cf7a4c078ef1ca14c681580",
+    "discoveryMs": 909,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_extrusion_test"
+    ],
+    "sha256": "7f32332b2ffeda476ef405c4b405c80f514444790e3a965ba12642f504ac3cd0",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.packets",
+  "reason": "boot-0: crash report saved during Marked|forced|force loaded|already.*loaded",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "三附属混装，游戏重建物品栏时重复添加电动机，导致服务端退出。",
+  "source_trial_sha256": "4528755a1df89ca6c99415960e9c915d6861e0aea65a647c4467de267289b072",
+  "status": "failed",
+  "target": "1.21.1"
+}

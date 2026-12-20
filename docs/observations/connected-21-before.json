@@ -1,0 +1,359 @@
+{
+  "id": "connected-21-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.3.4-mc1.21.1",
+      "detected_id": "create_connected",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.3.4-mc1.21.1",
+      "key": "connected",
+      "name": "create_connected-1.3.4-mc1.21.1.jar",
+      "project": "Create: Connected",
+      "release": "nu0SRAzo",
+      "role": "original",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "未装 Dye Depot。每轮出现 16 条相关掉落表错误，机械实测单列，不计为通过。",
+  "loader_sha256": "db101aa4fe943e9c6b5effc1d75ccb08476af120317bc8c04c048ab6d28f9b9c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/board/CopycatBoardBlock",
+        "java.lang.ClassNotFoundException: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults",
+        "java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/throttle_lever/ThrottleLeverBlock",
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_amber_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_amber_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_maroon_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_maroon_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_mint_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_mint_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_coral_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_coral_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_forest_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_forest_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_olive_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_olive_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_verdant_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_beige_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_aqua_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_aqua_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_slate_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_slate_fan_dyeing_catalyst"
+      ],
+      "errors": 16,
+      "lines": 456,
+      "markers": {
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_IDLE_7": 1,
+        "LP_CONNECTED_IDLE_8": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "3c27482578dfe803aab2258bd7cd88298cb427112b5c583fea76927dd8d6f9ae",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2356 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=985 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_connected, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=985 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 11621 ms",
+        "[LayerPort] exit after 57970 ms, inspected=6638 modified=532 transform=3885.74 ms",
+        "[LayerPort] mixin audit applications=86 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:08:35] [mixin/WARN] Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:08:35] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:08:35] [mixin/WARN] Catching java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "[17:08:35] [mixin/WARN] Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock)"
+      ],
+      "warnings": 16
+    },
+    "boot-1.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/board/CopycatBoardBlock",
+        "java.lang.ClassNotFoundException: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults",
+        "java.lang.ClassNotFoundException: dev/simulated_team/simulated/content/blocks/throttle_lever/ThrottleLeverBlock",
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_amber_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_amber_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_maroon_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_maroon_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_mint_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_mint_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_coral_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_coral_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_forest_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_forest_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_olive_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_olive_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_verdant_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_beige_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_aqua_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_aqua_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_slate_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_slate_fan_dyeing_catalyst"
+      ],
+      "errors": 16,
+      "lines": 425,
+      "markers": {
+        "LP_CONNECTED_BATTERY_RELOAD": 1,
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_PRESSED_7": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "3f47f2035e3e6b24fc0ca344698315c7b169d7151ee265c036561e08841d1e81",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1694 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=1322 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_connected, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=1322 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 18533 ms",
+        "[LayerPort] mixin audit applications=86 unvisited=0",
+        "[LayerPort] exit after 67505 ms, inspected=6601 modified=533 transform=7351.83 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:09:40] [mixin/WARN] Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:09:40] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:09:41] [mixin/WARN] Catching java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "[17:09:41] [mixin/WARN] Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock)"
+      ],
+      "warnings": 16
+    }
+  },
+  "natural": false,
+  "observations": {
+    "connected-0": {
+      "battery": {
+        "first": 1310720.0,
+        "rpm": 0,
+        "stored": 3383296.0
+      },
+      "disk": {
+        "items": [
+          "create:iron_sheet",
+          "minecraft:iron_ingot"
+        ],
+        "region": "a8570cfa0c00d7a8f5788bf289be9f47fd027fa824be4ff6abe77fa8afc371fc",
+        "rotation": [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        "stored": 3383296.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ]
+      ]
+    },
+    "connected-1": {
+      "battery": {
+        "end": 3243520.0,
+        "rpm": -64.0,
+        "stored": 3383296.0
+      },
+      "disk": {
+        "items": [
+          "create:iron_sheet",
+          "create:iron_sheet"
+        ],
+        "region": "7a37bbe214e5329f85002e634f1f34008886aece7263c9449e238e77d8a1b8d3",
+        "rotation": [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stored": 3243520.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "b91a03446d3b4e54c050613cdb683a43a4d844d71ae9b6027a9801e29c21b431",
+    "discoveryMs": 1322,
+    "errors": [],
+    "order": [
+      "create_connected",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "f2529f2e93575c59a27de03c4573b9ab39cb15f7598038f498c2998017e404d0",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "connected.probe",
+  "runs": [
+    {
+      "errors": [
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_amber_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_amber_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_maroon_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_maroon_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_mint_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_mint_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_coral_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_coral_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_forest_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_forest_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_olive_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_olive_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_verdant_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_beige_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_aqua_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_aqua_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_slate_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_slate_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_teal_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_teal_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_ginger_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_ginger_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_tan_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_tan_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_indigo_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_indigo_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_rose_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_rose_fan_dyeing_catalyst",
+        "[17:08:59] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_navy_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_navy_fan_dyeing_catalyst"
+      ],
+      "exit": 0,
+      "level_sha256": "1733ff1be0cc1e94b86877b760ea647bf3141eb71859447ff00d5b2d3e3d0f3d",
+      "ready_s": 44.703,
+      "total_s": 58.859
+    },
+    {
+      "errors": [
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_amber_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_amber_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_maroon_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_maroon_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_mint_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_mint_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_coral_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_coral_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_forest_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_forest_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_olive_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_olive_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_verdant_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_verdant_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_beige_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_beige_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_aqua_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_aqua_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_slate_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_slate_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_teal_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_teal_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_ginger_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_ginger_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_tan_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_tan_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_indigo_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_indigo_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_rose_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_rose_fan_dyeing_catalyst",
+        "[17:10:17] [Worker-Main-1/ERROR] [minecraft/LootDataType]: Couldn't parse element ResourceKey[minecraft:root / minecraft:loot_table]:create_connected:blocks/dye_depot_navy_fan_dyeing_catalyst - Unknown registry key in ResourceKey[minecraft:root / minecraft:item]: create_connected:dye_depot_navy_fan_dyeing_catalyst"
+      ],
+      "exit": 0,
+      "level_sha256": "fd6ee09b3f06bb96ba27fd926f0dfc868707b6dcedeaf9a49e3646c2009c439c",
+      "ready_s": 64.469,
+      "total_s": 68.875
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "四档转速的离心离合器，反相离合器与换向器、充能断轴、重启、红石放能、两台压床及区块存档。",
+  "source_trial_sha256": "af892f944d16e265635722759f08d8cabc27bafa357a7328e8b40a921149ed3d",
+  "status": "inspect",
+  "target": "1.21.1"
+}

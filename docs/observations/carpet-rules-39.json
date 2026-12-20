@@ -1,0 +1,176 @@
+{
+  "id": "carpet-rules-39",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "对照组未装 Moonlight 和 Supplementaries，不含木桶搬运测试。",
+  "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 330,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "bfec12679a5396292d7687e6bee2636d450dcc2185a27e37f502138cd97df373",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 5816 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=263 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=263 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14103 ms",
+        "[LayerPort] mixin audit applications=168 unvisited=0",
+        "[LayerPort] exit after 38817 ms, inspected=5049 modified=661 transform=3769.61 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 326,
+      "markers": {
+        "LP_ADHESION_0": 1,
+        "LP_ADHESION_1": 1,
+        "LP_ADHESION_2": 1,
+        "LP_ADHESION_3": 1,
+        "LP_ADHESION_4": 1,
+        "LP_ADHESION_5": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "ee18147c755e02fc41257299a13e8006ba30bdd41d49e118b88a72d4b0602d33",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 5352 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=119 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=119 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14037 ms",
+        "[LayerPort] mixin audit applications=167 unvisited=0",
+        "[LayerPort] exit after 40214 ms, inspected=5041 modified=660 transform=6296.51 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "scarpet-0": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "scarpet-1": {
+      "arithmetic": 358023,
+      "notified": true,
+      "piston_x": [
+        5,
+        6,
+        5,
+        6,
+        5,
+        5
+      ],
+      "suppressed": true
+    },
+    "status-0": {
+      "ping_ms": 1.04,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.035,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "505a8a4ee84936b727f982b0af73d93b9318d47f31faeadb41b6e6a97ae4690b",
+    "discoveryMs": 119,
+    "errors": [],
+    "order": [
+      "carpet"
+    ],
+    "sha256": "9cd45fd8af9b27d0cba813b3a8e2273b038cd8942e413f724a5c1fdba1a08a24",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "fabric_rules.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "40e421b04abb0e7c6d99973825dfffcef265ed8a7f18c9ee615f0af9fe7d44ed",
+      "ready_s": 33.719,
+      "total_s": 39.891
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "ce2bcd10677c9d4e2dcebfa9e8005653aeaae3c0b26d3784fbb8b215edbf3ec8",
+      "ready_s": 37.594,
+      "total_s": 41.016
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "仅装 Carpet 时在 1.21.1 NeoForge API 上检查链条、黏液、蜂蜜、脚本与邻居更新。",
+  "source_trial_sha256": "b35d9c344cce0f03ad868b6b1f0c2992da68f6c08692563f23cba4dc46d6984c",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -5,24 +5,31 @@ import json
 import subprocess
 
 from installed import info
+from setup_formats import decode
 import server
 
 
-def check(setup,source,lab):
+def check(setup,source,lab,*,timeout=1400):
+    if timeout<=0:
+        raise ValueError("The per-command timeout must be positive")
     if lab.exists() or not (source/"Gearwork.json").is_file() or source==lab or source in lab.parents:
         raise ValueError("Supply the previous QA instance and a separate, new test directory")
     lab.mkdir(parents=True,exist_ok=False)
     root=lab/"复用测试 Copy"
     calls=[]
-    def invoke(*args,expected=0):
-        proc=subprocess.run([setup,*args],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=1400)
-        if proc.returncode!=expected:
-            raise RuntimeError(f"Unexpected result {proc.returncode} {proc.stdout[-280:]}")
-        calls.append(dict(action=args[0],code=proc.returncode))
+    def invoke(*args,diagnostic=None):
+        proc=subprocess.run([setup,*args],stdout=subprocess.PIPE,stderr=subprocess.STDOUT,timeout=timeout)
+        expected=1 if diagnostic else 0
+        if proc.returncode!=expected or (diagnostic and diagnostic not in decode(proc.stdout)):
+            raise RuntimeError(f"Unexpected result {proc.returncode} {decode(proc.stdout)[-280:]}")
+        call=dict(action=args[0],code=proc.returncode)
+        if diagnostic:
+            call["diagnostic"]=diagnostic
+        calls.append(call)
         return proc.stdout
     invoke("--install",root,"--source",source,"--offline")
     invoke("--verify",root)
-    invoke("--install",root,"--source",source,"--offline",expected=1)
+    invoke("--install",root,"--source",source,"--offline",diagnostic="已有安装完成的实例")
     version,jar=info(root)
     if any((root/src).exists() for src in ("server/world","server/eula.txt","server/logs","server/trial.json",
                "hmcl.json","hmclversion.cfg","accounts.json",".minecraft/launcher_accounts.json")):
@@ -34,7 +41,7 @@ def check(setup,source,lab):
     extra=root/"server/mods/extra-for-test.jar"
     with extra.open("xb") as f:
         f.write(b"not a mod")
-    invoke("--verify",root,expected=1)
+    invoke("--verify",root,diagnostic="清单外的模组")
     if extra.read_bytes()!=b"not a mod" or extra.resolve().parent!=(root/"server/mods").resolve():
         raise AssertionError("Unexpected change to test input")
     extra.unlink()
@@ -42,7 +49,7 @@ def check(setup,source,lab):
     original=entry.read_bytes()
     try:
         entry.write_bytes(original+b"\r\n")
-        invoke("--verify",root,expected=1)
+        invoke("--verify",root,diagnostic="demo.args")
     finally:
         entry.write_bytes(original)
     invoke("--verify",root)
@@ -61,5 +68,6 @@ if __name__=="__main__":
     cli.add_argument("--setup",type=Path,required=True)
     cli.add_argument("--source",type=Path,required=True)
     cli.add_argument("--lab",type=Path,required=True)
+    cli.add_argument("--timeout",type=int,default=1400,help="Maximum seconds per installer operation on the test drive")
     args=cli.parse_args()
-    check(args.setup.resolve(),args.source.resolve(),args.lab.resolve())
+    check(args.setup.resolve(),args.source.resolve(),args.lab.resolve(),timeout=args.timeout)

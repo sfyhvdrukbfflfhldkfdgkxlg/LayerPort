@@ -103,9 +103,7 @@ def probe(s,version,boot):
             "outputs":outputs,"tesla":"minecraft:copper_block","extracted":bool(boot)}
     (s.path/f"crafts-{boot}.json").write_text(json.dumps(result,indent=2),encoding="ascii")
 
-def stored(path,v,boot):
-    result=path/f"crafts-{boot}.json"
-    observed=json.loads(result.read_bytes())
+def disk(path,v,boot,observed):
     chunk=region.chunk(path/"world",0,0)
     blocks={(b["x"],b["y"],b["z"]):b for b in chunk["block_entities"]}
     if len(blocks)!=len(chunk["block_entities"]): raise AssertionError("Duplicate block entity")
@@ -125,6 +123,12 @@ def stored(path,v,boot):
         if row["id"]!=product or row[count]!=n: raise AssertionError(row)
         outputs[product]=n
     if outputs!=observed["outputs"]: raise AssertionError(outputs)
-    observed["disk"]={"outputs":outputs,"fe":fe,"tesla":charged["id"],
-                      "sha256":server.sha(path/"world/region/r.0.0.mca")}
+    return {"outputs":outputs,"fe":fe,"tesla":charged["id"],
+            "sha256":server.sha(path/"world/region/r.0.0.mca")}
+
+
+def stored(path,v,boot):
+    result=path/f"crafts-{boot}.json"
+    observed=json.loads(result.read_bytes())
+    observed["disk"]=disk(path,v,boot,observed)
     result.write_text(json.dumps(observed,indent=2),encoding="ascii")

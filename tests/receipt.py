@@ -91,6 +91,12 @@ def verify(data):
                 demo.verify_live(record["events"],machine)
                 demo.verify_pages(record["events"])
                 require(machine["extruder"]["count"]>0,"Missing mixed Forge extruder output")
+            if "power20" in keys:
+                import demo
+                demo.verify_power_icons(record["events"])
+                demo.verify_crafts_pages(record["events"])
+                demo.verify_rejoin(record["events"])
+                demo.verify_history(record["events"],machine)
             if "ender20" in keys:
                 require(machine["transmitter"]["channel"]==3 and "TX_RELEASED maps=30" in record["events"],
                         "Transmitter GUI or world shutdown failed")
@@ -131,7 +137,11 @@ if __name__=="__main__":
     if any(argsList):
         if not all(argsList): cli.error("Supply all four paths when regenerating")
         data=collect(*(p.resolve() for p in argsList))
+        if data["instance"]["pack"]!="gearwork-33":
+            cli.error("This historical receipt is for Gearwork 33. Use gearwork_receipt.py for Gearwork 39")
         verify(data)
         OUT.write_bytes((json.dumps(data,indent=2,sort_keys=True)+"\n").encode())
     else:
         verify(read(OUT))
+        import gearwork_receipt
+        gearwork_receipt.verify(read(gearwork_receipt.OUT))

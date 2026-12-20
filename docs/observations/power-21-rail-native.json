@@ -1,0 +1,193 @@
+{
+  "id": "power-21-rail-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.5-mc1.21.1",
+      "key": "power21",
+      "name": "create_power_loader-2.0.5-mc1.21.1.jar",
+      "project": "Create: Power Loader",
+      "release": "3Y4r0ItR",
+      "role": "original",
+      "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
+    },
+    {
+      "key": "_rail",
+      "name": "layerport-rail-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "4b1c1479c8f6ce4c0bde4a1fa242ae53fb3f25e72f65c5c952078c24c2b43c06"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "原生 NeoForge 21.1.268 与 2.0.5。序列化测试专用模组，不涉及列车行驶或真实客户端连接。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 86,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "railway": [
+        [
+          182,
+          0
+        ]
+      ],
+      "sha256": "2edd64af6d74f20d45fda854ae6d986729e3c18b255a580bb2ee0ca0775d89bb",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:06:51.912] [main/WARN] [mixin/]: Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:06:51.923] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:06:52.486] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[18:07:17] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 5
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 81,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "railway": [
+        [
+          182,
+          1
+        ]
+      ],
+      "sha256": "ed1be85f07d92e68c581ef61a9a4488fcdf74489867147be2333abfabffb9c41",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:07:41.716] [main/WARN] [mixin/]: Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:07:41.731] [main/WARN] [mixin/]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:07:42.356] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)",
+        "[18:08:04] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'unio<local-path> uses unexpected schema"
+      ],
+      "warnings": 5
+    }
+  },
+  "natural": false,
+  "observations": {
+    "railway-0": {
+      "bytes": 182,
+      "restart": false,
+      "saved": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "station": {
+        "andesite": [
+          -38,
+          71,
+          511
+        ],
+        "assembling": true,
+        "brass": [
+          -36,
+          71,
+          511
+        ],
+        "name": "Plate 车站",
+        "position": 2.5
+      },
+      "train": {
+        "carriages": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "spacing": [
+          5
+        ],
+        "type": "BRASS"
+      }
+    },
+    "railway-1": {
+      "bytes": 182,
+      "restart": true,
+      "saved": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "station": {
+        "andesite": [
+          -38,
+          71,
+          511
+        ],
+        "assembling": true,
+        "brass": [
+          -36,
+          71,
+          511
+        ],
+        "name": "Plate 车站",
+        "position": 2.5
+      },
+      "train": {
+        "carriages": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "spacing": [
+          5
+        ],
+        "type": "BRASS"
+      }
+    }
+  },
+  "probe": "railway.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "ff47893b2d68cf3b0b4c7d587389add2e8ca88b9a265230b559125f1f125743d",
+      "ready_s": 47.891,
+      "total_s": 51.907
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "6c1c427ff1a74772ecea7f86305e570ee130629a4720b5ec759837c007473c51",
+      "ready_s": 39.281,
+      "total_s": 40.343
+    }
+  ],
+  "runtime": "neo",
+  "scope": "真实车站和未接轨的双节列车，写入单独的 NBT 文件，重启后读回。用轨道点消息验证中文站名、附件和边界。",
+  "source_trial_sha256": "c25720e9876e5bab68f2b9daf80a5ea2631f5ea30bb106edef3235d10d79cb19",
+  "status": "passed",
+  "target": "1.21.1"
+}

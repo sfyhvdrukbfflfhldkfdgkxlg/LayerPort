@@ -1,0 +1,307 @@
+{
+  "id": "feedback-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "1.122.0",
+      "key": "cc20",
+      "name": "cc-tweaked-1.20.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "YFHKowXT",
+      "role": "original",
+      "sha256": "4a559841ed40c832979c1799e98a3466a62192d7ac6321faac6c27c09907168f"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 17,
+  "java_release": "17.0.21.1",
+  "limitations": "Forge 47.4.29、Create 6.0.8、CC:Tweaked 1.122.0、Java 17 的原生对照，不计入加载器通过数。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        3335
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 477,
+      "markers": {
+        "LP_FEEDBACK_COLLECTED": 1,
+        "LP_FEEDBACK_EMPTY": 1,
+        "LP_FEEDBACK_IDLE": 1,
+        "LP_FEEDBACK_NO_LOSS": 1,
+        "LP_FEEDBACK_SHEET": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "c6dfa6ddfe9583680eecef09a189a9378968bfeab0f4ed57993c97cd1457023e",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:15:48] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[17:15:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:15:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:15:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 307
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 181,
+      "markers": {
+        "LP_FEEDBACK_COLLECTED": 1,
+        "LP_FEEDBACK_EMPTY": 1,
+        "LP_FEEDBACK_IDLE": 1,
+        "LP_FEEDBACK_NO_LOSS": 1,
+        "LP_FEEDBACK_RELOADED": 1,
+        "LP_FEEDBACK_SHEET": 1,
+        "LP_FEEDBACK_UNPOWERED": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "782122a66ba933f433d3011f97728741d1b894a2e9326c29003ee61bd5b31d99",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:17:46] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:17:46] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:17:46] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:17:46] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 18
+    }
+  },
+  "natural": false,
+  "observations": {
+    "feedback-0": {
+      "clock": true,
+      "disk": {
+        "energy": 5000,
+        "log": "5ef147ea31cf55ff8e24945ff27ac98fc89822280b59e15ce42a916db2a274ec",
+        "output": -48.0,
+        "program": "9e09a065971a647d3e953421440d05a89fc9a0c6ee9acd7d763c8a2c6d3c8d4e",
+        "region": "6cf6de981b53e339e8d7ca37d8b87258e5ef3a772d9c91c264f706a85cd3bca5",
+        "rpm": 64.0,
+        "sheets": 1
+      },
+      "history": [
+        "online 319 electric_motor digital_adapter",
+        "loaded 32 0 16 60 256",
+        "set 128 32",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "set -64 -48",
+        "read -64 64 -48 120 256"
+      ],
+      "states": [
+        {
+          "command": 128,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "no-input",
+          "output": 32.0,
+          "press": 0.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 5000,
+          "gauge": -128.0,
+          "generator": -256.0,
+          "label": "powered",
+          "output": 32.0,
+          "press": -128.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "drained",
+          "output": 32.0,
+          "press": 0.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 5000,
+          "gauge": -128.0,
+          "generator": -256.0,
+          "label": "recovered",
+          "output": 32.0,
+          "press": -128.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": -64,
+          "energy": 5000,
+          "gauge": 64.0,
+          "generator": -256.0,
+          "label": "reverse",
+          "output": -48.0,
+          "press": 64.0,
+          "rate": 120,
+          "setting": -48
+        }
+      ]
+    },
+    "feedback-1": {
+      "clock": false,
+      "disk": {
+        "energy": 5000,
+        "log": "f951c4276ab13d09135da503947293984e0ee9ed8480415a4e0adcbc163c7d44",
+        "output": 0.0,
+        "program": "9e09a065971a647d3e953421440d05a89fc9a0c6ee9acd7d763c8a2c6d3c8d4e",
+        "region": "f23030d97403378b1b28d7836670d98781a08f0185a1aa85dafb525c7410056f",
+        "rpm": 0.0,
+        "sheets": 2
+      },
+      "history": [
+        "online 319 electric_motor digital_adapter",
+        "loaded 32 0 16 60 256",
+        "set 128 32",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "set -64 -48",
+        "read -64 64 -48 120 256",
+        "online 319 electric_motor digital_adapter",
+        "loaded -64 64 -48 120 256",
+        "set -64 -48",
+        "read -64 0 -48 120 256",
+        "set 0 0",
+        "read 0 0 0 0 256",
+        "detached 0",
+        "attached electric_motor",
+        "set -64 -48",
+        "read -64 0 -48 120 256",
+        "read -64 64 -48 120 256",
+        "set 0 0",
+        "read 0 0 0 0 256"
+      ],
+      "states": [
+        {
+          "command": -64,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "restart-drained",
+          "output": -48.0,
+          "press": 0.0,
+          "rate": 120,
+          "setting": -48
+        },
+        {
+          "command": 0,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "stopped",
+          "output": 0.0,
+          "press": 0.0,
+          "rate": 0,
+          "setting": 0
+        },
+        {
+          "command": -64,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "fresh",
+          "output": -48.0,
+          "press": 0.0,
+          "rate": 120,
+          "setting": -48
+        },
+        {
+          "command": -64,
+          "energy": 4880,
+          "gauge": 64.0,
+          "generator": -256.0,
+          "label": "replaced",
+          "output": -48.0,
+          "press": 64.0,
+          "rate": 120,
+          "setting": -48
+        },
+        {
+          "command": 0,
+          "energy": 5000,
+          "gauge": 0.0,
+          "generator": -256.0,
+          "label": "idle",
+          "output": 0.0,
+          "press": 0.0,
+          "rate": 0,
+          "setting": 0
+        }
+      ]
+    }
+  },
+  "probe": "feedback.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f07d6d79269d8da793f647cee7ced66e4d2a629d243628de686c540909fc7194",
+      "ready_s": 60.297,
+      "total_s": 109.625
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "060a5e9f873526e22fe395084fd26a785f8c039e967a36ffffc6e37caa92f112",
+      "ready_s": 98.14,
+      "total_s": 138.953
+    }
+  ],
+  "runtime": "forge",
+  "scope": "Lua 通过电动机和数字适配器调速，对照转速表、压床、发电机、调速器输出轴和电量。重启后拆换外设，复查两次产物。",
+  "source_trial_sha256": "c03822a5f5bde0cc28570f2c41ff3c55a8fbdd9f37f4c6fe20b165deac1a67fa",
+  "status": "passed",
+  "target": "1.20.1"
+}

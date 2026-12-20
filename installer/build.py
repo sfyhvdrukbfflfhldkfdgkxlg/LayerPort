@@ -27,7 +27,7 @@ HOME = ".minecraft/versions/" + ID
 LIB = ".minecraft/libraries/io/layerport/layerport/" + VERSION + "/" + LOADER
 MC = ".minecraft/versions/1.21.1/1.21.1"
 TARGET = "1.21.1"
-PACK = "gearwork-33"
+PACK = "gearwork-39"
 
 
 def read(path):
@@ -263,6 +263,7 @@ def catalog(seed, binary, instance=False, expedition=None):
               "view-distance=6\nsimulation-distance=5\nuse-native-transport=false\n"),True)
     guide=(HERE/("Expedition.txt" if expedition else "Guide.txt")).read_text(encoding="utf-8")
     guide=guide.replace("@ID@",identifier).replace("@CLIENT@",str(len(ids))).replace("@SERVER@",str(len(common)))
+    guide=guide.replace("@VERSION@",VERSION)
     if target=="26.1.2":
         guide+="\n客户端额外加载 Sodium 与 Iris。未附带光影包。独立服务端不加载渲染模组。\n"
         guide+="酒馆 4.4.4 原包缺少流浪商人奖励函数。旧结构的个别装饰池可能缺失，详见探索手册。\n"
@@ -295,7 +296,7 @@ def main():
         if a.instance and (seed/".gearwork-install").read_text(encoding="ascii")!=fingerprint:
             raise ValueError("The installed catalog does not match these sources and loader")
         return
-    stem=("Expedition-"+a.expedition if a.expedition else "Gearwork33")
+    stem=("Expedition-"+a.expedition if a.expedition else "Gearwork"+str(data["client"]))
     if a.jar:
         import setup_jar
         setup_jar.build(payload,binary,(a.out or ROOT/"dist"/(stem+"-Setup.jar")).resolve())

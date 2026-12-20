@@ -4,10 +4,7 @@ import java.util.*;
 import java.nio.file.*;
 import com.google.gson.JsonObject;
 import io.netty.buffer.Unpooled;
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.nbt.CompoundTag;
-import net.minecraft.nbt.ListTag;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.protocol.game.ClientboundUpdateRecipesPacket;
 import net.minecraft.resources.ResourceLocation;
@@ -20,7 +17,6 @@ import net.neoforged.neoforge.network.connection.ConnectionType;
  * the public GroupedItems NBT reader. The 5x5 pattern is vertically symmetric. */
 final class TransmitterRecipes {
     private static final String MOD="createendertransmission";
-    private static final String CRAFTER="com.simibubi.create.content.kinetics.crafter.";
     private static final Map<String,String> PART=Map.of("energy","create:shaft",
             "item","create:chute","fluid","create:mechanical_pump");
 
@@ -34,7 +30,7 @@ final class TransmitterRecipes {
             return CraftingInput.of(3,3,grid);
         }
         String id=name.substring(0,name.indexOf('_'));
-        var slots=new ListTag();
+        var stacks=new ArrayList<ItemStack>();
         String pattern="OOSOO"+"OMPMO"+"OMEMO"+"OMPMO"+"OOSOO";
         for (int i=0;i<25;i++) {
             String ingredient=switch (pattern.charAt(i)) {
@@ -45,18 +41,9 @@ final class TransmitterRecipes {
                 case 'S' -> PART.get(id);
                 default -> throw new AssertionError(i);
             };
-            var cell=new CompoundTag();
-            cell.putInt("x",i%5);
-            cell.putInt("y",i/5);
-            cell.put("item",item(ingredient).save(level.registryAccess()));
-            slots.add(cell);
+            stacks.add(item(ingredient));
         }
-        var grid=new CompoundTag();
-        grid.put("Grid",slots);
-        Class<?> group=Class.forName(CRAFTER+"RecipeGridHandler$GroupedItems");
-        Object data=group.getMethod("read",CompoundTag.class,HolderLookup.Provider.class).invoke(null,grid,level.registryAccess());
-        group.getMethod("calcStats").invoke(data);
-        return (CraftingInput)Class.forName(CRAFTER+"MechanicalCraftingInput").getMethod("of",group).invoke(null,data);
+        return MechanicalGrid.input(level,5,5,stacks);
     }
 
     private static JsonObject test(ServerLevel world,Collection<RecipeHolder<?>> recipes,boolean enabled) throws Exception {

@@ -5,10 +5,12 @@
 ## 先核对包与记录
 
 ```powershell
-python tests/installation.py dist/layerport-0.1.0-alpha.5.jar
+python tests/installation.py dist/layerport-0.1.0-alpha.6.jar
 python tests/matrix.py list
 python tests/evidence.py
+python tests/machine_checks.py
 python tests/receipt.py
+python tests/gearwork_receipt.py
 python tests/expedition_receipt.py
 python tests/dashboard.py --check
 python tests/perfreport.py --check
@@ -18,7 +20,7 @@ python tests/receipt_checks.py
 
 运行 `receipt_checks.py` 会先校验实际记录，再逐项修改内存中的副本，检查数据丢失或被替换时能否报错。默认检查 18 种变化，涉及构建与原包摘要、Fabric 对照、机械动力副产物、渲染标记、菜单状态、网络包、跨版本转换记录、拼接池警告、钥匙和附魔。加上 `--installers 'D:\Downloads\Expedition'` 可对照本版 JAR 和 EXE 再检查 6 项。两组检查均不改动原文件。`release.py` 会在打包前运行不依赖安装器的检查。
 
-`installation.py` 对实际 JAR 做内嵌散列、许可、安装目录、防覆盖、继承参数、九种目标和两种端别的检查。`evidence.py` 核对原包锁、运行摘要、测试数目、退出状态、存档散列与公开索引之间的一致性。两项回执检查分别核对工坊与 26.1.2 远行的安装器、启动器和实机记录。`perfreport.py` 重新计算基准表。重跑实机验证须使用下文的独立试验。
+`installation.py` 对实际 JAR 做内嵌散列、许可、安装目录、防覆盖、继承参数、九种目标和两种端别的检查。`evidence.py` 核对原包锁、运行摘要、测试数目、退出状态、存档散列与公开索引之间的一致性。三项回执检查分别核对早期工坊、工坊 39 与 26.1.2 远行的安装器、启动器和实机记录。`perfreport.py` 重新计算基准表。重跑实机验证须使用下文的独立试验。
 
 [构建工作流](../.github/workflows/ci.yml) 在 Java 21 与 25 构建核心版，在 Java 21 准备 1.21.1 的补丁输入，随后用 JDK 25 按各自字节码版本编译三套适配器。CI 不会启动游戏或接受 EULA。请将工作流的构建结果与本地实机报告分开阅读。
 
@@ -170,14 +172,73 @@ python tests/matrix.py run gearwork-33-hour --lab .build/runs/long --accept-eula
 `installer/build.py` 从已有的开发缓存生成安装目录清单，需要相同平台、已验证的资产、游戏、模组和派生 API 输入。运行发布的 EXE 无需这份缓存。安装器源文件和输入格式见[构建说明](../installer/README.md)。
 
 ```powershell
-python tests/installed.py --setup dist/Gearwork33-Setup.exe --lab .build/runs/install-qa --machine --accept-eula
-python tests/installer_copy.py --setup dist/Gearwork33-Setup.exe --source ".build/runs/install-qa/八代工坊 QA" --lab .build/runs/copy-qa
+python tests/setup_formats.py --jar dist/Gearwork39-Setup.jar --exe dist/Gearwork39-Setup.exe --lab .build/runs/formats39 --source 'D:\Games\Gearwork39'
+python tests/setup_formats.py --jar dist/Gearwork39-Setup.jar --exe dist/Gearwork39-Setup.exe --lab .build/runs/formats39 --runtimes
+python tests/installed.py --from-formats --setup dist/Gearwork39-Setup.jar --lab .build/runs/formats39 --machine --accept-eula
+python tests/installer_copy.py --setup dist/Gearwork39-Setup.exe --source ".build/runs/formats39/测试 Install" --lab .build/runs/copy39
 ```
 
-`installed.py` 会**在全新 QA 副本内写入协议标志、修改种子和临时端口、放入测试模组并创建世界**。不要传入正式实例。它调用 HMCL 自身的目录与继承解析器，再运行服务端两轮和安装版试玩快捷方式。去掉 `--machine` 可改测思索。`installer_copy.py` 从指定的 QA 目录创建另一份全新的目录，验证不会复制存档、测试助手和协议标志，检查多放模组或改动文件时能否被拒绝。
+第一条命令需要同一清单版本的完整来源实例。先阅读并同意 [Minecraft EULA](https://www.minecraft.net/zh-hans/eula)，再执行带 `--accept-eula` 的步骤。
+
+1. 用 JAR 在新目录安装，再用两种格式交叉校验。
+2. 在运行游戏前，为上文列出的四个 Java 版本设置对应环境变量，用 `--runtimes` 在同一目录分别运行安装 JAR 的 `--info` 和 `--verify`。每项都记录实际 Java 版本和输出摘要。这个测试不使用旧版 Java 启动游戏。
+3. 从尚未运行过游戏的测试实例生成干净文件摘要，再测试 HMCL、独立服务端和客户端。
+4. 验证 EXE 从运行过的实例中只复制包内文件。生成回执时还会用安装 JAR 复核这个 EXE 副本。
+
+在慢速 USB 磁盘上，可以为第四步追加 `--timeout 10800`，将每个安装器操作的等候上限从 1,400 秒延长到 3 小时。此选项只影响安装和校验命令，服务器看门狗的设置保持不变。
+
+`installed.py` 会**在全新 QA 副本内写入协议标志、修改种子和临时端口、放入测试模组并创建世界**。不要传入正式实例。它调用 HMCL 自身的目录与继承解析器，再运行服务端两轮和安装版试玩快捷方式。单独运行安装测试时，可省略 `--from-formats` 并选择新的 `--lab`，再去掉 `--machine` 改测思索。`installer_copy.py` 从指定的 QA 目录创建另一份全新的目录，验证不会复制存档、测试助手和协议标志，检查多放模组或改动文件时能否被拒绝。
+
+### 工坊 39 的补充验证
+
+在各自的新目录中运行在线安装。每条下载命令都要从上游获取约 1.32 GB 清单原件，还需要在本机准备游戏 API 和两套 Java。若要复用已经生成的在线实例做后续离线测试，请将第一步 `--source` 指向该测试目录内的 `Gearwork39`。
+
+```powershell
+python tests/setup_formats.py --jar dist/Gearwork39-Setup.jar --exe dist/Gearwork39-Setup.exe --lab .build/runs/online-exe39 --download-exe
+python tests/setup_formats.py --jar dist/Gearwork39-Setup.jar --exe dist/Gearwork39-Setup.exe --lab .build/runs/online-jar39 --download-jar
+python tests/setup_formats.py --jar dist/Gearwork39-Setup.jar --exe dist/Gearwork39-Setup.exe --lab .build/runs/guards39 --guards
+```
+
+前两条命令分别运行 EXE、JAR 的联网安装入口，完成后先用原格式校验，再用另一种格式交叉校验。`--guards` 使用空的离线来源，检查非空目录、来源与目标相同、清单不符、来源缺失和来源不全。检查会保留实例目录内预先写入的测试文件，且不允许产生 `Gearwork.json` 完成标志。
+
+四份安装都比较清单和共用运行文件的路径、大小与 SHA-256，包括首次生成的配置文件。联网组装游戏 API 另留 46 个工具输入、16 个中间文件和 10 份处理器日志。验证程序从内嵌加载器的依赖锁读取工具摘要，核对派生文件的来源，并要求两次构建的输入和中间文件分别一致。日志可能含本地路径和计时，每次只记录摘要。复核时重新读取各自的完整目录和安装日志。
+
+```powershell
+python tests/matrix.py run chunky-26-on-21 carpet-moonlight carpet-rules --lab .build/runs/pistons39 --accept-eula
+python tests/create_suite.py --include gearwork-39 --lab .build/runs/tests39 --accept-eula
+python tests/create_suite.py --include gearwork-39 --protocol --lab .build/runs/protocol39 --accept-eula
+python tests/matrix.py run gearwork-39-hour --lab .build/runs/hour39 --accept-eula
+python tests/gui.py --case gearwork-39-client --palette --lab .build/runs/palette39
+python tests/gui.py --case palette-21-client --palette --lab .build/runs/palette21
+python tests/gui.py --case palette-21-client --palette --native 'D:\Games\NeoForge-21.1.268' --lab .build/runs/palette21-native
+python tests/gearwork_receipt.py --installers dist
+python tests/receipt_checks.py --gearwork-installers dist
+```
+
+`--palette` 单独打开试玩主菜单，在资源重载后查询 31 组模型的 16 个扩展色和红色对照。结果存入 `palette.json`。其中 `absent` 表示没有找到注册项，`missing` 表示获取了游戏的缺失模型，`missing_particle` 表示粒子纹理缺失，`custom` 表示由自定义渲染器绘制。成功进入菜单只验证了测试过程，模型查询的结果需单独阅读。
+
+两个 `palette-21-client` 对照只装 Create、Dye Depot、Moonlight、Supplementaries、Supplementaries Squared 和 Refined Storage，加上同一份测试观察器。将 `--native` 指向包含原生 NeoForge 21.1.268 依赖库的目录。这一轮使用原版 BootstrapLauncher。三次检查都不打开世界。
+
+图标测试独立于粒子纹理查询。观察器在隐藏主菜单的不同帧里先铺设纯色背景，验证背景一致后用 `GuiGraphics.renderFakeItem` 绘制 29 类物品的 16 个扩展色和红色对照。每个图标取 32×32 像素。对比绘制前后两帧缓冲区的 RGB，逐像素记录变化标志与颜色并计算 SHA-256。未改变的像素以四个零字节计。只保存计数和摘要。与四块黑色及紫色（RGB 127、0、127）交错方格完全匹配的图标计入 `checker`，未画出像素的计入 `blank`，其余计入 `other`。两组非物品模型只做模型查询。
+
+最后两条命令复查仓库的发布证据，分别核对两个发布安装器和执行回执反例测试。传入 `--gearwork-installers` 时，反例测试还会在内存中改动手册版本链接、模组安装端、服务端默认值和协议设置，并重算每个文件的摘要，检查内容改动能否被单独发现。
+
+要从全新的测试中重建回执，需先用 `evidence.export_trial` 归档同一加载器的活塞、试玩、服务端、GameTest、协议和一小时测试记录。以下命令会核对同一批安装器生成的四份干净安装文件摘要、四个 Java 版本的日志、离线复用结果和拒绝原因，然后写入 `docs/installation-39.json`。两端各 5 份处理器日志保留原始摘要，并分别计算替换实例根目录后的摘要和对完整日志行排序后的摘要。比较时保留重复行。
+
+```powershell
+python tests/gearwork_receipt.py --installers dist --formats .build/runs/formats39 --copy .build/runs/copy39 --online-exe .build/runs/online-exe39 --online-jar .build/runs/online-jar39 --guards .build/runs/guards39
+```
 
 ## 尚需真实玩家的手工验证
 
 1. 正版启动器选择原版目标并完成一次正常启动。关闭游戏后，对另一个独立版本根目录运行 `install-client`，使用新游戏目录和相同的受信任模组。1.21.1 的 Create 需在客户端与服务端同时启用 `--neo-api auto`。核对启动器传入的类路径、继承参数及正确 JVM。
 2. 进入新建的创造模式世界，查看机械动力分类和配方，打开思索教程。搭建 [机械动力文档中的设备](Create-1.21.1.md)，从两侧观察相邻齿轮旋转与冲压机动作，检查纹理、区块切换、GUI 拖动和资源重新加载。保存退出后重进。分别记录 Flywheel、Sodium、Iris 的实际渲染环境和帧时间，避免从类验证推断画面正常。
 3. 在受控环境用合法账号和同一套原包登录同版本服务端。用两名真实玩家同时观察方块状态、工具箱、过滤器、载具和物品数量，断线重连、过维度并重新打开世界。保留脱敏日志和两侧版本。不要关闭验证来替代这项测试，也不要把旧版实验服务端暴露到公网。
+
+## 机械合成与燃烧室对照
+
+[实际布局与命令](Forge-1.20.1.md)同时覆盖 Forge 47.4.29 和 1.21.1 API 环境。新增的服务端试验由 Java 自报版本，启动前检查与目标是否相符。导出时对照 Forge 两次启动的 ModLauncher 日志。在游戏关闭后直接读取区块内容，按物品、流体、转速和跨重启变化核验。燃烧剩余刻数和发电总量受命令间隔影响，仅核对同一世界内的变化，不跨机器比较绝对值。通过状态只覆盖指定探针。
+
+运行 `python tests/machine_checks.py` 可在无游戏安装的环境中复核机器对照。它在内存中分别篡改 Java 版本、执行环境、启动次数、输入原包、机器读数、存档内容、配方网络字段、JEI 槽位、区块票和列车数据，确认校验器拒绝错误样本。脚本会打印实际对照和拒绝数量。
+
+[Power Loader 和 Connected](Create-Addons.md) 包含双向读取铁路数据的实验方法、六个原包的依赖组合和旧版阻断点。

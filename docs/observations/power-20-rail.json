@@ -1,0 +1,242 @@
+{
+  "id": "power-20-rail",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    },
+    {
+      "key": "_rail",
+      "name": "layerport-rail-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "fd8fa108f9b582006e4bba299b96ffae710f915f180b9fec4b0607592c902d30"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "序列化测试专用模组，不涉及列车行驶或真实客户端连接。",
+  "loader_sha256": "5639bb6a01b94d9ea6f4f5f8f07024158e3e9f076623ac45dc53af2309acc507",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 184,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "railway": [
+        [
+          182,
+          0
+        ]
+      ],
+      "sha256": "bd25f000c490f847e7c46553c31000b3864c55f700e2a8014a26d2450dfbad01",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1949 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=1425 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, layerport_rail_test, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=1425 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14670 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 51477 ms, inspected=6385 modified=501 transform=2800.70 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:08:48] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:08:48] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:08:48] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 180,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "railway": [
+        [
+          182,
+          1
+        ]
+      ],
+      "sha256": "a7b5fde27ee5fffe53ee52ec7caa7515fe76148eda757e8209957eb3ab80e717",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1828 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=6 active=6 scan=943 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, layerport_rail_test, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=6 active=6 scan=943 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 11642 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 48763 ms, inspected=6344 modified=501 transform=2494.46 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:09:37] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:09:38] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:09:38] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "railway-0": {
+      "bytes": 182,
+      "legacy": true,
+      "peer": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "restart": false,
+      "saved": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "station": {
+        "andesite": [
+          -38,
+          71,
+          511
+        ],
+        "assembling": true,
+        "brass": [
+          -36,
+          71,
+          511
+        ],
+        "name": "Plate 车站",
+        "position": 2.5
+      },
+      "train": {
+        "carriages": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "spacing": [
+          5
+        ],
+        "type": "BRASS"
+      }
+    },
+    "railway-1": {
+      "bytes": 182,
+      "legacy": true,
+      "peer": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "restart": true,
+      "saved": "2e5ce67a19be53203c84532991986debb96017df777644174ee3a8ab38d43aad",
+      "station": {
+        "andesite": [
+          -38,
+          71,
+          511
+        ],
+        "assembling": true,
+        "brass": [
+          -36,
+          71,
+          511
+        ],
+        "name": "Plate 车站",
+        "position": 2.5
+      },
+      "train": {
+        "carriages": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ],
+        "spacing": [
+          5
+        ],
+        "type": "BRASS"
+      }
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "f777480d39b62799f82fa093f0ebe83404af2c4e16873a272b911fa3b811b43a",
+    "discoveryMs": 943,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "layerport_rail_test",
+      "ponder",
+      "create"
+    ],
+    "sha256": "2969545105a48fe8962ca89f7c9ed125d236f4dbdd4fa4058ee31444b8195e1d",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "railway.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8fc3d54449c3701a749d95ec276c22b24922cd28ca98f17d5732b5680ae478b9",
+      "ready_s": 48.953,
+      "total_s": 52.328
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "277288854811b91830e155df334d774f54329cde52c95fb41c9e482fd8f231d4",
+      "ready_s": 48.031,
+      "total_s": 49.562
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "真实车站和未接轨的双节列车，写入单独的 NBT 文件，重启后读回。用轨道点消息验证中文站名、附件和边界。另读原生对照文件，复查旧坐标迁移和缺失坐标拒绝。",
+  "source_trial_sha256": "4b342788294eba38ffa70e177271bcff9080b35370f519cf4986e3a7d478a7d4",
+  "status": "passed",
+  "target": "1.21.1"
+}

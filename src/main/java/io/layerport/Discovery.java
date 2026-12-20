@@ -66,6 +66,16 @@ final class Discovery {
             String moduleType = mf.getValue("FMLModType");
             boolean distribution = ("LIBRARY".equals(moduleType) || "GAMELIBRARY".equals(moduleType))
                     && jar.getEntry("META-INF/jarjar/metadata.json") != null;
+            // FML 4 reads neoforge.mods.toml. An explicitly embedded game
+            // library can also carry mods.toml for Forge distributions.
+            // In the named host preserve its classes, JarJar and mixins but
+            // do not construct an extra Forge mod from that other descriptor.
+            if (named121 && parent!=null && parent.kind==Mod.Kind.NEOFORGE &&
+                    game.version.equals(parent.source) && forge && !neo && !fabric &&
+                    "GAMELIBRARY".equals(moduleType)) {
+                forge=false;
+                mod.notes.add("FMLModType GAMELIBRARY，NeoForge 依赖按内嵌游戏库加载，保留清单中的 Mixin");
+            }
             // Some library distributions advertise the inner mod's TOML on the
             // download, but their executable resources only exist in one JarJar child.
             if (neo) mod.descriptorHash = IO.hash(IO.entry(jar, NEO, IO.META_LIMIT));

@@ -1,0 +1,307 @@
+{
+  "id": "crafts-20-resources",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "limitations": "保留错误样本，不计作通过。",
+  "loader_sha256": "3056a5b65329bed0c29a718aca117e944c835130250a4309e154c5bcefe4d297",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [
+        "[15:30:29] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag createaddition:plants as it is missing following references:",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/electric_motor",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/tesla_coil",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/alternator"
+      ],
+      "errors": 4,
+      "lines": 350,
+      "markers": {
+        "LP_CRAFTS_NO_OVERFLOW": 1,
+        "LP_FEEDER_CLEAR_100": 1,
+        "LP_FEEDER_CLEAR_106": 1,
+        "LP_FEEDER_CLEAR_112": 1,
+        "LP_FEEDER_CLEAR_118": 1,
+        "LP_FEEDER_CLEAR_124": 1,
+        "LP_FEEDER_CLEAR_130": 1,
+        "LP_FEEDER_CLEAR_136": 1,
+        "LP_FEEDER_CLEAR_142": 1,
+        "LP_FEEDER_CLEAR_148": 1,
+        "LP_FEEDER_CLEAR_154": 1,
+        "LP_PERSISTED": 1,
+        "LP_ROLLER_CONSUMED_100": 1,
+        "LP_ROLLER_CONSUMED_106": 1,
+        "LP_ROLLER_CONSUMED_112": 1,
+        "LP_ROLLER_CONSUMED_118": 1,
+        "LP_ROLLER_CONSUMED_124": 1,
+        "LP_ROLLER_CONSUMED_130": 1,
+        "LP_ROLLER_CONSUMED_136": 1,
+        "LP_ROLLER_CONSUMED_142": 1,
+        "LP_ROLLER_CONSUMED_148": 1,
+        "LP_ROLLER_CONSUMED_154": 1,
+        "LP_ROLLER_IDLE_100": 1,
+        "LP_ROLLER_IDLE_106": 1,
+        "LP_ROLLER_IDLE_112": 1,
+        "LP_ROLLER_IDLE_118": 1,
+        "LP_ROLLER_IDLE_124": 1,
+        "LP_ROLLER_IDLE_130": 1,
+        "LP_ROLLER_IDLE_136": 1,
+        "LP_ROLLER_IDLE_142": 1,
+        "LP_ROLLER_IDLE_148": 1,
+        "LP_ROLLER_IDLE_154": 1
+      },
+      "sha256": "17fcbf15de9eda23d40d44c14ec20e5413e5cd49bd2471f464a0fef9640a1c5d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1239 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=809 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=809 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 8650 ms",
+        "[LayerPort] exit after 37706 ms, inspected=6501 modified=508 transform=1638.01 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:30:12] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:30:12] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:30:12] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [
+        "[15:31:07] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag createaddition:plants as it is missing following references:",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/electric_motor",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/tesla_coil",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/alternator"
+      ],
+      "errors": 4,
+      "lines": 331,
+      "markers": {
+        "LP_CRAFTS_NO_OVERFLOW": 1,
+        "LP_FEEDER_CLEAR_100": 1,
+        "LP_FEEDER_CLEAR_106": 1,
+        "LP_FEEDER_CLEAR_112": 1,
+        "LP_FEEDER_CLEAR_118": 1,
+        "LP_FEEDER_CLEAR_124": 1,
+        "LP_FEEDER_CLEAR_130": 1,
+        "LP_FEEDER_CLEAR_136": 1,
+        "LP_FEEDER_CLEAR_142": 1,
+        "LP_FEEDER_CLEAR_148": 1,
+        "LP_FEEDER_CLEAR_154": 1,
+        "LP_PERSISTED": 1,
+        "LP_ROLLER_CLEAR_100": 1,
+        "LP_ROLLER_CLEAR_106": 1,
+        "LP_ROLLER_CLEAR_112": 1,
+        "LP_ROLLER_CLEAR_118": 1,
+        "LP_ROLLER_CLEAR_124": 1,
+        "LP_ROLLER_CLEAR_130": 1,
+        "LP_ROLLER_CLEAR_136": 1,
+        "LP_ROLLER_CLEAR_142": 1,
+        "LP_ROLLER_CLEAR_148": 1,
+        "LP_ROLLER_CLEAR_154": 1,
+        "LP_ROLLER_CONSUMED_100": 1,
+        "LP_ROLLER_CONSUMED_106": 1,
+        "LP_ROLLER_CONSUMED_112": 1,
+        "LP_ROLLER_CONSUMED_118": 1,
+        "LP_ROLLER_CONSUMED_124": 1,
+        "LP_ROLLER_CONSUMED_130": 1,
+        "LP_ROLLER_CONSUMED_136": 1,
+        "LP_ROLLER_CONSUMED_142": 1,
+        "LP_ROLLER_CONSUMED_148": 1,
+        "LP_ROLLER_CONSUMED_154": 1
+      },
+      "sha256": "7032f36582f41158dcdc3cb9cfd291b7c13afed68276b2e6b9bb39fa3f04ec60",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1826 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=998 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=998 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 11935 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 34594 ms, inspected=6464 modified=509 transform=1376.68 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:30:53] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:30:54] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:30:54] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "crafts-0": {
+      "disk": {
+        "fe": 56520,
+        "outputs": {
+          "createaddition:brass_rod": 4,
+          "createaddition:copper_rod": 4,
+          "createaddition:copper_wire": 4,
+          "createaddition:electrum_rod": 4,
+          "createaddition:electrum_wire": 4,
+          "createaddition:gold_rod": 4,
+          "createaddition:gold_wire": 4,
+          "createaddition:iron_rod": 4,
+          "createaddition:iron_wire": 4,
+          "createaddition:straw": 2
+        },
+        "sha256": "73296b241e46bee50c10de64b81859faf2d0602fc1244e094fb468afa676449d",
+        "tesla": "minecraft:copper_block"
+      },
+      "extracted": false,
+      "initial_fe": 10800,
+      "outputs": {
+        "createaddition:brass_rod": 4,
+        "createaddition:copper_rod": 4,
+        "createaddition:copper_wire": 4,
+        "createaddition:electrum_rod": 4,
+        "createaddition:electrum_wire": 4,
+        "createaddition:gold_rod": 4,
+        "createaddition:gold_wire": 4,
+        "createaddition:iron_rod": 4,
+        "createaddition:iron_wire": 4,
+        "createaddition:straw": 2
+      },
+      "paused_fe": 56520,
+      "rpm": 128,
+      "running_fe": 56160,
+      "tesla": "minecraft:copper_block"
+    },
+    "crafts-1": {
+      "disk": {
+        "fe": 68940,
+        "outputs": {
+          "createaddition:brass_rod": 4,
+          "createaddition:copper_rod": 4,
+          "createaddition:copper_wire": 4,
+          "createaddition:electrum_rod": 4,
+          "createaddition:electrum_wire": 4,
+          "createaddition:gold_rod": 4,
+          "createaddition:gold_wire": 4,
+          "createaddition:iron_rod": 4,
+          "createaddition:iron_wire": 4,
+          "createaddition:straw": 2
+        },
+        "sha256": "5b750916909936f0b8078341155bfeac7777408dae138af844bc9f962693932a",
+        "tesla": "minecraft:copper_block"
+      },
+      "extracted": true,
+      "initial_fe": 56520,
+      "outputs": {
+        "createaddition:brass_rod": 4,
+        "createaddition:copper_rod": 4,
+        "createaddition:copper_wire": 4,
+        "createaddition:electrum_rod": 4,
+        "createaddition:electrum_wire": 4,
+        "createaddition:gold_rod": 4,
+        "createaddition:gold_wire": 4,
+        "createaddition:iron_rod": 4,
+        "createaddition:iron_wire": 4,
+        "createaddition:straw": 2
+      },
+      "paused_fe": 68940,
+      "rpm": 128,
+      "running_fe": 68580,
+      "tesla": "minecraft:copper_block"
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "d87aded2a6230010a20666e3efda2b3a12b898400af3fb70c0682201655c07e8",
+    "discoveryMs": 998,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "4be26234538539db9be5cc4bd98ead6b6cba420380eb45db6c7c6ac1415a9c8f",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "crafts.probe",
+  "runs": [
+    {
+      "errors": [
+        "[15:30:29] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag createaddition:plants as it is missing following references:",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/electric_motor",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/tesla_coil",
+        "[15:30:30] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/alternator"
+      ],
+      "exit": 0,
+      "level_sha256": "1fedc6ec4a001ff7f8e4073a5ac62f5233a37f1b28d09903ee01d0f3029af0b4",
+      "ready_s": 32.609,
+      "total_s": 38.422
+    },
+    {
+      "errors": [
+        "[15:31:07] [Worker-Main-1/ERROR] [minecraft/TagLoader]: Couldn't load tag createaddition:plants as it is missing following references:",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/electric_motor",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/tesla_coil",
+        "[15:31:08] [main/ERROR] [minecraft/RecipeManager]: Parsing error loading recipe createaddition:mechanical_crafting/alternator"
+      ],
+      "exit": 0,
+      "level_sha256": "99f88b3dfa83261c56406eab0e7116b488acf53e9cc8c68fa8b2c3f3805df92e",
+      "ready_s": 30.594,
+      "total_s": 35.391
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "共享热量属性后发现标签及机械合成配方错误。",
+  "source_trial_sha256": "25bdbc2ae9ca85c87234636277e13981a4ab2604e0db376e615017cd91738616",
+  "status": "inspect",
+  "target": "1.21.1"
+}

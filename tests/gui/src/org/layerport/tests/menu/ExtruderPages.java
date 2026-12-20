@@ -17,8 +17,9 @@ final class ExtruderPages {
     private static final String CATEGORY="recipe.category.IRecipeCategory", TYPE="recipe.RecipeType";
     private static final String GUI="runtime.IRecipesGui", MANAGER="recipe.IRecipeManager";
     private static final String LAYOUT="gui.IRecipeLayoutDrawable", ROLE="recipe.RecipeIngredientRole";
-    private final Object gui, category;
-    private final List<?> pages;
+    private record Page(Object category,Object recipe) {}
+    private final Object gui;
+    private final List<Page> pages=new ArrayList<>();
     private int index, frames;
     private final Set<String> digests=new HashSet<>();
 
@@ -34,8 +35,13 @@ final class ExtruderPages {
         Object helpers=read("runtime.IJeiRuntime",runtime,"getJeiHelpers");
         Object helper=read("helpers.IJeiHelpers",helpers,"getCodecHelper");
         var codec=(com.mojang.serialization.Codec<?>)read("helpers.ICodecHelper",helper,"getRecipeHolderCodec");
-        for (String material:List.of("basalt","limestone","stone","scoria","cobblestone")) {
-            String id="create_mechanical_extruder:extruding/"+material;
+        List<String> ids=new ArrayList<>();
+        for (String material:List.of("basalt","limestone","stone","scoria","cobblestone"))
+            ids.add("create_mechanical_extruder:extruding/"+material);
+        if (Boolean.getBoolean("layerport.liveCrafts20"))
+            for (String path:List.of("rolling/iron_ingot","rolling/straw","charging/copper_block",
+                    "liquid_burning/lava","liquid_burning/biofuel")) ids.add("createaddition:"+path);
+        for (String id:ids) {
             Object decoded=codec.parse(com.mojang.serialization.JsonOps.INSTANCE,
                     new com.google.gson.JsonPrimitive(id)).getOrThrow();
             var actual=mc.level.getRecipeManager().byKey(net.minecraft.resources.ResourceLocation.parse(id)).orElseThrow();
@@ -49,21 +55,42 @@ final class ExtruderPages {
         gui=read("runtime.IJeiRuntime",runtime,"getRecipesGui");
         Object manager=read("runtime.IJeiRuntime",runtime,"getRecipeManager");
         Object lookup=read(MANAGER,manager,"createRecipeCategoryLookup");
-        List<?> found=((Stream<?>)read("recipe.IRecipeCategoriesLookup",lookup,"get"))
-                .filter(c -> c.getClass().getName().equals("com.oierbravo.createmechanicalextruder.compat.jei.ExtrudingCategory"))
-                .toList();
-        if (found.size()!=1) throw new AssertionError("JEI category missing or ambiguous: "+found);
-        category=found.get(0);
+        List<?> all=((Stream<?>)read("recipe.IRecipeCategoriesLookup",lookup,"get")).toList();
+        if (Boolean.getBoolean("layerport.liveCrafts20")) {
+            String pkg="com.mrh0.createaddition.compat.jei.";
+            add(manager,all,pkg+"RollingMillCategory","rolling/iron_ingot","rolling/straw");
+            add(manager,all,pkg+"ChargingCategory","charging/copper_block");
+            add(manager,all,pkg+"LiquidBurningCategory","liquid_burning/lava","liquid_burning/biofuel");
+        }
+        if (Boolean.getBoolean("layerport.liveExtruder20")) {
+            int start=pages.size();
+            add(manager,all,"com.oierbravo.createmechanicalextruder.compat.jei.ExtrudingCategory");
+            if (pages.size()-start!=5) throw new AssertionError("Expected five JEI extruding recipes: "+(pages.size()-start));
+        }
+        show();
+    }
+
+    private void add(Object manager,List<?> all,String name,String... selected) throws Exception {
+        List<?> found=all.stream().filter(c -> c.getClass().getName().equals(name)).toList();
+        if (found.size()!=1) throw new AssertionError("JEI category missing or ambiguous: "+name+" "+found);
+        Object category=found.get(0);
         Object type=read(CATEGORY,category,"getRecipeType");
         Object recipes=api(MANAGER).getMethod("createRecipeLookup",api(TYPE)).invoke(manager,type);
-        pages=((Stream<?>)read("recipe.IRecipeLookup",recipes,"get")).toList();
-        if (pages.size()!=5) throw new AssertionError("Expected five JEI extruding recipes: "+pages.size());
-        show();
+        List<?> available=((Stream<?>)read("recipe.IRecipeLookup",recipes,"get")).toList();
+        if (selected.length==0) {
+            for (Object recipe:available) pages.add(new Page(category,recipe));
+        }
+        for (String id:selected) {
+            List<?> matched=available.stream().filter(r -> r instanceof net.minecraft.world.item.crafting.RecipeHolder<?> h
+                    && h.id().toString().equals("createaddition:"+id)).toList();
+            if (matched.size()!=1) throw new AssertionError("Expected one JEI recipe "+id+" in "+available);
+            pages.add(new Page(category,matched.get(0)));
+        }
     }
 
     private void show() throws Exception {
         api(GUI).getMethod("showRecipes",api(CATEGORY),List.class,List.class)
-            .invoke(gui,category,List.of(pages.get(index)),List.of());
+            .invoke(gui,pages.get(index).category(),List.of(pages.get(index).recipe()),List.of());
         frames=0;
     }
 
@@ -92,9 +119,10 @@ final class ExtruderPages {
         List<?> layouts=(List<?>)read(GUI,gui,"getVisibleRecipeLayouts");
         if (layouts.size()!=1) throw new AssertionError("Unexpected JEI pages "+layouts.size());
         Object layout=layouts.get(0);
-        if (read(LAYOUT,layout,"getRecipeCategory")!=category || read(LAYOUT,layout,"getRecipe")!=pages.get(index))
+        if (read(LAYOUT,layout,"getRecipeCategory")!=pages.get(index).category() ||
+                read(LAYOUT,layout,"getRecipe")!=pages.get(index).recipe())
             throw new AssertionError("JEI displayed another recipe");
-        Object recipe=pages.get(index);
+        Object recipe=pages.get(index).recipe();
         String id=((net.minecraft.world.item.crafting.RecipeHolder<?>)recipe).id().toString();
         try (NativeImage image=Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
             int[] pixels=image.getPixelsRGBA();

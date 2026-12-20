@@ -15,7 +15,17 @@ import behavior
 import client
 import chunky
 import combined
+import connected
+import power_loader
+import railway
+import rail_motion
 import crafts
+import crafter_grid
+import loader_grid
+import electrical
+import burner
+import drive
+import feedback
 import digital
 import editor
 import fabric_rules
@@ -54,7 +64,10 @@ PROBES = {"save": server.write_marker, "status":status.probe, "mixed":combined.p
           "pack-transfer":endurance.transfer,
           "extensions":extensions.probe, "expanded":extensions.expanded,
           "extrusion":extrusion.probe, "extrusion-packets":extrusion.packets,
-          "crafts":crafts.probe,
+          "crafts":crafts.probe, "crafter-grid":crafter_grid.probe, "electrical":electrical.probe, "burner":burner.probe, "drive":drive.probe,
+          "feedback":feedback.probe,
+          "connected":connected.probe,
+          "power-loader":power_loader.probe, "loader-grid":loader_grid.probe, "railway":railway.probe, "rail-motion":rail_motion.probe,
           "transmission-chunks":transmission.chunks,
           "digital":digital.probe, "digital-expanded":digital.expanded, "gearwork":transmission.gearwork,
           "create":kinetics.probe,"industry":industry.probe, "industry-mixed":industry.mixed,
@@ -117,6 +130,10 @@ def paired_results(path,control,boots):
             "extensions":("depot","basin","alternator_rpm","shaft_rpm","capacity","coast_rpm","restarted_rpm"),
             "industry":("pump_rpm","water_mb","ae_power"),
             "digital":("events","exported","stored"),
+            "connected":("rotation","lanes"),
+            "power":("states","copper"),
+            "railway":("station","train","bytes","restart"),
+            "motion":("steps","restart","freight"),
             "inferno":("artifacts","helper_count","constant"),
             "transmission":("drive","span","disconnected","restored","items","water_mb","other_channel_items")}
     pairs={}
@@ -136,6 +153,15 @@ def paired_results(path,control,boots):
                 if a[name]!=b[name]:
                     raise AssertionError(f"{filename} {name} differs: {a[name]} vs {b[name]}")
             pairs[filename]={name:a[name] for name in selected}
+            if key=="connected":
+                for field in ("items","catalysts"):
+                    if a["disk"].get(field)!=b["disk"].get(field):
+                        raise AssertionError(f"{filename} saved {field} differ")
+                    if field in a["disk"]:
+                        pairs[filename][field]=a["disk"][field]
+                if a["battery"]["rpm"]!=b["battery"]["rpm"]:
+                    raise AssertionError(f"{filename} discharge speed differs")
+                pairs[filename]["battery_rpm"]=a["battery"]["rpm"]
     if not pairs:
         raise AssertionError("No machine observations to compare")
     return pairs
@@ -153,6 +179,7 @@ def main():
     cli.add_argument("--offline",action="store_true",help="Require cached mods, game and library inputs")
     cli.add_argument("--boots",type=int,default=2)
     cli.add_argument("--native",type=Path,help="Repeat compatible probes on the matching original NeoForge server")
+    cli.add_argument("--rail-peer",type=Path,help="Read the railway.nbt file made by a completed railway fixture")
     cli.add_argument("--forge-control",type=Path,help="Run matched Forge 47.4.29 reference cases on that installation")
     a=cli.parse_args()
     for case in CASES.values():
@@ -170,13 +197,15 @@ def main():
             cli.error("Supply a built --loader")
         for key in a.case:
             case=CASES[key]
+            if a.rail_peer and (case["probe"]!="railway" or not a.rail_peer.is_file()):
+                cli.error("--rail-peer needs a railway test and an existing fixture file")
             if a.forge_control:
                 official=a.forge_control/"libraries/net/minecraftforge/forge/1.20.1-47.4.29"
-                if a.native or case["target"]!="1.20.1" or case["probe"] not in {"wire-volatile","extrusion","crafts","transmission","transmission-chunks"} or \
+                if a.native or case["target"]!="1.20.1" or case["probe"] not in {"wire-volatile","extrusion","crafts","crafter-grid","electrical","burner","drive","feedback","connected","power-loader","loader-grid","transmission","transmission-chunks"} or \
                    not (official/"forge-1.20.1-47.4.29-universal.jar").is_file() or \
                    any("forge" not in MODS[n]["loaders"] or "1.20.1" not in MODS[n]["game_versions"] for n in case["mods"]):
                     cli.error("Use a Forge 47.4.29 server with the pinned 1.20.1 control cases")
-            if case["probe"] in {"vault-keys","wire-volatile","extrusion","extrusion-packets","crafts","wire-order","transmission","transmission-chunks"} and a.boots!=2:
+            if case["probe"] in {"vault-keys","wire-volatile","extrusion","extrusion-packets","crafts","crafter-grid","electrical","burner","drive","feedback","connected","power-loader","loader-grid","railway","rail-motion","wire-order","transmission","transmission-chunks"} and a.boots!=2:
                 cli.error("Use two boots to check persistence for "+key)
             if a.native:
                 target=case["target"]
@@ -186,7 +215,7 @@ def main():
                     artifact=profile/"26.4.0.33-beta/neoforge-26.4.0.33-beta-universal.jar"
                 else:
                     permitted=target=="1.21.1" and case.get("neo") and case["probe"] in {
-                            "create","digital","extensions","industry","soak","transmission","gearwork","inferno","town"}
+                            "create","digital","extensions","industry","soak","transmission","gearwork","inferno","town","connected","power-loader","railway","rail-motion"}
                     artifact=profile/"21.1.268/neoforge-21.1.268-server.jar"
                 if not permitted or any(target not in MODS[k]["game_versions"] or "neoforge" not in MODS[k]["loaders"]
                                          for k in case.get("mods",[])):
@@ -194,6 +223,8 @@ def main():
                 if not artifact.is_file(): cli.error(f"Missing native profile for {target}, expected {artifact.name}")
             if CASES[key]["probe"] in ("digital","digital-expanded","gearwork","full-pack","pack-hour","pack-transfer","hives","excavation","voyager-combined","cross-expedition","village","skylands","end","tavern","landmarks","dungeons","inferno","town","town-loot","town-custom") and a.boots!=2:
                 cli.error(f"{key} needs exactly two boots to verify its saved world")
+            if key=="carpet-moonlight" and a.boots!=2:
+                cli.error("Use two boots to verify the moved barrel inventories")
             if case["probe"]=="mending" and a.boots!=2:
                 cli.error("Mending pickup must run on the second boot")
             if case["probe"]=="transmission" and a.boots!=2:
@@ -220,6 +251,8 @@ def main():
         target,probe=case["target"],case["probe"]
         if probe=="mending":
             inputs.append(mending.helper(path.with_name(name+"-fixture"),cache,artifact,target))
+        if probe in ("railway","rail-motion"):
+            inputs.append(railway.helper(cache,path.with_name(name+"-fixture"),inputs,a.rail_peer))
         if probe=="extrusion-packets":
             import create_suite
             profile=cache/"native/neo"

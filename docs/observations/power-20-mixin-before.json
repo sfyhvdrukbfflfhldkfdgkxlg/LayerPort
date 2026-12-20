@@ -1,0 +1,112 @@
+{
+  "id": "power-20-mixin-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "车站网络数据 Mixin 注入校验失败，未进入世界。",
+  "loader_sha256": "f35d9b6e1daaf23ff86bf64fb5f1eb769556e4d4ff675ad5152a1347c74d0224",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.reflect.InvocationTargetException: null",
+        "Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered",
+        "Caused by: org.spongepowered.asm.mixin.injection.throwables.InjectionError: Critical injection failure: Callback method cpl$read(Lnet/minecraft/network/FriendlyByteBuf;Lcom/simibubi/create/content/trains/graph/DimensionPalette;Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfo;)V in create_power_loader.mixins.json:GlobalStationMixin from mod (unknown) failed injection check, (0/1) succee"
+      ],
+      "error_samples": [
+        "[17:38:28] [main/ERROR] [minecraft/Main]: Failed to start the minecraft server"
+      ],
+      "errors": 1,
+      "lines": 169,
+      "markers": {},
+      "sha256": "c58a5cca758b73926382be73e4acd12656f061c19a85f0b6571eb6e691b27006",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1796 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=788 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=788 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 15650 ms",
+        "[LayerPort] exit after 31673 ms, inspected=3910 modified=281 transform=2469.02 ms",
+        "[LayerPort] mixin audit applications=43 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:38:12] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:38:12] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:38:12] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "89b543e93fb9f27f2824ee98af39feb7d05447f80bc33864b62c9429eb8b88fc",
+    "discoveryMs": 788,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "355d059b04e199687ee25cb36a03c3229472ca1d6a51e66355802bc033e72ad0",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \tat java.base/java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?] {}\n\tat io.layerport.GameLoader.loadClass(GameLoader.java:70) ~[dfee60d3aed3bcacff7258d4c2f653f2658d699a9e5d1bce71d2aba4a5601cc4.jar:?] {}\n\tat java.base/java.lang.ClassLoader.loadClass(Unknown Source) ~[?:?] {}\n\tat com.simibubi.create.content.trains.graph.EdgePointTy",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "Forge 1.20.1 首次适配后进入游戏初始化。",
+  "source_trial_sha256": "f531c5e7c8abda662fed189c5cc6f0e9db5560e1865c154c0c43d406d71d4147",
+  "status": "failed",
+  "target": "1.21.1"
+}

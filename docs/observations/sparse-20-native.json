@@ -1,0 +1,394 @@
+{
+  "id": "sparse-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 17,
+  "java_release": "17.0.21.1",
+  "limitations": "同一原包在 Java 17、Forge 47.4.29、Create 6.0.8 上的原生对照。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 592,
+      "markers": {
+        "LP_GRID_EMPTY": 1,
+        "LP_PERSISTED": 1,
+        "LP_SPARSE_FED_0": 1,
+        "LP_SPARSE_FED_1": 1,
+        "LP_SPARSE_RESULT_0": 1,
+        "LP_SPARSE_WAIT_0": 1
+      },
+      "sha256": "ee3d140b2f9201a0c7d2886a3a61eeed6e075449aa0f34825af69c9c38fc0aa2",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:24:23] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[18:24:24] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[18:24:24] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[18:24:24] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 219
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 374,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_SPARSE_FED_2": 1,
+        "LP_SPARSE_RESTORED": 1,
+        "LP_SPARSE_RESULT_1": 1,
+        "LP_SPARSE_RESULT_2": 1,
+        "LP_SPARSE_WAIT_1": 1,
+        "LP_SPARSE_WAIT_2": 1
+      },
+      "sha256": "3ff4c59ce786b8f0e50c55695a01b7e9627842abf068f32cc03a95a157abd799",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:26:14] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[18:26:14] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[18:26:14] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[18:26:14] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 6
+    }
+  },
+  "natural": false,
+  "observations": {
+    "sparse-0": {
+      "cycles": [
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader"
+          ],
+          "cycle": 0,
+          "ingredients": {
+            "create:andesite_casing": 2,
+            "create:shaft": 1,
+            "minecraft:glass": 5,
+            "minecraft:respawn_anchor": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "create_power_loader:empty_andesite_chunk_loader"
+        ],
+        "idle": 25,
+        "loaded": [
+          [
+            4,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            5,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            6,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            7,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            8,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            299,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            8,
+            299,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            298,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            6,
+            298,
+            5,
+            "minecraft:respawn_anchor"
+          ],
+          [
+            8,
+            298,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            297,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            5,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            6,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            7,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            8,
+            297,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            4,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            5,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            6,
+            296,
+            5,
+            "create:shaft"
+          ],
+          [
+            7,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            8,
+            296,
+            5,
+            "create:brass_casing"
+          ]
+        ],
+        "region": "3088ef00bc77a99cf031d2fb4f60a90bac616a73d7b99384ecffe2ce5621be02",
+        "returned": {}
+      },
+      "original": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    },
+    "sparse-1": {
+      "cycles": [
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader",
+            "create_power_loader:empty_brass_chunk_loader"
+          ],
+          "cycle": 1,
+          "ingredients": {
+            "create:brass_casing": 6,
+            "create:precision_mechanism": 3,
+            "create:shaft": 1,
+            "minecraft:glass": 9,
+            "minecraft:respawn_anchor": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        },
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader",
+            "create_power_loader:empty_brass_chunk_loader"
+          ],
+          "cycle": 2,
+          "ingredients": {
+            "create:brass_casing": 6,
+            "create:precision_mechanism": 3,
+            "create:shaft": 1,
+            "minecraft:glass": 9,
+            "minecraft:obsidian": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "create_power_loader:empty_andesite_chunk_loader",
+          "create_power_loader:empty_brass_chunk_loader"
+        ],
+        "entities": "c8aede93f71fbf0a880b3b17df2a8043f7391976123378cd16250620b01dac44",
+        "idle": 25,
+        "loaded": [],
+        "region": "7cd907103d2bafc2aadb6216d19456e53474a3e5d67281e777bc52803f14e016",
+        "returned": {
+          "create:brass_casing": 6,
+          "create:precision_mechanism": 3,
+          "create:shaft": 1,
+          "minecraft:glass": 9,
+          "minecraft:obsidian": 1
+        }
+      },
+      "original": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  },
+  "probe": "loader_grid.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e257aa7a49528ebe2fb1ee1c7ed83305ae4c5ef61c3e590ba1b700558b0f81f4",
+      "ready_s": 81.235,
+      "total_s": 109.875
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "00dabafe58e4daf747c924cd1f97ec1c5f818e3f6f1560f624d538cc946517e9",
+      "ready_s": 80.563,
+      "total_s": 114.657
+    }
+  ],
+  "runtime": "forge",
+  "scope": "用 25 台机械合成器、实际漏斗和红石脉冲制作安山及黄铜空壳。重启后复查 20 格原料，将错误配方的全部退料与掉落实体逐项比对。",
+  "source_trial_sha256": "ae37da9cc65a74c2c0394a55056190df711e52df78706f08673a483e03a9af18",
+  "status": "passed",
+  "target": "1.20.1"
+}

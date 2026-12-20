@@ -1,0 +1,436 @@
+{
+  "id": "sparse-20-upgrade",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "只验证 Power Loader 的两条原始配方和一个错误配方。",
+  "loader_sha256": "5639bb6a01b94d9ea6f4f5f8f07024158e3e9f076623ac45dc53af2309acc507",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 461,
+      "markers": {
+        "LP_GRID_EMPTY": 1,
+        "LP_PERSISTED": 1,
+        "LP_SPARSE_FED_0": 1,
+        "LP_SPARSE_FED_1": 1,
+        "LP_SPARSE_RESULT_0": 1,
+        "LP_SPARSE_WAIT_0": 1
+      },
+      "sha256": "2d75f22896bd03ec648ec9fbca03398687460a781e39167119f4981990e58203",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 3573 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1722 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1722 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 22035 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 78208 ms, inspected=6420 modified=502 transform=4065.55 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:21:46] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:21:46] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:21:46] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 450,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_SPARSE_FED_2": 1,
+        "LP_SPARSE_RESTORED": 1,
+        "LP_SPARSE_RESULT_1": 1,
+        "LP_SPARSE_RESULT_2": 1,
+        "LP_SPARSE_WAIT_1": 1,
+        "LP_SPARSE_WAIT_2": 1
+      },
+      "sha256": "53c3b2968ea863789124c7bd715e2e9af24797b93a2a4c547a4f9373ea42bea7",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2832 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1797 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1797 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 25336 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 84905 ms, inspected=6439 modified=503 transform=4145.74 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:23:09] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:23:10] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:23:10] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "sparse-0": {
+      "cycles": [
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader"
+          ],
+          "cycle": 0,
+          "ingredients": {
+            "create:andesite_casing": 2,
+            "create:shaft": 1,
+            "minecraft:glass": 5,
+            "minecraft:respawn_anchor": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "create_power_loader:empty_andesite_chunk_loader"
+        ],
+        "idle": 25,
+        "loaded": [
+          [
+            4,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            5,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            6,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            7,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            8,
+            300,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            299,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            8,
+            299,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            298,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            6,
+            298,
+            5,
+            "minecraft:respawn_anchor"
+          ],
+          [
+            8,
+            298,
+            5,
+            "minecraft:glass"
+          ],
+          [
+            4,
+            297,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            5,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            6,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            7,
+            297,
+            5,
+            "create:precision_mechanism"
+          ],
+          [
+            8,
+            297,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            4,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            5,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            6,
+            296,
+            5,
+            "create:shaft"
+          ],
+          [
+            7,
+            296,
+            5,
+            "create:brass_casing"
+          ],
+          [
+            8,
+            296,
+            5,
+            "create:brass_casing"
+          ]
+        ],
+        "region": "2b768ab7132df204ff026b4b48a6960f2cefa719a9987288126eed67288fa463",
+        "returned": {}
+      },
+      "original": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    },
+    "sparse-1": {
+      "cycles": [
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader",
+            "create_power_loader:empty_brass_chunk_loader"
+          ],
+          "cycle": 1,
+          "ingredients": {
+            "create:brass_casing": 6,
+            "create:precision_mechanism": 3,
+            "create:shaft": 1,
+            "minecraft:glass": 9,
+            "minecraft:respawn_anchor": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        },
+        {
+          "chest": [
+            "create_power_loader:empty_andesite_chunk_loader",
+            "create_power_loader:empty_brass_chunk_loader"
+          ],
+          "cycle": 2,
+          "ingredients": {
+            "create:brass_casing": 6,
+            "create:precision_mechanism": 3,
+            "create:shaft": 1,
+            "minecraft:glass": 9,
+            "minecraft:obsidian": 1
+          },
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "create_power_loader:empty_andesite_chunk_loader",
+          "create_power_loader:empty_brass_chunk_loader"
+        ],
+        "entities": "431b3836f7026fbee4c66ba48ba231951659e313bd22c89997193369620d50f8",
+        "idle": 25,
+        "loaded": [],
+        "region": "d1fbc0dc79f5bcea3ef015afd8f46ea471dec4e7b72eb45460a4f15cd3a5d935",
+        "returned": {
+          "create:brass_casing": 6,
+          "create:precision_mechanism": 3,
+          "create:shaft": 1,
+          "minecraft:glass": 9,
+          "minecraft:obsidian": 1
+        }
+      },
+      "original": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "89b543e93fb9f27f2824ee98af39feb7d05447f80bc33864b62c9429eb8b88fc",
+    "discoveryMs": 1797,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "bc7a11d9bd753bc5f79a36b1554e6f0fadd1308c4db371b43e266b1366729fbb",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "loader_grid.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "3a72aba9530ae06990ede3f2d0fefdc4654265c5a62096cb12b44427b063e986",
+      "ready_s": 67.016,
+      "total_s": 79.969
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2f20a736c653a845bc55b5c296d09ae98ae21a44bf6998ba20624d39fd9c2aef",
+      "ready_s": 77.141,
+      "total_s": 86.484
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "用 25 台机械合成器、实际漏斗和红石脉冲制作安山及黄铜空壳。重启后复查 20 格原料，将错误配方的全部退料与掉落实体逐项比对。",
+  "source_trial_sha256": "b54d500328f633434b8b8398cc9d12c00395cfeb9c9c6a9cb32e1294cc1eee97",
+  "status": "passed",
+  "target": "1.21.1"
+}

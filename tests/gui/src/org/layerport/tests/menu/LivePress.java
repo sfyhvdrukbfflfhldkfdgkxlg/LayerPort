@@ -301,6 +301,7 @@ final class LivePress {
                 org.lwjgl.opengl.GL11.glEnable(org.lwjgl.opengl.KHRDebug.GL_DEBUG_OUTPUT_SYNCHRONOUS);
             }
             bufferCheck();
+            if (Boolean.getBoolean("layerport.livePowerIcons")) PowerIcons.verify();
             instanced=(Boolean)Class.forName(API+"visualization.VisualizationManager")
                     .getMethod("supportsVisualization",net.minecraft.world.level.LevelAccessor.class)
                     .invoke(null,client.level);
@@ -374,7 +375,7 @@ final class LivePress {
                     (instanced ? visuals<=baseline : RenderChecks.heads()-initialDraws<25))
                 throw new AssertionError("Incomplete live observations");
             System.out.printf(Locale.ROOT,"LP_LIVE_RESULT rpm=128 frames=%d peak=%.3f visuals=%d%n",frames,peak,visuals);
-            if (EXTRUSION && Boolean.getBoolean("layerport.liveJEI")) {
+            if (Boolean.getBoolean("layerport.liveCrafts20") || (EXTRUSION && Boolean.getBoolean("layerport.liveJEI"))) {
                 pages=new ExtruderPages();
                 return;
             }

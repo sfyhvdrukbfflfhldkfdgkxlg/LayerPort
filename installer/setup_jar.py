@@ -22,6 +22,11 @@ def read_exe(path):
     binary=path.read_bytes()
     sig=path.with_suffix(".exe.sha256").read_text(encoding="ascii").strip()
     if sig!=sha(binary)+"  "+path.name: raise ValueError("Check EXE digest")
+    return embedded_catalog(binary)
+
+
+def embedded_catalog(binary):
+    """Read the single compressed catalog from an already authenticated project EXE."""
     cursor=0
     catalogs=[]
     while True:

@@ -1,0 +1,365 @@
+{
+  "id": "crafts-20-industry",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "10.7.19.85",
+      "detected_id": "mekanism",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "10.7.19",
+      "key": "mek",
+      "name": "Mekanism-1.21.1-10.7.19.85.jar",
+      "project": "Mekanism",
+      "release": "5KzzycBT",
+      "role": "original",
+      "sha256": "004dbc9f3106f4d192aeaa1ee1190dd16ec9ca8059ed3d093b80034f4c574f43"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.2.20",
+      "detected_id": "ae2",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.2.20",
+      "key": "ae",
+      "name": "appliedenergistics2-19.2.20.jar",
+      "project": "Applied Energistics 2",
+      "release": "7Ac6mXbf",
+      "role": "original",
+      "sha256": "219cbf2b3e677567d843ddeea568eda75db35dea545b04b7b904c8587c264077"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "21.1.22",
+      "detected_id": "guideme",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "21.1.22",
+      "key": "guideme",
+      "name": "guideme-21.1.22.jar",
+      "project": "GuideME",
+      "release": "QeYKsstN",
+      "role": "original",
+      "sha256": "108337ff98c706b18ed2fbec077b3337ba72c08f8b46a273534886280e89ef0d"
+    }
+  ],
+  "java": 21,
+  "limitations": "Create 6.0.10 / Java 21，独立测试存档。未验证旧世界迁移、远程登录或全部附属功能。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 342,
+      "markers": {
+        "LP_CHARGED_AE2": 1,
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_CUBE_EMPTY": 1,
+        "LP_HOPPER_DELIVERY": 1,
+        "LP_INDUSTRY_OK": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_MEK_WATER_6000": 1,
+        "LP_NO_PUMP_FLOW": 1,
+        "LP_PERSISTED": 1,
+        "LP_SOURCE_DRAINED": 1,
+        "LP_TANK_EMPTY": 1,
+        "LP_UNPOWERED_AE2": 1
+      },
+      "sha256": "3574717e09602b8ba9b7e7716e900579e9bfb82e7f1d2912a7d670a63a54136a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1285 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=1517 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=1517 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 12117 ms",
+        "[LayerPort] exit after 48793 ms, inspected=8842 modified=574 transform=2141.70 ms",
+        "[LayerPort] mixin audit applications=52 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:33:29] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:33:29] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:33:29] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 298,
+      "markers": {
+        "LP_CHARGED_AE2": 1,
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_INDUSTRY_OK": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_MEK_WATER_6000": 1,
+        "LP_PERSISTED": 1,
+        "LP_SOURCE_DRAINED": 1
+      },
+      "sha256": "528251f7eb0521ddf56922ce238530e811a3bc040dda946ee7dbf0f769d2cc77",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1454 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=1616 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, ae2, createaddition, flywheel, guideme, mekanism, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=1616 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 10623 ms",
+        "[LayerPort] mixin audit applications=52 unvisited=0",
+        "[LayerPort] exit after 35710 ms, inspected=8784 modified=574 transform=1537.55 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:34:17] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:34:17] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:34:17] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "industry-0": {
+      "ae_power": 1600.0,
+      "cube_j": 144200,
+      "disconnected_j": 144650,
+      "pump_rpm": -128.0,
+      "resumed_j": 171650,
+      "water_mb": 6000
+    },
+    "industry-1": {
+      "ae_power": 1600.0,
+      "cube_j": 265700,
+      "disconnected_j": 266150,
+      "pump_rpm": -128.0,
+      "resumed_j": 293600,
+      "water_mb": 6000
+    },
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 44460,
+      "initial_fe": 4320,
+      "paused_fe": 35280,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 35100,
+      "stress": 9216.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "final_fe": 166500,
+      "paused_fe": 157140,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0,
+        "7 72 4": -128.0
+      },
+      "running_fe": 156960,
+      "stress": 9216.0
+    },
+    "status-0": {
+      "ping_ms": 0.8,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 1.47,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "ae_power": 1600.0,
+      "block_entities": 18,
+      "charged": {
+        "count": 1,
+        "id": "ae2:charged_certus_quartz_crystal"
+      },
+      "data_version": 3955,
+      "delivered": {
+        "amount": 6000,
+        "id": "minecraft:water"
+      },
+      "joules": 173450,
+      "last_update": 950,
+      "level_sha256": "4e2aed9ffa7320faa4e03655a79ee86687acd702060bb1e7a3dca9261158bbe0",
+      "press_rpm": 128.0,
+      "region_sha256": "a336a47b07cc1469584e8b2e8c9b934d21497ba2429254c60171148bbcd8107f",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    },
+    "storage-1": {
+      "ae_power": 1600.0,
+      "block_entities": 18,
+      "charged": {
+        "count": 1,
+        "id": "ae2:charged_certus_quartz_crystal"
+      },
+      "data_version": 3955,
+      "delivered": {
+        "amount": 6000,
+        "id": "minecraft:water"
+      },
+      "joules": 295400,
+      "last_update": 1309,
+      "level_sha256": "49c0b9856758a2e10231da7956abc6c135dccb20428e0f10a0afcc19b42ef11f",
+      "press_rpm": 128.0,
+      "region_sha256": "b396cdb7630c9956a3d14311577655f78415703a89d1dbc3563f8174983a1752",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 8,
+    "digest": "2f057797c6b28cbb7f5942ce294021c06009db9b3fa326ae8b76b029db3a60e8",
+    "discoveryMs": 1616,
+    "errors": [],
+    "order": [
+      "ae2",
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "guideme",
+      "mekanism",
+      "ponder",
+      "create"
+    ],
+    "sha256": "25e1a6b760e2252408fe7d604b9be2413c73a4b4b0b32414c3c3c8498d8bb091",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "industry.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "4e2aed9ffa7320faa4e03655a79ee86687acd702060bb1e7a3dca9261158bbe0",
+      "ready_s": 42.375,
+      "total_s": 49.516
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "49c0b9856758a2e10231da7956abc6c135dccb20428e0f10a0afcc19b42ef11f",
+      "ready_s": 32.61,
+      "total_s": 36.407
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "旧版发电机连接 Mekanism 能量立方与 AE2 充能器，核对石英充能与 6000 mB 水输送。",
+  "source_trial_sha256": "ed7773f2691ad13c300f8ec239f5f2cd7702c42113047a5a44fc3f586a920943",
+  "status": "passed",
+  "target": "1.21.1"
+}

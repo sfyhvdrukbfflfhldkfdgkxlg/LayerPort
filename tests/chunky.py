@@ -50,6 +50,7 @@ def thermal(world):
 
 def probe(s,version,boot):
     world=s.path/"world"
+    isolated=version=="1.21.1" and len(list((s.path/"mods").glob("*.jar")))==1
     if not boot:
         # A far-away region with no preceding requests, even on a large pack.
         p=region.overworld(world)/"region/r.5.4.mca"
@@ -57,6 +58,14 @@ def probe(s,version,boot):
             raise AssertionError("Pre-generation test region already exists")
     else:
         square(world)
+    if isolated and not boot:
+        # Cancel while a real ticket for a different region is outstanding.
+        s.command("chunky start square 4300 4300 128",r"Chunky first ticket",90)
+        s.command("chunky cancel","Chunky stopping",90)
+        cancelled=s.await_line(r"Chunky cancelled loadTicks=\d+ acquired=\d+ released=\d+",90)
+        if not re.search(r"acquired=([1-9]\d*) released=\1\b",cancelled):
+            raise AssertionError(cancelled)
+        s.command("chunky progress","Chunky idle")
     if version in ("26.1.2","26.4"):
         for cmd in ("world minecraft:overworld","shape square","center 2648 2392","radius 32","selection","start"):
             s.command("chunky "+cmd)
@@ -66,6 +75,9 @@ def probe(s,version,boot):
         fields=re.search(r"Chunky finished square checked=(\d+) generated=(\d+) existing=(\d+)",text)
         if not fields or list(map(int,fields.groups()))!=([25,0,25] if boot else [25,25,0]):
             raise AssertionError(text)
+        stats=re.search(r"loadTicks=(\d+) acquired=(\d+) released=(\d+)",text)
+        if not stats or int(stats[1])<int(fields[2]) or stats[2]!=stats[3] or stats[2]!=fields[2]:
+            raise AssertionError("Generation did not progress across ticks or left a ticket: "+text)
         s.command("chunky progress","Chunky idle")
     status.check(s,version,boot)
     s.command("save-all flush","Saved the game",150)
@@ -74,3 +86,6 @@ def probe(s,version,boot):
         result.update(generated=0 if boot else 25,existing=25 if boot else 0)
     (s.path/f"chunky-{boot}.json").write_text(json.dumps(result,indent=2))
     s.command("say LP_PREGEN_CHECKED",r"\[Server\].*LP_PREGEN_CHECKED")
+    if isolated and boot:
+        # Server.__exit__ will stop the server with this job still active.
+        s.command("chunky start square 6100 6100 128",r"Chunky first ticket",90)

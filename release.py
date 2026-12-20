@@ -12,6 +12,7 @@ import zipfile
 ROOT=Path(__file__).parent.resolve()
 sys.path.insert(0,str(ROOT/"tests"))
 import evidence
+import gearwork_receipt
 
 
 def digest(b):
@@ -62,20 +63,23 @@ def validate_artifact(artifact):
             return version
 
 
-def package(binary,out):
+def package(binary,out,installers=None):
     if git("status","--porcelain"):
         raise ValueError("A clean working tree is required for a release snapshot")
     commit=git("rev-parse","HEAD").decode("ascii").strip()
     evidence.verify(ROOT/"docs")
+    subprocess.run([sys.executable,"tests/machine_checks.py"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/receipt.py"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/expedition_receipt.py"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/dashboard.py","--check"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/perfreport.py","--check"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/chunk_checks.py"],cwd=ROOT,check=True)
-    subprocess.run([sys.executable,"tests/receipt_checks.py"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"tests/receipt_checks.py","--gearwork-installers",installers or binary.parent],
+                   cwd=ROOT,check=True)
     artifact=binary.read_bytes()
     version=validate_artifact(artifact)
-    if digest(artifact)!=json.loads((ROOT/"docs/installation-2612.json").read_bytes())["instance"]["loader_sha256"]:
+    measured=json.loads(gearwork_receipt.OUT.read_bytes())
+    if digest(artifact)!=measured["instance"]["loader_sha256"]:
         raise ValueError("Selected JAR is not the measured installer build")
     base="LayerPort-"+version
     if binary.name!="layerport-"+version+".jar":
@@ -131,5 +135,6 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--out",required=True,type=Path)
     cli.add_argument("--artifact",type=Path,default=evidence.server.LOADER)
+    cli.add_argument("--installers",type=Path,help="Directory with both measured Gearwork installers (defaults to the JAR directory)")
     args=cli.parse_args()
-    package(args.artifact.resolve(),args.out.resolve())
+    package(args.artifact.resolve(),args.out.resolve(),args.installers)

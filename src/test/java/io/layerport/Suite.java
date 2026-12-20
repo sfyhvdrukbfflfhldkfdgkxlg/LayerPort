@@ -280,6 +280,55 @@ public final class Suite {
         return data.toByteArray();
     }
 
+    private static void embeddedLibraries() throws Exception {
+        Path dir=Files.createDirectory(root.resolve("game-library"));
+        Path folder=Files.createDirectory(dir.resolve("mods"));
+        String index="{\"jars\":[{\"identifier\":{\"group\":\"fixture\",\"artifact\":\"shared\"},"
+                +"\"version\":{\"range\":\"[1,2)\",\"artifactVersion\":\"1\"},\"path\":\"libs/shared.jar\"}]}";
+        String toml="modLoader=\"lowcodefml\"\nloaderVersion=\"*\"\nlicense=\"MIT\"\n"
+                +"[[mods]]\nmodId=\"platform\"\nversion=\"1\"\n";
+        Map<String,byte[]> outer=new HashMap<>(),inside=new HashMap<>();
+        outer.put(Discovery.NEO,toml.getBytes(StandardCharsets.UTF_8));
+        outer.put("META-INF/jarjar/metadata.json",index.getBytes(StandardCharsets.UTF_8));
+        byte[] forge=toml.replace("platform","alternative").getBytes(StandardCharsets.UTF_8);
+        inside.put(Discovery.FORGE,forge);
+        inside.put("META-INF/MANIFEST.MF",("Manifest-Version: 1.0\r\nFMLModType: GAMELIBRARY\r\n"
+                +"MixinConfigs: init.mixins.json\r\n\r\n").getBytes(StandardCharsets.UTF_8));
+        inside.put("init.mixins.json","{\"package\":\"fixture\",\"mixins\":[]}".getBytes(StandardCharsets.UTF_8));
+        Path file=folder.resolve("platform.jar");
+        outer.put("libs/shared.jar",jar(null,inside));
+        Files.write(file,jar(null,outer));
+        Options named=new Options(new String[]{"scan","--neo-api","auto","--target","1.21.1","--dir",dir.toString()},root,root);
+        Options plain=new Options(new String[]{"scan","--target","1.21.1","--dir",dir.toString()},root,root);
+        Plan plan=new Plan(game,new Discovery(game).scan(named));
+        is(!plan.blocked(),"Embedded game library rejected");
+        equal(2,plan.active.size());
+        Mod lib=plan.archives.get(1);
+        equal(Mod.Kind.LIBRARY,lib.kind);
+        equal("fixture:shared",lib.coordinate);
+        equal(Collections.singletonList("init.mixins.json"),lib.mixins);
+        is(!plan.byId.containsKey("alternative"),"Forge-only mod was constructed in a NeoForge game library");
+        equal(Mod.Kind.FORGE,new Discovery(game).scan(plain).get(1).kind);
+        inside.put(Discovery.NEO,toml.replace("platform","second").getBytes(StandardCharsets.UTF_8));
+        outer.put("libs/shared.jar",jar(null,inside));
+        Files.write(file,jar(null,outer));
+        Mod dual=new Discovery(game).scan(named).get(1);
+        equal(Mod.Kind.NEOFORGE,dual.kind);
+        equal("second",dual.id);
+        inside.remove(Discovery.NEO);
+        inside.put("META-INF/coremods.json","{}".getBytes(StandardCharsets.UTF_8));
+        outer.put("libs/shared.jar",jar(null,inside));
+        Files.write(file,jar(null,outer));
+        is(new Plan(game,new Discovery(game).scan(named)).blocked(),"Game library hid an unsupported coremod");
+        inside.remove("META-INF/coremods.json");
+        Files.write(file,jar(null,inside));
+        equal(Mod.Kind.FORGE,new Discovery(game).scan(named).get(0).kind);
+        inside.remove("META-INF/MANIFEST.MF");
+        outer.put("libs/shared.jar",jar(null,inside));
+        Files.write(file,jar(null,outer));
+        equal(Mod.Kind.FORGE,new Discovery(game).scan(named).get(1).kind);
+    }
+
     private static void discovery() throws Exception {
         Path dir = Files.createDirectory(root.resolve("scan"));
         Path mods = Files.createDirectory(dir.resolve("mods"));
@@ -505,6 +554,82 @@ public final class Suite {
         new org.objectweb.asm.tree.analysis.Analyzer<>(new org.objectweb.asm.tree.analysis.BasicVerifier())
                 .analyzeAndComputeMaxs(legacy.name,m);
         equal(3,m.maxStack);
+    }
+
+    private static byte[] pistonResolver(boolean reverse) {
+        String state="net/minecraft/world/level/block/state/BlockState";
+        org.objectweb.asm.ClassWriter out=new org.objectweb.asm.ClassWriter(org.objectweb.asm.ClassWriter.COMPUTE_FRAMES);
+        out.visit(V1_8,ACC_PUBLIC,PistonRules.RESOLVER,null,"java/lang/Object",null);
+        for (String name:Arrays.asList("addBlockLine","addBranchingBlocks")) {
+            org.objectweb.asm.MethodVisitor m=out.visitMethod(ACC_PUBLIC|ACC_STATIC,name,
+                    "(L"+state+";L"+state+";)Z",null,null);
+            m.visitCode();
+            for (int i=0;i<(name.equals("addBlockLine")?2:1);i++) {
+                m.visitVarInsn(ALOAD,i);
+                m.visitMethodInsn(INVOKEVIRTUAL,state,"isStickyBlock","()Z",false);
+                m.visitInsn(POP);
+            }
+            org.objectweb.asm.Label no=new org.objectweb.asm.Label();
+            for (int i=0;i<2;i++) {
+                m.visitVarInsn(ALOAD,reverse?i:0);
+                m.visitVarInsn(ALOAD,reverse?1-i:1);
+                m.visitMethodInsn(INVOKEVIRTUAL,state,"canStickTo","(L"+state+";)Z",false);
+                m.visitJumpInsn(IFEQ,no);
+            }
+            m.visitInsn(ICONST_1);
+            m.visitInsn(IRETURN);
+            m.visitLabel(no);
+            m.visitInsn(ICONST_0);
+            m.visitInsn(IRETURN);
+            m.visitMaxs(0,0);
+            m.visitEnd();
+        }
+        out.visitEnd();
+        return out.toByteArray();
+    }
+
+    private static void pistonRules() throws Exception {
+        String name=PistonRules.RESOLVER.replace('/','.');
+        byte[] original=pistonResolver(true);
+        Mod carpet=new Mod(root.resolve("carpet.jar"),
+                "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9","carpet.jar");
+        Mod moon=new Mod(root.resolve("moon.jar"),
+                "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683","moon.jar");
+        carpet.id="carpet";
+        moon.id="moonlight";
+        for (List<Mod> mods:Arrays.asList(Collections.singletonList(carpet),
+                Arrays.asList(candidate("carpet","other",null),moon),
+                Arrays.asList(carpet,candidate("moonlight","other",null)),Arrays.asList(carpet,moon))) {
+            boolean directional=mods.contains(carpet) && mods.contains(moon);
+            try (GameLoader loader=new GameLoader(Collections.emptyList())) {
+                PistonRules.install(loader,mods);
+                equal(1,loader.passes.size());
+                GameLoader.Pass pass=loader.passes.get(0);
+                is(pass.apply("sample.Unrelated",original)==original,"Unexpected piston transform");
+                fails(IllegalStateException.class,()->pass.apply(name,pistonResolver(false)));
+                byte[] linked=pass.apply(name,original);
+                fails(IllegalStateException.class,()->pass.apply(name,linked));
+                ClassNode resolver=new ClassNode();
+                new org.objectweb.asm.ClassReader(linked).accept(resolver,0);
+                equal(4,resolver.methods.size());
+                for (MethodNode method:resolver.methods) {
+                    if (!method.name.startsWith("add")) continue;
+                    int queries=method.name.equals("addBlockLine")?2:1;
+                    List<String> calls=new ArrayList<>();
+                    for (AbstractInsnNode n:method.instructions.toArray()) {
+                        if (n instanceof MethodInsnNode) calls.add(((MethodInsnNode)n).name);
+                        if (n instanceof MethodInsnNode && ((MethodInsnNode)n).name.equals("getBlock")
+                                && n.getPrevious() instanceof VarInsnNode)
+                            equal(method.name.equals("addBlockLine")?0:1,((VarInsnNode)n.getPrevious()).var);
+                    }
+                    equal(queries,Collections.frequency(calls,"isSticky"));
+                    equal(1,Collections.frequency(calls,"canStickToEachOther"));
+                    equal(directional?queries:0,Collections.frequency(calls,"isStickyBlock"));
+                    equal(directional?2:0,Collections.frequency(calls,"canStickTo"));
+                    equal(directional?queries+1:0,Collections.frequency(calls,"getBlock"));
+                }
+            }
+        }
     }
 
     private static void mixinAudit() throws Exception {
@@ -1145,7 +1270,261 @@ public final class Suite {
         return result;
     }
 
+    private static ClassNode heatSource(String key,String factory,boolean extra) {
+        String property="net/minecraft/world/level/block/state/properties/EnumProperty";
+        ClassNode node=new ClassNode();
+        node.visit(V17,ACC_PUBLIC,"com/mrh0/createaddition/blocks/liquid_blaze_burner/LiquidBlazeBurnerBlock",
+                null,"java/lang/Object",null);
+        node.visitField(ACC_PUBLIC|ACC_STATIC|ACC_FINAL,"HEAT_LEVEL","L"+property+";",null,null).visitEnd();
+        MethodNode m=new MethodNode(ACC_STATIC,"<clinit>","()V",null,null);
+        m.visitLdcInsn(key);
+        m.visitLdcInsn(Type.getObjectType("com/simibubi/create/content/processing/burner/BlazeBurnerBlock$HeatLevel"));
+        m.visitMethodInsn(INVOKESTATIC,property,factory,
+                "(Ljava/lang/String;Ljava/lang/Class;)L"+property+";",false);
+        m.visitFieldInsn(PUTSTATIC,node.name,"HEAT_LEVEL","L"+property+";");
+        if (extra) m.visitInsn(NOP);
+        m.visitInsn(RETURN);
+        node.methods.add(m);
+        return node;
+    }
+
+    private static void creativeBuilders() throws Exception {
+        String builders="com/tterrag/registrate/builders/";
+        String index="com/mrh0/createaddition/index/";
+        String result="L"+builders+"ItemBuilder;";
+        MethodInsnNode item=new MethodInsnNode(INVOKEVIRTUAL,builders+"BlockBuilder","item","()"+result,false);
+        is(ForgeMethods.generatedTabItem(index+"CABlocks",item),"Block item should be indexed once");
+        is(!ForgeMethods.generatedTabItem(index+"OtherBlocks",item),"Foreign block builder changed");
+        is(!ForgeMethods.generatedTabItem(index+"CAItems",item),"Wrong builder owner");
+        item.desc="(Lcom/tterrag/registrate/util/nullness/NonNullBiFunction;)"+result;
+        is(ForgeMethods.generatedTabItem(index+"CABlocks",item),"Custom block item not indexed");
+        fails(IOException.class,()->ForgeMethods.generatedTabItem(
+                "com/forsteri/createendertransmission/entry/TransmissionBlocks",item));
+        item.desc="(Ljava/lang/String;)"+result;
+        fails(IOException.class,()->ForgeMethods.generatedTabItem(index+"CABlocks",item));
+        MethodInsnNode bucket=new MethodInsnNode(INVOKEVIRTUAL,builders+"FluidBuilder","bucket","()"+result,false);
+        is(ForgeMethods.generatedTabItem(index+"CAFluids",bucket),"Fluid bucket not indexed");
+        bucket.setOpcode(INVOKESTATIC);
+        fails(IOException.class,()->ForgeMethods.generatedTabItem(index+"CAFluids",bucket));
+        MethodInsnNode plain=new MethodInsnNode(INVOKEVIRTUAL,"com/simibubi/create/foundation/data/CreateRegistrate",
+                "item","(Ljava/lang/String;Lcom/tterrag/registrate/util/nullness/NonNullFunction;)"+result,false);
+        is(ForgeMethods.generatedTabItem(index+"CAItems",plain),"Ordinary item not indexed");
+    }
+
+    private static void heatProperty() throws Exception {
+        creativeBuilders();
+        ClassNode converted=forgeClass(heatSource("blaze","create",false));
+        InsnList ops=converted.methods.get(0).instructions;
+        equal(3,ops.size());
+        equal(GETSTATIC,ops.get(0).getOpcode());
+        equal(PUTSTATIC,ops.get(1).getOpcode());
+        FieldInsnNode read=(FieldInsnNode)ops.get(0),write=(FieldInsnNode)ops.get(1);
+        equal("com/simibubi/create/content/processing/burner/BlazeBurnerBlock",read.owner);
+        equal("HEAT_LEVEL",read.name);
+        equal(converted.name,write.owner);
+        equal(read.desc,write.desc);
+        fails(IOException.class,()->forgeClass(heatSource("other","create",false)));
+        fails(IOException.class,()->forgeClass(heatSource("blaze","wrong",false)));
+        fails(IOException.class,()->forgeClass(heatSource("blaze","create",true)));
+    }
+
+    /** A verifier-loaded fixture exercises both conditional arguments without a game JAR. */
+    public static final class LocationFixture {
+        public static LocationFixture parse(String name) { return new LocationFixture(name); }
+        private final String value;
+        public LocationFixture(String name) { value=name; }
+        @Override public String toString() { return value; }
+    }
+
+    private static void conditionalLocation() throws Exception {
+        String address=Type.getInternalName(LocationFixture.class);
+        ClassNode node=new ClassNode();
+        node.visit(V1_8,ACC_PUBLIC,"TestBranch",null,"java/lang/Object",null);
+        String result="L"+address+";";
+        MethodNode choose=new MethodNode(ACC_PUBLIC|ACC_STATIC,"choose","(Z)"+result,null,null);
+        LabelNode init=new LabelNode(),otherwise=new LabelNode(),end=new LabelNode();
+        InsnList list=choose.instructions;
+        list.add(init);
+        list.add(new TypeInsnNode(NEW,address));
+        list.add(new InsnNode(DUP));
+        list.add(new VarInsnNode(ILOAD,0));
+        list.add(new JumpInsnNode(IFEQ,otherwise));
+        list.add(new LdcInsnNode("on"));
+        list.add(new JumpInsnNode(GOTO,end));
+        list.add(otherwise);
+        list.add(new FrameNode(F_NEW,1,new Object[]{INTEGER},2,new Object[]{init,init}));
+        list.add(new LdcInsnNode("off"));
+        list.add(end);
+        list.add(new FrameNode(F_NEW,1,new Object[]{INTEGER},3,new Object[]{init,init,"java/lang/String"}));
+        MethodInsnNode ctor=new MethodInsnNode(INVOKESPECIAL,address,"<init>","(Ljava/lang/String;)V",false);
+        list.add(ctor);
+        list.add(new InsnNode(ARETURN));
+        node.methods.add(choose);
+        ForgeMethods.resourceLocation(choose,ctor);
+        org.objectweb.asm.ClassWriter writer=new org.objectweb.asm.ClassWriter(org.objectweb.asm.ClassWriter.COMPUTE_MAXS);
+        node.accept(writer);
+        byte[] bytes=writer.toByteArray();
+        Class<?> fixture=new ClassLoader(Suite.class.getClassLoader()) {
+            Class<?> verify() { return defineClass("TestBranch",bytes,0,bytes.length); }
+        }.verify();
+        java.lang.reflect.Method method=fixture.getMethod("choose",boolean.class);
+        equal("on",method.invoke(null,true).toString());
+        equal("off",method.invoke(null,false).toString());
+        for (int kind=0;kind<4;kind++) {
+            MethodNode broken=new MethodNode(ACC_STATIC,"bad","()V",null,null);
+            LabelNode start=new LabelNode(),done=new LabelNode();
+            broken.instructions.add(start);
+            broken.instructions.add(new TypeInsnNode(NEW,address));
+            broken.instructions.add(new InsnNode(DUP));
+            broken.instructions.add(new JumpInsnNode(IFEQ,kind==0?start:done));
+            broken.instructions.add(done);
+            if (kind!=1) broken.instructions.add(new FrameNode(F_NEW,1,new Object[]{kind==2?start:INTEGER},2,
+                    new Object[]{start,kind==3?TOP:start}));
+            MethodInsnNode invalid=new MethodInsnNode(INVOKESPECIAL,address,"<init>","(Ljava/lang/String;)V",false);
+            broken.instructions.add(invalid);
+            fails(IOException.class,()->ForgeMethods.resourceLocation(broken,invalid));
+        }
+    }
+
+    private static MethodNode vertexPattern(boolean texture) {
+        MethodNode m=new MethodNode(ACC_STATIC,"chain","()V",null,null);
+        String owner=ForgeVertices.CONSUMER;
+        String ret="L"+owner+";";
+        m.instructions.add(new MethodInsnNode(INVOKEINTERFACE,owner,"vertex","(Lorg/joml/Matrix4f;FFF)"+ret,true));
+        m.instructions.add(new MethodInsnNode(INVOKEINTERFACE,owner,"color","(IIII)"+ret,true));
+        if (texture) m.instructions.add(new MethodInsnNode(INVOKEINTERFACE,owner,"uv","(FF)"+ret,true));
+        m.instructions.add(new MethodInsnNode(INVOKEINTERFACE,owner,"uv2","(I)"+ret,true));
+        m.instructions.add(new LabelNode());
+        m.instructions.add(new MethodInsnNode(INVOKEINTERFACE,owner,"endVertex","()V",true));
+        return m;
+    }
+
+    private static void vertices() throws Exception {
+        for (boolean uv:new boolean[]{false,true}) {
+            MethodNode m=vertexPattern(uv);
+            ForgeVertices.apply(m);
+            List<String> calls=new ArrayList<>();
+            for (AbstractInsnNode n:m.instructions) if (n instanceof MethodInsnNode)
+                calls.add(((MethodInsnNode)n).name);
+            equal(uv?Arrays.asList("addVertex","setColor","setUv","setLight"):
+                    Arrays.asList("addVertex","setColor","setLight"),calls);
+            equal(POP,m.instructions.getLast().getOpcode());
+        }
+        MethodNode incomplete=vertexPattern(true);
+        incomplete.instructions.remove(incomplete.instructions.getLast());
+        fails(IOException.class,()->ForgeVertices.apply(incomplete));
+        MethodNode incorrect=vertexPattern(true);
+        ((MethodInsnNode)incorrect.instructions.get(2)).desc="(II)L"+ForgeVertices.CONSUMER+";";
+        fails(IOException.class,()->ForgeVertices.apply(incorrect));
+        MethodNode missing=vertexPattern(false);
+        missing.instructions.remove(missing.instructions.get(2));
+        fails(IOException.class,()->ForgeVertices.apply(missing));
+        MethodNode branched=vertexPattern(false);
+        branched.instructions.insert(branched.instructions.get(1),new JumpInsnNode(GOTO,new LabelNode()));
+        fails(IOException.class,()->ForgeVertices.apply(branched));
+        MethodNode unrelated=vertexPattern(false);
+        unrelated.instructions.insertBefore(unrelated.instructions.getLast(),new InsnNode(DUP));
+        fails(IOException.class,()->ForgeVertices.apply(unrelated));
+    }
+
+    private static void namedPositions() throws Exception {
+        String util="net/minecraft/nbt/NbtUtils", compound="net/minecraft/nbt/CompoundTag";
+        String key="Ljava/lang/String;", tag="Lnet/minecraft/nbt/Tag;";
+        String data="L"+compound+";", pos="Lnet/minecraft/core/BlockPos;";
+        MethodNode m=new MethodNode(ACC_STATIC,"read","()V",null,null);
+        MethodInsnNode getter=new MethodInsnNode(INVOKEVIRTUAL,compound,"getCompound","("+key+")"+data,false);
+        MethodInsnNode read=new MethodInsnNode(INVOKESTATIC,util,"readBlockPos","("+data+")"+pos,false);
+        m.instructions.add(getter);
+        m.instructions.add(read);
+        getter.name="getList";
+        fails(IOException.class,()->ForgePositions.apply(m,read));
+        getter.name="getCompound";
+        ForgePositions.apply(m,read);
+        equal(1,m.instructions.size());
+        equal("org/layerport/v121/ForgeValues",read.owner);
+        equal("("+data+key+")"+pos,read.desc);
+        MethodInsnNode write=new MethodInsnNode(INVOKESTATIC,util,"writeBlockPos","("+pos+")"+data,false);
+        m.instructions.add(write);
+        fails(IOException.class,()->ForgePositions.apply(m,write));
+        MethodInsnNode put=new MethodInsnNode(INVOKEVIRTUAL,compound,"put","("+key+tag+")"+tag,false);
+        m.instructions.add(put);
+        ForgePositions.apply(m,write);
+        equal(util,write.owner);
+        equal("("+pos+")"+tag,write.desc);
+        equal(put,write.getNext());
+    }
+
+    private static void powerLoader() throws Exception {
+        namedPositions();
+        conditionalLocation();
+        vertices();
+        String old="net/minecraftforge/common/world/ForgeChunkManager";
+        String current="org/layerport/v121/ForgeTickets";
+        for (String suffix:Arrays.asList("","$LoadingValidationCallback","$TicketHelper"))
+            equal(current+suffix,ForgeMethods.target(old+suffix));
+        equal("net/neoforged/neoforge/server/command/EnumArgument",
+                ForgeMethods.target("net/minecraftforge/server/command/EnumArgument"));
+        String tick="net/neoforged/neoforge/event/tick/LevelTickEvent";
+        String phase="net/minecraftforge/event/TickEvent$Phase";
+        for (String which:Arrays.asList("START","END")) for (int op:new int[]{IF_ACMPEQ,IF_ACMPNE}) {
+            MethodNode listener=new MethodNode(ACC_STATIC,"tick","(L"+tick+";)V",null,null);
+            FieldInsnNode value=new FieldInsnNode(GETFIELD,tick,"phase","L"+phase+";");
+            listener.instructions.add(value);
+            listener.instructions.add(new FieldInsnNode(GETSTATIC,phase,which,"L"+phase+";"));
+            JumpInsnNode jump=new JumpInsnNode(op,new LabelNode());
+            listener.instructions.add(jump);
+            ForgeTicks.field(listener,value);
+            equal(2,listener.instructions.size());
+            equal(INSTANCEOF,listener.instructions.getFirst().getOpcode());
+            equal(tick+(which.equals("END")?"$Post":"$Pre"),((TypeInsnNode)listener.instructions.getFirst()).desc);
+            equal(op==IF_ACMPEQ?IFNE:IFEQ,jump.getOpcode());
+        }
+        MethodNode broken=new MethodNode(ACC_STATIC,"invalid","(L"+tick+";)V",null,null);
+        FieldInsnNode unpaired=new FieldInsnNode(GETFIELD,tick,"phase","L"+phase+";");
+        broken.instructions.add(unpaired);
+        fails(IOException.class,()->ForgeTicks.field(broken,unpaired));
+        FieldInsnNode side=new FieldInsnNode(GETFIELD,tick,"side","Lnet/neoforged/fml/LogicalSide;");
+        broken.instructions.add(side);
+        ForgeTicks.field(broken,side);
+        MethodInsnNode read=(MethodInsnNode)broken.instructions.getLast();
+        equal(INVOKESTATIC,read.getOpcode());
+        equal("org/layerport/v121/ForgeValues",read.owner);
+        equal("(L"+tick+";)Lnet/neoforged/fml/LogicalSide;",read.desc);
+        String provider="net/minecraft/core/HolderLookup$Provider";
+        for (int access:new int[]{0,ACC_STATIC}) {
+            MethodNode handler=new MethodNode(access,"onData","(Ljava/lang/String;I)V","(Ljava/lang/String;I)V",null);
+            int slot=access==0?2:1;
+            VarInsnNode load=new VarInsnNode(ILOAD,slot);
+            IincInsnNode inc=new IincInsnNode(slot,1);
+            Object[] locals=access==0?new Object[]{"Self","java/lang/String",INTEGER}:new Object[]{"java/lang/String",INTEGER};
+            FrameNode frame=new FrameNode(F_NEW,locals.length,locals,0,null);
+            handler.instructions.add(frame);
+            handler.instructions.add(load);
+            handler.instructions.add(inc);
+            handler.maxLocals=locals.length;
+            ForgeMethods.insertProvider(handler);
+            equal("(Ljava/lang/String;L"+provider+";I)V",handler.desc);
+            equal(handler.desc,handler.signature);
+            equal(slot+1,inc.var);
+            equal(slot+1,load.var);
+            equal(provider,frame.local.get(slot));
+            equal(INTEGER,frame.local.get(slot+1));
+            equal(locals.length+1,handler.maxLocals);
+        }
+        MethodNode invalid=new MethodNode(0,"read","(JZ)V",null,null);
+        fails(IOException.class,()->ForgeMethods.insertProvider(invalid));
+        ClassNode unknown=new ClassNode();
+        unknown.name=PowerUpgrade.ROOT+"mixin/TrainMixin";
+        fails(IOException.class,()->PowerUpgrade.apply(unknown));
+        unknown.name=PowerUpgrade.ROOT+"CPLRecipes";
+        fails(IOException.class,()->PowerUpgrade.apply(unknown));
+        unknown.name=PowerUpgrade.ROOT+"CreatePowerLoader";
+        fails(IOException.class,()->PowerUpgrade.apply(unknown));
+    }
+
     private static void forge20() throws Exception {
+        powerLoader();
+        heatProperty();
         String old="net/minecraftforge/",neo="net/neoforged/neoforge/";
         equal(neo+"common/ModConfigSpec$BooleanValue",ForgeMethods.target(old+"common/ForgeConfigSpec$BooleanValue"));
         equal(neo+"common/extensions/IBlockEntityExtension",ForgeMethods.target(old+"common/extensions/IForgeBlockEntity"));
@@ -1166,6 +1545,21 @@ public final class Suite {
         equal("mod:machine",moved.getAsJsonObject("result").get("id").getAsString());
         equal("c:glass_blocks",moved.getAsJsonObject("key").getAsJsonObject("G").get("tag").getAsString());
         is(moved.get("accept_mirrored").getAsBoolean() && !moved.has("acceptMirrored"),"Lossy mirror flag");
+        String noMirror=craft.replace("\"acceptMirrored\":true,","")+"}";
+        is(migration(recipe,noMirror).get("accept_mirrored").getAsBoolean(),"Legacy default mirror");
+        is(!migration(recipe,craft.replace("true","false")+"}").get("accept_mirrored").getAsBoolean(),"Explicit false");
+        fails(IOException.class,()->migration(recipe,craft+",\"accept_mirrored\":false}"));
+        fails(IOException.class,()->migration(recipe,craft.replace("true","1")+"}"));
+        JsonObject electrical=JsonParser.parseString(IO.utf8(ForgeUpgrade.resource(recipe,
+                noMirror.getBytes(StandardCharsets.UTF_8),true))).getAsJsonObject();
+        is(electrical.get("accept_mirrored").getAsBoolean(),"Electrical recipe mirror");
+        String plants="{\"values\":[\"minecraft:grass\",\"minecraft:tall_grass\",\"#forge:grass\"]}";
+        JsonArray grass=JsonParser.parseString(IO.utf8(ForgeUpgrade.resource(
+                "data/demo/tags/items/plants.json",plants.getBytes(StandardCharsets.UTF_8),true)))
+                .getAsJsonObject().getAsJsonArray("values");
+        equal("minecraft:short_grass",grass.get(0).getAsString());
+        equal("minecraft:tall_grass",grass.get(1).getAsString());
+        equal("#c:grass",grass.get(2).getAsString());
         String loader="data/createendertransmission/recipes/chunk_loader.json";
         String conditional=craft+",\"conditions\":[{\"type\":\"createendertransmission:allow_chunk_loader\"}]}";
         is(migration(loader,conditional).has("neoforge:conditions"),"Missing recipe condition");
@@ -1235,9 +1629,11 @@ public final class Suite {
             versions();
             plan();
             discovery();
+            embeddedLibraries();
             entityValues();
             mending();
             graphics();
+            pistonRules();
             mixinAudit();
             resources();
             commands26();

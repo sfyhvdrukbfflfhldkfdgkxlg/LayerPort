@@ -1,0 +1,1822 @@
+{
+  "id": "power-21",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.5-mc1.21.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.5-mc1.21.1",
+      "key": "power21",
+      "name": "create_power_loader-2.0.5-mc1.21.1.jar",
+      "project": "Create: Power Loader",
+      "release": "3Y4r0ItR",
+      "role": "original",
+      "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "使用新版 NeoForge 2.0.5。仅测试固定机位。未验证列车、移动结构或多人同步。",
+  "loader_sha256": "0d38f3c60cde24f67b763b21b0b4e22a65685bce97f380dc51c3b8b0184bf708",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 307,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TICKET_DRAINED_OUTPUT": 1,
+        "LP_TICKET_EDGE_LOADED": 1,
+        "LP_TICKET_OUTPUT": 1,
+        "LP_TICKET_REMOTE_READY": 1,
+        "LP_TICKET_SETUP_LOADED": 1
+      },
+      "sha256": "57f1b8b0e322a671a51a6cc037a50528059b5f6ff0375094c9b9f9ff154d8e06",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 3376 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=7 active=7 scan=1356 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=7 active=7 scan=1356 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 13167 ms",
+        "[LayerPort] exit after 64635 ms, inspected=6446 modified=502 transform=2739.00 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0"
+      ],
+      "test_reports": {},
+      "ticket_totals": [
+        25
+      ],
+      "warning_samples": [
+        "[17:57:17] [mixin/WARN] Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:57:17] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:57:17] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:57:17] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 299,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TICKET_CENTER_RESTORED": 1,
+        "LP_TICKET_CENTER_SLEEP": 1,
+        "LP_TICKET_DRAINED_OUTPUT": 1,
+        "LP_TICKET_DRAINED_RELOADED": 1,
+        "LP_TICKET_EDGE_LOADED": 1,
+        "LP_TICKET_EDGE_RESTORED": 1,
+        "LP_TICKET_EDGE_SLEEP": 1,
+        "LP_TICKET_OUTPUT": 1,
+        "LP_TICKET_RELOADED": 1,
+        "LP_TICKET_REMOVED": 2
+      },
+      "sha256": "68ca987c1b206ad53cd843a0a58c2ce520e7080ee232500b6b50521b8f2d04c3",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 3073 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=7 active=7 scan=2476 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=7 active=7 scan=2476 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 22504 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 69219 ms, inspected=6409 modified=502 transform=3972.51 ms"
+      ],
+      "test_reports": {},
+      "ticket_totals": [
+        25
+      ],
+      "warning_samples": [
+        "[17:58:32] [mixin/WARN] Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:58:32] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:58:32] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:58:32] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "power-0": {
+      "copper": 5,
+      "disk": {
+        "andesite": 64.0,
+        "brass": 256.0,
+        "chunks": "105600cbc90e75ba77b9e1795d11354635bb85a0a7ce5c283ed6454804c2b7dc",
+        "copper": 5,
+        "region": "2f01c7fcd6ea82e05e5bec1f501a20301c660d3d04a91c72b392fb7622fc5c5e",
+        "tickets": {
+          "entries": [
+            [
+              38,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ],
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "entries": [],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            0.0,
+            0.0
+          ],
+          "step": "idle"
+        },
+        {
+          "entries": [],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            16.0,
+            128.0
+          ],
+          "step": "slow"
+        },
+        {
+          "entries": [
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            64.0,
+            0.0
+          ],
+          "step": "andesite"
+        },
+        {
+          "entries": [
+            [
+              38,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ],
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            64.0,
+            256.0
+          ],
+          "step": "both"
+        },
+        {
+          "entries": [
+            [
+              38,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ],
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rpm": [
+            64.0,
+            256.0
+          ],
+          "step": "independent"
+        }
+      ]
+    },
+    "power-1": {
+      "copper": 12,
+      "disk": {
+        "andesite": 0.0,
+        "brass": null,
+        "chunks": "06907f871ea2578a5cddc7d04798bf62bbb81aa07ae6e696fd99ea16fc984ee4",
+        "copper": 12,
+        "region": "dcacd6cc30bd4a7b125bc41522579da80bf4c5d49e050e233d2c8fdeaa60382d",
+        "tickets": {
+          "entries": [],
+          "manual": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "states": [
+        {
+          "entries": [
+            [
+              38,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ],
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rpm": [
+            64.0,
+            256.0
+          ],
+          "step": "restored"
+        },
+        {
+          "entries": [
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ]
+          ],
+          "rpm": [
+            64.0,
+            0.0
+          ],
+          "step": "released"
+        },
+        {
+          "entries": [
+            [
+              38,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              38,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              39,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ],
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              40,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              41,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -34,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -33,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -32,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -31,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ],
+            [
+              42,
+              -30,
+              [
+                [
+                  650,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            64.0,
+            256.0
+          ],
+          "step": "renewed"
+        },
+        {
+          "entries": [
+            [
+              40,
+              -32,
+              [
+                [
+                  646,
+                  172,
+                  -508
+                ]
+              ]
+            ]
+          ],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            64.0,
+            null
+          ],
+          "step": "destroyed"
+        },
+        {
+          "entries": [],
+          "manual": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              -32
+            ]
+          ],
+          "rpm": [
+            0.0,
+            null
+          ],
+          "step": "stopped"
+        }
+      ]
+    }
+  },
+  "plan": {
+    "archives": 7,
+    "digest": "687a6e884da51e6b82fac8a114acb26e0d8531897599420a939fd989c6cefcc3",
+    "discoveryMs": 2476,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-9f9b6b2b1a2f376a1d62",
+      "flywheel",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "e97692df20667b20eb1637d04e0ed12e13a2d41a3a0996ee9b00ee77b9dc6538",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "power_loader.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "231228afb219afcecf8b900352db498df4e1cb0e8416096ae36df5a3340e13bb",
+      "ready_s": 47.453,
+      "total_s": 66.109
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "4d4244568705a5fe4376645f007616489e71199e71bc6bc4d4aaabb66ce2e15c",
+      "ready_s": 65.906,
+      "total_s": 70.5
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "撤销远端手动强加载，检查安山与黄铜重叠区块票、低速、重启、远端漏斗、断轴、恢复、拆除和区块卸载。",
+  "source_trial_sha256": "e759fc19c562336fa069a900ab8fca918eca5bebff18ba8dd329aaeffd23115a",
+  "status": "passed",
+  "target": "1.21.1"
+}

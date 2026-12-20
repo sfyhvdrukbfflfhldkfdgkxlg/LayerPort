@@ -101,6 +101,7 @@ def verify(version, cache, jar, path, mods, cp=None, neo_api=False, content=Fals
     (path/"mods").mkdir()
     for mod in mods:
         shutil.copyfile(mod,path/"mods"/mod.name)
+    release=server.java_runtime(version)
     command = [server.vm(version), "-Xmx1300m", "-Xverify:all", "-XX:ActiveProcessorCount=2", "-Dfile.encoding=UTF-8",
                "-Djava.awt.headless=true", "-Duser.language=en", "-Dstderr.encoding=UTF-8",
                f"-Dorg.lwjgl.system.SharedLibraryExtractPath={path / 'natives'}",
@@ -120,7 +121,7 @@ def verify(version, cache, jar, path, mods, cp=None, neo_api=False, content=Fals
     s = (path/"verify.log").read_text(encoding="utf-8",errors="replace")
     classes = re.findall(r"^\[LayerPort\] verified type (\S+)",s,re.M)
     errors = re.findall(r"^.*(?:/ERROR\]|/FATAL\]|FAILED |^Exception in thread).*$",s,re.M)
-    report = {"target":version,"kind":"client-registry-check" if content else "client-class-verification-only","loader_sha256":server.sha(jar),
+    report = {"target":version,"java_release":release,"kind":"client-registry-check" if content else "client-class-verification-only","loader_sha256":server.sha(jar),
               "runtime":"layerport121" if neo_api else "layerport",
               "mods":{p.name:server.sha(p) for p in mods},"verified":classes,"exit":proc.returncode,
               "status":"failed" if proc.returncode else "inspect" if errors or not classes else "verified-types",

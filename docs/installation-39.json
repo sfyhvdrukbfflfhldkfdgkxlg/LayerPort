@@ -1,0 +1,403 @@
+{
+  "bytes": 2078801420,
+  "catalog_sha256": "dead034c4fcd5688ee5ca36ae779734d75ff2c0318bcc6d3f39cd1d8dcfe994c",
+  "clean": {
+    "exe": {
+      "files": 4960,
+      "manifest_sha256": "3984c6e293ecc47f379fb339e88a70b276077bb84d03b91e8048d50f382fd401"
+    },
+    "jar": {
+      "files": 4960,
+      "manifest_sha256": "3984c6e293ecc47f379fb339e88a70b276077bb84d03b91e8048d50f382fd401"
+    }
+  },
+  "copy": {
+    "calls": [
+      {
+        "action": "--install",
+        "code": 0
+      },
+      {
+        "action": "--verify",
+        "code": 0
+      },
+      {
+        "action": "--install",
+        "code": 1,
+        "diagnostic": "已有安装完成的实例"
+      },
+      {
+        "action": "--verify",
+        "code": 1,
+        "diagnostic": "清单外的模组"
+      },
+      {
+        "action": "--verify",
+        "code": 1,
+        "diagnostic": "demo.args"
+      },
+      {
+        "action": "--verify",
+        "code": 0
+      }
+    ],
+    "client": 39,
+    "loader": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+    "pack": "gearwork-39",
+    "server": 37,
+    "setup": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+    "source_has_client_trial": true,
+    "source_has_eula": true,
+    "source_has_test_world": true
+  },
+  "copy_verified": [
+    "exe",
+    "jar"
+  ],
+  "downloads": {
+    "exe": {
+      "build": {
+        "full": {
+          "files": 5032,
+          "manifest_sha256": "5c7a5d10dd734d24737e0a16a95b36e3fa9eefed1e888577c731742d66321347"
+        },
+        "inputs": {
+          "files": 46,
+          "manifest_sha256": "f95fa76e192fd6156e7250cdcb8293ec577a98c6a81f2cb555b66f15ce97e679"
+        },
+        "intermediates": {
+          "files": 16,
+          "manifest_sha256": "21125220488dc1c4bc50ec9dbbbe230d0c00b683919465c3743561a12b8e72b6"
+        },
+        "logs": {
+          "files": 10,
+          "manifest_sha256": "0a3c14aaf4f750b6746777749efa7d0ffe3c5560599843f6c8460ea6a937f3bf"
+        }
+      },
+      "catalog_sha256": "dead034c4fcd5688ee5ca36ae779734d75ff2c0318bcc6d3f39cd1d8dcfe994c",
+      "clean": {
+        "files": 4960,
+        "manifest_sha256": "3984c6e293ecc47f379fb339e88a70b276077bb84d03b91e8048d50f382fd401"
+      },
+      "exe_sha256": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+      "install_log_sha256": "7ba16c16f278dfe065192ce18b993004fc25de198cee58f46222cf2522cc4fb3",
+      "installed_by": "exe",
+      "instance": {
+        "client": 39,
+        "id": "1.21.1-LayerPort-0.1.0-alpha.6-API121",
+        "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+        "pack": "gearwork-39",
+        "server": 37,
+        "target": "1.21.1"
+      },
+      "jar_sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "processor_logs": {
+        "cache/profiles/neo-21.1.268-client/processor-1.log": {
+          "lines": 5,
+          "relative_sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "size": 273,
+          "sorted_sha256": "fca8e45bcd674fc38af102c9da1d0e1800a96d96c6de837fe346a3ca5edf82dd"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-2.log": {
+          "lines": 12,
+          "relative_sha256": "280ec3819db63e3972a98f0974389930829b731fd00a8c8b10660da39167f6c7",
+          "sha256": "280ec3819db63e3972a98f0974389930829b731fd00a8c8b10660da39167f6c7",
+          "size": 493,
+          "sorted_sha256": "cad5c8149034a1abc4ed350581f0cbf01d06b5340f24a5bcf3701f808a189cd3"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-3.log": {
+          "lines": 10,
+          "relative_sha256": "c38d720599053d68cfa9940bfbbb74ec3a58d540a3a477beac54c8aa6f147935",
+          "sha256": "c38d720599053d68cfa9940bfbbb74ec3a58d540a3a477beac54c8aa6f147935",
+          "size": 628,
+          "sorted_sha256": "8c1d01e7983c00e91b542e57ae2fbcb872816e1c564f9c5f499001cc2fc5715f"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-4.log": {
+          "lines": 9389,
+          "relative_sha256": "de3082eb249c6dfc8b7544b65163515cbd95eab28f863380136644027ab3f864",
+          "sha256": "3a31f8d38108608780d9d9d0f4e39e00e1ded41a8cda83b66e2f21406473ae5a",
+          "size": 592285,
+          "sorted_sha256": "94664b1ff5d41c7ddb2f69128d829f7d70f302ebf59e220d0a9a54e5f5e549df"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-5.log": {
+          "lines": 8,
+          "relative_sha256": "97b84a5ecbd7568686806acfb12aee7ca23cc6fab7b0685fdf277721328d4e1b",
+          "sha256": "ce8c9bcc349c606e4d2b12b5b9e6abc40a6ce25cd818661f71e401fc587d63d6",
+          "size": 447,
+          "sorted_sha256": "d0abe4e9a80f41ce9ed5ef8f90fcce6d2361d7aff2ba195ac6db91695216e538"
+        },
+        "cache/profiles/neo-21.1.268/processor-1.log": {
+          "lines": 5,
+          "relative_sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "size": 273,
+          "sorted_sha256": "fca8e45bcd674fc38af102c9da1d0e1800a96d96c6de837fe346a3ca5edf82dd"
+        },
+        "cache/profiles/neo-21.1.268/processor-2.log": {
+          "lines": 12,
+          "relative_sha256": "d44dabb2867378c46ebebb0bfb7ae8fe71f9b485fd7f4600abf8f7650a69db64",
+          "sha256": "d44dabb2867378c46ebebb0bfb7ae8fe71f9b485fd7f4600abf8f7650a69db64",
+          "size": 493,
+          "sorted_sha256": "e323373810cf112564d97a26e2e84f3e48eb6d039a72be5237885038e024f44a"
+        },
+        "cache/profiles/neo-21.1.268/processor-3.log": {
+          "lines": 10,
+          "relative_sha256": "8fa34e5da47bfc43a58f549e72d87561b5152e854c2c9742d42f7da0e9d905e9",
+          "sha256": "8fa34e5da47bfc43a58f549e72d87561b5152e854c2c9742d42f7da0e9d905e9",
+          "size": 628,
+          "sorted_sha256": "e5f6a50b46bd2ad72ad32ac373e18ab8d43ecde5ba6ac89efe5a398b39d09c0d"
+        },
+        "cache/profiles/neo-21.1.268/processor-4.log": {
+          "lines": 6986,
+          "relative_sha256": "ae6613e798d2566d3c5bda22d873b318d06ed74a0ba1d81e3c548b8e3ced742f",
+          "sha256": "242419a275191752a300b24b71ebdf04d15da59cbb29d446f9d6b8ed90cdc462",
+          "size": 439938,
+          "sorted_sha256": "530c0a37c44937cd405172d1f76aa5b5fae0dafca226cff56622270553f65169"
+        },
+        "cache/profiles/neo-21.1.268/processor-5.log": {
+          "lines": 8,
+          "relative_sha256": "7521c1b5dd9e58eef85c3fd1c53d4def33b6bd45cacef3790e1fef7c31878aac",
+          "sha256": "eebc40f178507cb3d124b361a0df932a8e407fc0af9192424e809a1cd6c9241e",
+          "size": 440,
+          "sorted_sha256": "a51eea9c112ece4d05c5afc8a0b8db99ee60038ffb02bea4986452bfaa2e06e2"
+        }
+      },
+      "source": "download",
+      "verified": [
+        "exe",
+        "jar"
+      ]
+    },
+    "jar": {
+      "build": {
+        "full": {
+          "files": 5032,
+          "manifest_sha256": "3b7ef5bcd9d968d951cb6aff3666e24cc99ca7cee9e924478831b4e6597c5350"
+        },
+        "inputs": {
+          "files": 46,
+          "manifest_sha256": "f95fa76e192fd6156e7250cdcb8293ec577a98c6a81f2cb555b66f15ce97e679"
+        },
+        "intermediates": {
+          "files": 16,
+          "manifest_sha256": "21125220488dc1c4bc50ec9dbbbe230d0c00b683919465c3743561a12b8e72b6"
+        },
+        "logs": {
+          "files": 10,
+          "manifest_sha256": "0e983c746158f963b5c04e657fd6f8630ac568a8e7601a28f38bec8ece6bceb6"
+        }
+      },
+      "catalog_sha256": "dead034c4fcd5688ee5ca36ae779734d75ff2c0318bcc6d3f39cd1d8dcfe994c",
+      "clean": {
+        "files": 4960,
+        "manifest_sha256": "3984c6e293ecc47f379fb339e88a70b276077bb84d03b91e8048d50f382fd401"
+      },
+      "exe_sha256": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+      "install_log_sha256": "4fe21f583e764a7c4746609fad3fa77888f97a43278a8056fb19c52bb5c53ac3",
+      "installed_by": "jar",
+      "instance": {
+        "client": 39,
+        "id": "1.21.1-LayerPort-0.1.0-alpha.6-API121",
+        "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+        "pack": "gearwork-39",
+        "server": 37,
+        "target": "1.21.1"
+      },
+      "jar_sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "processor_logs": {
+        "cache/profiles/neo-21.1.268-client/processor-1.log": {
+          "lines": 5,
+          "relative_sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "size": 273,
+          "sorted_sha256": "fca8e45bcd674fc38af102c9da1d0e1800a96d96c6de837fe346a3ca5edf82dd"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-2.log": {
+          "lines": 12,
+          "relative_sha256": "280ec3819db63e3972a98f0974389930829b731fd00a8c8b10660da39167f6c7",
+          "sha256": "280ec3819db63e3972a98f0974389930829b731fd00a8c8b10660da39167f6c7",
+          "size": 493,
+          "sorted_sha256": "cad5c8149034a1abc4ed350581f0cbf01d06b5340f24a5bcf3701f808a189cd3"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-3.log": {
+          "lines": 10,
+          "relative_sha256": "c38d720599053d68cfa9940bfbbb74ec3a58d540a3a477beac54c8aa6f147935",
+          "sha256": "c38d720599053d68cfa9940bfbbb74ec3a58d540a3a477beac54c8aa6f147935",
+          "size": 628,
+          "sorted_sha256": "8c1d01e7983c00e91b542e57ae2fbcb872816e1c564f9c5f499001cc2fc5715f"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-4.log": {
+          "lines": 9389,
+          "relative_sha256": "530224da7b9cbdce7220c3a5d49d99777b22bef234ff1b5316f02b9efba53741",
+          "sha256": "84935d576ae76b711d49d56df5eaf870ee5cf315aead49d48e823205f04d0ef1",
+          "size": 592305,
+          "sorted_sha256": "94664b1ff5d41c7ddb2f69128d829f7d70f302ebf59e220d0a9a54e5f5e549df"
+        },
+        "cache/profiles/neo-21.1.268-client/processor-5.log": {
+          "lines": 8,
+          "relative_sha256": "97b84a5ecbd7568686806acfb12aee7ca23cc6fab7b0685fdf277721328d4e1b",
+          "sha256": "d1538af2e9b2167bc165d3e38113d7f33c042ec55538f6153b49b5309f8885f4",
+          "size": 451,
+          "sorted_sha256": "d0abe4e9a80f41ce9ed5ef8f90fcce6d2361d7aff2ba195ac6db91695216e538"
+        },
+        "cache/profiles/neo-21.1.268/processor-1.log": {
+          "lines": 5,
+          "relative_sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "sha256": "aba23395b57e359861e7b5d769050fe2fcb80c4ac94845c5e779dddb3375b2cc",
+          "size": 273,
+          "sorted_sha256": "fca8e45bcd674fc38af102c9da1d0e1800a96d96c6de837fe346a3ca5edf82dd"
+        },
+        "cache/profiles/neo-21.1.268/processor-2.log": {
+          "lines": 12,
+          "relative_sha256": "d44dabb2867378c46ebebb0bfb7ae8fe71f9b485fd7f4600abf8f7650a69db64",
+          "sha256": "d44dabb2867378c46ebebb0bfb7ae8fe71f9b485fd7f4600abf8f7650a69db64",
+          "size": 493,
+          "sorted_sha256": "e323373810cf112564d97a26e2e84f3e48eb6d039a72be5237885038e024f44a"
+        },
+        "cache/profiles/neo-21.1.268/processor-3.log": {
+          "lines": 10,
+          "relative_sha256": "8fa34e5da47bfc43a58f549e72d87561b5152e854c2c9742d42f7da0e9d905e9",
+          "sha256": "8fa34e5da47bfc43a58f549e72d87561b5152e854c2c9742d42f7da0e9d905e9",
+          "size": 628,
+          "sorted_sha256": "e5f6a50b46bd2ad72ad32ac373e18ab8d43ecde5ba6ac89efe5a398b39d09c0d"
+        },
+        "cache/profiles/neo-21.1.268/processor-4.log": {
+          "lines": 6986,
+          "relative_sha256": "421456285e40ab7377eb9d1405f272e61322e8d997b763045850a9915c5efea1",
+          "sha256": "909f6f149bce4c48691bb1885deef5b837f215a82eeacede7743b011f1588cec",
+          "size": 439958,
+          "sorted_sha256": "530c0a37c44937cd405172d1f76aa5b5fae0dafca226cff56622270553f65169"
+        },
+        "cache/profiles/neo-21.1.268/processor-5.log": {
+          "lines": 8,
+          "relative_sha256": "7521c1b5dd9e58eef85c3fd1c53d4def33b6bd45cacef3790e1fef7c31878aac",
+          "sha256": "66380bd2207a993a8483d5a154a3317faa8598e1c20d57312ff563d8066b9000",
+          "size": 444,
+          "sorted_sha256": "a51eea9c112ece4d05c5afc8a0b8db99ee60038ffb02bea4986452bfaa2e06e2"
+        }
+      },
+      "source": "download",
+      "verified": [
+        "jar",
+        "exe"
+      ]
+    }
+  },
+  "exe_sha256": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+  "files": 4911,
+  "format_result_sha256": "3e1796253be10134a1ccc41c5a49833ac54739a94be4311db44c9f50795e1178",
+  "guards": {
+    "catalog_sha256": "dead034c4fcd5688ee5ca36ae779734d75ff2c0318bcc6d3f39cd1d8dcfe994c",
+    "exe_sha256": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+    "jar_sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+    "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+    "rejected": {
+      "exe": {
+        "incomplete-source": "离线来源缺少",
+        "missing-source": "离线来源缺少",
+        "nonempty": "安装目录非空",
+        "same-directory": "为新实例选择独立目录",
+        "wrong-catalog": "安装版本不同"
+      },
+      "jar": {
+        "incomplete-source": "离线来源缺少",
+        "missing-source": "--source DIR",
+        "nonempty": "安装目录非空",
+        "same-directory": "两个独立的来源和目标目录",
+        "wrong-catalog": "安装清单与当前安装器不匹配"
+      }
+    }
+  },
+  "instance": {
+    "client": 39,
+    "id": "1.21.1-LayerPort-0.1.0-alpha.6-API121",
+    "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+    "pack": "gearwork-39",
+    "server": 37,
+    "target": "1.21.1"
+  },
+  "jar_sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+  "java_installer": {
+    "17": {
+      "release": "17.0.21.1",
+      "sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "tests": [
+        {
+          "action": "--info",
+          "exit": 0,
+          "log_sha256": "f0947914c6f2bb62c5895dd394c589b1cc61fa3fa344bd3306627e2779a12c1b"
+        },
+        {
+          "action": "--verify",
+          "exit": 0,
+          "log_sha256": "c5be3228b4b2848b74136295a994eeb2f9c05dd43ebb3a46a0f16a3152ebc8b4"
+        }
+      ]
+    },
+    "21": {
+      "release": "21.0.13.1",
+      "sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "tests": [
+        {
+          "action": "--info",
+          "exit": 0,
+          "log_sha256": "f0947914c6f2bb62c5895dd394c589b1cc61fa3fa344bd3306627e2779a12c1b"
+        },
+        {
+          "action": "--verify",
+          "exit": 0,
+          "log_sha256": "7163c2d9d722a1a10d1a7c661bf95d29e1709997d9dcaa273ee749a94d33bc17"
+        }
+      ]
+    },
+    "25": {
+      "release": "25.0.5.1",
+      "sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "tests": [
+        {
+          "action": "--info",
+          "exit": 0,
+          "log_sha256": "f0947914c6f2bb62c5895dd394c589b1cc61fa3fa344bd3306627e2779a12c1b"
+        },
+        {
+          "action": "--verify",
+          "exit": 0,
+          "log_sha256": "d89a3f674b1b14366f41f17d0046ad26b721a1044a33124991379c1b8ba36b45"
+        }
+      ]
+    },
+    "8": {
+      "release": "1.8.0_514",
+      "sha256": "bd4a4521b19a3c19c11ace542b6738f10bd6be4bbed4da17c5a302baf58eac8c",
+      "tests": [
+        {
+          "action": "--info",
+          "exit": 0,
+          "log_sha256": "f0947914c6f2bb62c5895dd394c589b1cc61fa3fa344bd3306627e2779a12c1b"
+        },
+        {
+          "action": "--verify",
+          "exit": 0,
+          "log_sha256": "7e752bf140d4dcae120ccf70db792f0272929c818137b52f6c77d8a9ef339755"
+        }
+      ]
+    }
+  },
+  "launcher": {
+    "hmcl": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
+    "loader": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+    "result": "LP_HMCL_RESOLVED versions=2 entry=io.layerport.boot.Boot game=1.21.1 libraries=98 layerport=1"
+  },
+  "rejected": [
+    "overwrite",
+    "extra-mod",
+    "altered-demo-args"
+  ],
+  "setup_sha256": "37efea5b586836a86a6b9fd660f484ff72179d7d76f1f0bacb4987ed89b29b22",
+  "source": "offline",
+  "verified": [
+    "jar",
+    "exe"
+  ]
+}

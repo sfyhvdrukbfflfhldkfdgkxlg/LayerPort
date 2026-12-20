@@ -1,0 +1,319 @@
+{
+  "id": "grid-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  ],
+  "java": 17,
+  "java_release": "17.0.21.1",
+  "limitations": "Forge 47.4.29 / Create 6.0.8 / Java 17。原生对照，不计入加载器通过数。",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        12555
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 642,
+      "markers": {
+        "LP_GRID_LOADED_0": 1,
+        "LP_GRID_LOADED_1": 1,
+        "LP_GRID_RESULT_0": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "2bcd953e4b28be8fe47dbcbeb2d25db852d0aa5cc24035f57c71584b66ed39c4",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:27:40] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[15:27:42] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[15:27:42] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[15:27:43] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 198
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        6599,
+        2407
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 549,
+      "markers": {
+        "LP_GRID_LOADED_2": 1,
+        "LP_GRID_LOADED_3": 1,
+        "LP_GRID_RELOADED": 1,
+        "LP_GRID_RESULT_1": 1,
+        "LP_GRID_RESULT_2": 1,
+        "LP_GRID_RESULT_3": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "5aa6da0ddedf6b34c13182a91d33d35d158795e827e0ea034f8337f38ff97df5",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:30:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[15:30:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[15:30:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[15:30:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 8
+    }
+  },
+  "natural": false,
+  "observations": {
+    "grid-0": {
+      "cycles": [
+        {
+          "chest": [
+            "createendertransmission:energy_transmitter"
+          ],
+          "cycle": 0,
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "createendertransmission:energy_transmitter"
+        ],
+        "idle": 25,
+        "loaded": [
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "create:mechanical_pump",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "minecraft:ender_pearl",
+          "create:precision_mechanism",
+          "minecraft:ender_pearl",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "minecraft:ender_pearl",
+          "minecraft:ender_eye",
+          "minecraft:ender_pearl",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "minecraft:ender_pearl",
+          "create:precision_mechanism",
+          "minecraft:ender_pearl",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "minecraft:obsidian",
+          "create:mechanical_pump",
+          "minecraft:obsidian",
+          "minecraft:obsidian"
+        ],
+        "region": "4bc0d6ef8b6f3b5d500a3d0bb0be1bcc38235beec6ee4da3bdb4555549f5c1f4",
+        "returned": {}
+      },
+      "original": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    "grid-1": {
+      "cycles": [
+        {
+          "chest": [
+            "createendertransmission:energy_transmitter",
+            "createendertransmission:fluid_transmitter"
+          ],
+          "cycle": 1,
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        },
+        {
+          "chest": [
+            "createendertransmission:energy_transmitter",
+            "createendertransmission:fluid_transmitter",
+            "createendertransmission:item_transmitter"
+          ],
+          "cycle": 2,
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        },
+        {
+          "chest": [
+            "createendertransmission:energy_transmitter",
+            "createendertransmission:fluid_transmitter",
+            "createendertransmission:item_transmitter"
+          ],
+          "cycle": 3,
+          "rpm": [
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128,
+            128,
+            -128
+          ]
+        }
+      ],
+      "disk": {
+        "chest": [
+          "createendertransmission:energy_transmitter",
+          "createendertransmission:fluid_transmitter",
+          "createendertransmission:item_transmitter"
+        ],
+        "entities": "a7f72e747e9f2ca281fa6afd59c9e26299cbbdf4f9d958e886ed0d507b43394a",
+        "idle": 25,
+        "loaded": [],
+        "region": "514391abd646d60d109ddf0430109b7af56becf7e81fe4c02f96acdb77bb082a",
+        "returned": {
+          "create:precision_mechanism": 2,
+          "create:shaft": 2,
+          "minecraft:ender_pearl": 7,
+          "minecraft:obsidian": 14
+        }
+      },
+      "original": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    }
+  },
+  "probe": "crafter_grid.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "7fe2467fa6566615dea049b13a94fade719f0851367c16c4d74415e0364d8d6a",
+      "ready_s": 116.5,
+      "total_s": 171.953
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8f0922579fa084f49e5487f95c7eabc19228c9ab35a31aa830afcd8c8b48afcb",
+      "ready_s": 38.079,
+      "total_s": 119.297
+    }
+  ],
+  "runtime": "forge",
+  "scope": "5×5 机械合成器与漏斗实际合成三种末影传输器。跨重启保留第二种材料，错误中心材料退回 25 件。",
+  "source_trial_sha256": "266b02ce8c714512e089d8c976f3bc7d85f20407a116d663d9c442771b0588bb",
+  "status": "passed",
+  "target": "1.20.1"
+}

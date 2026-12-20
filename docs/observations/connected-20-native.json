@@ -1,0 +1,248 @@
+{
+  "id": "connected-20-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.2.4-mc1.20.1",
+      "key": "connected20",
+      "name": "create_connected-1.2.4-mc1.20.1-all.jar",
+      "project": "Create: Connected",
+      "release": "WVKJEmNH",
+      "role": "original",
+      "sha256": "f7819e5e2e2e8f2c11284b4fadfaa10f9c05e637f056a8a60e21e9e50661de73"
+    }
+  ],
+  "java": 17,
+  "java_release": "17.0.21.1",
+  "limitations": "Forge 47.4.29，Create 6.0.8 和 Connected 1.2.4 原生对照。未验证这份附属可跨版本。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 476,
+      "markers": {
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_IDLE_7": 1,
+        "LP_CONNECTED_IDLE_8": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "03091eaa1b47c1cf8e05c0aad3f2d229846932761149f565e93eb49b66a4fd01",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:23:01] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[17:23:02] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:23:02] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:23:02] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 274
+    },
+    "boot-1.log": {
+      "behind_ms": [
+        2946
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 179,
+      "markers": {
+        "LP_CONNECTED_BATTERY_RELOAD": 1,
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_PRESSED_7": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "fcfdb51243eac8e4027c30243dea454fdad07876878885a9e2e9b5d97817573b",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:24:36] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:24:36] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:24:36] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:24:36] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 12
+    }
+  },
+  "natural": false,
+  "observations": {
+    "connected-0": {
+      "battery": {
+        "first": 1318912.0,
+        "rpm": 0,
+        "stored": 3375104.0
+      },
+      "disk": {
+        "items": [
+          "create:iron_sheet",
+          "minecraft:iron_ingot"
+        ],
+        "region": "5d2abcdde11a153d0599f38d39011e0c927c4c2feb0f117336040e37b374630c",
+        "rotation": [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        "stored": 3375104.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ]
+      ]
+    },
+    "connected-1": {
+      "battery": {
+        "end": 2805760.0,
+        "rpm": -64.0,
+        "stored": 3375104.0
+      },
+      "disk": {
+        "items": [
+          "create:iron_sheet",
+          "create:iron_sheet"
+        ],
+        "region": "b9c46f740f89d6b385d7f0bb7d1bfa6b93945bd96cae24aa177e71d5459fa4cb",
+        "rotation": [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stored": 2805760.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "probe": "connected.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "79f6519ed1937218129158f285bf136a0aff97fc36a600c78b73e975266bc88a",
+      "ready_s": 49.015,
+      "total_s": 93.437
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "3be7a9a425639249e928279289d35c082cf7827baa6c48b19d1f37bdea6ab579",
+      "ready_s": 73.328,
+      "total_s": 104.407
+    }
+  ],
+  "runtime": "forge",
+  "scope": "四档转速的离心离合器，反相离合器与换向器、充能断轴、重启、红石放能、两台压床及区块存档。",
+  "source_trial_sha256": "339c901395cdacbc346fc65cc608dfbc1ee89b2fe6d317681019d97cc63d8ee8",
+  "status": "passed",
+  "target": "1.20.1"
+}

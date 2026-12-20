@@ -376,6 +376,25 @@
     "sha512": "a111e0afd652843051017149517e8d3b24c17264a8484b50958a9ce108a83991c281e5080c7ae4ad56451b87eb16df52874bfef784ec8b4270d2c57e2d0b84e1",
     "size": 3220921
   },
+  "cc20": {
+    "name": "CC: Tweaked",
+    "slug": "cc-tweaked",
+    "project_id": "gu7yAYhd",
+    "version": "1.122.0",
+    "release": "YFHKowXT",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge"
+    ],
+    "license": "LicenseRef-CCPL",
+    "filename": "cc-tweaked-1.20.1-forge-1.122.0.jar",
+    "url": "https://cdn.modrinth.com/data/gu7yAYhd/versions/YFHKowXT/cc-tweaked-1.20.1-forge-1.122.0.jar",
+    "sha256": "4a559841ed40c832979c1799e98a3466a62192d7ac6321faac6c27c09907168f",
+    "sha512": "83912db6dc3041fde888757fdc6512942bef14c6afe7bcee1e5dba150552891dece466421d771c7d4d80f8ccdb592c88ce27bd0ed23f00e22eee3cc167c72706",
+    "size": 3190132
+  },
   "cc7": {
     "name": "ComputerCraft",
     "slug": "computercraft",
@@ -759,6 +778,121 @@
     "sha256": "85b0db3d3a412279d157562bb427bb61bd67367cda4f38d39de47b69c2676084",
     "sha512": "ca590e78471db64298f34d3b436ce03c9949def5c96c48800ed897629ebb9947ed27e1b7be49e0b92b2a131f951e705eef617a63edf11328a2097742be95a22c",
     "size": 11799
+  },
+  "power20": {
+    "name": "Create: Power Loader",
+    "slug": "create-power-loader",
+    "project_id": "wPQ6GgFE",
+    "version": "2.0.3-mc1.20.1",
+    "release": "gQuz8jcV",
+    "game_versions": [
+      "1.20.1"
+    ],
+    "loaders": [
+      "forge",
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "create_power_loader-2.0.3-mc1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/gQuz8jcV/create_power_loader-2.0.3-mc1.20.1.jar",
+    "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766",
+    "sha512": "cce4eeb6a7dc942f24f0a7b4182c1b92898b3cc998a876d910148a498d0a39ac8a37fb7d9b66ee81dadd422b9fe42ff57c7f5f9aa05dcdde80b64c04cfb9d55d",
+    "size": 227962
+  },
+  "power21": {
+    "name": "Create: Power Loader",
+    "slug": "create-power-loader",
+    "project_id": "wPQ6GgFE",
+    "version": "2.0.5-mc1.21.1",
+    "release": "3Y4r0ItR",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "MIT",
+    "filename": "create_power_loader-2.0.5-mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/wPQ6GgFE/versions/3Y4r0ItR/create_power_loader-2.0.5-mc1.21.1.jar",
+    "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7",
+    "sha512": "e4f06cfe79eafa538a2edf45d0b173051475f2a20d6c2352668f6980f4433078f2cdd8ffdd047984c30dfd903142ea37eadde48ff71a3892f18154662f20eb57",
+    "size": 442369
+  },
+  "supp21": {
+    "name": "Supplementaries",
+    "slug": "supplementaries",
+    "project_id": "fFEIiSDQ",
+    "version": "1.21.1-4.1.8",
+    "release": "MpRgZvM7",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-Supplementaries-Team-License",
+    "filename": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/MpRgZvM7/supplementaries-1.21.1-4.1.8-neoforge.jar",
+    "sha256": "ba067ea6bf840b7fe8cf5d5c0085cc771046efa1e1c34023857f6a984ce15451",
+    "sha512": "4b7b367d85bf0f60485b4743421c52bdc02982aa0de1b5ae66f815651e9f334507f810eb795766ca8f3ba2532209bc814d0aff1c87e76cf2dceef89132f98762",
+    "size": 13948218
+  },
+  "moon21": {
+    "name": "Moonlight Lib",
+    "slug": "moonlight",
+    "project_id": "twkfQtEc",
+    "version": "1.21.1-3.9.6",
+    "release": "RPo9xKin",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-LGPL-with-additional-dependency-clause",
+    "filename": "moonlight-1.21.1-3.9.6-neoforge.jar",
+    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+    "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683",
+    "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
+    "size": 2394413
+  },
+  "suppsquared21": {
+    "name": "Supplementaries Squared",
+    "slug": "supplementaries-squared",
+    "project_id": "dCCkNFwE",
+    "version": "1.21-1.2.18",
+    "release": "1uYFhgHN",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "suppsquared-neoforge-1.21-1.2.18.jar",
+    "url": "https://cdn.modrinth.com/data/dCCkNFwE/versions/1uYFhgHN/suppsquared-neoforge-1.21-1.2.18.jar",
+    "sha256": "df0757828d562557e69bf00cdd43532193e292069303b8c1f47216d759c31e0c",
+    "sha512": "e396e5b460fcbed33fb9ee53c6e58e47df7a98a93354c91d5a28d407d82eb835baeabbc92fe7cf41fcfe070fdd7f5b78b1e2ba302eb1cec149c7cc09f5bdbad9",
+    "size": 752062
+  },
+  "dye21": {
+    "name": "Dye Depot",
+    "slug": "dye-depot",
+    "project_id": "dl88rsIq",
+    "version": "2.1.3",
+    "release": "CLaWmYU6",
+    "game_versions": [
+      "1.21.1"
+    ],
+    "loaders": [
+      "neoforge"
+    ],
+    "license": "LicenseRef-All-Rights-Reserved",
+    "filename": "dye-depot-1.21.1-neoforge-2.1.3.jar",
+    "url": "https://cdn.modrinth.com/data/dl88rsIq/versions/CLaWmYU6/dye-depot-1.21.1-neoforge-2.1.3.jar",
+    "sha256": "77825c5e8f9fe4d23fa9b63076c8fe8f259be19f9b01d2b6344371a2f7b09377",
+    "sha512": "94e04613e5b46fd57cc977d2ed646a834d6f69b137ab5ea6ae301c1b55956f5c430d207ba11857fae32fda09e605eec477f32ad7b86759dbd64c6080f2b25c5f",
+    "size": 1624537
   },
   "connected": {
     "name": "Create: Connected",

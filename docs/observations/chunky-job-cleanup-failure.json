@@ -1,0 +1,168 @@
+{
+  "id": "chunky-job-cleanup-failure",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "票据已释放，但 Windows 仍短暂占用目录，清理检查失败。",
+  "loader_sha256": "6af6f48d5570a8df58935c454df75ed9a304475d2484d31118d69c82803cda06",
+  "logs": {
+    "boot-0.log": {
+      "chunky_jobs": [
+        [
+          "cancelled",
+          0,
+          1,
+          1
+        ],
+        [
+          "finished",
+          56,
+          25,
+          25
+        ]
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 87,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "368f0e2fdce00397a58aae06f31e47581432a2b560ed759f47c389c7ef0b8c34",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1305 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=151 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=151 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5119 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 21240 ms, inspected=4663 modified=243 transform=709.68 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "chunky_issues": [
+        "[LayerPort] Could not clear Chunky job java.nio.file.FileSystemException: <local-path> 另一个程序正在使用此文件，进程无法访问。"
+      ],
+      "chunky_jobs": [
+        [
+          "finished",
+          0,
+          0,
+          0
+        ],
+        [
+          "shutdown",
+          1,
+          1,
+          1
+        ]
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 81,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "0c2c37ae50afaa9a9b08336be2f2193b4ea94462ef7bde1f513f660ecedf254a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1254 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=152 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=152 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 4844 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 17055 ms, inspected=4649 modified=243 transform=597.96 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 0,
+      "generated": 25
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 25,
+      "generated": 0
+    },
+    "status-0": {
+      "ping_ms": 1.404,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.963,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "73b56cafd86023bd9ca514d8aa9f6bfe0a01e174a4972843d70ca8aae709055f",
+    "discoveryMs": 152,
+    "errors": [],
+    "order": [
+      "chunky"
+    ],
+    "sha256": "de4ef31e2f178bb82c896bed57a12f087cbb6b1ca9d05768c12be098622a9a5f",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "chunky.probe",
+  "reason": "Chunky job left its temporary directory",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "72d6b3bf606dfad8a45756f1e61eaa38c946e54d39dcfa55411b4325c2dcf4b0",
+      "ready_s": 16.39,
+      "total_s": 21.859
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "等待区块引擎进程退出，再验证关服时是否清理临时目录。",
+  "source_trial_sha256": "660d6647a332e36ece61001b536b4d645a71e1c6cc0a8e963c5d769b83dfb3c8",
+  "status": "failed",
+  "target": "1.21.1"
+}

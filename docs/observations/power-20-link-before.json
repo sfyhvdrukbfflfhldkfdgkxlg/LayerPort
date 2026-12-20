@@ -1,0 +1,117 @@
+{
+  "id": "power-20-link-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "27 个未解析加载器符号，未启动。",
+  "loader_sha256": "db101aa4fe943e9c6b5effc1d75ccb08476af120317bc8c04c048ab6d28f9b9c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.io.IOException: create_power_loader-2.0.3-mc1.20.1.jar!data/create_power_loader/recipes/crafting/empty_andesite_chunk_loader.json 无法解析公共物品标签 #forge:glass",
+        "Caused by: java.lang.IllegalArgumentException: 无法解析公共物品标签 #forge:glass",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 58,
+      "markers": {},
+      "sha256": "cb4cf1bc0fa62f590ecd9ac0ca07f3a9f350060dc60adc33252978df17bffc7d",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 3505 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1623 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "89b543e93fb9f27f2824ee98af39feb7d05447f80bc33864b62c9429eb8b88fc",
+    "discoveryMs": 1623,
+    "errors": [
+      "create_power_loader 资源转换 create_power_loader-2.0.3-mc1.20.1.jar 失败 java.io.IOException: create_power_loader-2.0.3-mc1.20.1.jar!data/create_power_loader/recipes/crafting/empty_andesite_chunk_loader.json 无法解析公共物品标签 #forge:glass",
+      "create_power_loader 缺成员 io/layerport/Registers$Holder.getKey()Lnet/minecraft/resources/ResourceKey; ← com/hlysine/create_power_loader/CPLCreativeTabs.lambda$static$1",
+      "create_power_loader 缺成员 io/layerport/Registers$Key.tags()Lnet/minecraftforge/registries/tags/ITagManager; ← com/hlysine/create_power_loader/CPLTags.optionalTag",
+      "create_power_loader 缺成员 io/layerport/Registers.FLUIDS:Lio/layerport/Registers$Key; ← com/hlysine/create_power_loader/CPLTags.forgeFluidTag",
+      "create_power_loader 缺成员 io/layerport/Registers.ENTITY_TYPES:Lio/layerport/Registers$Key; ← com/hlysine/create_power_loader/CPLTags$AllEntityTags.<init>",
+      "create_power_loader 缺成员 io/layerport/Registers$Key.getValue(Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/Object; ← com/hlysine/create_power_loader/compat/Mods.getBlock",
+      "create_power_loader 未实现调用 net/minecraftforge/api/distmarker/Dist.CLIENT:Lnet/minecraftforge/api/distmarker/Dist;",
+      "create_power_loader 未实现调用 net/minecraftforge/common/ForgeConfigSpec$Builder.<init>()V",
+      "create_power_loader 未实现调用 net/minecraftforge/common/ForgeConfigSpec$Builder.<type>",
+      "create_power_loader 未实现调用 net/minecraftforge/common/ForgeConfigSpec$Builder.configure(Ljava/util/function/Function;)Lorg/apache/commons/lang3/tuple/Pair;",
+      "create_power_loader 未实现调用 net/minecraftforge/common/ForgeConfigSpec.<type>",
+      "create_power_loader 未实现调用 net/minecraftforge/common/world/ForgeChunkManager$TicketHelper.getBlockTickets()Ljava/util/Map;"
+    ],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "4a66dcb9d66d68f10b1013122c6b8ca1f57d1cf610a2428d624475c785f8f398",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "kinetics.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! create_power_loader 共 27 个未解析加载器符号\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n\tat io.layerport.Plan.report(Plan.java:223)\n\tat io.layerport.RuntimeHost.link(RuntimeHost.java:175)\n\tat io.layerport.Main.dispat",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "Forge 1.20.1 原包在 1.21.1 的链接检查。",
+  "source_trial_sha256": "89c469d0c5f190747e4f5615500daa2632f2146144e2dd024af5f912bb8aac56",
+  "status": "failed",
+  "target": "1.21.1"
+}

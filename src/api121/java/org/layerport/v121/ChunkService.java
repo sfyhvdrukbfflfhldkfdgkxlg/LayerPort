@@ -12,12 +12,14 @@ import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.TicketType;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.chunk.status.ChunkStatus;
 import net.minecraft.world.level.storage.LevelResource;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.event.server.ServerStoppingEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 
 import static net.minecraft.commands.Commands.*;
 
@@ -26,14 +28,22 @@ import static net.minecraft.commands.Commands.*;
 final class ChunkService {
     private static List<String> command;
     private static final Map<MinecraftServer,Job> jobs=new ConcurrentHashMap<>();
+    private static final TicketType<Long> GENERATION=TicketType.create("layerport_chunky",Long::compare);
     static void bind(List<String> value) { command=List.copyOf(value); }
 
     static void install() {
         Objects.requireNonNull(command);
         NeoForge.EVENT_BUS.addListener(RegisterCommandsEvent.class,ChunkService::register);
+        NeoForge.EVENT_BUS.addListener(ServerTickEvent.Post.class,event->{
+            Job job=jobs.get(event.getServer());
+            if (job!=null) job.tick();
+        });
         NeoForge.EVENT_BUS.addListener(ServerStoppingEvent.class, event->{
             Job job=jobs.remove(event.getServer());
-            if (job!=null) job.cancel();
+            if (job!=null) {
+                job.cancel();
+                System.out.println("[LayerPort] Chunky shutdown"+job.statistics());
+            }
         });
     }
 
@@ -49,7 +59,8 @@ final class ChunkService {
         root.then(literal("progress").executes(ctx->{
             CommandSourceStack s=ctx.getSource();
             Job job=jobs.get(s.getServer());
-            s.sendSuccess(()->Component.literal(job==null?"Chunky idle":"Chunky checked="+job.checked+" generated="+job.generated),false);
+            s.sendSuccess(()->Component.literal(job==null?"Chunky idle":"Chunky checked="+job.checked+" generated="+job.generated+
+                    " loading="+(job.loading!=null)+" ticks="+job.loadTicks),false);
             return job==null?0:1;
         }));
         root.then(literal("cancel").executes(ctx->{
@@ -93,6 +104,11 @@ final class ChunkService {
         volatile Process worker;
         volatile boolean cancelled;
         volatile int checked,generated;
+        // Only the game thread owns this ticket. The protocol permits one
+        // request at a time. A radius of zero requests FULL, without ticking.
+        private record Load(ChunkPos pos,CompletableFuture<Boolean> result) {}
+        private Load loading;
+        private int acquired,released,loadTicks;
 
         Job(CommandSourceStack source,String shape,int x,int z,int radius) {
             this.source=source;
@@ -113,8 +129,59 @@ final class ChunkService {
 
         void cancel() {
             cancelled=true;
+            release(new CancellationException());
             Process p=worker;
             if (p!=null && p.isAlive()) p.destroyForcibly();
+        }
+
+        private String statistics() {
+            return " loadTicks="+loadTicks+" acquired="+acquired+" released="+released;
+        }
+
+        private CompletableFuture<Boolean> request(ChunkPos pos) {
+            if (loading!=null) throw new IllegalStateException("Overlapping Chunky requests");
+            var result=new CompletableFuture<Boolean>();
+            level.getChunkSource().addRegionTicket(GENERATION,pos,0,pos.toLong());
+            acquired++;
+            loading=new Load(pos,result);
+            if (acquired==1) System.out.println("[LayerPort] Chunky first ticket "+pos);
+            return result;
+        }
+
+        private void release(Exception error) {
+            Load active=loading;
+            if (active==null) return;
+            loading=null;
+            ChunkPos pos=active.pos();
+            level.getChunkSource().removeRegionTicket(GENERATION,pos,0,pos.toLong());
+            released++;
+            if (error==null) active.result().complete(true);
+            else active.result().completeExceptionally(error);
+        }
+
+        void tick() {
+            if (loading==null) return;
+            loadTicks++;
+            ChunkPos pos=loading.pos();
+            if (!server.isRunning()) {
+                // The last tick can run before ServerStoppingEvent is posted.
+                cancel();
+                return;
+            }
+            if (!level.getWorldBorder().isWithinBounds(pos)) {
+                release(new IllegalStateException("Outside border "+pos));
+                return;
+            }
+            // In 21.1.268 getChunkFuture on this thread calls managedBlock.
+            // Poll without blocking, leaving worldgen and the tick loop free
+            // to advance until the requested full chunk is actually ready.
+            var chunk=level.getChunkSource().getChunkNow(pos.x,pos.z);
+            if (chunk==null) return;
+            if (!chunk.getPos().equals(pos) || !chunk.getPersistedStatus().isOrAfter(ChunkStatus.FULL)) {
+                release(new IllegalStateException("Cannot generate "+pos));
+                return;
+            }
+            release(null);
         }
 
         private boolean access(boolean load,int x,int z) throws Exception {
@@ -124,15 +191,12 @@ final class ChunkService {
             long key=pos.toLong();
             if (load?!pending.remove(key):!queried.add(key)) throw new IOException("Unpaired Chunky request "+pos);
             CompletableFuture<Boolean> result=server.submit(()->{
-                if (cancelled || !server.isRunning() || !level.getWorldBorder().isWithinBounds(pos))
-                    throw new IllegalStateException("World stopped or outside border "+pos);
+                if (!server.isRunning()) cancel();
+                if (cancelled || jobs.get(server)!=this) throw new CancellationException();
+                if (!level.getWorldBorder().isWithinBounds(pos))
+                    throw new IllegalStateException("Outside border "+pos);
                 var chunks=level.getChunkSource();
-                if (load) return chunks.getChunkFuture(x,z,ChunkStatus.FULL,true).thenApply(record->{
-                    var chunk=record.orElse(null);
-                    if (chunk==null || !chunk.getPos().equals(pos) || !chunk.getPersistedStatus().isOrAfter(ChunkStatus.FULL))
-                        throw new IllegalStateException("Cannot generate "+pos);
-                    return true;
-                });
+                if (load) return request(pos);
                 if (chunks.getChunkNow(x,z)!=null) return CompletableFuture.completedFuture(true);
                 return chunks.chunkMap.read(pos).thenApply(tag->tag.map(n->{
                     if (n.getInt("xPos")!=x || n.getInt("zPos")!=z)
@@ -189,6 +253,41 @@ final class ChunkService {
                 throw new IOException("Chunky process did not complete");
         }
 
+        private void cleanup(Path work) {
+            // destroyForcibly is asynchronous. Windows still holds the child's
+            // working directory until exit. Wait only on the protocol thread.
+            try {
+                Process child=worker;
+                if (child!=null) {
+                    if (child.isAlive()) child.destroyForcibly();
+                    if (!child.waitFor(10,TimeUnit.SECONDS)) throw new IOException("Chunky process still running");
+                }
+                if (work==null) return;
+                List<Path> paths;
+                try (var files=Files.walk(work)) {
+                    paths=files.sorted(Comparator.reverseOrder()).toList();
+                }
+                for (Path file:paths) {
+                    // A Windows handle on the working directory can outlive
+                    // the signalled process. Retry only this known entry.
+                    for (int attempt=0;;attempt++) {
+                        try {
+                            Files.deleteIfExists(file);
+                            break;
+                        } catch (FileSystemException busy) {
+                            if (attempt>=6 || busy instanceof DirectoryNotEmptyException) throw busy;
+                            Thread.sleep(25L<<attempt);
+                        }
+                    }
+                }
+            } catch (InterruptedException ex) {
+                Thread.currentThread().interrupt();
+                System.err.println("[LayerPort] Interrupted clearing Chunky job");
+            } catch (IOException ex) {
+                System.err.println("[LayerPort] Could not clear Chunky job "+ex);
+            }
+        }
+
         @Override public void run() {
             Path work=null;
             String message;
@@ -202,20 +301,18 @@ final class ChunkService {
                 if (!cancelled) ex.printStackTrace(System.err);
                 message=cancelled?"Chunky cancelled":"Chunky failed "+ex.getMessage();
             } finally {
-                if (worker!=null && worker.isAlive()) worker.destroyForcibly();
-                if (work!=null) {
-                    // Only the private job directory created in this method.
-                    try (var files=Files.walk(work)) {
-                        for (Path file:files.sorted(Comparator.reverseOrder()).toList()) Files.deleteIfExists(file);
-                    } catch (IOException ex) { System.err.println("[LayerPort] Could not clear Chunky job "+ex); }
-                }
-                jobs.remove(server,this);
+                cleanup(work);
             }
             String text=message;
             boolean completed=success;
             if (server.isRunning()) server.execute(()->{
-                if (completed) source.sendSuccess(()->Component.literal(text),true);
-                else source.sendFailure(Component.literal(text));
+                if (!jobs.remove(server,this)) return;
+                release(new CancellationException());
+                String statistics=statistics();
+                if (cancelled) source.sendFailure(Component.literal("Chunky cancelled"+statistics));
+                else if (completed && acquired==generated && released==generated)
+                    source.sendSuccess(()->Component.literal(text+statistics),true);
+                else source.sendFailure(Component.literal((completed?"Chunky failed ticket accounting":text)+statistics));
             });
         }
     }

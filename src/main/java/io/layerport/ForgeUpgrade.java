@@ -16,6 +16,7 @@ final class ForgeUpgrade {
     private static final String EXTRUDER="5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4";
     private static final String ENDER="f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e";
     private static final String CRAFTS="9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db";
+    private static final String POWER="749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766";
     static void select(Mod m) {
         if (!m.named121 || m.kind!=Mod.Kind.FORGE || !"1.20.1".equals(m.source) || !m.errors.isEmpty()) return;
         if ("create_mechanical_extruder".equals(m.id) && EXTRUDER.equals(m.sha256) &&
@@ -32,6 +33,11 @@ final class ForgeUpgrade {
                 m.classes.contains("com.mrh0.createaddition.CreateAddition")) {
             m.forgeAdapter="crafts20";
             m.notes.add("1.20.1 Forge 工艺与附加，使用 1.21.1 机械动力、能量、流体、配方和网络接口");
+        }
+        if ("create_power_loader".equals(m.id) && POWER.equals(m.sha256) &&
+                m.classes.contains("com.hlysine.create_power_loader.CreatePowerLoader")) {
+            m.forgeAdapter="power20";
+            m.notes.add("1.20.1 Forge 动力区块加载器，由目标游戏按模组和所有者保存区块票，原模组负责重启校验");
         }
     }
 
@@ -87,6 +93,15 @@ final class ForgeUpgrade {
         String[] parts=key.split("/",4);
         if (parts.length!=4) throw new IOException(key);
         JsonObject row=object(content);
+        if ("recipes".equals(parts[2]) && "create:mechanical_crafting".equals(row.get("type").getAsString())) {
+            // Create 6.0.8 uses GsonHelper.getAsBoolean(..., true). 6.0.10's
+            // MapCodec instead requires the snake-case flag even when omitted.
+            JsonElement flag=row.remove("acceptMirrored");
+            if (row.has("accept_mirrored") || (flag!=null &&
+                    (!flag.isJsonPrimitive() || !flag.getAsJsonPrimitive().isBoolean())))
+                throw new IOException("Ambiguous or invalid mechanical mirror flag "+key);
+            row.addProperty("accept_mirrored",flag==null || flag.getAsBoolean());
+        }
         if (crafts) CraftsResources.apply(parts,row);
         else if ("recipes".equals(parts[2])) {
             String type=row.get("type").getAsString();
@@ -94,7 +109,6 @@ final class ForgeUpgrade {
                 JsonObject result=row.getAsJsonObject("result");
                 if (!result.has("item") || result.has("id")) throw new IOException("Invalid legacy result "+key);
                 result.add("id",result.remove("item"));
-                if (row.has("acceptMirrored")) row.add("accept_mirrored",row.remove("acceptMirrored"));
                 if (row.has("conditions")) {
                     if (!key.equals("data/createendertransmission/recipes/chunk_loader.json"))
                         throw new IOException("Unexpected conditional recipe "+key);
@@ -139,12 +153,21 @@ final class ForgeUpgrade {
             throw new IOException("此 1.20.1 Forge 挤出机组合尚未适配 KubeJS 或离线数据生成");
         Mod create=plan.byId.get("create");
         boolean crafts=CRAFTS.equals(mod.sha256);
-        if (create==null || !CREATE.equals(create.sha256) || !(EXTRUDER.equals(mod.sha256) || ENDER.equals(mod.sha256) || crafts))
+        if (create==null || !CREATE.equals(create.sha256) ||
+                !(EXTRUDER.equals(mod.sha256) || ENDER.equals(mod.sha256) || crafts || POWER.equals(mod.sha256)))
             throw new IOException("此 Forge 组合需要已核实的机械动力 1.21.1 6.0.10 原件");
         ByteArrayOutputStream data=new ByteArrayOutputStream();
         int classes=0,resources=0;
         long total=0;
         try (JarFile jf=new JarFile(mod.path.toFile()); ZipOutputStream out=new ZipOutputStream(data)) {
+            Set<String> refmaps=new HashSet<>();
+            InjectionNames injections=new InjectionNames(symbols);
+            for (String config:mod.mixins) {
+                JsonObject spec=IO.object(jf,config);
+                if (!spec.has("refmap")) continue;
+                String refmap=spec.get("refmap").getAsString();
+                if (jf.getJarEntry(refmap)!=null) refmaps.add(refmap);
+            }
             for (Enumeration<JarEntry> list=jf.entries();list.hasMoreElements();) {
                 JarEntry entry=list.nextElement();
                 if (entry.isDirectory()) continue;
@@ -158,6 +181,9 @@ final class ForgeUpgrade {
                 if (key.endsWith(".class")) {
                     result=ForgeMethods.upgrade(original,symbols);
                     classes++;
+                } else if (refmaps.contains(key)) {
+                    result=injections.referenceMap(object(original));
+                    mod.notes.add("Mixin 引用映射 SRG → 1.21.1 "+key);
                 } else {
                     result=resource(key,original,crafts);
                     if (key.startsWith("data/")) resources++;

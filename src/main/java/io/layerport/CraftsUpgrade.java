@@ -15,12 +15,7 @@ final class CraftsUpgrade implements Opcodes {
     private static final String ITEM=MC+"world/item/ItemStack";
     private static final String CAP=NEO+"capabilities/BlockCapability";
     private static final String DIRECTION=MC+"core/Direction";
-    private static final String EVENT="Lnet/neoforged/bus/api/SubscribeEvent;";
-    private static final String PHASE="net/minecraftforge/event/TickEvent$Phase";
     private static final String CC="dan200/computercraft/";
-    private static final Set<String> TICKS=new HashSet<>(Arrays.asList(NEO+"event/tick/LevelTickEvent",
-            NEO+"event/tick/ServerTickEvent",NEO+"client/event/ClientTickEvent"));
-
     private static String ref(String name) { return "L"+name+";"; }
     private static MethodInsnNode call(String owner,String name,String desc) {
         return new MethodInsnNode(INVOKESTATIC,owner,name,desc,false);
@@ -36,26 +31,6 @@ final class CraftsUpgrade implements Opcodes {
 
     // Each legacy listener could observe both phases. Concrete event types
     // are registered separately and the old body decides which one to handle.
-    private static void ticks(ClassNode node,MethodNode method) throws IOException {
-        if (method.visibleAnnotations==null || !method.desc.matches("\\(L[^;]+;\\)V")) return;
-        String event=method.desc.substring(2,method.desc.length()-3);
-        if (!TICKS.contains(event)) return;
-        AnnotationNode callback=null;
-        for (AnnotationNode a:method.visibleAnnotations) if (a.desc.equals(EVENT)) callback=a;
-        if (callback==null) return;
-        if ((method.access&ACC_STATIC)==0) throw new IOException("Unexpected nonstatic tick listener "+method.name);
-        method.visibleAnnotations.remove(callback);
-        for (String phase:Arrays.asList("Pre","Post")) {
-            MethodNode delegate=new MethodNode(ACC_PUBLIC|ACC_STATIC,"lp$"+method.name+"$"+phase,
-                    "("+ref(event+"$"+phase)+")V",null,null);
-            delegate.visibleAnnotations=Collections.singletonList(callback);
-            delegate.instructions.add(new VarInsnNode(ALOAD,0));
-            delegate.instructions.add(call(node.name,method.name,method.desc));
-            delegate.instructions.add(new InsnNode(RETURN));
-            node.methods.add(delegate);
-        }
-    }
-
     // Both builds of Create 6 delegate from the public API to a separate
     // implementation. The legacy add-on named the public class in @Mixin
     // but selected a private fallback that lives in the implementation.
@@ -90,7 +65,39 @@ final class CraftsUpgrade implements Opcodes {
         if (!found || count!=1) throw new IOException("Unresolved movement mixin "+node.name);
     }
 
+    // 1.21 uses identity keys for state lookups. Create's lighting callback
+    // looks up its own HEAT_LEVEL object, not an equal independently built key.
+    // Reuse it at initialization so all readers of the add-on field agree.
+    static void burnerProperty(ClassNode node) throws IOException {
+        String burner="com/simibubi/create/content/processing/burner/BlazeBurnerBlock";
+        String property=MC+"world/level/block/state/properties/EnumProperty";
+        for (MethodNode m:node.methods) {
+            if (!m.name.equals("<clinit>") || !m.desc.equals("()V")) continue;
+            List<AbstractInsnNode> ops=new ArrayList<>();
+            for (AbstractInsnNode n:m.instructions) if (n.getOpcode()>=0) ops.add(n);
+            if (ops.size()!=5 || !(ops.get(0) instanceof LdcInsnNode) ||
+                    !"blaze".equals(((LdcInsnNode)ops.get(0)).cst) ||
+                    !(ops.get(1) instanceof LdcInsnNode) ||
+                    !Type.getObjectType(burner+"$HeatLevel").equals(((LdcInsnNode)ops.get(1)).cst) ||
+                    ops.get(2).getOpcode()!=INVOKESTATIC || ops.get(3).getOpcode()!=PUTSTATIC ||
+                    ops.get(4).getOpcode()!=RETURN) break;
+            MethodInsnNode factory=(MethodInsnNode)ops.get(2);
+            FieldInsnNode field=(FieldInsnNode)ops.get(3);
+            if (!property.equals(factory.owner) || !"create".equals(factory.name) ||
+                    !factory.desc.equals("(Ljava/lang/String;Ljava/lang/Class;)"+ref(property)) ||
+                    !node.name.equals(field.owner) || !"HEAT_LEVEL".equals(field.name) ||
+                    !field.desc.equals(ref(property))) break;
+            m.instructions.set(ops.get(0),new FieldInsnNode(GETSTATIC,burner,field.name,field.desc));
+            m.instructions.remove(ops.get(1));
+            m.instructions.remove(ops.get(2));
+            return;
+        }
+        throw new IOException("Unexpected liquid burner heat property initializer: "+node.name);
+    }
+
     static void apply(ClassNode node) throws IOException {
+        if (node.name.equals("com/mrh0/createaddition/blocks/liquid_blaze_burner/LiquidBlazeBurnerBlock"))
+            burnerProperty(node);
         if (node.name.endsWith("/BlockMovementChecksMixin") || node.name.endsWith("/ContraptionMixin")) movement(node);
         CraftsRecipes.apply(node);
         String packet="com/mrh0/createaddition/network/";
@@ -106,27 +113,15 @@ final class CraftsUpgrade implements Opcodes {
                 node.interfaces.add(ACCESS+"$Source");
                 if (node.signature!=null) node.signature+=ref(ACCESS+"$Source");
             }
-            ticks(node,m);
+            ForgeTicks.annotated(node,m);
+            ForgeVertices.apply(m);
             CraftsData.apply(node,m);
             for (AbstractInsnNode n:m.instructions.toArray()) {
                 if (n instanceof FieldInsnNode) {
                     FieldInsnNode f=(FieldInsnNode)n;
                     if (f.owner.equals(CC+"shared/Capabilities") && f.name.equals("CAPABILITY_PERIPHERAL"))
                         m.instructions.set(f,call(CC+"api/peripheral/PeripheralCapability","get","()"+ref(CAP)));
-                    if (TICKS.contains(f.owner) && f.name.equals("level") && f.getOpcode()==GETFIELD)
-                        m.instructions.set(f,new MethodInsnNode(INVOKEVIRTUAL,f.owner,"getLevel","()"+f.desc,false));
-                    if (TICKS.contains(f.owner) && f.name.equals("phase")) {
-                        if (!(n.getNext() instanceof FieldInsnNode) || !(n.getNext().getNext() instanceof JumpInsnNode))
-                            throw new IOException("Non-local phase comparison in "+m.name);
-                        FieldInsnNode key=(FieldInsnNode)n.getNext();
-                        JumpInsnNode branch=(JumpInsnNode)key.getNext();
-                        if (!key.owner.equals(PHASE) || !key.name.matches("START|END") ||
-                                !(branch.getOpcode()==IF_ACMPNE || branch.getOpcode()==IF_ACMPEQ))
-                            throw new IOException("Unknown phase dispatch "+m.name);
-                        m.instructions.set(f,new TypeInsnNode(INSTANCEOF,f.owner+(key.name.equals("END")?"$Post":"$Pre")));
-                        m.instructions.remove(key);
-                        branch.setOpcode(branch.getOpcode()==IF_ACMPNE?IFEQ:IFNE);
-                    }
+                    ForgeTicks.field(m,f);
                 }
                 if (!(n instanceof MethodInsnNode)) continue;
                 MethodInsnNode c=(MethodInsnNode)n;

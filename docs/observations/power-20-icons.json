@@ -1,0 +1,187 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=433e6bfcebb4c0d1388d0fa305bbabfc66b89e852cb89df152fee132913c8722",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "POWER_ICONS tiles=3 vertices=12 atlas=392477d413dab349e211f0c7c5f8afa98ec6e60fccc8cde70a88e142213c4a2b mesh=3c731d21bbf782a49a5287c87df14f50d9f4ee119d166d4f1b93a85a5afe836b",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-43 y=73 z=73",
+    "FRAME running tick=26 854x480 colors=4096 delta=102480 sha256=555d5df58fcbee72f0ee8e4805dd3adfc68bdc7136d3eb3f5e4ca47f67c04f8f",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=36 854x480 colors=4096 delta=79815 sha256=642d8d3b22f20ff1a53c49280b70dc9dc277be69fe6e6aada7f87f7ef5235ee2",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=44 854x480 colors=4096 delta=57074 sha256=d19c449dd3b7e84515fd844e67c5eea939fd1218fb5b8455b25229ce5dd041e0",
+    "FRAME sheet tick=59 854x480 colors=4096 delta=66990 sha256=74ad06ea78e37867bb5557894b501615635119e320bd4ddbb52b980b485586ae",
+    "CLIENT item=create:iron_sheet",
+    "SERVER rpm=0",
+    "FRAME stopped tick=73 854x480 colors=4096 delta=72549 sha256=c8cca6a19ad9545ea8a85c4a4d66f929d9e44fad3af60c7bb5133458c959fe24",
+    "CLIENT rpm=0",
+    "SAMPLE phase=3 rpm=128 held=create:iron_sheet frames=90",
+    "SERVER rpm=128",
+    "FRAME restored tick=94 854x480 colors=4096 delta=76027 sha256=d72cbea1f4bb3a76052996da6b0a2d2b5fb1978d66835fe93752c5ce3137d9d6",
+    "RESULT rpm=128 frames=94 peak=1.000 visuals=5"
+  ],
+  "exit": 0,
+  "id": "power-20-icons",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "ed23bfab0f9c9029be118f2c111ecd5384126edf67a3921cd4171cb96e44075f"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "网格检查在上传 GPU 前完成。未覆盖车站界面、远程登录和列车移动。",
+  "loader_sha256": "5639bb6a01b94d9ea6f4f5f8f07024158e3e9f076623ac45dc53af2309acc507",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 382,
+      "markers": {},
+      "sha256": "3da8f90660d918c7e77b0406d7735c01a2f1e8e422f91b3eb42b73a902b024d4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 633 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=6 active=6 scan=1069 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=6 active=6 scan=1069 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 11217 ms",
+        "[LayerPort] mixin audit applications=106 unvisited=0",
+        "[LayerPort] exit after 138942 ms, inspected=9671 modified=721 transform=3609.33 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:11:37] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:11:38] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:11:38] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[18:12:09] [Worker-Main-1/WARN] [minecraft/ModelManager]: Missing textures in model create_power_loader:brass_chunk_loader#inventory:"
+      ],
+      "warnings": 8
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "db2ae31d8520dbc8743f945ada8d7755db1c5d554d086717f6229c085a37fadc",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 230
+    },
+    "machine": {
+      "depot": [
+        -43,
+        73,
+        73
+      ],
+      "gear_rpm": -128.0,
+      "press_rpm": 128.0,
+      "region_sha256": "8ef8f03fde1d4939e352be96f85539cd1c32e6217b3f749f4ce7c66646fed784",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 6,
+    "digest": "478b74e6e7a5da1a9db03b7ca5dd70aeb8e7022ca694da9c6ae12e6cbf639b21",
+    "discoveryMs": 1069,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "6cc93bb335c0717283676780ed9b5bfe113ba79d2e151224f32d01a953a9f8ca",
+    "side": "client",
+    "status": "api121-linked"
+  },
+  "runtime": "layerport121",
+  "scope": "在本地试玩世界调用模组图标绘制，用实际 MeshData 核对 3 个图块、12 个顶点、位置变换、RGBA、UV、光照和图集。另测压床、停机、恢复与退服。",
+  "shaders": false,
+  "source_trial_sha256": "b2a584241c3767f51795bfbc4a01f3217e894934cac6d5a0204754c750eeafcd",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "piston-carpet-moonlight-injection-failure",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "fabric"
+      ],
+      "catalog_version": "1.4.147",
+      "detected_id": "carpet",
+      "detected_kind": "FABRIC",
+      "detected_minecraft": ">1.20.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.4.147+v240613",
+      "key": "c21",
+      "name": "fabric-carpet-1.21-1.4.147+v240613.jar",
+      "project": "Carpet",
+      "release": "f2mvlGrg",
+      "role": "original",
+      "sha256": "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-3.9.6",
+      "detected_id": "moonlight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-3.9.6",
+      "key": "moon21",
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "project": "Moonlight Lib",
+      "release": "RPo9xKin",
+      "role": "original",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-4.1.8",
+      "detected_id": "supplementaries",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-4.1.8",
+      "key": "supp21",
+      "name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "project": "Supplementaries",
+      "release": "MpRgZvM7",
+      "role": "original",
+      "sha256": "ba067ea6bf840b7fe8cf5d5c0085cc771046efa1e1c34023857f6a984ce15451"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "Moonlight 找不到所需的活塞黏附调用点。命令报错，未取得完整存档对照。",
+  "loader_sha256": "5639bb6a01b94d9ea6f4f5f8f07024158e3e9f076623ac45dc53af2309acc507",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock"
+      ],
+      "error_samples": [
+        "[22:33:56] [Server thread/INFO] [minecraft/MinecraftServer]: An unexpected error occurred trying to execute that command"
+      ],
+      "errors": 1,
+      "lines": 579,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TORCH_DROPS": 1,
+        "LP_TORCH_FLOATS": 1,
+        "LP_TORCH_SUPPORTED": 1
+      },
+      "sha256": "b738c4857cdf8cfe8885f45297cbbe4f8a94c1e4cf4dc6dda632430fca8233fe",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1640 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=7 scan=1028 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, codecui, moonlight, sablecompanion, supplementaries]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=7 scan=1028 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 13276 ms",
+        "[LayerPort] mixin audit applications=293 unvisited=0",
+        "[LayerPort] exit after 119569 ms, inspected=6185 modified=762 transform=12922.91 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[22:32:47] [mixin/WARN] Catching java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock",
+        "[22:32:47] [mixin/WARN] Error loading class: vectorwing/farmersdelight/common/block/TomatoBlock (java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock)",
+        "[22:33:17] [main/WARN] [Moonlight/]: Failed to get mod container for mod moonlight",
+        "[22:33:18] [main/WARN] [Moonlight/]: Failed to get mod container for mod moonlight"
+      ],
+      "warnings": 51
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 8,
+    "digest": "07f4d7c21b4326f986b8bb65bb3eefc3a92464b6fa46c2b85b54061067da3d50",
+    "discoveryMs": 1028,
+    "errors": [],
+    "order": [
+      "carpet",
+      "codecui",
+      "embedded-11a72caf0784531cd994",
+      "embedded-6ca55d34cf2b3ba5330a",
+      "moonlight",
+      "sablecompanion",
+      "supplementaries"
+    ],
+    "sha256": "20315560e20c0aa12c2e5473828d99537d9200b80b53fc6b7d911ad708707ac1",
+    "side": "server",
+    "status": "api121-linked",
+    "version_decisions": [
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，NeoForge 依赖按内嵌游戏库加载，保留清单中的 Mixin",
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "probe": "fabric_rules.probe",
+  "reason": "boot-0: missing Changed the block | [22:33:55] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 136, 7\n[22:33:55] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 5, 136, 8\n[LayerPort] API121 piston adhesion boundaries: 3 state queries, 2 two-way checks\n[LayerPort] mixin carpet.mixins.json:PistonStructureResolver_pushLimitMixin from mod (unknown) -> n",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "将活塞命令问题缩小到 Carpet、Moonlight 和 Supplementaries 三个原包。",
+  "source_trial_sha256": "b26dc4dcdbb681f1c7f2bc26cf9c90eb539e97e9d16eb63bde96719f88f6555c",
+  "status": "failed",
+  "target": "1.21.1"
+}

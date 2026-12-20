@@ -1,0 +1,127 @@
+{
+  "id": "crafts-20-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "limitations": "注册失败，未进入机器测试。",
+  "loader_sha256": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block",
+        "Caused by: java.lang.IllegalArgumentException: Cannot get property EnumProperty{name=blaze, clazz=class com.simibubi.create.content.processing.burner.BlazeBurnerBlock$HeatLevel, values=[NONE, SMOULDERING, FADING, KINDLED, SEETHING]} as it does not exist in Block{[unregistered]}",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block",
+        "Caused by: java.lang.IllegalArgumentException: Cannot get property EnumProperty{name=blaze, clazz=class com.simibubi.create.content.processing.burner.BlazeBurnerBlock$HeatLevel, values=[NONE, SMOULDERING, FADING, KINDLED, SEETHING]} as it does not exist in Block{[unregistered]}",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:portable_energy_interface to registry minecraft:item",
+        "Caused by: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / createaddition:portable_energy_interface]",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:portable_energy_interface to registry minecraft:item",
+        "Caused by: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / createaddition:portable_energy_interface]",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block_entity_type",
+        "Caused by: java.lang.NullPointerException: Trying to access unbound value: ResourceKey[minecraft:block / createaddition:liquid_blaze_burner]",
+        "java.lang.RuntimeException: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block_entity_type"
+      ],
+      "error_samples": [
+        "[15:26:08] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block",
+        "[15:26:08] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@27f2b7e7 dispatch for modid createaddition",
+        "[15:26:08] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Unexpected error while registering entry createaddition:portable_energy_interface to registry minecraft:item",
+        "[15:26:08] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@7d9d5fcb dispatch for modid createaddition",
+        "[15:26:08] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Unexpected error while registering entry createaddition:liquid_blaze_burner to registry minecraft:block_entity_type",
+        "[15:26:08] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@5c4d3828 dispatch for modid createaddition",
+        "[15:26:08] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: Trying to access unbound value: ResourceKey[minecraft:item / createaddition:cake_base]",
+        "[15:26:08] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@7de71e61 dispatch for modid createaddition",
+        "[15:26:08] [main/ERROR] [ne.ne.bu.EventBus/EVENTBUS]: Exception caught during firing event: null",
+        "[15:26:08] [main/ERROR] [ne.ne.fm.ModContainer/LOADING]: Caught exception during event net.neoforged.neoforge.registries.RegisterEvent@62386531 dispatch for modid create"
+      ],
+      "errors": 13,
+      "lines": 842,
+      "markers": {},
+      "sha256": "43add37e2bc8b011a78c24863277b4cf2f33d163a32ff0caa750aa54ecfce92e",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 668 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=976 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=976 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 11520 ms",
+        "[LayerPort] mixin audit applications=43 unvisited=0",
+        "[LayerPort] exit after 34832 ms, inspected=5074 modified=458 transform=3231.55 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:25:46] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:25:46] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:25:46] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "d87aded2a6230010a20666e3efda2b3a12b898400af3fb70c0682201655c07e8",
+    "discoveryMs": 976,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "910eff0d1c58097ab674d702322b287ade76aa2fac129f4b2de0838450bf9bf2",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "crafts.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | \t\tat net.minecraft.server.Main.main(Main.java:124) [neoforge-21.1.268-server.jar:?] {}\n\t\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source) ~[?:?] {}\n\t\tat java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[?:?] {}\n\t\tat io.layerport.Main.dispatch(Main.java:92) [afa56e326f976e47134a1f080bed77ed",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "旧版液体烈焰人燃烧室在亮度计算时缺失热量属性。",
+  "source_trial_sha256": "bf239494d3b9535bd19bafe19a46d76c5a849e30c5d9102131abd6f309d22278",
+  "status": "failed",
+  "target": "1.21.1"
+}

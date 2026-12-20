@@ -1,0 +1,178 @@
+{
+  "errors": [],
+  "exit": 0,
+  "id": "crafts-20-client",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    }
+  ],
+  "java": 21,
+  "kind": "client-registry-check",
+  "limitations": "未进入存档，不能证明配方页、世界渲染或登录。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "verify.log": {
+      "diagnostics": [
+        "java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 213,
+      "markers": {},
+      "sha256": "0ce07b4167c5c6fe582a5b117dda61c44ffffe001b0a7d5c6e0980637410de67",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 1031 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=8 active=8 scan=2095 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, mezz_config, jei, ponder, create]",
+        "[LayerPort] linked 1.21.1/client archives=8 active=8 scan=2095 ms report=<local-path>",
+        "[LayerPort] verified 14 client types, no client main, rendering, session or gameplay",
+        "[LayerPort] mixin audit applications=86 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:33:00] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:33:01] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:33:01] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "observations": {},
+  "plan": {
+    "archives": 8,
+    "digest": "c24daf1b9a94dc79197661f7647f90bbce979e0398bf9b140303a97a2d2088a3",
+    "discoveryMs": 2095,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "mezz_config",
+      "jei",
+      "ponder",
+      "create"
+    ],
+    "sha256": "d8cf4f22f9e2fdada0008277b9dacd838007127aeb9ca8c6bc23af6b020ee1a1",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "probe": "client-registry",
+  "registries": {
+    "BLOCK": "create=643, createaddition=20, minecraft=1060",
+    "BLOCK_ENTITY_TYPE": "create=114, createaddition=13, minecraft=44",
+    "ENTITY_TYPE": "create=9, minecraft=130",
+    "ITEM": "create=699, createaddition=46, minecraft=1333",
+    "MENU": "create=14, minecraft=25",
+    "RECIPE_TYPE": "create=17, createaddition=3, minecraft=7"
+  },
+  "runtime": "layerport121",
+  "scope": "带 JEI 的 1.21.1 客户端注册表检查。",
+  "source_trial_sha256": "1d28e74157009fe8f5c228fb24040340de4f7e8f08259ed07caa06cb8d981e4f",
+  "status": "verified-registries",
+  "target": "1.21.1",
+  "verified": [
+    "entry",
+    "Minecraft",
+    "Options",
+    "gui/screens/Screen",
+    "gui/screens/TitleScreen",
+    "gui/screens/inventory/InventoryScreen",
+    "gui/screens/inventory/CreativeModeInventoryScreen",
+    "multiplayer/ClientLevel",
+    "renderer/GameRenderer",
+    "renderer/LevelRenderer",
+    "renderer/block/BlockRenderDispatcher",
+    "renderer/texture/TextureManager",
+    "clientLifecycle",
+    "window"
+  ]
+}

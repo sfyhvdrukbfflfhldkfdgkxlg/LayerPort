@@ -1,0 +1,110 @@
+{
+  "id": "power-20-generation-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "初版测试器在异步地形生成结束前只检测一次，超时且未放置机器。",
+  "loader_sha256": "0d38f3c60cde24f67b763b21b0b4e22a65685bce97f380dc51c3b8b0184bf708",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        2084
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 183,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "sha256": "dd5dc9f417e5ed44fb5b9ad2259c08d92bd869125a15bb7b54bb9029a5f85cd9",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2527 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1520 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1520 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 13950 ms",
+        "[LayerPort] exit after 80291 ms, inspected=6385 modified=501 transform=2198.07 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:46:25] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:46:25] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:46:25] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[17:46:57] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2084ms or 41 ticks behind"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 5,
+    "digest": "89b543e93fb9f27f2824ee98af39feb7d05447f80bc33864b62c9429eb8b88fc",
+    "discoveryMs": 1520,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "800fbf0af618573f55cb334d7857e5eceb175fd18ec2d4db33d4dd9ef23eb655",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "power_loader.probe",
+  "reason": "boot-0: missing \\[Server\\].*\\bLP_TICKET_SETUP_LOADED\\b | [17:46:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved\n[17:46:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved\n[17:46:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are sav",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "远端无人区块准备。",
+  "source_trial_sha256": "2c2458526d8b1aab432a22c632f99c5ee0ccb13c651a15b558ec26f8f62173d8",
+  "status": "failed",
+  "target": "1.21.1"
+}

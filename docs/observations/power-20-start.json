@@ -1,0 +1,240 @@
+{
+  "id": "power-20-start",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "未在这项测试中驱动加载器或运行列车。",
+  "loader_sha256": "0d38f3c60cde24f67b763b21b0b4e22a65685bce97f380dc51c3b8b0184bf708",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 223,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_PRESSED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "a0d89c0cba788c5a2b37352f630236a76a042b8e109f28825206d78c5c473450",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1509 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=843 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=843 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 9821 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 40863 ms, inspected=6484 modified=502 transform=1986.22 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:40:09] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:40:09] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:40:09] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 205,
+      "markers": {
+        "LP_CREATE_DRIVE_OK": 1,
+        "LP_CREATE_NO_OVERFLOW": 1,
+        "LP_CREATE_SHEET_RELOADED": 1,
+        "LP_LOOPBACK_767": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "b2d154cf94246bc5c7563719b6d825b2ff6edbaa46a67b131724cc2cadbd83e9",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1614 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=834 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=834 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 10982 ms",
+        "[LayerPort] exit after 35889 ms, inspected=6450 modified=503 transform=1821.70 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:40:52] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:40:52] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:40:52] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "kinetics-0": {
+      "before": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "kinetics-1": {
+      "capacity": 2097152.0,
+      "coast_rpm": 0.0,
+      "reconnected": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "rotation": {
+        "3 72 3": 128.0,
+        "4 72 3": 128.0,
+        "5 72 3": 128.0,
+        "6 72 3": 128.0,
+        "6 72 4": -128.0
+      },
+      "stress": 1024.0
+    },
+    "status-0": {
+      "ping_ms": 0.838,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.848,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "storage-0": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 311,
+      "level_sha256": "2867d5b89430213f25dd3d346b7fcb1b4867c373fd6f75386657b648b0457ce9",
+      "press_rpm": 128.0,
+      "region_sha256": "516248c222c354a409f024b3d7d20b574192021185ceacf9c94312fc4645b737",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    },
+    "storage-1": {
+      "block_entities": 6,
+      "data_version": 3955,
+      "last_update": 438,
+      "level_sha256": "5f6bb722cb71a95d4df80f172549b109aef35b04aa9d4a82d2ea9f4de9451739",
+      "press_rpm": 128.0,
+      "region_sha256": "c3976cb5916d47f29cc8b32271e8b73b8b2d7821550a80c727a089b4d8e6a9a9",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "89b543e93fb9f27f2824ee98af39feb7d05447f80bc33864b62c9429eb8b88fc",
+    "discoveryMs": 834,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "9a34371a51e7c01134bbc3060d35555411895a4395b19b0e1449d34f579aa1ee",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "kinetics.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "2867d5b89430213f25dd3d346b7fcb1b4867c373fd6f75386657b648b0457ce9",
+      "ready_s": 37.047,
+      "total_s": 41.688
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "5f6bb722cb71a95d4df80f172549b109aef35b04aa9d4a82d2ea9f4de9451739",
+      "ready_s": 34.407,
+      "total_s": 36.672
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "Power Loader 2.0.3 在 1.21.1 两次启动，四处铁路 Mixin 生效，复查 Create 传动与机器。",
+  "source_trial_sha256": "5e685ef43521ad9ad69e3680de74e173e95db752d47c2f6b3c789ad7481da198",
+  "status": "passed",
+  "target": "1.21.1"
+}

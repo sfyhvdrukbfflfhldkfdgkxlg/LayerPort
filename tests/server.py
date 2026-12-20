@@ -36,6 +36,22 @@ def vm(v):
     return str(Path(home) / "bin/java") if home else "java"
 
 
+def java_runtime(version,executable=None):
+    """Check the executable actually selected, including the PATH fallback."""
+    executable = executable or vm(version)
+    expected = GAMES[version]["java"]
+    info = subprocess.run([executable, "-Duser.language=en", "-XshowSettings:properties", "-version"],
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=30, check=True)
+    match = re.search(rb"(?m)^\s*java\.version = ([^\s]+)", info.stdout)
+    if not match:
+        raise ValueError(f"Unable to identify Java for {version} using {executable}")
+    release = match[1].decode("ascii")
+    major = re.match(r"(?:1\.)?(\d+)", release)
+    if not major or int(major[1]) != expected:
+        raise ValueError(f"{version} needs Java {expected} for this test, found {release}. Set JAVA{expected}_HOME")
+    return release
+
+
 def make_world(path, version, mods, accept, natural=False):
     if not accept:
         raise ValueError("Read https://www.minecraft.net/eula before explicitly authorizing --accept-eula")
@@ -112,10 +128,16 @@ class Server:
                 raise RuntimeError(f"{self.name}: generation worker failed during {regex}")
             if re.search(regex, line, re.I):
                 return line
+            if "An unexpected error occurred trying to execute that command" in line:
+                raise RuntimeError(f"{self.name}: command failed before {regex} | " + "\n".join(self.lines[-8:]))
             if time.monotonic() >= deadline:
                 raise TimeoutError(f"{self.name}: missing {regex}")
 
-    def command(self, cmd, regex=None, timeout=20):
+    def command(self, cmd, regex=None, timeout=None):
+        # A full region flush can exceed the short command timeout on slow
+        # storage. Still require the completion message before issuing work.
+        if timeout is None:
+            timeout = 150 if cmd in ("save-all", "save-all flush") else 20
         self.process.stdin.write((cmd + "\n").encode("utf-8"))
         self.process.stdin.flush()
         if regex:
@@ -138,7 +160,7 @@ class Server:
                 # Windows can close the stdin pipe just before process termination.
                 self.process.wait(timeout=10)
             try:
-                self.process.wait(timeout=60)
+                self.process.wait(timeout=150)
             except subprocess.TimeoutExpired:
                 self.process.terminate()
                 self.process.wait(timeout=10)
@@ -189,10 +211,11 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
           neo_api=False, offline=False, native=None):
     if boots < 1 or (neo_api and version != "1.21.1"):
         raise ValueError("Invalid trial configuration")
+    release = java_runtime(version)
     if native is None:
         port = make_world(path, version, mods, accept, natural)
         command = launch(version, loader, cache)
-        if probe.__module__ in ("gearwork","inferno") or (version in ("26.1.2","26.4") and (len(mods)>=9 or
+        if probe.__module__ in ("gearwork","inferno") or (probe.__module__=="crafter_grid" and len(mods)>10) or (version in ("26.1.2","26.4") and (len(mods)>=9 or
                 any("AdditionalStructures" in p.name for p in mods))):
             command[command.index("-Xmx1300m")]="-Xmx2150m"
         if probe.__module__=="endurance" and probe.__name__ in ("pack","transfer"):
@@ -211,7 +234,7 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
     if probe.__module__=="towns" and probe.__name__=="changed":
         import towns
         towns.configure(path)
-    record = {"target": version, "java": GAMES[version]["java"], "runtime":runtime,
+    record = {"target": version, "java": GAMES[version]["java"], "java_release":release, "runtime":runtime,
               "mods": {p.name: sha(p) for p in mods}, "port": port, "runs": [],
               "probe": probe.__module__+"."+probe.__name__, "natural": natural}
     if native is None:
@@ -221,10 +244,16 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
             if native is None and sha(loader)!=record["loader_sha256"]:
                 raise ValueError("Loader changed during the trial")
             argv = command.copy()
+            if probe.__module__=="rail_motion":
+                argv.insert(1, "-Dlayerport.testRailMotion=true")
             if probe.__module__ == "mending":
                 argv.insert(1, "-Dlayerport.isolatedMending=true")
             if probe.__module__=="extrusion" and probe.__name__=="packets":
                 argv.insert(1,"-Dlayerport.isolatedExtrusion=true")
+                if any(p.name=="create_power_loader-2.0.3-mc1.20.1.jar" for p in mods):
+                    argv.insert(1,"-Dlayerport.testPowerRecipes=true")
+                if any(p.name=="createaddition-1.20.1-1.3.3.jar" for p in mods):
+                    argv.insert(1,"-Dlayerport.testElectricalRecipes=true")
                 if any(p.name.startswith("createendertransmission-2.1.1-1.20.1") for p in mods):
                     argv.insert(1,"-Dlayerport.testTransmitterRecipes="+("false" if i else "true"))
                     if i:
@@ -237,12 +266,47 @@ def trial(path, version, loader, cache, mods, accept, boots=2, timeout=180, prob
                 argv.insert(1, f"-Xlog:gc=info:file=gc-{i}.log:uptime,level,tags:filecount=1,filesize=32M")
             with Server(path, argv, f"boot-{i}", timeout) as server:
                 probe(server, version, i)
+            if version=="1.21.1" and probe.__module__=="chunky" and len(mods)==1:
+                if any("Could not clear Chunky job" in line or "Interrupted clearing Chunky job" in line
+                       for line in server.lines):
+                    raise AssertionError("Chunky job left its temporary directory")
+                if i and (not any(re.search(r"Chunky shutdown loadTicks=\d+ acquired=([1-9]\d*) released=\1\b",line)
+                                  for line in server.lines) or
+                          any(line.startswith("java.util.concurrent.ExecutionException:") for line in server.lines)):
+                    raise AssertionError("Chunky shutdown with pending work failed")
             if probe.__module__=="editor" and version in ("1.7.10","1.12.2"):
                 import editor
                 editor.after_stop(path,i)
             if probe.__module__=="extrusion" and probe.__name__!="packets":
                 import extrusion
                 extrusion.stored(path,version,i)
+            if probe.__module__=="drive":
+                import drive
+                drive.stored(path,version,i)
+            if probe.__module__=="feedback":
+                import feedback
+                feedback.stored(path,version,i)
+            if probe.__module__=="connected":
+                import connected
+                connected.stored(path,version,i)
+            if probe.__module__=="rail_motion":
+                import rail_motion
+                rail_motion.stored(path,version,i)
+            if probe.__module__=="power_loader":
+                import power_loader
+                power_loader.stored(path,version,i)
+            if probe.__module__=="burner":
+                import burner
+                burner.stored(path,version,i)
+            if probe.__module__=="electrical":
+                import electrical
+                electrical.stored(path,version,i)
+            if probe.__module__=="loader_grid":
+                import loader_grid
+                loader_grid.stored(path,version,i)
+            if probe.__module__=="crafter_grid":
+                import crafter_grid
+                crafter_grid.stored(path,version,i)
             if probe.__module__=="crafts":
                 import crafts
                 crafts.stored(path,version,i)

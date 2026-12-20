@@ -1,0 +1,1568 @@
+{
+  "id": "power-20-packets",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.20.1-1.6.11-6.0.6",
+      "detected_id": "create_mechanical_extruder",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.6.10-6.0.6",
+      "key": "extruder20",
+      "name": "create_mecanical_extruder-1.20.1-1.6.11-6.0.6.jar",
+      "project": "Create Mechanical Extruder",
+      "release": "hXjb2B03",
+      "role": "original",
+      "sha256": "5e7e84a46c136e6f9b742e68b77407ce59257e4658017eaf8702aad6d43893e4"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "2.1.1-1.20.1",
+      "detected_id": "createendertransmission",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "2.1.1-1.20.1",
+      "key": "ender20",
+      "name": "createendertransmission-2.1.1-1.20.1.jar",
+      "project": "Create: Ender Transmission",
+      "release": "c1qVA71x",
+      "role": "original",
+      "sha256": "f70e2a8f1170fe87d212588ccf5a96d2a2aa21d6c01f5d584c53b226203bc57e"
+    },
+    {
+      "key": "_extrusion",
+      "name": "layerport-extrusion-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "1fc84c225bc73e715f6d36f99a06c2ec673a58ea04fbe4b55d34555e07b976ab"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "用独立测试模组和生存模式测试玩家触发交互，未验证远程客户端收包和粒子。",
+  "loader_sha256": "0d38f3c60cde24f67b763b21b0b4e22a65685bce97f380dc51c3b8b0184bf708",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 306,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "power_packets": [
+        [
+          1784,
+          2
+        ]
+      ],
+      "sha256": "b861b40862cd2435e8811b11674b5fa565ad4567335b2f9cb437d257a5f58d5e",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1639 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=12 active=12 scan=1069 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, computercraft, create_power_loader, createaddition, createendertransmission, flywheel, ponder, create, create_mechanical_extruder, layerport_extrusion_test]",
+        "[LayerPort] linked 1.21.1/server archives=12 active=12 scan=1069 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14072 ms",
+        "[LayerPort] exit after 61516 ms, inspected=7072 modified=525 transform=3561.26 ms",
+        "[LayerPort] mixin audit applications=57 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:02:28] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:02:28] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:02:28] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:02:28] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 301,
+      "markers": {
+        "LP_PERSISTED": 1
+      },
+      "power_packets": [
+        [
+          1784,
+          2
+        ]
+      ],
+      "sha256": "dd549b4f3abdb13022a8ce56198b1319ef0e8d31c0328012d93db53cb350c822",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1569 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=12 active=12 scan=1207 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, computercraft, create_power_loader, createaddition, createendertransmission, flywheel, ponder, create, create_mechanical_extruder, layerport_extrusion_test]",
+        "[LayerPort] linked 1.21.1/server archives=12 active=12 scan=1207 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14226 ms",
+        "[LayerPort] exit after 54495 ms, inspected=7035 modified=525 transform=3448.49 ms",
+        "[LayerPort] mixin audit applications=57 unvisited=0"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[18:03:31] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:03:31] [mixin/WARN] Reference map 'createmechanicalextruder.refmap.json' for create_mechanical_extruder.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:03:31] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:03:31] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "electrical-packet-0": {
+      "bytes": 3539,
+      "recipes": {
+        "charging/channeling": {
+          "energy": 10000000,
+          "input": [
+            "minecraft:book"
+          ],
+          "layerport_recipe_id": "createaddition:charging/channeling",
+          "maxChargeRate": 1000,
+          "result": {
+            "components": {
+              "minecraft:stored_enchantments": {
+                "levels": {
+                  "minecraft:channeling": 1
+                }
+              }
+            },
+            "count": 1,
+            "item": "minecraft:enchanted_book"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_block": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_block",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:copper_block"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_block": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_block",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "liquid_burning/biofuel": {
+          "burnTime": 24000,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "c:biofuel"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/biofuel",
+          "superheated": true,
+          "type": "createaddition:liquid_burning"
+        },
+        "liquid_burning/lava": {
+          "burnTime": 20000,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "minecraft:lava"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/lava",
+          "superheated": false,
+          "type": "createaddition:liquid_burning"
+        },
+        "liquid_burning/plantoil": {
+          "burnTime": 4800,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "c:plantoil"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/plantoil",
+          "superheated": false,
+          "type": "createaddition:liquid_burning"
+        },
+        "rolling/brass_ingot": {
+          "input": [
+            "create:brass_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/brass_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:brass_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/copper_ingot": {
+          "input": [
+            "minecraft:copper_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/copper_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:copper_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/copper_plate": {
+          "input": [
+            "create:copper_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/copper_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:copper_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/electrum_ingot": {
+          "input": [
+            "createaddition:electrum_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/electrum_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:electrum_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/electrum_plate": {
+          "input": [
+            "createaddition:electrum_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/electrum_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:electrum_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/gold_ingot": {
+          "input": [
+            "minecraft:gold_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/gold_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:gold_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/gold_plate": {
+          "input": [
+            "create:golden_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/gold_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:gold_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/iron_ingot": {
+          "input": [
+            "minecraft:iron_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/iron_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:iron_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/iron_plate": {
+          "input": [
+            "create:iron_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/iron_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:iron_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/straw": {
+          "input": [
+            "minecraft:bamboo"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/straw",
+          "result": {
+            "count": 1,
+            "item": "createaddition:straw"
+          },
+          "type": "createaddition:rolling"
+        }
+      },
+      "visible": [
+        "alternator",
+        "barbed_wire",
+        "bioethanol_bucket",
+        "biomass",
+        "biomass_pellet",
+        "biomass_pellet_block",
+        "brass_rod",
+        "capacitor",
+        "chocolate_cake",
+        "connector",
+        "copper_rod",
+        "copper_spool",
+        "copper_wire",
+        "creative_energy",
+        "diamond_grit",
+        "diamond_grit_sandpaper",
+        "digital_adapter",
+        "electric_motor",
+        "electrum_amulet",
+        "electrum_block",
+        "electrum_ingot",
+        "electrum_nugget",
+        "electrum_rod",
+        "electrum_sheet",
+        "electrum_spool",
+        "electrum_wire",
+        "festive_spool",
+        "gold_rod",
+        "gold_spool",
+        "gold_wire",
+        "honey_cake",
+        "iron_rod",
+        "iron_wire",
+        "large_connector",
+        "modular_accumulator",
+        "portable_energy_interface",
+        "redstone_relay",
+        "rolling_mill",
+        "seed_oil_bucket",
+        "small_light_connector",
+        "spool",
+        "straw",
+        "tesla_coil",
+        "zinc_sheet"
+      ]
+    },
+    "electrical-packet-1": {
+      "bytes": 3539,
+      "recipes": {
+        "charging/channeling": {
+          "energy": 10000000,
+          "input": [
+            "minecraft:book"
+          ],
+          "layerport_recipe_id": "createaddition:charging/channeling",
+          "maxChargeRate": 1000,
+          "result": {
+            "components": {
+              "minecraft:stored_enchantments": {
+                "levels": {
+                  "minecraft:channeling": 1
+                }
+              }
+            },
+            "count": 1,
+            "item": "minecraft:enchanted_book"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_block": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_block",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:copper_block"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:exposed_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_block": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_block",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:exposed_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:weathered_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:exposed_copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/exposed_cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:weathered_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/exposed_cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:exposed_cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingle_slab": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingle_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingle_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingle_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingle_stairs": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingle_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingle_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingle_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_copper_shingles": {
+          "energy": 4000,
+          "input": [
+            "create:oxidized_copper_shingles"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_copper_shingles",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "create:weathered_copper_shingles"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper_slab": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper_slab"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper_slab",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper_slab"
+          },
+          "type": "createaddition:charging"
+        },
+        "charging/weathered_cut_copper_stairs": {
+          "energy": 4000,
+          "input": [
+            "minecraft:oxidized_cut_copper_stairs"
+          ],
+          "layerport_recipe_id": "createaddition:charging/weathered_cut_copper_stairs",
+          "maxChargeRate": 200,
+          "result": {
+            "count": 1,
+            "item": "minecraft:weathered_cut_copper_stairs"
+          },
+          "type": "createaddition:charging"
+        },
+        "liquid_burning/biofuel": {
+          "burnTime": 24000,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "c:biofuel"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/biofuel",
+          "superheated": true,
+          "type": "createaddition:liquid_burning"
+        },
+        "liquid_burning/lava": {
+          "burnTime": 20000,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "minecraft:lava"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/lava",
+          "superheated": false,
+          "type": "createaddition:liquid_burning"
+        },
+        "liquid_burning/plantoil": {
+          "burnTime": 4800,
+          "input": {
+            "amount": 1000,
+            "fluidTag": "c:plantoil"
+          },
+          "layerport_recipe_id": "createaddition:liquid_burning/plantoil",
+          "superheated": false,
+          "type": "createaddition:liquid_burning"
+        },
+        "rolling/brass_ingot": {
+          "input": [
+            "create:brass_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/brass_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:brass_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/copper_ingot": {
+          "input": [
+            "minecraft:copper_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/copper_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:copper_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/copper_plate": {
+          "input": [
+            "create:copper_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/copper_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:copper_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/electrum_ingot": {
+          "input": [
+            "createaddition:electrum_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/electrum_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:electrum_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/electrum_plate": {
+          "input": [
+            "createaddition:electrum_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/electrum_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:electrum_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/gold_ingot": {
+          "input": [
+            "minecraft:gold_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/gold_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:gold_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/gold_plate": {
+          "input": [
+            "create:golden_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/gold_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:gold_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/iron_ingot": {
+          "input": [
+            "minecraft:iron_ingot"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/iron_ingot",
+          "result": {
+            "count": 2,
+            "item": "createaddition:iron_rod"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/iron_plate": {
+          "input": [
+            "create:iron_sheet"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/iron_plate",
+          "result": {
+            "count": 2,
+            "item": "createaddition:iron_wire"
+          },
+          "type": "createaddition:rolling"
+        },
+        "rolling/straw": {
+          "input": [
+            "minecraft:bamboo"
+          ],
+          "layerport_recipe_id": "createaddition:rolling/straw",
+          "result": {
+            "count": 1,
+            "item": "createaddition:straw"
+          },
+          "type": "createaddition:rolling"
+        }
+      },
+      "visible": [
+        "alternator",
+        "barbed_wire",
+        "bioethanol_bucket",
+        "biomass",
+        "biomass_pellet",
+        "biomass_pellet_block",
+        "brass_rod",
+        "capacitor",
+        "chocolate_cake",
+        "connector",
+        "copper_rod",
+        "copper_spool",
+        "copper_wire",
+        "creative_energy",
+        "diamond_grit",
+        "diamond_grit_sandpaper",
+        "digital_adapter",
+        "electric_motor",
+        "electrum_amulet",
+        "electrum_block",
+        "electrum_ingot",
+        "electrum_nugget",
+        "electrum_rod",
+        "electrum_sheet",
+        "electrum_spool",
+        "electrum_wire",
+        "festive_spool",
+        "gold_rod",
+        "gold_spool",
+        "gold_wire",
+        "honey_cake",
+        "iron_rod",
+        "iron_wire",
+        "large_connector",
+        "modular_accumulator",
+        "portable_energy_interface",
+        "redstone_relay",
+        "rolling_mill",
+        "seed_oil_bucket",
+        "small_light_connector",
+        "spool",
+        "straw",
+        "tesla_coil",
+        "zinc_sheet"
+      ]
+    },
+    "power-packet-0": {
+      "andesite": {
+        "cow": "PASS",
+        "empty_left": 0,
+        "ghast": "FAIL",
+        "hand": "MAIN_HAND",
+        "held": "create_power_loader:andesite_chunk_loader",
+        "removed": true,
+        "reward": 1
+      },
+      "brass": {
+        "cow": "PASS",
+        "empty_left": 1,
+        "ghast": "FAIL",
+        "hand": "OFF_HAND",
+        "held": "create_power_loader:empty_brass_chunk_loader",
+        "removed": true,
+        "reward": 1
+      },
+      "bytes": 1784,
+      "recipes": {
+        "andesite": {
+          "count": 1,
+          "filled": 9,
+          "id": "create_power_loader:crafting/empty_andesite_chunk_loader",
+          "product": "create_power_loader:empty_andesite_chunk_loader",
+          "shape": "3x3"
+        },
+        "brass": {
+          "count": 1,
+          "filled": 20,
+          "id": "create_power_loader:crafting/empty_brass_chunk_loader",
+          "mirrored": false,
+          "product": "create_power_loader:empty_brass_chunk_loader",
+          "shape": "5x5"
+        }
+      },
+      "tabs": {
+        "andesite_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "brass_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "empty_andesite_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "empty_brass_chunk_loader": {
+          "main": 1,
+          "search": 1
+        }
+      }
+    },
+    "power-packet-1": {
+      "andesite": {
+        "cow": "PASS",
+        "empty_left": 0,
+        "ghast": "FAIL",
+        "hand": "MAIN_HAND",
+        "held": "create_power_loader:andesite_chunk_loader",
+        "removed": true,
+        "reward": 1
+      },
+      "brass": {
+        "cow": "PASS",
+        "empty_left": 1,
+        "ghast": "FAIL",
+        "hand": "OFF_HAND",
+        "held": "create_power_loader:empty_brass_chunk_loader",
+        "removed": true,
+        "reward": 1
+      },
+      "bytes": 1784,
+      "recipes": {
+        "andesite": {
+          "count": 1,
+          "filled": 9,
+          "id": "create_power_loader:crafting/empty_andesite_chunk_loader",
+          "product": "create_power_loader:empty_andesite_chunk_loader",
+          "shape": "3x3"
+        },
+        "brass": {
+          "count": 1,
+          "filled": 20,
+          "id": "create_power_loader:crafting/empty_brass_chunk_loader",
+          "mirrored": false,
+          "product": "create_power_loader:empty_brass_chunk_loader",
+          "shape": "5x5"
+        }
+      },
+      "tabs": {
+        "andesite_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "brass_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "empty_andesite_chunk_loader": {
+          "main": 1,
+          "search": 1
+        },
+        "empty_brass_chunk_loader": {
+          "main": 1,
+          "search": 1
+        }
+      }
+    },
+    "recipe-packet-0": {
+      "bytes": 1044,
+      "main_tab": 1,
+      "recipes": {
+        "create_mechanical_extruder:crafting/mechanical_extruder": "positive-and-negative",
+        "create_mechanical_extruder:extruding/basalt": {
+          "catalyst": {
+            "id": "minecraft:soul_soil"
+          },
+          "ingredients": [
+            {
+              "item": "minecraft:blue_ice"
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/basalt",
+          "result": {
+            "id": "minecraft:basalt"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/cobblestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/cobblestone",
+          "result": {
+            "id": "minecraft:cobblestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/limestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:honey",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/limestone",
+          "result": {
+            "id": "create:limestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/scoria": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:chocolate",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/scoria",
+          "result": {
+            "id": "create:scoria"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/stone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/stone",
+          "result": {
+            "id": "minecraft:stone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        }
+      },
+      "search_tab": 1
+    },
+    "recipe-packet-1": {
+      "bytes": 1044,
+      "main_tab": 1,
+      "recipes": {
+        "create_mechanical_extruder:crafting/mechanical_extruder": "positive-and-negative",
+        "create_mechanical_extruder:extruding/basalt": {
+          "catalyst": {
+            "id": "minecraft:soul_soil"
+          },
+          "ingredients": [
+            {
+              "item": "minecraft:blue_ice"
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/basalt",
+          "result": {
+            "id": "minecraft:basalt"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/cobblestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/cobblestone",
+          "result": {
+            "id": "minecraft:cobblestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/limestone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:honey",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/limestone",
+          "result": {
+            "id": "create:limestone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/scoria": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "create:chocolate",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/scoria",
+          "result": {
+            "id": "create:scoria"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        },
+        "create_mechanical_extruder:extruding/stone": {
+          "ingredients": [
+            {
+              "amount": 1000,
+              "fluid": "minecraft:lava",
+              "nbt": {}
+            },
+            {
+              "amount": 1000,
+              "fluid": "minecraft:water",
+              "nbt": {}
+            }
+          ],
+          "layerport_recipe_id": "create_mechanical_extruder:extruding/stone",
+          "result": {
+            "id": "minecraft:stone"
+          },
+          "type": "create_mechanical_extruder:extruding"
+        }
+      },
+      "search_tab": 1
+    },
+    "transmitter-packet-0": {
+      "bytes": 715,
+      "chunk_loader": true,
+      "recipes": {
+        "chunk_loader": "3x3 valid-and-invalid",
+        "energy_transmitter": "5x5 valid-and-invalid",
+        "fluid_transmitter": "5x5 valid-and-invalid",
+        "item_transmitter": "5x5 valid-and-invalid"
+      },
+      "tab_checks": 8
+    },
+    "transmitter-packet-1": {
+      "bytes": 613,
+      "chunk_loader": false,
+      "recipes": {
+        "energy_transmitter": "5x5 valid-and-invalid",
+        "fluid_transmitter": "5x5 valid-and-invalid",
+        "item_transmitter": "5x5 valid-and-invalid"
+      },
+      "tab_checks": 8
+    }
+  },
+  "plan": {
+    "archives": 12,
+    "digest": "200fd8fe5473d21c4b564ee2bef8422bd7343c727a48e1a2825f5941bd3b6beb",
+    "discoveryMs": 1207,
+    "errors": [],
+    "order": [
+      "computercraft",
+      "create_power_loader",
+      "createaddition",
+      "createendertransmission",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "flywheel",
+      "ponder",
+      "create",
+      "create_mechanical_extruder",
+      "layerport_extrusion_test"
+    ],
+    "sha256": "aa4eb2cad3abf5845c1c3efc53e6ba9525ec822cc8ffc41315d79efb78596ae6",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "extrusion.packets",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "821e7ce2d280918047573bbe7fead7995d742d18c0588c5c6be2591cbf17ac82",
+      "ready_s": 58.765,
+      "total_s": 62.203
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "c521ed2fc81c41ddba6bbc2fb30838015e2a944a12147f2a2c583b1003a73ff4",
+      "ready_s": 53.328,
+      "total_s": 55.297
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "四款旧附属共存，游戏内重建创造栏、编解码配方包、合法与错误配方、主副手捕获恶魂、拒绝牛。",
+  "source_trial_sha256": "c99de1f719ecc7ef26dffcc9cef47ec321133838ebbb9dac24715bffc4093cca",
+  "status": "passed",
+  "target": "1.21.1"
+}

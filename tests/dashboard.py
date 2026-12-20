@@ -68,6 +68,20 @@ def assemble():
         for log in logs:
             for name,count in sorted(log.get("empty_template_pools",{}).items()):
                 metrics.append(f"空或缺失的拼图池 · {name} · 该日志记录 {count} 次")
+            for name,count in sorted(log.get("model_load_warnings",{}).items()):
+                metrics.append(f"模型加载警告 · {name} · {count} 次")
+        for name,log in sorted(detail["logs"].items()):
+            for action,ticks,acquired,released in log.get("chunky_jobs",[]):
+                state={"finished":"完成","cancelled":"取消","shutdown":"关服"}[action]
+                metrics.append(f"Chunky {state} · {name} · 加载 {ticks} 刻 · 申请 {acquired} 张票，释放 {released} 张")
+        if "palette" in obs:
+            labels={"missing":"缺失模型","absent":"未注册","baked":"常规模型","custom":"自定义渲染","missing_particle":"粒子纹理缺失"}
+            icons={"checker":"黑紫棋盘格","blank":"空白","other":"其他图案"}
+            for key,label in (("variants","扩展色"),("controls","红色对照")):
+                for state,count in sorted(obs["palette"]["icons"][key].items()):
+                    metrics.append(f"{label}物品图标 · {icons[state]} {count} 个")
+                for state,count in sorted(obs["palette"][key].items()):
+                    metrics.append(f"{label} · {labels[state]} {count} 项")
         if row["status"]=="passed" and "gametests" in obs:
             metrics.append("Create GameTest 通过 "+str(len(obs["gametests"]))+" 项")
         if "assembly-0" in obs:
@@ -100,9 +114,15 @@ def assemble():
             if "extruder" in machine:
                 output=machine["extruder"]
                 metrics.append(f'Forge 挤出机 {output["rpm"]:g} RPM · 落盘 {output["count"]} 个玄武岩')
-            shown=sum(s.startswith("JEI ") for s in events)
-            if shown:
-                metrics.append(f'JEI 显示 {shown} 页挤出配方 · 逐页读取可见槽位')
+            for namespace,label in (("create_mechanical_extruder","挤出"),("createaddition","电力")):
+                shown=sum(s.startswith(f"JEI {namespace}:") for s in events)
+                if shown:
+                    metrics.append(f'JEI 显示 {shown} 页{label}配方 · 逐页读取可见槽位')
+            for event in events:
+                if match:=re.fullmatch(r"TX_CODEC session=2 recipes=(\d+) channel=(\d+)",event):
+                    metrics.append(f'重进同一世界 · 读回 {match[1]} 条配方 · 频道 {match[2]}')
+                if match:=re.fullmatch(r"TX_SAVE session=(\d+) ms=(\d+)",event):
+                    metrics.append(f'第 {match[1]} 次退出保存 · {int(match[2])/1000:.3f} 秒')
             if "transmitter" in machine:
                 metrics.append(f'传输器界面切换频道 · 重新打开并存档，内部编号 {machine["transmitter"]["channel"]}')
             if "TX_RELEASED maps=30" in events:
@@ -135,6 +155,9 @@ def assemble():
         if "scarpet-1" in obs and "restart" in obs["scarpet-1"]:
             sc=obs["scarpet-1"]
             metrics.append(f'脚本断轴 {sc["halt"]:g} → 恢复 {sc["restart"]:g} RPM')
+        if "piston-disk" in obs:
+            barrels=obs["piston-disk"]["carried"]
+            metrics.append(f'活塞搬运后核对区块存档 · {len(barrels)} 个木桶 · {sum(b[3] for b in barrels)} 件物品')
         if "chunky-1" in obs:
             metrics.append(f'重查 {obs["chunky-1"]["chunks"]} 个完整区块')
         if "towns-1" in obs:

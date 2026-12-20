@@ -1,6 +1,6 @@
 # Windows 安装器
 
-目标为 Windows x64、.NET Framework 4.8。完整的安装包需要联网获取上游内容，首次下载与本机生成 API 都会花时间。与安装器放在一起的 `Gearwork33` 目录若具有相同清单摘要，图形界面会提供复用选项。复制的是清单列明的二进制和资源。用户的世界、游戏配置、安装时的同意标志和账号都不属于输入。
+两种安装器都面向 Windows x64。EXE 需要 .NET Framework 4.8，JAR 需要带 Swing 的 Java 8 或更高版本。完整的安装包需要联网获取上游内容，首次下载与本机生成 API 都会花时间。与安装器放在一起的 `Gearwork39` 目录若具有相同清单摘要，图形界面会提供复用选项。复制的是清单列明的二进制和资源。用户的世界、游戏配置、安装时的同意标志和账号都不属于输入。
 
 ## 26.1.2 八代远行
 
@@ -8,14 +8,14 @@ Windows x64 可使用 `Expedition-26.1.2-Setup.jar` 或同名 EXE。安装到独
 
 ## JAR 安装器
 
-`Expedition-26.1.2-Setup.jar`、`Gearwork33-Setup.jar`、`Gearwork32-Setup.jar`、`Expedition-26.4-Setup.jar` 是独立的 Java 安装器，双击或用下方命令启动中文界面。需要能够运行 Swing 的 Java 8 或更高版本。建议使用 64 位 Java 21。该安装器本身不调用 EXE 安装器。游戏、HMCL 和依赖的安装目标仍为 Windows x64。另一种 EXE 安装器使用 .NET Framework 4.8，两种格式使用同一份锁定清单。
+`Expedition-26.1.2-Setup.jar`、`Gearwork39-Setup.jar`、`Gearwork33-Setup.jar`、`Gearwork32-Setup.jar`、`Expedition-26.4-Setup.jar` 是独立的 Java 安装器，双击或用下方命令启动中文界面。需要能够运行 Swing 的 Java 8 或更高版本。建议使用 64 位 Java 21。该安装器本身不调用 EXE 安装器。游戏、HMCL 和依赖的安装目标仍为 Windows x64。另一种 EXE 安装器使用 .NET Framework 4.8，两种格式使用同一份锁定清单。
 
 ```powershell
-java -jar .\Gearwork33-Setup.jar
-java -jar .\Gearwork33-Setup.jar --info
-java -jar .\Gearwork33-Setup.jar --install 'D:\Games\Gearwork33'
-java -jar .\Gearwork33-Setup.jar --verify 'D:\Games\Gearwork33'
-java -jar .\Gearwork33-Setup.jar --install 'D:\Games\Copy33' --source 'D:\Games\Gearwork33' --offline
+java -jar .\Gearwork39-Setup.jar
+java -jar .\Gearwork39-Setup.jar --info
+java -jar .\Gearwork39-Setup.jar --install 'D:\Games\Gearwork39'
+java -jar .\Gearwork39-Setup.jar --verify 'D:\Games\Gearwork39'
+java -jar .\Gearwork39-Setup.jar --install 'D:\Games\Copy39' --source 'D:\Games\Gearwork39' --offline
 java -jar .\Expedition-26.4-Setup.jar --install 'D:\Games\Expedition'
 ```
 
@@ -23,30 +23,49 @@ java -jar .\Expedition-26.4-Setup.jar --install 'D:\Games\Expedition'
 
 ## 安装或校验
 
-双击 `Gearwork33-Setup.exe` 打开中文安装界面，选择一个新的本地目录。给启动器、API 构建缓存和新世界至少预留 4 GB。校验时选择已有实例的根目录。请使用不含分号的路径。由于 JVM 及第三方工具对长路径处理不一，建议使用较短的根目录。
+双击 `Gearwork39-Setup.exe` 打开中文安装界面，选择一个新的本地目录。给启动器、API 构建缓存和新世界至少预留 4 GB。校验时选择已有实例的根目录。请使用不含分号的路径。由于 JVM 及第三方工具对长路径处理不一，建议使用较短的根目录。
 
 PowerShell 可以通过等待进程取得明确的退出状态。以下路径为示例。`--info` 显示安装计划摘要。`--verify` 校验已有实例。`--install` 安装到独立目录。`--source` 指向同版实例或经校验的开发缓存。`--offline` 在输入缺失时停止。
 
 ```powershell
-$exe = (Resolve-Path .\Gearwork33-Setup.exe).Path
+$exe = (Resolve-Path .\Gearwork39-Setup.exe).Path
 & $exe --info | Out-Host
-& $exe --install 'D:\Games\Gearwork33' | Out-Host
+& $exe --install 'D:\Games\Gearwork39' | Out-Host
 if ($LASTEXITCODE -ne 0) { throw '安装未完成' }
-& $exe --verify 'D:\Games\Gearwork33' | Out-Host
-& $exe --install 'D:\Games\Gearwork33-Copy' --source 'D:\Games\Gearwork33' --offline | Out-Host
+& $exe --verify 'D:\Games\Gearwork39' | Out-Host
+& $exe --install 'D:\Games\Gearwork39-Copy' --source 'D:\Games\Gearwork39' --offline | Out-Host
 ```
 
 `.gearwork-install` 标记正在安装或已完成的清单版本。`Gearwork.json` 是完成标记。中断后可用同一安装器继续未完成的安装。重试会拒绝不同清单、已有不同内容的文件和目录链接，完整实例不会被覆盖。`options.txt` 与 `server.properties` 会由游戏改写，校验已有实例时不要求这两个文件的字节保持原样。清单之外的顶层模组会触发校验失败。校验功能不会清理或修复世界。
+
+工坊 39 的两个安装器采用相同的 4,911 项清单。离线重装时请将 `--source` 指向已安装的同版本实例根目录，其中应有 `Gearwork.json`。工坊 33 和 alpha.6-dev 使用的清单不同。请为目标选择新的空目录。发布版的双格式与游戏内测试见[安装回执](../docs/installation-39.json)。
+
+在 Windows x64 上，安装器 JAR 的 `--info` 和 `--verify` 已用 Zulu 8u514、17.0.21.1、21.0.13.1 和 25.0.5.1 复核。四次校验指向同一份未启动游戏的实例。运行 1.21.1 游戏时仍请选用随包准备的 Java 21。首次下载涉及数千个资源文件，小文件写入时百分比可能长时间变化很小。
+
+### 核对下载文件
+
+将发布页中的 `SHA256SUMS.txt` 与下载的安装器放在同一个目录。在该目录打开 PowerShell，按实际下载的文件修改第一行。
+
+```powershell
+$name = 'Gearwork39-Setup.exe'
+$lines = @(Get-Content -LiteralPath '.\SHA256SUMS.txt' | Where-Object { $_.EndsWith('  ' + $name) })
+if ($lines.Count -ne 1) { throw '找不到唯一的安装器摘要' }
+$actual = (Get-FileHash -LiteralPath $name -Algorithm SHA256).Hash.ToLowerInvariant()
+if ($lines[0] -cne ($actual + '  ' + $name)) { throw '文件摘要不符，请重新下载' }
+Write-Output "校验通过  $name"
+```
+
+这里的校验用于确认下载文件与发行附件一致。安装后的 `--verify` 另行检查游戏、模组和脚本。
 
 ## 复用已经锁定的发行清单
 
 使用 JDK 25 和 Python 3.12，在工程根目录执行下列命令。准备好对应版本的加载器、EXE 及其同名 `.exe.sha256`。从发布页下载时，可取 `SHA256SUMS.txt` 内对应 EXE 的完整一行，保存为同名校验文件，使用纯 ASCII 编码。工具只读取自有 EXE 内的压缩清单，核对清单指纹、加载器字节与内嵌库。
 
 ```powershell
-python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/layerport-0.1.0-alpha.3.jar --out dist/Gearwork33-Setup.jar
+python installer/setup_jar.py --setup dist/Gearwork39-Setup.exe --loader dist/layerport-0.1.0-alpha.6.jar --out dist/Gearwork39-Setup.jar
 ```
 
-上面的工坊 33 示例使用[上一版源码](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/gearwork-33-expedition-26)。工坊 32 使用 alpha.2，工坊 33 与远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于上一版源码的全新副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。26.1.2 使用 alpha.5，完整命令见[远行 26.1.2](Expedition-26.1.2.md)。
+工坊 39 使用 alpha.6。复核历史版工坊 33 请使用[上一版源码](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/gearwork-33-expedition-26)。工坊 32 使用 alpha.2，工坊 33 与远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于上一版源码的全新副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。26.1.2 使用 alpha.5，完整命令见[远行 26.1.2](Expedition-26.1.2.md)。
 
 ## 文件组成与来源
 
@@ -62,9 +81,10 @@ python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/la
 使用完整源码发行包内的 `dist` 加载器，或先按 [项目说明](../README.md) 从源代码完成带 API 的构建。需要 Windows 自带 .NET Framework 4.8 编译工具、JDK 25、Python 3.11 或以上。以下命令从项目根目录执行，仅读取清单中已锁定的输入。
 
 ```powershell
-python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --check
-python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --jar
-python tests/installation.py dist/layerport-0.1.0-alpha.5.jar
+python installer/build.py --instance 'D:\Games\Gearwork39' --check
+python installer/build.py --instance 'D:\Games\Gearwork39' --out dist/Gearwork39-Setup.exe
+python installer/build.py --instance 'D:\Games\Gearwork39' --jar
+python tests/installation.py dist/layerport-0.1.0-alpha.6.jar
 ```
 
 复核上一版的安装包时，请在对应版本的源码和实例上执行下面的命令。

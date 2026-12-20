@@ -1,0 +1,1005 @@
+{
+  "id": "power-21-motion-native",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.5-mc1.21.1",
+      "detected_id": "create_power_loader",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.5-mc1.21.1",
+      "key": "power21",
+      "name": "create_power_loader-2.0.5-mc1.21.1.jar",
+      "project": "Create: Power Loader",
+      "release": "3Y4r0ItR",
+      "role": "original",
+      "sha256": "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
+    },
+    {
+      "key": "_rail",
+      "name": "layerport-rail-test-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "4ac1a39646d3fadbdcbc3d0962d699af305287a7787101df3bda55149a3f26f9"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "NeoForge 21.1.268 原生对照，使用 Power Loader 2.0.5。",
+  "loader_sha256": "5639bb6a01b94d9ea6f4f5f8f07024158e3e9f076623ac45dc53af2309acc507",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 262,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TICKET_TRAIN_ANDESITE": 1,
+        "LP_TICKET_TRAIN_BRASS": 1,
+        "LP_TICKET_TRAIN_BUILD": 1,
+        "LP_TICKET_TRAIN_DEPART": 1,
+        "LP_TICKET_TRAIN_EDGE": 1,
+        "LP_TICKET_TRAIN_FORWARD": 1,
+        "LP_TICKET_TRAIN_SLEEP_FORWARD_648": 1,
+        "LP_TRAIN_COPPER_5": 1,
+        "LP_TRAIN_DRAINED_5": 1
+      },
+      "motion": [
+        "assemble",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":true,\"docked\":true,\"attachments\":1,\"stationType\":\"ANDESITE\",\"stationTickets\":0,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "brass",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":true,\"docked\":true,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":9,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "depart",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":true,\"docked\":false,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":0,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "forward",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":728500,\"front\":729500,\"back\":727500,\"station\":true,\"docked\":false,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":0,\"type\":\"BRASS\",\"trainTickets\":9}"
+      ],
+      "sha256": "3e723cdb06ab90d9dadc27f10bccde20feb363ebf8e30d450b0991180ff28457",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1769 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=1181 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, layerport_rail_test, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=1181 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 9270 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0",
+        "[LayerPort] exit after 49102 ms, inspected=6490 modified=505 transform=2074.62 ms"
+      ],
+      "test_reports": {},
+      "ticket_totals": [],
+      "warning_samples": [
+        "[18:57:34] [mixin/WARN] Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:57:34] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:57:34] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:57:34] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 272,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TICKET_TRAIN_BACKWARD": 1,
+        "LP_TICKET_TRAIN_DETACH": 1,
+        "LP_TICKET_TRAIN_DOCK": 1,
+        "LP_TICKET_TRAIN_EDGE": 1,
+        "LP_TICKET_TRAIN_EDGE_RESTORED": 1,
+        "LP_TICKET_TRAIN_RESTORED": 2,
+        "LP_TICKET_TRAIN_SLEEP_BACKWARD_728": 1,
+        "LP_TICKET_TRAIN_SLEEP_BACKWARD_744": 1,
+        "LP_TICKET_TRAIN_SLEEP_DISMANTLE_648": 1,
+        "LP_TICKET_TRAIN_SLEEP_DISMANTLE_728": 1,
+        "LP_TICKET_TRAIN_SLEEP_DISMANTLE_744": 1,
+        "LP_TRAIN_COPPER_12": 1,
+        "LP_TRAIN_COPPER_5": 1,
+        "LP_TRAIN_DRAINED_12": 1,
+        "LP_TRAIN_DRAINED_5": 1
+      },
+      "motion": [
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":728500,\"front\":729500,\"back\":727500,\"station\":true,\"docked\":false,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":0,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "backward",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":true,\"docked\":false,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":0,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "dock",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":true,\"docked\":true,\"attachments\":2,\"stationType\":\"BRASS\",\"stationTickets\":9,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "detach",
+        "{\"ticksLeft\":0,\"graph\":true,\"train\":true,\"blocks\":4,\"axis\":648500,\"front\":649500,\"back\":647500,\"station\":false,\"docked\":false,\"type\":\"BRASS\",\"trainTickets\":9}",
+        "dismantle",
+        "{\"ticksLeft\":0,\"graph\":false,\"train\":false}"
+      ],
+      "sha256": "651651e422b69cad67daff8010bc45a20d59e537ddcb377bc5e55608c07615db",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1668 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=961 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, create_power_loader, flywheel, layerport_rail_test, ponder, create, sablecompanion]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=961 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 9241 ms",
+        "[LayerPort] exit after 43193 ms, inspected=6463 modified=504 transform=2317.87 ms",
+        "[LayerPort] mixin audit applications=49 unvisited=0"
+      ],
+      "test_reports": {},
+      "ticket_totals": [],
+      "warning_samples": [
+        "[18:58:24] [mixin/WARN] Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:58:24] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[18:58:24] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[18:58:24] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 4
+    }
+  },
+  "natural": false,
+  "observations": {
+    "motion-0": {
+      "disk": {
+        "chunks": "fff6508a8ccff16747dc07d95fddb558ea3298431b55e7c90662f328e6af3dfa",
+        "freight": 5,
+        "railway": {
+          "blocks": [
+            "create:controls",
+            "create:small_bogey",
+            "create_power_loader:brass_chunk_loader",
+            "minecraft:slime_block"
+          ],
+          "digest": "66e5f22f95145ec041cb733c89d8cc541b64e222b6154b3522a0a6bbb30ff8df",
+          "stations": 1,
+          "trains": 1
+        },
+        "region": "7efbd1c93f848938ad49732dd959dabb2520a3059a1742036356ddce8adbad0b",
+        "tickets": [
+          [
+            44,
+            -33,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            44,
+            -32,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            44,
+            -31,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            45,
+            -33,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            45,
+            -32,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            45,
+            -31,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            46,
+            -33,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            46,
+            -32,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ],
+          [
+            46,
+            -31,
+            [
+              "00000000-0000-0017-0000-00000000232b"
+            ]
+          ]
+        ]
+      },
+      "freight": 5,
+      "restart": false,
+      "steps": [
+        {
+          "state": {
+            "attachments": 1,
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": true,
+            "front": 649500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 0,
+            "stationType": "ANDESITE",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "andesite",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": true,
+            "front": 649500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 9,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "brass",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": false,
+            "front": 649500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 0,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "depart",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 728500,
+            "back": 727500,
+            "blocks": 4,
+            "docked": false,
+            "front": 729500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 0,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "forward",
+          "tickets": [
+            [
+              44,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              44,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              44,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "motion-1": {
+      "disk": {
+        "chunks": "06907f871ea2578a5cddc7d04798bf62bbb81aa07ae6e696fd99ea16fc984ee4",
+        "freight": 12,
+        "railway": {
+          "blocks": [],
+          "digest": "14f1b597e2bb88182bd7ae990fbd898fe2e32d2d36f799ae1da2bc33881f3196",
+          "stations": 0,
+          "trains": 0
+        },
+        "region": "533249917a587edd50dd18911bfec82546c445919a590b447fa3f0b86a33abca",
+        "tickets": []
+      },
+      "freight": 12,
+      "restart": true,
+      "steps": [
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 728500,
+            "back": 727500,
+            "blocks": 4,
+            "docked": false,
+            "front": 729500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 0,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "restored",
+          "tickets": [
+            [
+              44,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              44,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              44,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              45,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              46,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": false,
+            "front": 649500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 0,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "backward",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "attachments": 2,
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": true,
+            "front": 649500,
+            "graph": true,
+            "station": true,
+            "stationTickets": 9,
+            "stationType": "BRASS",
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "dock",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0016-0000-00000000232a",
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "axis": 648500,
+            "back": 647500,
+            "blocks": 4,
+            "docked": false,
+            "front": 649500,
+            "graph": true,
+            "station": false,
+            "ticksLeft": 0,
+            "train": true,
+            "trainTickets": 9,
+            "type": "BRASS"
+          },
+          "step": "detach",
+          "tickets": [
+            [
+              39,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              39,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              40,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -33,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -32,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ],
+            [
+              41,
+              -31,
+              [
+                "00000000-0000-0017-0000-00000000232b"
+              ]
+            ]
+          ]
+        },
+        {
+          "state": {
+            "graph": false,
+            "ticksLeft": 0,
+            "train": false
+          },
+          "step": "dismantle",
+          "tickets": []
+        }
+      ]
+    }
+  },
+  "plan": {
+    "archives": 8,
+    "digest": "00c223175a7c97ba246cc492c8feae632eb7a2dbf5bd1f999e004c350b6152bd",
+    "discoveryMs": 961,
+    "errors": [],
+    "order": [
+      "create_power_loader",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-9f9b6b2b1a2f376a1d62",
+      "flywheel",
+      "layerport_rail_test",
+      "ponder",
+      "create",
+      "sablecompanion"
+    ],
+    "sha256": "9c6d4a48000c4350d366fc96368be682fb1b1043b5832ee1458c0da3e11dd19a",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "rail_motion.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "b3d99399ab93249f875c11bcba0029386cdac4c8fbc4169b6edcac66eccf9220",
+      "ready_s": 39.782,
+      "total_s": 49.875
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "5602569c2fae5289700d6e1af3bdcdc3316d159047831c86c6d4453017dff490",
+      "ready_s": 39.547,
+      "total_s": 44.016
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "真实 Create 车厢在直线轨道图上组装 4 方块车体，包含车轮、控制器、黏液块和黄铜加载器。进站时车站与列车各保有 9 张票，离站后票据只随车厢，跨 80 格远端运行后回程、进站、撤站、拆车并保存。",
+  "source_trial_sha256": "e4db07fccee8c910356133f858cb1fbdfc64c18719233a2fc1c6875db81e0419",
+  "status": "passed",
+  "target": "1.21.1"
+}

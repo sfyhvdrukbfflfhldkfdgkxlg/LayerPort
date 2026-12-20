@@ -89,18 +89,26 @@ def demo(root,machine=False):
     if machine:
         flags.append("-Dlayerport.livePress=true")
         names={p.name for p in mods}
+        if matrix.MODS["power20"]["filename"] in names:
+            flags.append("-Dlayerport.livePowerIcons=true")
         if matrix.MODS["extruder20"]["filename"] in names:
             flags.append("-Dlayerport.liveExtruder20=true")
             if matrix.MODS["jei21"]["filename"] in names:
                 flags.append("-Dlayerport.liveJEI=true")
         if matrix.MODS["ender20"]["filename"] in names:
             flags.append("-Dlayerport.liveTransmitter20=true")
+        if {matrix.MODS[k]["filename"] for k in ("createadd","jei21")}<=names:
+            flags.append("-Dlayerport.liveCrafts20=true")
+            if {matrix.MODS[k]["filename"] for k in ("extruder20","ender20")}<=names:
+                flags.append("-Dlayerport.rejoin=true")
     env={**os.environ,"ALSOFT_DRIVERS":"null","JDK_JAVA_OPTIONS":" ".join(flags)}
     # Invoke the exact same shortcut and @file as the user, with only the test observer added.
+    release=server.java_runtime("1.21.1",root/"runtime/21/bin/java.exe")
     with (version/"verify.log").open("xb") as log:
         proc=subprocess.run(["cmd.exe","/d","/c","2-Demo.cmd","--no-pause"],cwd=root,stdin=subprocess.DEVNULL,
                             stdout=log,stderr=subprocess.STDOUT,env=env,timeout=660)
-    result=gui.evaluate(version,loader,mods,helper,proc,not machine,machine)
+    result=gui.evaluate(version,loader,mods,helper,proc,not machine,machine,
+                        rejoin="-Dlayerport.rejoin=true" in flags,release=release)
     if result["status"]!=("verified-live" if machine else "verified-ponder"):
         raise AssertionError("Installed demo failed. See verify.log")
     return result
@@ -132,7 +140,9 @@ def dedicated(root,accept):
     if target in ("26.1.2","26.4"):
         import combined
         probe=combined.cross if target=="26.1.2" else combined.voyager
-    row={"runtime":"layerport121" if target=="1.21.1" else "layerport","target":target,
+    runtime=root/f"runtime/{server.GAMES[target]['java']}/bin/java.exe"
+    row={"java_release":server.java_runtime(target,runtime),
+         "runtime":"layerport121" if target=="1.21.1" else "layerport","target":target,
          "probe":probe.__module__+"."+probe.__name__,"natural":True,
          "loader_sha256":server.sha(loader),"mods":{p.name:server.sha(p)for p in (folder/"mods").glob("*.jar")},
          "runs":[]}
@@ -149,7 +159,8 @@ def dedicated(root,accept):
                 stored=persistence.check(folder,i)
                 if stored:
                     (folder/f"storage-{i}.json").write_text(json.dumps(stored,indent=2),encoding="utf-8")
-            errors=[line for line in host.lines if re.search(r"/(?:ERROR|FATAL)\]|^Exception in thread",line)]
+            errors=[line for line in host.lines if re.search(
+                r"/(?:ERROR|FATAL)\]|^Exception in thread|An unexpected error occurred trying to execute|Failed to reload",line)]
             row["runs"].append({"exit":host.process.returncode,"ready_s":host.ready,"errors":errors,
                 "total_s":round(time.monotonic()-start,3),"level_sha256":server.sha(folder/"world/level.dat")})
             if errors:
@@ -170,19 +181,32 @@ if __name__=="__main__":
     cli.add_argument("--lab",type=Path,required=True)
     cli.add_argument("--source",type=Path)
     cli.add_argument("--offline",action="store_true")
+    cli.add_argument("--from-formats",action="store_true",
+                     help="Use the clean Gearwork 39 test instance just created by setup_formats.py")
     cli.add_argument("--accept-eula",action="store_true",required=True)
     cli.add_argument("--machine",action="store_true")
     a=cli.parse_args()
     base=a.lab.resolve()
-    base.mkdir(exist_ok=False,parents=True)
-    root=base/"整合包 QA"
     exe=a.setup.resolve()
-    command=["java","-jar",exe] if exe.suffix.lower()==".jar" else [exe]
-    subprocess.run([*command,"--install",root,*(["--source",a.source.resolve()] if a.source else []),
-                    *(["--offline"] if a.offline else [])],check=True)
-    subprocess.run([*command,"--verify",root],check=True)
-    if subprocess.run([*command,"--install",root,"--offline"]).returncode==0:
-        raise AssertionError("Installer accepted an occupied destination")
+    if a.from_formats:
+        import gearwork_receipt as delivery
+        if a.source or a.offline or not a.machine or exe.name!=delivery.STEM+".jar":
+            cli.error("Use the Gearwork 39 setup JAR, --machine and the completed --lab without install options")
+        root=base/"测试 Install"
+        report=delivery.read(base/"format-result.json")
+        delivery.verify_installers(exe.parent,report)
+        delivery.snapshot(root,exe,base/"clean.json")
+    else:
+        base.mkdir(exist_ok=False,parents=True)
+        root=base/"整合包 QA"
+        command=["java","-jar",exe] if exe.suffix.lower()==".jar" else [exe]
+        install=[*command,"--install",root,*(["--source",a.source.resolve()] if a.source else []),
+                 *(["--offline"] if a.offline else [])]
+        subprocess.run(install,check=True)
+        subprocess.run([*command,"--verify",root],check=True)
+        import setup_formats
+        occupied="已有完整实例" if exe.suffix.lower()==".jar" else "已有安装完成的实例"
+        setup_formats.run(command,*install[len(command):],expected_error=occupied)
     launcher(root,base/"profile")
     dedicated(root,a.accept_eula)
     demo(root,a.machine)

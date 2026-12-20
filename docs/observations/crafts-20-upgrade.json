@@ -1,0 +1,281 @@
+{
+  "id": "crafts-20-upgrade",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "limitations": "Create 6.0.10 / Java 21，独立测试存档。未验证旧世界迁移、远程登录或全部附属功能。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 292,
+      "markers": {
+        "LP_CRAFTS_NO_OVERFLOW": 1,
+        "LP_FEEDER_CLEAR_100": 1,
+        "LP_FEEDER_CLEAR_106": 1,
+        "LP_FEEDER_CLEAR_112": 1,
+        "LP_FEEDER_CLEAR_118": 1,
+        "LP_FEEDER_CLEAR_124": 1,
+        "LP_FEEDER_CLEAR_130": 1,
+        "LP_FEEDER_CLEAR_136": 1,
+        "LP_FEEDER_CLEAR_142": 1,
+        "LP_FEEDER_CLEAR_148": 1,
+        "LP_FEEDER_CLEAR_154": 1,
+        "LP_PERSISTED": 1,
+        "LP_ROLLER_CONSUMED_100": 1,
+        "LP_ROLLER_CONSUMED_106": 1,
+        "LP_ROLLER_CONSUMED_112": 1,
+        "LP_ROLLER_CONSUMED_118": 1,
+        "LP_ROLLER_CONSUMED_124": 1,
+        "LP_ROLLER_CONSUMED_130": 1,
+        "LP_ROLLER_CONSUMED_136": 1,
+        "LP_ROLLER_CONSUMED_142": 1,
+        "LP_ROLLER_CONSUMED_148": 1,
+        "LP_ROLLER_CONSUMED_154": 1,
+        "LP_ROLLER_IDLE_100": 1,
+        "LP_ROLLER_IDLE_106": 1,
+        "LP_ROLLER_IDLE_112": 1,
+        "LP_ROLLER_IDLE_118": 1,
+        "LP_ROLLER_IDLE_124": 1,
+        "LP_ROLLER_IDLE_130": 1,
+        "LP_ROLLER_IDLE_136": 1,
+        "LP_ROLLER_IDLE_142": 1,
+        "LP_ROLLER_IDLE_148": 1,
+        "LP_ROLLER_IDLE_154": 1
+      },
+      "sha256": "6acca6dcc6a883e5f8627f5249ce67d085327eef78bda87f1857361e5d795177",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1372 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=892 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=892 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 9612 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 41424 ms, inspected=6501 modified=508 transform=1836.44 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:32:05] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:32:05] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:32:05] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 272,
+      "markers": {
+        "LP_CRAFTS_NO_OVERFLOW": 1,
+        "LP_FEEDER_CLEAR_100": 1,
+        "LP_FEEDER_CLEAR_106": 1,
+        "LP_FEEDER_CLEAR_112": 1,
+        "LP_FEEDER_CLEAR_118": 1,
+        "LP_FEEDER_CLEAR_124": 1,
+        "LP_FEEDER_CLEAR_130": 1,
+        "LP_FEEDER_CLEAR_136": 1,
+        "LP_FEEDER_CLEAR_142": 1,
+        "LP_FEEDER_CLEAR_148": 1,
+        "LP_FEEDER_CLEAR_154": 1,
+        "LP_PERSISTED": 1,
+        "LP_ROLLER_CLEAR_100": 1,
+        "LP_ROLLER_CLEAR_106": 1,
+        "LP_ROLLER_CLEAR_112": 1,
+        "LP_ROLLER_CLEAR_118": 1,
+        "LP_ROLLER_CLEAR_124": 1,
+        "LP_ROLLER_CLEAR_130": 1,
+        "LP_ROLLER_CLEAR_136": 1,
+        "LP_ROLLER_CLEAR_142": 1,
+        "LP_ROLLER_CLEAR_148": 1,
+        "LP_ROLLER_CLEAR_154": 1,
+        "LP_ROLLER_CONSUMED_100": 1,
+        "LP_ROLLER_CONSUMED_106": 1,
+        "LP_ROLLER_CONSUMED_112": 1,
+        "LP_ROLLER_CONSUMED_118": 1,
+        "LP_ROLLER_CONSUMED_124": 1,
+        "LP_ROLLER_CONSUMED_130": 1,
+        "LP_ROLLER_CONSUMED_136": 1,
+        "LP_ROLLER_CONSUMED_142": 1,
+        "LP_ROLLER_CONSUMED_148": 1,
+        "LP_ROLLER_CONSUMED_154": 1
+      },
+      "sha256": "26980b91fb9ad11a13a5583ccc8ec0f54a1c405f6edda99de7891aca09417ad7",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1478 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=986 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=986 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 12479 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 38251 ms, inspected=6464 modified=509 transform=1986.90 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:32:50] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:32:50] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:32:50] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "crafts-0": {
+      "disk": {
+        "fe": 59040,
+        "outputs": {
+          "createaddition:brass_rod": 4,
+          "createaddition:copper_rod": 4,
+          "createaddition:copper_wire": 4,
+          "createaddition:electrum_rod": 4,
+          "createaddition:electrum_wire": 4,
+          "createaddition:gold_rod": 4,
+          "createaddition:gold_wire": 4,
+          "createaddition:iron_rod": 4,
+          "createaddition:iron_wire": 4,
+          "createaddition:straw": 2
+        },
+        "sha256": "a313c42a0f4f8e2bc1ed84569fe1d070f1a88f7e1d5a76c87996c75c6c70ad33",
+        "tesla": "minecraft:copper_block"
+      },
+      "extracted": false,
+      "initial_fe": 13680,
+      "outputs": {
+        "createaddition:brass_rod": 4,
+        "createaddition:copper_rod": 4,
+        "createaddition:copper_wire": 4,
+        "createaddition:electrum_rod": 4,
+        "createaddition:electrum_wire": 4,
+        "createaddition:gold_rod": 4,
+        "createaddition:gold_wire": 4,
+        "createaddition:iron_rod": 4,
+        "createaddition:iron_wire": 4,
+        "createaddition:straw": 2
+      },
+      "paused_fe": 59040,
+      "rpm": 128,
+      "running_fe": 59040,
+      "tesla": "minecraft:copper_block"
+    },
+    "crafts-1": {
+      "disk": {
+        "fe": 71280,
+        "outputs": {
+          "createaddition:brass_rod": 4,
+          "createaddition:copper_rod": 4,
+          "createaddition:copper_wire": 4,
+          "createaddition:electrum_rod": 4,
+          "createaddition:electrum_wire": 4,
+          "createaddition:gold_rod": 4,
+          "createaddition:gold_wire": 4,
+          "createaddition:iron_rod": 4,
+          "createaddition:iron_wire": 4,
+          "createaddition:straw": 2
+        },
+        "sha256": "7b6207e2771e028e00d6e9e5ae5c58254b9fbe5e6f7caf99688ccab549f0140a",
+        "tesla": "minecraft:copper_block"
+      },
+      "extracted": true,
+      "initial_fe": 59040,
+      "outputs": {
+        "createaddition:brass_rod": 4,
+        "createaddition:copper_rod": 4,
+        "createaddition:copper_wire": 4,
+        "createaddition:electrum_rod": 4,
+        "createaddition:electrum_wire": 4,
+        "createaddition:gold_rod": 4,
+        "createaddition:gold_wire": 4,
+        "createaddition:iron_rod": 4,
+        "createaddition:iron_wire": 4,
+        "createaddition:straw": 2
+      },
+      "paused_fe": 71280,
+      "rpm": 128,
+      "running_fe": 70920,
+      "tesla": "minecraft:copper_block"
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "d87aded2a6230010a20666e3efda2b3a12b898400af3fb70c0682201655c07e8",
+    "discoveryMs": 986,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "a9cf89a8dce18b590954b6fcae6d464a73c6ee651de0bcb60ed96163e33f3c4c",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "crafts.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "c05847117e85f9cf8ce1ecdca10a1a61fa08a10996859e1e372a8c8a8728b95b",
+      "ready_s": 35.89,
+      "total_s": 42.109
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "697f915777847f5f1cf12b214712fa563ec3c2f6a262860fa79a2fd8412b2a8b",
+      "ready_s": 34.922,
+      "total_s": 38.922
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "十种轧制与漏斗取出，发电机断轴、蓄电和重启续充，特斯拉线圈将exposed_copper还原为铜块。",
+  "source_trial_sha256": "02f9765418c5130566f1a4a8c72f6f2f37b9302b577927b219d5e4efb8f4e99e",
+  "status": "passed",
+  "target": "1.21.1"
+}

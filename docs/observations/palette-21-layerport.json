@@ -1,0 +1,740 @@
+{
+  "errors": [],
+  "events": [
+    "WINDOW hidden",
+    "OPEN net.minecraft.client.gui.screens.TitleScreen",
+    "FRAME net.minecraft.client.gui.screens.TitleScreen 854x480 colors=2048 buttons=8 sha256=3d3b010fa020a4760a836e3498a6c7cb8bdd60f7f9c0250c2b64191088af3051",
+    "OPEN com.simibubi.create.infrastructure.gui.CreateMainMenuScreen",
+    "FRAME com.simibubi.create.infrastructure.gui.CreateMainMenuScreen 854x480 colors=2048 buttons=7 sha256=1168b8cd45db51879efe2573f6c1ecb616b2eab6b563d24678a5815744582ed8",
+    "CLICK create.menu.configure",
+    "OPEN net.createmod.catnip.config.ui.BaseConfigScreen",
+    "FRAME net.createmod.catnip.config.ui.BaseConfigScreen 854x480 colors=2048 buttons=0 sha256=4d5171e46ef75ab1e306e7b8e9014db39192ea618415d6236567888112858b77",
+    "RESULT rendered"
+  ],
+  "exit": 0,
+  "id": "palette-21-layerport",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.3",
+      "detected_id": "dye_depot",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.1.3",
+      "key": "dye21",
+      "name": "dye-depot-1.21.1-neoforge-2.1.3.jar",
+      "project": "Dye Depot",
+      "release": "CLaWmYU6",
+      "role": "original",
+      "sha256": "77825c5e8f9fe4d23fa9b63076c8fe8f259be19f9b01d2b6344371a2f7b09377"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "e73a2d612010c241fc89d4b50b3cffa245bd634af29518bdbbecd93ed7c3333a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-3.9.6",
+      "detected_id": "moonlight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-3.9.6",
+      "key": "moon21",
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "project": "Moonlight Lib",
+      "release": "RPo9xKin",
+      "role": "original",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.0.9",
+      "detected_id": "refinedstorage",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.0.9",
+      "key": "rs",
+      "name": "refinedstorage-neoforge-2.0.9.jar",
+      "project": "Refined Storage",
+      "release": "lHHiI26k",
+      "role": "original",
+      "sha256": "e9c758dddcdfa9c02a7370ca3f4f972a285a1e38ca434bd1fc15cb223ffa06ab"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-4.1.8",
+      "detected_id": "supplementaries",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-4.1.8",
+      "key": "supp21",
+      "name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "project": "Supplementaries",
+      "release": "MpRgZvM7",
+      "role": "original",
+      "sha256": "ba067ea6bf840b7fe8cf5d5c0085cc771046efa1e1c34023857f6a984ce15451"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21-1.2.18",
+      "detected_id": "suppsquared",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21-1.2.18",
+      "key": "suppsquared21",
+      "name": "suppsquared-neoforge-1.21-1.2.18.jar",
+      "project": "Supplementaries Squared",
+      "release": "1uYFhgHN",
+      "role": "original",
+      "sha256": "df0757828d562557e69bf00cdd43532193e292069303b8c1f47216d759c31e0c"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "kind": "client-demo-menu",
+  "limitations": "不包含其他工坊模组。只对照物品图标和粒子纹理，未逐一放置方块。",
+  "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 8977,
+      "markers": {
+        "LP_ICONCHECK": 493,
+        "LP_PALETTE": 527
+      },
+      "model_load_warnings": {
+        "create": 112,
+        "refinedstorage": 336,
+        "supplementaries": 32,
+        "suppsquared": 16
+      },
+      "sha256": "70fa10463667e2743c038939992c374c49c064c7c44f98e706c80594e2194752",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 372 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=15 active=14 scan=1215 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, codecui, flywheel, moonlight, ponder, create, layerport_menutest, refinedstorage, sablecompanion, supplementaries, suppsquared, dye_depot]",
+        "[LayerPort] linked 1.21.1/client archives=15 active=14 scan=1215 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 8493 ms",
+        "[LayerPort] mixin audit applications=271 unvisited=0",
+        "[LayerPort] exit after 47594 ms, inspected=9883 modified=758 transform=4268.18 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[01:38:03] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[01:38:04] [mixin/WARN] Catching java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock",
+        "[01:38:04] [mixin/WARN] Error loading class: vectorwing/farmersdelight/common/block/TomatoBlock (java.lang.ClassNotFoundException: vectorwing/farmersdelight/common/block/TomatoBlock)",
+        "[01:38:04] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval"
+      ],
+      "warnings": 7459
+    }
+  },
+  "observations": {
+    "palette": {
+      "controls": {
+        "baked": 25,
+        "missing_particle": 6
+      },
+      "distinct_warnings": 496,
+      "families": {
+        "create:block/toolbox/lid/{color}": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:block/{color}_valve_handle": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:item/{color}_postbox": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:item/{color}_seat": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:item/{color}_table_cloth": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:item/{color}_toolbox": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "create:item/{color}_valve_handle": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_autocrafter": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_autocrafter_manager": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_autocrafting_monitor": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_cable": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_constructor": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_controller": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_crafting_grid": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_creative_controller": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_destructor": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_detector": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_disk_interface": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_exporter": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_external_storage": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_grid": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_importer": {
+          "control": "missing_particle",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_network_receiver": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_network_transmitter": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_pattern_grid": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_relay": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_security_manager": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "refinedstorage:item/{color}_wireless_transmitter": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "supplementaries:item/awning_{color}": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "supplementaries:item/bunting_{color}": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        },
+        "suppsquared:item/sack_{color}": {
+          "control": "baked",
+          "variants": {
+            "missing_particle": 16
+          },
+          "warnings": 16
+        }
+      },
+      "icons": {
+        "checker_sha256": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4",
+        "controls": {
+          "other": 29
+        },
+        "families": {
+          "create:item/{color}_postbox": {
+            "red": "866015097a7e1421bd786523ae27e5dbd690708408cb5ad59ad5caa4e63ca5a2",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "create:item/{color}_seat": {
+            "red": "d1cefb5db45f4d641ddec7aaf625d77f503cdd838e886818e5fba766ebfa226f",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "create:item/{color}_table_cloth": {
+            "red": "fc61e07ba5ae8a7b4f61d9a8e76130cb5bb71ec28b151edb5c5b2105306a14ba",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "create:item/{color}_toolbox": {
+            "red": "7d9e008d3b3ce8eaf8cc565e7d94e72fac42c8f1b8961291db67e67280c5c3bf",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "create:item/{color}_valve_handle": {
+            "red": "1b88c998f3f35bb791a9b312fe287116099383d69ccdaea0d712ef8552468a9a",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_autocrafter": {
+            "red": "0cc614eeb6853d80b1e8eefa5f24a142e4b1bbc33a11e61059d39f897b32ac8b",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_autocrafter_manager": {
+            "red": "6c72a6fd60e161b3a9243abcbc9e3b91c567fcb66b6bb9ec631312397953c539",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_autocrafting_monitor": {
+            "red": "25848def300f1b7c9769b4a28a66bc3212a1385a05053374afaec4052915ed5d",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_cable": {
+            "red": "d442f670faff97c38870c224259976a7b4bcdb1181e0477f14dc48c94593d8e7",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_constructor": {
+            "red": "d4a7a6cdf7e5d7bae351236d7cea0dc6b11f70e0d072de9e223d8719557065d9",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_controller": {
+            "red": "c1162429af8673d4a737ccd76e14cb38cb1d1633408a244d1bae4ce3a77acdb2",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_crafting_grid": {
+            "red": "8783b219ff11e4b6a08fc121940498c2e3e9db384c938040c571aa2110cb81e0",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_creative_controller": {
+            "red": "c1162429af8673d4a737ccd76e14cb38cb1d1633408a244d1bae4ce3a77acdb2",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_destructor": {
+            "red": "6f55c8dd1d8a07b8f134b5c0ed870a06f28554ecb34f2bdb985056829169e5e0",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_detector": {
+            "red": "5f8f05a142f93b2e19fee184d3b691b5ae16d9f4cfd7865659ae860219fd9c97",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_disk_interface": {
+            "red": "f316f5530bbbbf7e5296fcd7609cede2f2738cb88803ac11b9affb61d074c508",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_exporter": {
+            "red": "20591dfc57faf448818252a631795c4823c42225a093f94ce31814d75cf0a1eb",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_external_storage": {
+            "red": "719a760edccbbffad676f1d9a0cd9557527b98dbdfe555361f8d79411797fe19",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_grid": {
+            "red": "a08931673a0886917f2174fc87d9c9ba36cad1dfade15cfda72ebc3457fd643c",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_importer": {
+            "red": "e7437e5ee72e080e28b131a381c36370471f691e7779850401782fd91c060169",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_network_receiver": {
+            "red": "c277c2e70bcd0cfcba21a12bbf3062d885a4844e803d37759b7f222d938bfd88",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_network_transmitter": {
+            "red": "f01dbd7658269ef712c5cc9e9697a005d998f9063f60054c0726e8f9b411764d",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_pattern_grid": {
+            "red": "1090a6ab6ab937272723f387e87f728f28cea2d3cc3db5c6c1b9c0b40326216e",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_relay": {
+            "red": "09384c50232f1e9452e2f99ae5a2bc41e754221e5325693ccb3cf4e50d1b781f",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_security_manager": {
+            "red": "f2164eeef38e5c25a9466d971892f349344e2dd9979bb322ffc55c2da8f1c2cf",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "refinedstorage:item/{color}_wireless_transmitter": {
+            "red": "fb5525d84cc89f9e81640032586d2787252d4b1e5bb608cfbfb88e8e2fb2fa3a",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "supplementaries:item/awning_{color}": {
+            "red": "d201eb61dce0a590f4f6848ba53c2310f68a9b0bd946c745c24b52317eb0fd85",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "supplementaries:item/bunting_{color}": {
+            "red": "53f4b2a31894d59a718921a946e5a2f753421d05e01a2395b4d9c18f22ede860",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          },
+          "suppsquared:item/sack_{color}": {
+            "red": "a1637484a388c54b9ad6a46bbd339d9fabe69681ccce78fd1f4bf9aa867a8f64",
+            "variants": "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4"
+          }
+        },
+        "images": {
+          "09384c50232f1e9452e2f99ae5a2bc41e754221e5325693ccb3cf4e50d1b781f": [
+            672,
+            4,
+            0
+          ],
+          "0cc614eeb6853d80b1e8eefa5f24a142e4b1bbc33a11e61059d39f897b32ac8b": [
+            672,
+            75,
+            0
+          ],
+          "1090a6ab6ab937272723f387e87f728f28cea2d3cc3db5c6c1b9c0b40326216e": [
+            672,
+            0,
+            0
+          ],
+          "1b88c998f3f35bb791a9b312fe287116099383d69ccdaea0d712ef8552468a9a": [
+            200,
+            0,
+            0
+          ],
+          "20591dfc57faf448818252a631795c4823c42225a093f94ce31814d75cf0a1eb": [
+            171,
+            0,
+            0
+          ],
+          "25848def300f1b7c9769b4a28a66bc3212a1385a05053374afaec4052915ed5d": [
+            672,
+            0,
+            0
+          ],
+          "53f4b2a31894d59a718921a946e5a2f753421d05e01a2395b4d9c18f22ede860": [
+            404,
+            0,
+            0
+          ],
+          "5f8f05a142f93b2e19fee184d3b691b5ae16d9f4cfd7865659ae860219fd9c97": [
+            350,
+            27,
+            0
+          ],
+          "6c72a6fd60e161b3a9243abcbc9e3b91c567fcb66b6bb9ec631312397953c539": [
+            672,
+            0,
+            0
+          ],
+          "6f55c8dd1d8a07b8f134b5c0ed870a06f28554ecb34f2bdb985056829169e5e0": [
+            228,
+            0,
+            0
+          ],
+          "719a760edccbbffad676f1d9a0cd9557527b98dbdfe555361f8d79411797fe19": [
+            193,
+            0,
+            0
+          ],
+          "7d9e008d3b3ce8eaf8cc565e7d94e72fac42c8f1b8961291db67e67280c5c3bf": [
+            444,
+            23,
+            0
+          ],
+          "866015097a7e1421bd786523ae27e5dbd690708408cb5ad59ad5caa4e63ca5a2": [
+            514,
+            61,
+            0
+          ],
+          "8783b219ff11e4b6a08fc121940498c2e3e9db384c938040c571aa2110cb81e0": [
+            672,
+            0,
+            0
+          ],
+          "8d2c43244cc49c76d43caf9e8a6da92ab0eda6e4491922bc270946ef081843f4": [
+            1024,
+            512,
+            512
+          ],
+          "a08931673a0886917f2174fc87d9c9ba36cad1dfade15cfda72ebc3457fd643c": [
+            672,
+            0,
+            0
+          ],
+          "a1637484a388c54b9ad6a46bbd339d9fabe69681ccce78fd1f4bf9aa867a8f64": [
+            416,
+            0,
+            0
+          ],
+          "c1162429af8673d4a737ccd76e14cb38cb1d1633408a244d1bae4ce3a77acdb2": [
+            672,
+            70,
+            0
+          ],
+          "c277c2e70bcd0cfcba21a12bbf3062d885a4844e803d37759b7f222d938bfd88": [
+            672,
+            4,
+            0
+          ],
+          "d1cefb5db45f4d641ddec7aaf625d77f503cdd838e886818e5fba766ebfa226f": [
+            434,
+            0,
+            0
+          ],
+          "d201eb61dce0a590f4f6848ba53c2310f68a9b0bd946c745c24b52317eb0fd85": [
+            255,
+            0,
+            0
+          ],
+          "d442f670faff97c38870c224259976a7b4bcdb1181e0477f14dc48c94593d8e7": [
+            85,
+            0,
+            0
+          ],
+          "d4a7a6cdf7e5d7bae351236d7cea0dc6b11f70e0d072de9e223d8719557065d9": [
+            228,
+            0,
+            0
+          ],
+          "e7437e5ee72e080e28b131a381c36370471f691e7779850401782fd91c060169": [
+            193,
+            0,
+            0
+          ],
+          "f01dbd7658269ef712c5cc9e9697a005d998f9063f60054c0726e8f9b411764d": [
+            672,
+            4,
+            0
+          ],
+          "f2164eeef38e5c25a9466d971892f349344e2dd9979bb322ffc55c2da8f1c2cf": [
+            672,
+            67,
+            0
+          ],
+          "f316f5530bbbbf7e5296fcd7609cede2f2738cb88803ac11b9affb61d074c508": [
+            672,
+            52,
+            0
+          ],
+          "fb5525d84cc89f9e81640032586d2787252d4b1e5bb608cfbfb88e8e2fb2fa3a": [
+            50,
+            0,
+            0
+          ],
+          "fc61e07ba5ae8a7b4f61d9a8e76130cb5bb71ec28b151edb5c5b2105306a14ba": [
+            609,
+            0,
+            0
+          ]
+        },
+        "variants": {
+          "checker": 464
+        }
+      },
+      "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+      "log_sha256": "70fa10463667e2743c038939992c374c49c064c7c44f98e706c80594e2194752",
+      "trial_sha256": "a50418ea7c065e788df3b85a4bed657bbcc36db34df17b816efa9aeee260691b",
+      "variants": {
+        "missing_particle": 496
+      },
+      "warnings_sampled": 496
+    }
+  },
+  "plan": {
+    "archives": 15,
+    "digest": "bb94991bd89485fbb8a0ef5fb71514ca4ff8d3d443a4e27c511d23fdb49b3dc0",
+    "discoveryMs": 1215,
+    "errors": [],
+    "order": [
+      "codecui",
+      "embedded-11a72caf0784531cd994",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-6ca55d34cf2b3ba5330a",
+      "flywheel",
+      "moonlight",
+      "ponder",
+      "create",
+      "layerport_menutest",
+      "refinedstorage",
+      "sablecompanion",
+      "supplementaries",
+      "suppsquared",
+      "dye_depot"
+    ],
+    "sha256": "7f661c991a1f606fed780b7e8c5b84a614163ea805e4ff1deb493ed098c1ea12",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，NeoForge 依赖按内嵌游戏库加载，保留清单中的 Mixin",
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "raw_status": "verified-menus",
+  "runtime": "layerport121",
+  "scope": "LayerPort alpha.6 装同一组 6 个原包，在主菜单资源重载后检查 31 组模型，分帧绘制 29 类物品的 16 个扩展色与红色对照。",
+  "source_trial_sha256": "a50418ea7c065e788df3b85a4bed657bbcc36db34df17b816efa9aeee260691b",
+  "status": "inspect",
+  "target": "1.21.1",
+  "verified": [
+    "net.minecraft.client.gui.screens.TitleScreen",
+    "com.simibubi.create.infrastructure.gui.CreateMainMenuScreen",
+    "net.createmod.catnip.config.ui.BaseConfigScreen"
+  ]
+}

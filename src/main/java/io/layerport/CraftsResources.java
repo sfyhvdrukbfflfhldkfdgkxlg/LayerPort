@@ -95,7 +95,10 @@ final class CraftsResources {
             JsonArray values=row.getAsJsonArray("values");
             for (int i=0;i<values.size();i++) {
                 JsonElement value=values.get(i);
-                if (value.isJsonPrimitive() && value.getAsString().startsWith("#forge:"))
+                if (parts[3].startsWith("items/") && value.isJsonPrimitive() &&
+                        "minecraft:grass".equals(value.getAsString()))
+                    values.set(i,new JsonPrimitive("minecraft:short_grass"));
+                else if (value.isJsonPrimitive() && value.getAsString().startsWith("#forge:"))
                     values.set(i,new JsonPrimitive(tag(value.getAsString())));
             }
             return;
@@ -114,7 +117,6 @@ final class CraftsResources {
             row.add("result",result);
         } else if (type.matches("minecraft:crafting_shape(d|less)|create:mechanical_crafting")) {
             output(row.getAsJsonObject("result"));
-            rename(row,"acceptMirrored","accept_mirrored");
         } else if (type.matches("create:(compacting|mixing|pressing|filling|crushing|item_application)")) {
             rename(row,"processingTime","processing_time");
             rename(row,"heatRequirement","heat_requirement");

@@ -260,9 +260,9 @@ final class NeoProfile {
                         Supplier.class,Consumer.class,boolean.class)
                 .invoke(null,host.options.dir,snapshot(host.game,"minecraft",components.get("resources")),
                         archives,entrypoints,register,setup,(Supplier<Path>)(() -> host.packs.clientDir),commands,host.game.client);
-        if (host.game.client) loader.passes.add(new SessionRecipeCodec());
-        loader.passes.add(transforms::apply);
-            if (requiresPistonOperations) loader.passes.add(new PistonRules());
+            if (host.game.client) loader.passes.add(new SessionRecipeCodec());
+            loader.passes.add(transforms::apply);
+            if (requiresPistonOperations) PistonRules.install(loader,modules);
             if (modules.stream().anyMatch(m -> m.templates)) AnchorRules.install(loader);
             loader.transformGame = true;
             if (host.game.client) {

@@ -138,6 +138,28 @@ def packets(s,version,boot):
     if boot and data!=json.loads((s.path/"recipe-packet-0.json").read_bytes()):
         raise AssertionError("Recipe packet changed on reload")
     print("Packet round trip",data["bytes"],len(data["recipes"]),flush=True)
+    if (s.path/"mods/create_power_loader-2.0.3-mc1.20.1.jar").is_file():
+        dest=s.path/f"power-packet-{boot}.json"
+        (s.path/"power-packet.json").rename(dest)
+        data=json.loads(dest.read_bytes())
+        validate_power_packet(data)
+        power_source(s.path)
+        marker=f"LP_POWER_PACKET {data['bytes']} {len(data['recipes'])}"
+        if sum(marker in line for line in s.lines)!=1:
+            raise AssertionError("Missing or duplicate Power Loader packet result")
+        if boot and data!=json.loads((s.path/"power-packet-0.json").read_bytes()):
+            raise AssertionError("Power recipes, tabs or capture changed on restart")
+    if (s.path/"mods/createaddition-1.20.1-1.3.3.jar").is_file():
+        dest=s.path/f"electrical-packet-{boot}.json"
+        (s.path/"electrical-packet.json").rename(dest)
+        data=json.loads(dest.read_bytes())
+        validate_electrical(data,any((s.path/"mods").glob("cc-tweaked-*.jar")))
+        electrical_source(s.path,data)
+        marker=f"LP_ELECTRICAL_PACKET {data['bytes']} {len(data['recipes'])}"
+        if not any(marker in line for line in s.lines):
+            raise AssertionError("Missing electrical packet result")
+        if boot and data!=json.loads((s.path/"electrical-packet-0.json").read_bytes()):
+            raise AssertionError("Electrical recipes changed on restart")
     if any((s.path/"mods").glob("createendertransmission-2.1.1-1.20.1*.jar")):
         if not any("LP_TRANSMITTER_PACKET " in line for line in s.lines):
             raise AssertionError("Missing transmitter packet result")
@@ -146,9 +168,137 @@ def packets(s,version,boot):
         validate_transmitter(json.loads(dest.read_bytes()),boot)
 
 
+def power_source(path):
+    import zipfile
+    jar=path/"mods/create_power_loader-2.0.3-mc1.20.1.jar"
+    with zipfile.ZipFile(jar) as source:
+        base="data/create_power_loader/"
+        tag=json.loads(source.read(base+"tags/entity_types/chunk_loader_capturable.json"))
+        if tag!={"values":["minecraft:ghast"]}:
+            raise AssertionError(tag)
+        for material in ("andesite","brass"):
+            brass=material=="brass"
+            name=f"empty_{material}_chunk_loader"
+            data=json.loads(source.read(base+"recipes/crafting/"+name+".json"))
+            key={"G":{"tag":"forge:glass"},"R":{"item":"minecraft:respawn_anchor"},
+                 "C":{"item":f"create:{material}_casing"},"S":{"item":"create:shaft"}}
+            expected={"key":key,"result":{"item":"create_power_loader:"+name}}
+            if brass:
+                key["P"]={"item":"create:precision_mechanism"}
+                expected.update(type="create:mechanical_crafting",acceptMirrored=False,
+                                pattern=["GGGGG","G   G","G R G","CPPPC","CCSCC"])
+            else:
+                expected.update(type="minecraft:crafting_shaped",pattern=["GGG","GRG","CSC"])
+            if data!=expected:
+                raise AssertionError(data)
+    return server.sha(jar)
+
+
+def validate_power_packet(data):
+    prefix="create_power_loader:"
+    expected={"tabs":{},"recipes":{},"bytes":data["bytes"]}
+    if type(data["bytes"]) is not int or data["bytes"]<=0:
+        raise AssertionError("No Power recipe bytes")
+    for material in ("andesite","brass"):
+        brass=material=="brass"
+        path=material+"_chunk_loader"
+        name="empty_"+path
+        for item in (name,path):
+            expected["tabs"][item]={"main":1,"search":1}
+        recipe=dict(id=prefix+"crafting/"+name,product=prefix+name,count=1,
+                    shape="5x5" if brass else "3x3",filled=20 if brass else 9)
+        if brass:
+            recipe["mirrored"]=False
+        expected["recipes"][material]=recipe
+        expected[material]=dict(hand="OFF_HAND" if brass else "MAIN_HAND",cow="PASS",ghast="FAIL",
+                                removed=True,empty_left=int(brass),reward=1,held=prefix+(name if brass else path))
+    if json.dumps(data,sort_keys=True)!=json.dumps(expected,sort_keys=True):
+        raise AssertionError(("Incorrect tabs, captures or recipe",data))
+
+
 def validate_transmitter(data,boot):
     expect={key+"_transmitter":"5x5 valid-and-invalid" for key in ("item","fluid","energy")}
     if not boot:
         expect["chunk_loader"]="3x3 valid-and-invalid"
     if data["bytes"]<=0 or data["chunk_loader"]!=(not boot) or data["recipes"]!=expect or data["tab_checks"]!=8:
         raise AssertionError("Wrong transmitted recipes "+str(data))
+
+def validate_electrical(data,computer=False):
+    import crafts
+    recipes=data["recipes"]
+    visible=data["visible"]
+    # The two pinned pack variants differ only by the optional digital adapter.
+    expected=set("""alternator barbed_wire bioethanol_bucket biomass biomass_pellet biomass_pellet_block
+        brass_rod capacitor chocolate_cake connector copper_rod copper_spool copper_wire creative_energy
+        diamond_grit diamond_grit_sandpaper electric_motor electrum_amulet electrum_block electrum_ingot
+        electrum_nugget electrum_rod electrum_sheet electrum_spool electrum_wire festive_spool gold_rod
+        gold_spool gold_wire honey_cake iron_rod iron_wire large_connector modular_accumulator
+        portable_energy_interface redstone_relay rolling_mill seed_oil_bucket small_light_connector spool
+        straw tesla_coil zinc_sheet""".split())
+    if computer:
+        expected.add("digital_adapter")
+    if visible!=sorted(expected):
+        raise AssertionError(visible)
+    if len(visible)!=43+int(computer) or data["bytes"]<=0:
+        raise AssertionError("Incomplete tab or empty packet")
+    import collections
+    if collections.Counter(k.split("/")[0] for k in recipes)!={"rolling":10,"charging":22,"liquid_burning":3}:
+        raise AssertionError("Unexpected active recipe set")
+    channel=recipes["charging/channeling"]
+    if (channel["input"]!=["minecraft:book"] or channel["result"]!={"item":"minecraft:enchanted_book","count":1,
+            "components":{"minecraft:stored_enchantments":{"levels":{"minecraft:channeling":1}}}} or
+            channel["energy"]!=10000000 or channel["maxChargeRate"]!=1000):
+        raise AssertionError(channel)
+    for key,row in recipes.items():
+        if (row["layerport_recipe_id"]!="createaddition:"+key or
+                row["type"]!="createaddition:"+key.split("/")[0]):
+            raise AssertionError(row)
+    for raw,product,n in crafts.ROLL:
+        found=[row for key,row in recipes.items() if key.startswith("rolling/") and row["input"]==[raw]]
+        if len(found)!=1 or found[0]["result"]!={"item":"createaddition:"+product,"count":n}:
+            raise AssertionError((raw,found))
+    for prefix,oxidation in (("","exposed_"),("exposed_","weathered_"),("weathered_","oxidized_")):
+        for form in ("copper","cut_copper","cut_copper_slab","cut_copper_stairs",
+                     "copper_shingles","copper_shingle_slab","copper_shingle_stairs"):
+            namespace="create:" if "shingle" in form else "minecraft:"
+            suffix="_block" if not prefix and form in ("copper","cut_copper") else ""
+            copper=recipes.get("charging/"+prefix+form+suffix)
+            output="copper_block" if not prefix and form=="copper" else prefix+form
+            if (not copper or copper["input"]!=[namespace+oxidation+form] or
+                    copper["result"]!={"item":namespace+output,"count":1} or
+                    copper["energy"]!=4000 or copper["maxChargeRate"]!=200):
+                raise AssertionError((prefix,form,copper))
+    for key,tag,ticks,superheat in (("lava","minecraft:lava",20000,False),("biofuel","c:biofuel",24000,True),
+                                   ("plantoil","c:plantoil",4800,False)):
+        fuel=recipes["liquid_burning/"+key]
+        if fuel["input"]!={"fluidTag":tag,"amount":1000} or fuel["burnTime"]!=ticks or fuel["superheated"] is not superheat:
+            raise AssertionError(fuel)
+
+
+def electrical_source(path,data):
+    # Compare every enabled row against the original jar. Conditional mod
+    # integrations need not be enabled in these two pack variants.
+    import zipfile
+    with zipfile.ZipFile(path/"mods/createaddition-1.20.1-1.3.3.jar") as archive:
+        for key,row in data["recipes"].items():
+            legacy=json.loads(archive.read("data/createaddition/recipes/"+key+".json"))
+            if row["type"]!=legacy["type"]:
+                raise AssertionError((key,legacy,row))
+            if key.startswith("liquid_burning/"):
+                tag=legacy["input"]["fluidTag"].replace("forge:","c:",1)
+                if (row["input"]!={"fluidTag":tag,"amount":legacy["input"]["amount"]} or
+                        row["burnTime"]!=legacy["burnTime"] or row["superheated"]!=legacy.get("superheated",False)):
+                    raise AssertionError((key,legacy,row))
+                continue
+            source=legacy["input"]
+            if "item" in source and row["input"]!=[source["item"]]:
+                raise AssertionError((key,legacy,row))
+            result=legacy["result"]
+            expected={"item":result["item"],"count":result.get("count",1)}
+            if "nbt" in result:
+                levels={r["id"]:r["lvl"] for r in result["nbt"]["StoredEnchantments"]}
+                expected["components"]={"minecraft:stored_enchantments":{"levels":levels}}
+            if row["result"]!=expected:
+                raise AssertionError((key,expected,row))
+            if key.startswith("charging/") and any(row[k]!=legacy[k] for k in ("energy","maxChargeRate")):
+                raise AssertionError((key,legacy,row))

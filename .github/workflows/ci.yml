@@ -25,8 +25,11 @@ jobs:
       - run: python -m compileall -q tests
       - run: python tests/matrix.py list
       - run: python tests/evidence.py
+      - run: python tests/machine_checks.py
       - run: python tests/receipt.py
       - run: python tests/expedition_receipt.py
+      - run: python tests/receipt_checks.py
+      - run: python tests/chunk_checks.py
       - run: python tests/dashboard.py --check
       - run: python tests/perfreport.py --check
       - name: Check repeatable build

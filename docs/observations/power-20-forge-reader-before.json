@@ -1,0 +1,73 @@
+{
+  "id": "power-20-forge-reader-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "mc1.20.1-6.0.8",
+      "key": "create",
+      "name": "create-1.20.1-6.0.8.jar",
+      "project": "Create",
+      "release": "8amzvn9x",
+      "role": "original",
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "2.0.3-mc1.20.1",
+      "key": "power20",
+      "name": "create_power_loader-2.0.3-mc1.20.1.jar",
+      "project": "Create: Power Loader",
+      "release": "gQuz8jcV",
+      "role": "original",
+      "sha256": "749b9cf51715f3db110f026db3fb2d004a4dc6b5301691ae53b8196a5dff6766"
+    }
+  ],
+  "java": 17,
+  "java_release": "17.0.21.1",
+  "limitations": "初版测试器误用 1.21.1 的 ModForced 外层键，未正确读取 ForgeForced。",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 344,
+      "markers": {
+        "LP_PERSISTED": 1,
+        "LP_TICKET_SETUP_LOADED": 1
+      },
+      "sha256": "744996d18932a1be15dfc7eb31c131170ef4e088b39d4fce5d0cd4d5499e96c4",
+      "shutdown": true,
+      "startup": [],
+      "test_reports": {},
+      "ticket_totals": [],
+      "warning_samples": [
+        "[17:47:47] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file <local-path> is not correct. Correcting",
+        "[17:47:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:47:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file",
+        "[17:47:49] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file <local-path> is missing mods.toml file"
+      ],
+      "warnings": 219
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "probe": "power_loader.probe",
+  "reason": "('andesite', {'manual': [[0, 0], [40, -32]], 'entries': []}, {'manual': [[0, 0], [40, -32]], 'entries': [[40, -32, [[646, 172, -508]]]]})",
+  "runs": [],
+  "runtime": "forge",
+  "scope": "原生 Forge 读取安山加载器的区块票。",
+  "source_trial_sha256": "a8b4be81c8c5294744130b9f5d0e988c5ec6482500aef0133500b96bfe55f3a8",
+  "status": "failed",
+  "target": "1.20.1"
+}

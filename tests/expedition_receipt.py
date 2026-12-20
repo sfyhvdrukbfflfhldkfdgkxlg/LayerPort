@@ -47,9 +47,8 @@ def manifest(root):
     return {"files":len(listing),"manifest_sha256":hashlib.sha256(raw).hexdigest()}
 
 
-def verify_installers(folder,data):
+def verify_installers(folder,data,*,setup="Expedition-26.1.2-Setup",pack=PACK):
     """Bind downloaded artifacts to the measured binaries, loader and original mods without running them."""
-    setup="Expedition-26.1.2-Setup"
     jar=folder/(setup+".jar")
     require(sha(jar)==data["jar_sha256"] and sha(folder/(setup+".exe"))==data["exe_sha256"],
             "Installer file differs from the measured release")
@@ -70,7 +69,7 @@ def verify_installers(folder,data):
             "Bad catalog counts")
     require(by_name[manifest["loader"]]["sha"]==loader,"Client loader differs")
     cases=read(ROOT/"tests/cases.json")
-    for name,prefix in ((PACK,"server/mods/"),(PACK+"-client",".minecraft/versions/"+instance["id"]+"/mods/")):
+    for name,prefix in ((pack,"server/mods/"),(pack+"-client",".minecraft/versions/"+instance["id"]+"/mods/")):
         expected={prefix+evidence.LOCK[key]["filename"]:evidence.LOCK[key]["sha256"] for key in cases[name]["mods"]}
         actual={f["path"]:f["sha"] for f in rows if f["path"].startswith(prefix)}
         require(actual==expected,"Installer mod filenames or hashes differ from "+name)
@@ -80,7 +79,11 @@ def verify_installers(folder,data):
 def verify(data):
     meta=data["instance"]
     cases=read(ROOT/"tests/cases.json")
-    version=(ROOT/"VERSION").read_text(encoding="ascii").strip()
+    # This receipt verifies the published alpha.5 binaries even on later
+    # development branches. The packaging gate separately checks the current build.
+    version="0.1.0-alpha.5"
+    require(meta["loader_sha256"]=="e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
+            "Wrong Expedition alpha.5 loader")
     require(meta["target"]=="26.1.2" and meta["pack"]==PACK and meta["id"]=="26.1.2-LayerPort-"+version,
             "Wrong Expedition profile")
     require(data["files"]>4752 and data["bytes"]>1_000_000_000 and data["source"] in ("offline","download"),

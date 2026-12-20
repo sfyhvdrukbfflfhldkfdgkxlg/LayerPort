@@ -1,0 +1,120 @@
+{
+  "id": "connected-20-at-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge",
+        "neoforge"
+      ],
+      "catalog_version": "1.2.4-mc1.20.1",
+      "detected_id": "create_connected",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.2.4-mc1.20.1",
+      "key": "connected20",
+      "name": "create_connected-1.2.4-mc1.20.1-all.jar",
+      "project": "Create: Connected",
+      "release": "WVKJEmNH",
+      "role": "original",
+      "sha256": "f7819e5e2e2e8f2c11284b4fadfaa10f9c05e637f056a8a60e21e9e50661de73"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "访问规则无法解析 ButtonBlock 的 arrowsCanPress。还存在资源、依赖和接口差异，未进入游戏。",
+  "loader_sha256": "db101aa4fe943e9c6b5effc1d75ccb08476af120317bc8c04c048ab6d28f9b9c",
+  "logs": {
+    "boot-0.log": {
+      "diagnostics": [
+        "java.lang.IllegalArgumentException: AT 规则未匹配 create_connected/META-INF/accesstransformer.cfg:4 net/minecraft/world/level/block/ButtonBlock.arrowsCanPress",
+        "java.io.IOException: create_connected-1.2.4-mc1.20.1-all.jar!data/create_connected/neruina/auto_report.json 未适配的文件 data/create_connected/neruina/auto_report.json",
+        "Caused by: java.io.IOException: 未适配的文件 data/create_connected/neruina/auto_report.json",
+        "[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>",
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "error_samples": [
+        "Exception in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>"
+      ],
+      "errors": 1,
+      "lines": 84,
+      "markers": {},
+      "sha256": "3d46248d01561bd69d4610867ed45112ed8c5e73de16218709798b3ce5544ac2",
+      "shutdown": false,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2306 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=7 active=7 scan=1167 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, flywheel, ponder, create]"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {},
+  "plan": {
+    "archives": 7,
+    "digest": "c42bbb3d85f721f0263b88849e62e1997665bebb24b8d4c5cf203c829d99ef31",
+    "discoveryMs": 1167,
+    "errors": [
+      "访问规则准备失败 java.lang.IllegalArgumentException: AT 规则未匹配 create_connected/META-INF/accesstransformer.cfg:4 net/minecraft/world/level/block/ButtonBlock.arrowsCanPress",
+      "create_connected 资源转换 create_connected-1.2.4-mc1.20.1-all.jar 失败 java.io.IOException: create_connected-1.2.4-mc1.20.1-all.jar!data/create_connected/neruina/auto_report.json 未适配的文件 data/create_connected/neruina/auto_report.json",
+      "create_connected 缺成员 io/layerport/Registers$Key.getValue(Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/Object; ← com/hlysine/create_connected/compat/Mods.getItem",
+      "create_connected 缺成员 io/layerport/Registers$Key.getValue(Lnet/minecraft/resources/ResourceLocation;)Ljava/lang/Object; ← com/hlysine/create_connected/registries/CCBlocks.lambda$static$73",
+      "create_connected 缺成员 io/layerport/Registers$Holder.getKey()Lnet/minecraft/resources/ResourceKey; ← com/hlysine/create_connected/registries/CCCreativeTabs.hideItems",
+      "create_connected 缺成员 io/layerport/Registers$Tab.getEntries()Lnet/minecraftforge/common/util/MutableHashedLinkedMap; ← com/hlysine/create_connected/registries/CCCreativeTabs.hideItems",
+      "create_connected 缺成员 io/layerport/Registers$Holder.getKey()Lnet/minecraft/resources/ResourceKey; ← com/hlysine/create_connected/registries/CCCreativeTabs.lambda$static$1",
+      "create_connected 缺成员 io/layerport/Registers$Registration.register(Lnet/minecraft/resources/ResourceKey;Ljava/util/function/Consumer;)V ← com/hlysine/create_connected/registries/CCSoundEvents.register",
+      "create_connected 缺成员 io/layerport/Registers.SOUND_EVENTS:Lio/layerport/Registers$Key; ← com/hlysine/create_connected/registries/CCSoundEvents$CustomSoundEntry.prepare",
+      "create_connected 缺成员 io/layerport/Registers$Holder.create(Lnet/minecraft/resources/ResourceLocation;Lio/layerport/Registers$Key;)Lio/layerport/Registers$Holder; ← com/hlysine/create_connected/registries/CCSoundEvents$CustomSoundEntry.prepare",
+      "create_connected 缺成员 io/layerport/Registers.SOUND_EVENTS:Lio/layerport/Registers$Key; ← com/hlysine/create_connected/registries/CCSoundEvents$WrappedSoundEntry.prepare",
+      "create_connected 缺成员 io/layerport/Registers$Holder.create(Lnet/minecraft/resources/ResourceLocation;Lio/layerport/Registers$Key;)Lio/layerport/Registers$Holder; ← com/hlysine/create_connected/registries/CCSoundEvents$WrappedSoundEntry.prepare"
+    ],
+    "order": [
+      "create_connected",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-d13c480d4e84128e76e8",
+      "flywheel",
+      "mixinextras",
+      "ponder",
+      "create"
+    ],
+    "sha256": "414a52859c8a374bce0199521066b77182f1013d4df5099d652bd3490c2f45dc",
+    "side": "server",
+    "status": "blocked"
+  },
+  "probe": "connected.probe",
+  "reason": "boot-0: unexpected exit before Done \\([^)]*\\)!|Done \\[[^]]*\\]! | [LayerPort]   ! 访问规则准备失败 java.lang.IllegalArgumentException: AT 规则未匹配 create_connected/META-INF/accesstransformer.cfg:4 net/minecraft/world/level/block/ButtonBlock.arrowsCanPress\n[LayerPort] FAILED java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\nException in thread \"main\" java.lang.IllegalStateException: 加载已阻止，详见 <local-path>\n",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "在 1.21.1 尝试直接加载 Forge 1.20.1 版 Create: Connected。",
+  "source_trial_sha256": "7e575859ff59a10f0a097e6bb6a45f15253c1689daf4b8daa9e30f884450c66f",
+  "status": "failed",
+  "target": "1.21.1"
+}

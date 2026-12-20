@@ -1,0 +1,261 @@
+{
+  "id": "electrical-20-upgrade",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "limitations": "Create 6.0.10 / Java 21，独立测试存档。未验证旧世界迁移、远程登录或全部附属功能。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 528,
+      "markers": {
+        "LP_ELECTRICAL_CRAFTED": 1,
+        "LP_ELECTRICAL_LOADED": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "6c9ece1d68533814054326bf3ab60695e62d4b6f92741ab8bc545c4fb33c124b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1676 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1383 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1383 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 12192 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 56489 ms, inspected=6478 modified=509 transform=1828.57 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:45:18] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:45:18] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:45:18] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 519,
+      "markers": {
+        "LP_ELECTRICAL_CRAFTED": 1,
+        "LP_ELECTRICAL_LOADED": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "d8e7906dda0d120dad7b6a0da47cd464615ff945df0d93c61af1e5352d480aa4",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2337 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1089 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1089 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 14321 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 53670 ms, inspected=6473 modified=510 transform=2275.58 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:46:17] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:46:18] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:46:18] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "electrical-0": {
+      "after": 1,
+      "before": 0,
+      "disk": {
+        "chests": {
+          "createaddition:alternator": 1,
+          "createaddition:electric_motor": 1,
+          "createaddition:tesla_coil": 1
+        },
+        "region": "4d4bd03f14080d237a946ced421dcc274021980b98eb8daf71d51a615345f6d4"
+      },
+      "loaded": {
+        "alternator": [
+          "create:andesite_alloy",
+          "create:iron_sheet",
+          "createaddition:copper_spool",
+          "create:iron_sheet",
+          "create:iron_sheet",
+          "createaddition:copper_spool",
+          "createaddition:iron_rod",
+          "createaddition:copper_spool",
+          "create:iron_sheet",
+          "create:iron_sheet",
+          "createaddition:capacitor",
+          "create:iron_sheet"
+        ],
+        "electric_motor": [
+          "create:andesite_alloy",
+          "create:brass_sheet",
+          "createaddition:copper_spool",
+          "create:brass_sheet",
+          "create:brass_sheet",
+          "createaddition:copper_spool",
+          "createaddition:iron_rod",
+          "createaddition:copper_spool",
+          "create:brass_sheet",
+          "create:brass_sheet",
+          "createaddition:capacitor",
+          "create:brass_sheet"
+        ],
+        "tesla_coil": [
+          "createaddition:copper_spool",
+          "createaddition:copper_spool",
+          "createaddition:copper_spool",
+          "create:andesite_alloy",
+          "createaddition:capacitor",
+          "create:brass_casing",
+          "createaddition:capacitor",
+          "create:brass_sheet",
+          "create:electron_tube",
+          "create:brass_sheet"
+        ]
+      },
+      "original": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db",
+      "rpm": -128
+    },
+    "electrical-1": {
+      "after": 2,
+      "before": 1,
+      "disk": {
+        "chests": {
+          "createaddition:alternator": 2,
+          "createaddition:electric_motor": 2,
+          "createaddition:tesla_coil": 2
+        },
+        "region": "db705a6403832f043b617a67ad31111e7b409c101a803b056cbdf8336ef42073"
+      },
+      "loaded": {
+        "alternator": [
+          "create:andesite_alloy",
+          "create:iron_sheet",
+          "createaddition:copper_spool",
+          "create:iron_sheet",
+          "create:iron_sheet",
+          "createaddition:copper_spool",
+          "createaddition:iron_rod",
+          "createaddition:copper_spool",
+          "create:iron_sheet",
+          "create:iron_sheet",
+          "createaddition:capacitor",
+          "create:iron_sheet"
+        ],
+        "electric_motor": [
+          "create:andesite_alloy",
+          "create:brass_sheet",
+          "createaddition:copper_spool",
+          "create:brass_sheet",
+          "create:brass_sheet",
+          "createaddition:copper_spool",
+          "createaddition:iron_rod",
+          "createaddition:copper_spool",
+          "create:brass_sheet",
+          "create:brass_sheet",
+          "createaddition:capacitor",
+          "create:brass_sheet"
+        ],
+        "tesla_coil": [
+          "createaddition:copper_spool",
+          "createaddition:copper_spool",
+          "createaddition:copper_spool",
+          "create:andesite_alloy",
+          "createaddition:capacitor",
+          "create:brass_casing",
+          "createaddition:capacitor",
+          "create:brass_sheet",
+          "create:electron_tube",
+          "create:brass_sheet"
+        ]
+      },
+      "original": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db",
+      "rpm": -128
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "d87aded2a6230010a20666e3efda2b3a12b898400af3fb70c0682201655c07e8",
+    "discoveryMs": 1089,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "2321aa8a91ffce245f1bc9573938db9dfdf383f153865ceec16680cbbdf2f5bc",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "electrical.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "8d2ea36cc9232cd6e63c2370395477392811155e958616c05be4fcc1b1926640",
+      "ready_s": 45.437,
+      "total_s": 57.297
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "e706e1073692b885e82729aa051d50383058ede6302570c5375b006b53fd2b14",
+      "ready_s": 40.796,
+      "total_s": 54.421
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "三个留空的机械合成阵列。转动后等待红石脉冲，重启前后各合成一台发电机、电动机和特斯拉线圈。",
+  "source_trial_sha256": "e98e1d780168748cde31ae5d85b77d42bef2de6e23034fa96f8c246d548bbaba",
+  "status": "passed",
+  "target": "1.21.1"
+}

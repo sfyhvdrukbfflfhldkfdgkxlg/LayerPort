@@ -135,10 +135,11 @@ final class GameLoader extends URLClassLoader {
                 for (Pass pass : passes) {
                     try {
                         bytes = Objects.requireNonNull(pass.apply(name, bytes), "Null transform " + name);
-                    } catch (Exception ex) {
+                    } catch (Exception | org.spongepowered.asm.mixin.throwables.MixinError | LinkageError ex) {
                         // Late class loads may happen inside a command. The game
                         // reports only a generic command failure to the console.
                         Main.log("FAILED transform %s in %s: %s",name,pass.getClass().getName(),ex);
+                        if (ex.getCause()!=null) Main.log("Transform cause: %s",ex.getCause());
                         throw ex;
                     }
                 }

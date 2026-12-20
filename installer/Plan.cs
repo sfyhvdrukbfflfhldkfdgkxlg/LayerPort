@@ -33,8 +33,8 @@ namespace Gearwork {
         public string clientJar { get; set; }
         internal bool Expedition { get {return pack.StartsWith("expedition-",StringComparison.Ordinal);} }
         internal string Game { get {return id.Split('-')[0];} }
-        internal string Folder { get {return Expedition?"Expedition-"+Game:"Gearwork33";} }
-        internal string Title { get {return Expedition?"八代远行":"八代工坊";} }
+        internal string Folder { get {return Expedition?"Expedition-"+Game:"Gearwork"+client;} }
+        internal string Title { get {return Expedition?"八代远行":"八代工坊 "+client;} }
         public int client { get; set; }
         public int server { get; set; }
         public Entry[] files { get; set; }

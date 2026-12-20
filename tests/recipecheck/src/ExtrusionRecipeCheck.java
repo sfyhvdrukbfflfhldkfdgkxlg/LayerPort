@@ -86,6 +86,8 @@ public final class ExtrusionRecipeCheck {
             net.minecraft.world.item.CreativeModeTabs.tryRebuildTabContents(world.enabledFeatures(),true,world.registryAccess());
             if (System.getProperty("layerport.testTransmitterRecipes")!=null)
                 TransmitterRecipes.run(world,Boolean.getBoolean("layerport.testTransmitterRecipes"));
+            if (Boolean.getBoolean("layerport.testPowerRecipes")) PowerRecipes.run(world);
+            if (Boolean.getBoolean("layerport.testElectricalRecipes")) ElectricalRecipes.run(world);
             var tab=BuiltInRegistries.CREATIVE_MODE_TAB.getOptional(ResourceLocation.parse(MOD+":main")).orElseThrow();
             var search=net.minecraft.world.item.CreativeModeTabs.searchTab();
             var machine=item(ID).getItem();

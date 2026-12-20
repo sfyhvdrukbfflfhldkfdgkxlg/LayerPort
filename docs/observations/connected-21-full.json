@@ -1,0 +1,500 @@
+{
+  "id": "connected-21-full",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.3.4-mc1.21.1",
+      "detected_id": "create_connected",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,1.22)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.3.4-mc1.21.1",
+      "key": "connected",
+      "name": "create_connected-1.3.4-mc1.21.1.jar",
+      "project": "Create: Connected",
+      "release": "nu0SRAzo",
+      "role": "original",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "2.1.3",
+      "detected_id": "dye_depot",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1,)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "2.1.3",
+      "key": "dye21",
+      "name": "dye-depot-1.21.1-neoforge-2.1.3.jar",
+      "project": "Dye Depot",
+      "release": "CLaWmYU6",
+      "role": "original",
+      "sha256": "77825c5e8f9fe4d23fa9b63076c8fe8f259be19f9b01d2b6344371a2f7b09377"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-3.9.6",
+      "detected_id": "moonlight",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-3.9.6",
+      "key": "moon21",
+      "name": "moonlight-1.21.1-3.9.6-neoforge.jar",
+      "project": "Moonlight Lib",
+      "release": "RPo9xKin",
+      "role": "original",
+      "sha256": "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21.1-4.1.8",
+      "detected_id": "supplementaries",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "1.21.1",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21.1-4.1.8",
+      "key": "supp21",
+      "name": "supplementaries-1.21.1-4.1.8-neoforge.jar",
+      "project": "Supplementaries",
+      "release": "MpRgZvM7",
+      "role": "original",
+      "sha256": "ba067ea6bf840b7fe8cf5d5c0085cc771046efa1e1c34023857f6a984ce15451"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.21-1.2.18",
+      "detected_id": "suppsquared",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.21-1.2.18",
+      "key": "suppsquared21",
+      "name": "suppsquared-neoforge-1.21-1.2.18.jar",
+      "project": "Supplementaries Squared",
+      "release": "1uYFhgHN",
+      "role": "original",
+      "sha256": "df0757828d562557e69bf00cdd43532193e292069303b8c1f47216d759c31e0c"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "限定已锁定的六包组合。仍有可选模组 Mixin 目标缺失警告，未测试全部配方和客户端。",
+  "loader_sha256": "0d38f3c60cde24f67b763b21b0b4e22a65685bce97f380dc51c3b8b0184bf708",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 785,
+      "markers": {
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_IDLE_7": 1,
+        "LP_CONNECTED_IDLE_8": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_DYE_BLOCK_0": 1,
+        "LP_DYE_BLOCK_1": 1,
+        "LP_DYE_BLOCK_10": 1,
+        "LP_DYE_BLOCK_11": 1,
+        "LP_DYE_BLOCK_12": 1,
+        "LP_DYE_BLOCK_13": 1,
+        "LP_DYE_BLOCK_14": 1,
+        "LP_DYE_BLOCK_15": 1,
+        "LP_DYE_BLOCK_2": 1,
+        "LP_DYE_BLOCK_3": 1,
+        "LP_DYE_BLOCK_4": 1,
+        "LP_DYE_BLOCK_5": 1,
+        "LP_DYE_BLOCK_6": 1,
+        "LP_DYE_BLOCK_7": 1,
+        "LP_DYE_BLOCK_8": 1,
+        "LP_DYE_BLOCK_9": 1,
+        "LP_DYE_MINED_0": 1,
+        "LP_DYE_MINED_1": 1,
+        "LP_DYE_MINED_10": 1,
+        "LP_DYE_MINED_11": 1,
+        "LP_DYE_MINED_12": 1,
+        "LP_DYE_MINED_13": 1,
+        "LP_DYE_MINED_14": 1,
+        "LP_DYE_MINED_15": 1,
+        "LP_DYE_MINED_2": 1,
+        "LP_DYE_MINED_3": 1,
+        "LP_DYE_MINED_4": 1,
+        "LP_DYE_MINED_5": 1,
+        "LP_DYE_MINED_6": 1,
+        "LP_DYE_MINED_7": 1,
+        "LP_DYE_MINED_8": 1,
+        "LP_DYE_MINED_9": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "8ad20132b4100950a05dc60d00dcfe561f2c3309796a91e1c02f08d61f16193a",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1902 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=15 active=13 scan=1497 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, codecui, create_connected, flywheel, moonlight, ponder, create, sablecompanion, supplementaries, suppsquared, dye_depot]",
+        "[LayerPort] linked 1.21.1/server archives=15 active=13 scan=1497 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 11704 ms",
+        "[LayerPort] mixin audit applications=216 unvisited=0",
+        "[LayerPort] exit after 94863 ms, inspected=7887 modified=652 transform=4767.19 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:41:31] [mixin/WARN] Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:41:31] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:41:31] [mixin/WARN] Catching java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "[17:41:31] [mixin/WARN] Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock)"
+      ],
+      "warnings": 76
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 746,
+      "markers": {
+        "LP_CONNECTED_BATTERY_RELOAD": 1,
+        "LP_CONNECTED_CLEAN": 1,
+        "LP_CONNECTED_PRESSED_7": 1,
+        "LP_CONNECTED_PRESSED_8": 1,
+        "LP_DYE_BLOCK_0": 1,
+        "LP_DYE_BLOCK_1": 1,
+        "LP_DYE_BLOCK_10": 1,
+        "LP_DYE_BLOCK_11": 1,
+        "LP_DYE_BLOCK_12": 1,
+        "LP_DYE_BLOCK_13": 1,
+        "LP_DYE_BLOCK_14": 1,
+        "LP_DYE_BLOCK_15": 1,
+        "LP_DYE_BLOCK_2": 1,
+        "LP_DYE_BLOCK_3": 1,
+        "LP_DYE_BLOCK_4": 1,
+        "LP_DYE_BLOCK_5": 1,
+        "LP_DYE_BLOCK_6": 1,
+        "LP_DYE_BLOCK_7": 1,
+        "LP_DYE_BLOCK_8": 1,
+        "LP_DYE_BLOCK_9": 1,
+        "LP_DYE_MINED_0": 1,
+        "LP_DYE_MINED_1": 1,
+        "LP_DYE_MINED_10": 1,
+        "LP_DYE_MINED_11": 1,
+        "LP_DYE_MINED_12": 1,
+        "LP_DYE_MINED_13": 1,
+        "LP_DYE_MINED_14": 1,
+        "LP_DYE_MINED_15": 1,
+        "LP_DYE_MINED_2": 1,
+        "LP_DYE_MINED_3": 1,
+        "LP_DYE_MINED_4": 1,
+        "LP_DYE_MINED_5": 1,
+        "LP_DYE_MINED_6": 1,
+        "LP_DYE_MINED_7": 1,
+        "LP_DYE_MINED_8": 1,
+        "LP_DYE_MINED_9": 1,
+        "LP_DYE_RELOADED_0": 1,
+        "LP_DYE_RELOADED_1": 1,
+        "LP_DYE_RELOADED_10": 1,
+        "LP_DYE_RELOADED_11": 1,
+        "LP_DYE_RELOADED_12": 1,
+        "LP_DYE_RELOADED_13": 1,
+        "LP_DYE_RELOADED_14": 1,
+        "LP_DYE_RELOADED_15": 1,
+        "LP_DYE_RELOADED_2": 1,
+        "LP_DYE_RELOADED_3": 1,
+        "LP_DYE_RELOADED_4": 1,
+        "LP_DYE_RELOADED_5": 1,
+        "LP_DYE_RELOADED_6": 1,
+        "LP_DYE_RELOADED_7": 1,
+        "LP_DYE_RELOADED_8": 1,
+        "LP_DYE_RELOADED_9": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "d2dd66c2a9f81f885a07f0b4bffc0fcb2f8c247d5b1c93372d00847602a38a0b",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 5313 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=15 active=13 scan=5288 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, codecui, create_connected, flywheel, moonlight, ponder, create, sablecompanion, supplementaries, suppsquared, dye_depot]",
+        "[LayerPort] linked 1.21.1/server archives=15 active=13 scan=5288 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 42224 ms",
+        "[LayerPort] mixin audit applications=215 unvisited=0",
+        "[LayerPort] exit after 75660 ms, inspected=7840 modified=652 transform=3894.24 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:43:38] [mixin/WARN] Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:43:38] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:43:38] [mixin/WARN] Catching java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock",
+        "[17:43:38] [mixin/WARN] Error loading class: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock (java.lang.ClassNotFoundException: com/copycatsplus/copycats/content/copycat/slab/CopycatSlabBlock)"
+      ],
+      "warnings": 76
+    }
+  },
+  "natural": false,
+  "observations": {
+    "connected-0": {
+      "battery": {
+        "first": 1318912.0,
+        "rpm": 0,
+        "stored": 3391488.0
+      },
+      "disk": {
+        "catalysts": {
+          "create_connected:dye_depot_amber_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_aqua_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_beige_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_coral_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_forest_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_ginger_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_indigo_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_maroon_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_mint_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_navy_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_olive_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_rose_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_slate_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_tan_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_teal_fan_dyeing_catalyst": 1,
+          "create_connected:dye_depot_verdant_fan_dyeing_catalyst": 1
+        },
+        "items": [
+          "create:iron_sheet",
+          "minecraft:iron_ingot"
+        ],
+        "region": "2bcef8d660917da95d4859a251cea0070c43bb1ef8a81f1ff228e8c4376d3f66",
+        "rotation": [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        "stored": 3391488.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ]
+      ]
+    },
+    "connected-1": {
+      "battery": {
+        "end": 3249664.0,
+        "rpm": -64.0,
+        "stored": 3391488.0
+      },
+      "disk": {
+        "catalysts": {
+          "create_connected:dye_depot_amber_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_aqua_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_beige_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_coral_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_forest_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_ginger_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_indigo_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_maroon_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_mint_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_navy_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_olive_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_rose_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_slate_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_tan_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_teal_fan_dyeing_catalyst": 2,
+          "create_connected:dye_depot_verdant_fan_dyeing_catalyst": 2
+        },
+        "items": [
+          "create:iron_sheet",
+          "create:iron_sheet"
+        ],
+        "region": "b6d0db5e856cfed8f3a20973af1506ebc8bdc6c111f5e92ca36710bc6958a49a",
+        "rotation": [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "stored": 3249664.0
+      },
+      "lanes": [
+        [
+          32.0,
+          64.0,
+          0.0
+        ],
+        [
+          64.0,
+          64.0,
+          64.0
+        ],
+        [
+          128.0,
+          64.0,
+          128.0
+        ],
+        [
+          -128.0,
+          64.0,
+          -128.0
+        ]
+      ],
+      "rotation": [
+        [
+          128.0,
+          128.0,
+          128.0,
+          128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          128.0,
+          128.0,
+          -128.0,
+          -128.0
+        ],
+        [
+          128.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "plan": {
+    "archives": 15,
+    "digest": "2866c7fe8d59f204950edd6cf32d7955bf82648ee30e2ddb8c236fb5df4687a9",
+    "discoveryMs": 5288,
+    "errors": [],
+    "order": [
+      "codecui",
+      "create_connected",
+      "embedded-11a72caf0784531cd994",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-6ca55d34cf2b3ba5330a",
+      "flywheel",
+      "moonlight",
+      "ponder",
+      "create",
+      "sablecompanion",
+      "supplementaries",
+      "suppsquared",
+      "dye_depot"
+    ],
+    "sha256": "f0892d941a73ebc312f6d975ea7ec21da07a1cf98d14815977c90b09bc877db0",
+    "side": "server",
+    "status": "api121-linked",
+    "version_decisions": [
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，NeoForge 依赖按内嵌游戏库加载，保留清单中的 Mixin",
+      "embedded-6ca55d34cf2b3ba5330a FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "probe": "connected.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "d8fbeb787609796c2876cfcd84089e7b31b16bad28a980122a3c8fc72c42d1af",
+      "ready_s": 44.187,
+      "total_s": 96.171
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "35b324e3246ad2105940582f9d075f98f63c651815e3831c6d32041af2745dd8",
+      "ready_s": 70.891,
+      "total_s": 76.922
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "四档转速的离心离合器，反相离合器与换向器、充能断轴、重启、红石放能、两台压床及区块存档。用采掘掉落表将 16 个染色催化剂收进木桶，重启后再各收一个。",
+  "source_trial_sha256": "50ea2c3a90c74e1fdf9e1ec50afd84ec0fef0c7ce3ddeb8af8a52dd5c081bcd3",
+  "status": "passed",
+  "target": "1.21.1"
+}

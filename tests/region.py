@@ -87,7 +87,7 @@ def chunk(world,x,z):
     return result
 
 
-def block_name(part,x,y,z):
+def block_state(part,x,y,z):
     """Unpack the little-endian bit fields in a post-1.16 Anvil block container."""
     if (x//16,z//16)!=(part["xPos"],part["zPos"]):
         raise ValueError("Block outside supplied chunk")
@@ -102,6 +102,11 @@ def block_name(part,x,y,z):
         word,offset=divmod(index,64//bits)
         packed=struct.unpack_from(">Q",states["data"],word*8)[0]
         block=palette[(packed>>(bits*offset)) & ((1<<bits)-1)]
+    return block
+
+
+def block_name(part,x,y,z):
+    block=block_state(part,x,y,z)
     # 26.4 writes an all-simple palette as TAG_List<TAG_String>.
     # When state properties occur, a mixed list wraps strings under "".
     if isinstance(block,str):

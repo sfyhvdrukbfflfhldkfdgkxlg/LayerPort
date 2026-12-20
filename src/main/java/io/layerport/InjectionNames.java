@@ -47,14 +47,17 @@ final class InjectionNames implements Opcodes {
                 Main.log("NOTICE %s is absent in %s, verifying production selectors", name, m.file);
                 continue;
             }
-            JsonObject ref = IO.object(jar, name);
-            if (ref.has("mappings")) remapRef(ref.getAsJsonObject("mappings"));
-            if (ref.has("data")) for (JsonElement ds : ref.getAsJsonObject("data").asMap().values())
-                remapRef(ds.getAsJsonObject());
-            byte[] updated = ref.toString().getBytes(StandardCharsets.UTF_8);
+            byte[] updated = referenceMap(IO.object(jar, name));
             byte[] previous = loader.resources.putIfAbsent(name, updated);
             if (previous != null && !Arrays.equals(previous, updated)) throw new IOException("refmap 冲突 " + name);
         }
+    }
+
+    byte[] referenceMap(JsonObject ref) {
+        if (ref.has("mappings")) remapRef(ref.getAsJsonObject("mappings"));
+        if (ref.has("data")) for (JsonElement ds : ref.getAsJsonObject("data").asMap().values())
+            remapRef(ds.getAsJsonObject());
+        return ref.toString().getBytes(StandardCharsets.UTF_8);
     }
 
     private void remapRef(JsonObject all) {

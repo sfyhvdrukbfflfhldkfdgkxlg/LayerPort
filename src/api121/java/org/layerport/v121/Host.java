@@ -114,6 +114,8 @@ public final class Host {
                             getModId(),"mechanical_extruder"));
                 if (forge.contains(getModId()) && getModId().equals("createaddition"))
                     ForgePower.crafts(bus);
+                if (forge.contains(getModId()) && getModId().equals("create_power_loader"))
+                    ForgeTickets.register(bus,getModId(),"chunk_load_manager");
                 if (forge.contains(getModId()) && getModId().equals("createendertransmission")) {
                     ForgeStorage.bind(instances.stream().filter(ForgeStorage.Session.class::isInstance)
                             .map(ForgeStorage.Session.class::cast).findFirst().orElseThrow());

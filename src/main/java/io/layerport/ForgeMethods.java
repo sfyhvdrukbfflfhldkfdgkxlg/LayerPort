@@ -37,6 +37,8 @@ final class ForgeMethods implements Opcodes {
         names.put("common/util/NonNullConsumer","java/util/function/Consumer");
         names.put("common/capabilities/ForgeCapabilities","org/layerport/v121/ForgePower");
         names.put("common/ForgeHooks",ADAPTER);
+        names.put("common/world/ForgeChunkManager","org/layerport/v121/ForgeTickets");
+        names.put("server/command/EnumArgument",NEO+"neoforge/server/command/EnumArgument");
         names.put("common/IForgeShearable",NEO+"neoforge/common/IShearable");
         names.put("common/util/ForgeSoundType",NEO+"neoforge/common/util/DeferredSoundType");
         names.put("fluids/ForgeFlowingFluid",NEO+"neoforge/fluids/BaseFlowingFluid");
@@ -175,42 +177,103 @@ final class ForgeMethods implements Opcodes {
         c.itf=false;
     }
 
-    private static void resourceLocation(MethodNode method,MethodInsnNode ctor) throws IOException {
+    // javac keeps both copies of the uninitialized value in the stack map
+    // while evaluating a conditional argument. Remove just that pair when
+    // replacing NEW/DUP/<init> with a factory. Reject paths leaving the call.
+    private static void conditionalAllocation(MethodNode method,AbstractInsnNode allocation,
+                                              MethodInsnNode ctor) throws IOException {
+        Set<LabelNode> starts=new HashSet<>();
+        for (AbstractInsnNode n=allocation.getPrevious(); n!=null && n.getOpcode()<0; n=n.getPrevious())
+            if (n instanceof LabelNode) starts.add((LabelNode)n);
+        AbstractInsnNode first=allocation.getNext().getNext();
+        Set<LabelNode> labels=new HashSet<>();
+        List<FrameNode> frames=new ArrayList<>();
+        for (AbstractInsnNode n=first;n!=ctor;n=n.getNext()) {
+            if (n instanceof LabelNode) labels.add((LabelNode)n);
+            if (n instanceof FrameNode) frames.add((FrameNode)n);
+            if (n instanceof TableSwitchInsnNode || n instanceof LookupSwitchInsnNode)
+                throw new IOException("Unexpected constructor switch in "+method.name);
+        }
+        if (starts.isEmpty() || frames.isEmpty()) throw new IOException("Missing allocation frame in "+method.name);
+        for (AbstractInsnNode n=first;n!=ctor;n=n.getNext()) {
+            if (!(n instanceof JumpInsnNode)) continue;
+            LabelNode dest=((JumpInsnNode)n).label;
+            if (!labels.contains(dest) || method.instructions.indexOf(dest)<=method.instructions.indexOf(n))
+                throw new IOException("Unverified constructor branch in "+method.name);
+        }
+        for (FrameNode frame:frames) {
+            if (frame.type!=F_NEW || frame.stack==null ||
+                    frame.local!=null && !Collections.disjoint(frame.local,starts))
+                throw new IOException("Unverified constructor locals in "+method.name);
+            int pos=-1;
+            for (int i=0;i<frame.stack.size();i++) {
+                if (!starts.contains(frame.stack.get(i))) continue;
+                if (pos>=0 || i+1>=frame.stack.size() || frame.stack.get(i)!=frame.stack.get(i+1))
+                    throw new IOException("Unexpected uninitialized stack in "+method.name);
+                pos=i++;
+            }
+            if (pos<0) throw new IOException("Mismatched constructor branch in "+method.name);
+            frame.stack.subList(pos,pos+2).clear();
+        }
+    }
+
+    static void resourceLocation(MethodNode method,MethodInsnNode ctor) throws IOException {
         String factory;
         if (ctor.desc.equals("(Ljava/lang/String;Ljava/lang/String;)V")) factory="fromNamespaceAndPath";
         else if (ctor.desc.equals("(Ljava/lang/String;)V")) factory="parse";
         else throw new IOException("Unknown ResourceLocation constructor "+ctor.desc);
         AbstractInsnNode allocation=ctor.getPrevious();
+        boolean conditional=false;
         while (allocation!=null && !(allocation.getOpcode()==NEW && ((TypeInsnNode)allocation).desc.equals(ctor.owner))) {
-            if (allocation instanceof JumpInsnNode || allocation instanceof FrameNode)
-                throw new IOException("Unverified constructor branch in "+method.name);
+            if (allocation instanceof JumpInsnNode || allocation instanceof FrameNode ||
+                    allocation instanceof TableSwitchInsnNode || allocation instanceof LookupSwitchInsnNode)
+                conditional=true;
             allocation=allocation.getPrevious();
         }
         if (allocation==null || allocation.getNext().getOpcode()!=DUP)
             throw new IOException("Unpaired ResourceLocation allocation in "+method.name);
+        if (conditional) conditionalAllocation(method,allocation,ctor);
         method.instructions.remove(allocation.getNext());
         method.instructions.remove(allocation);
         method.instructions.set(ctor,call(ctor.owner,factory,ctor.desc.substring(0,ctor.desc.length()-1)+ref(ctor.owner)));
     }
 
-    /** Shift locals, debug tables and expanded frames together. All three original
-     * overrides have (this, tag, clientPacket, ...) and no wide parameters. */
-    private static void persistence(MethodNode m) throws IOException {
-        if ((m.access&ACC_STATIC)!=0 || m.signature!=null)
-            throw new IOException("Unrecognized Forge persistence callback "+m.name);
-        m.desc="("+TAG+ref(PROVIDER)+"Z)V";
+    /** Insert a registry context after one reference parameter. The legacy
+     * callback may be static. Preserve debug slots and expanded stack frames. */
+    static void insertProvider(MethodNode m) throws IOException {
+        if (!m.desc.startsWith("(L") || m.desc.indexOf(';')<0 || m.visibleParameterAnnotations!=null ||
+                m.invisibleParameterAnnotations!=null || m.visibleLocalVariableAnnotations!=null ||
+                m.invisibleLocalVariableAnnotations!=null || m.visibleTypeAnnotations!=null ||
+                m.invisibleTypeAnnotations!=null)
+            throw new IOException("Unsupported registry callback "+m.name+m.desc);
+        int slot=(m.access&ACC_STATIC)==0?2:1;
+        int offset=m.desc.indexOf(';')+1;
+        String prefix=m.desc.substring(0,offset);
+        m.desc=prefix+ref(PROVIDER)+m.desc.substring(offset);
+        if (m.signature!=null) {
+            if (!m.signature.startsWith(prefix)) throw new IOException("Unknown registry callback signature "+m.signature);
+            m.signature=prefix+ref(PROVIDER)+m.signature.substring(offset);
+        }
         m.maxLocals++;
         if (m.parameters!=null) m.parameters.add(1,new ParameterNode("registries",ACC_SYNTHETIC));
         if (m.localVariables!=null)
-            for (LocalVariableNode l:m.localVariables) if (l.index>=2) l.index++;
+            for (LocalVariableNode l:m.localVariables) if (l.index>=slot) l.index++;
         for (AbstractInsnNode n:m.instructions.toArray()) {
-            if (n instanceof VarInsnNode && ((VarInsnNode)n).var>=2) ((VarInsnNode)n).var++;
-            if (n instanceof IincInsnNode && ((IincInsnNode)n).var>=2) ((IincInsnNode)n).var++;
+            if (n instanceof VarInsnNode && ((VarInsnNode)n).var>=slot) ((VarInsnNode)n).var++;
+            if (n instanceof IincInsnNode && ((IincInsnNode)n).var>=slot) ((IincInsnNode)n).var++;
             if (n instanceof FrameNode) {
                 FrameNode frame=(FrameNode)n;
-                if (frame.type!=F_NEW || frame.local.size()<3) throw new IOException("Unexpected persistence frame");
-                frame.local.add(2,PROVIDER);
+                if (frame.type!=F_NEW || frame.local.size()<slot) throw new IOException("Unexpected registry frame");
+                frame.local.add(slot,PROVIDER);
             }
+        }
+    }
+
+    private static void persistence(MethodNode m) throws IOException {
+        if ((m.access&ACC_STATIC)!=0 || m.signature!=null)
+            throw new IOException("Unrecognized Forge persistence callback "+m.name);
+        insertProvider(m);
+        for (AbstractInsnNode n:m.instructions.toArray()) {
             if (!(n instanceof MethodInsnNode)) continue;
             MethodInsnNode c=(MethodInsnNode)n;
             boolean swap;
@@ -382,6 +445,35 @@ final class ForgeMethods implements Opcodes {
         }
     }
 
+    private static final String BUILDERS="com/tterrag/registrate/builders/";
+    private static final String ITEM_BUILDER=BUILDERS+"ItemBuilder";
+    private static final String ADDITION_INDEX="com/mrh0/createaddition/index/";
+
+    // These pinned builds already generate their own complete display lists.
+    // Remove only the extra Registrate SEARCH callback on their item builders.
+    // Keep the mod-owned tab, its predicates and vanilla's indexing untouched.
+    static boolean generatedTabItem(String owner,MethodInsnNode call) throws IOException {
+        String args;
+        if (owner.equals("com/oierbravo/createmechanicalextruder/register/ModBlocks") ||
+                owner.equals("com/forsteri/createendertransmission/entry/TransmissionBlocks") ||
+                owner.equals(PowerUpgrade.ROOT+"CPLBlocks") ||
+                owner.equals(ADDITION_INDEX+"CABlocks")) {
+            if (!call.owner.equals(BUILDERS+"BlockBuilder") || !call.name.equals("item")) return false;
+            args=(owner.equals(ADDITION_INDEX+"CABlocks") || owner.equals(PowerUpgrade.ROOT+"CPLBlocks")) && !call.desc.startsWith("()")
+                    ? "(Lcom/tterrag/registrate/util/nullness/NonNullBiFunction;)" : "()";
+        } else if (owner.equals(ADDITION_INDEX+"CAItems")) {
+            if (!call.owner.equals("com/simibubi/create/foundation/data/CreateRegistrate") ||
+                    !call.name.equals("item")) return false;
+            args="(Ljava/lang/String;Lcom/tterrag/registrate/util/nullness/NonNullFunction;)";
+        } else if (owner.equals(ADDITION_INDEX+"CAFluids")) {
+            if (!call.owner.equals(BUILDERS+"FluidBuilder") || !call.name.equals("bucket")) return false;
+            args="()";
+        } else return false;
+        if (call.getOpcode()!=INVOKEVIRTUAL || call.itf || !call.desc.equals(args+ref(ITEM_BUILDER)))
+            throw new IOException("Unexpected creative item builder in "+owner+": "+call.name+call.desc);
+        return true;
+    }
+
     static byte[] upgrade(byte[] input,Remapper symbols) throws IOException {
         ClassNode node=new ClassNode();
         new ClassReader(input).accept(new ClassRemapper(new ClassRemapper(node,PLATFORM),symbols),ClassReader.EXPAND_FRAMES);
@@ -389,17 +481,13 @@ final class ForgeMethods implements Opcodes {
         recipeCategory(node);
         if (node.name.startsWith("com/forsteri/createendertransmission/")) TransmissionUpgrade.apply(node);
         if (node.name.startsWith("com/mrh0/createaddition/")) CraftsUpgrade.apply(node);
+        if (node.name.startsWith(PowerUpgrade.ROOT)) PowerUpgrade.apply(node);
         for (MethodNode m:node.methods) for (AbstractInsnNode n:m.instructions.toArray()) {
             if (!(n instanceof MethodInsnNode)) continue;
             MethodInsnNode c=(MethodInsnNode)n;
-            if ((node.name.equals("com/oierbravo/createmechanicalextruder/register/ModBlocks") ||
-                    node.name.equals("com/forsteri/createendertransmission/entry/TransmissionBlocks")) &&
-                    c.owner.equals("com/tterrag/registrate/builders/BlockBuilder") && c.name.equals("item")) {
-                // These builds supply a complete displayItems generator. Each of its entries
-                // is indexed by vanilla. Registrate's extra SEARCH insertion duplicates it.
+            if (generatedTabItem(node.name,c)) {
                 String key=ref(MC+"resources/ResourceKey");
-                String item="com/tterrag/registrate/builders/ItemBuilder";
-                if (!c.desc.equals("()"+ref(item))) throw new IOException("Unexpected block item builder");
+                String item=ITEM_BUILDER;
                 InsnList ins=new InsnList();
                 ins.add(call(ADAPTER,"searchTab","()"+key));
                 ins.add(new MethodInsnNode(INVOKEVIRTUAL,item,"removeTab","("+key+")"+ref(item),false));

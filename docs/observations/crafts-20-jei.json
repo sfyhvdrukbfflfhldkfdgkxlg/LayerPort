@@ -1,0 +1,271 @@
+{
+  "errors": [],
+  "events": [
+    "SCREEN net.minecraft.client.gui.screens.TitleScreen",
+    "SCREEN net.minecraft.client.gui.screens.GenericMessageScreen",
+    "SCREEN net.minecraft.client.gui.screens.ProgressScreen",
+    "SCREEN net.minecraft.client.gui.screens.LevelLoadingScreen",
+    "CLICK menu.playdemo",
+    "SCREEN net.minecraft.client.gui.screens.ReceivingLevelScreen",
+    "SCREEN net.minecraft.client.gui.screens.DemoIntroScreen",
+    "CLICK demo.help.later",
+    "SCREEN game",
+    "DEMO local ticks=45",
+    "FRAME world tick=0 854x480 colors=4096 delta=0 sha256=611daa88991f5ae7d375064fdc8da76021f4e985cbcdf892f2f79ef3906a5ba0",
+    "BUFFER factory=dev.engine_room.flywheel.backend.gl.buffer.Buffer$Core initialized=true retained=true",
+    "FLYWHEEL backend=flywheel:instancing before=0",
+    "PLACED x=-50 y=73 z=77",
+    "FRAME running tick=27 854x480 colors=4096 delta=89077 sha256=45ca26cfac51f12bf6f488454b1fed9256acb89cd5da4aff5fbe46fac97f4160",
+    "CLIENT rpm=128 gear=-128 visuals=5",
+    "FEED rpm=128 gear=-128 item=minecraft:iron_ingot",
+    "FRAME ingot tick=37 854x480 colors=4096 delta=42034 sha256=1aaa77c16a435df203e000880cdc296abf3f40de966e37dcf297f1062ccc91be",
+    "MADE item=create:iron_sheet ticks=12",
+    "FRAME stroke tick=45 854x480 colors=4096 delta=65556 sha256=b6dea3ac2b853a51e044d1c1fdf58386077b8cee2ec6a8c5a7882c8cebdf1bc3",
+    "FRAME sheet tick=67 854x480 colors=4096 delta=69409 sha256=ec8a352b5d997830f7228300d2786d0b3d279030fa88c4c7a86121b03e67b0fd",
+    "CLIENT item=create:iron_sheet",
+    "SAMPLE phase=2 rpm=0 held=create:iron_sheet frames=90",
+    "SERVER rpm=0",
+    "FRAME stopped tick=92 854x480 colors=4096 delta=54977 sha256=4296a58f1fc41941fd056509a704a307a4a2f249ee2c3b81c3a6ae02ece8903e",
+    "CLIENT rpm=0",
+    "SERVER rpm=128",
+    "FRAME restored tick=116 854x480 colors=4096 delta=50448 sha256=5628aaea872ef802c3a1d0a5f5433da0c3019ea421b3c75e57e6f8143af4327c",
+    "RESULT rpm=128 frames=116 peak=1.000 visuals=5",
+    "JEI createaddition:rolling/iron_ingot in=minecraft:iron_ingot*1 out=createaddition:iron_rod*2 colors=1783 sha256=982cb3803e7de4df50b484660897506afc06f983da293656c37e07a0dd3a5359",
+    "JEI createaddition:rolling/straw in=minecraft:bamboo*1 out=createaddition:straw*1 colors=1787 sha256=e4d4edd95d46c475de144d0ad9034c9aa549c67aa4bb8c6ad33a3b01be8b59a9",
+    "JEI createaddition:charging/copper_block in=minecraft:exposed_copper*1 out=minecraft:copper_block*1 colors=1851 sha256=c8f66ec3916c5a191d4839ecc79ed929c6ddda2f2565db6073da440eb1e30560",
+    "JEI createaddition:liquid_burning/lava in=createaddition:straw*1,minecraft:lava*1000,minecraft:lava_bucket*1 out= colors=1884 sha256=213775df23bf5de567e411374c307c0c94a4e55a22133abe54083537b0266a4b",
+    "JEI createaddition:liquid_burning/biofuel in=createaddition:bioethanol*1000,createaddition:bioethanol_bucket*1,createaddition:straw*1 out= colors=1846 sha256=b99c2de1d2e7c1e4079c23d264b653e245dff4d9870c869aa7ae8d2e8e8c9af8"
+  ],
+  "exit": 0,
+  "id": "crafts-20-jei",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    },
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "19.76.1.484",
+      "detected_id": "jei",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21, 1.21.1)",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "19.76.1.484",
+      "key": "jei21",
+      "name": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "project": "Just Enough Items (JEI)",
+      "release": "Eynzc0hl",
+      "role": "original",
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
+    },
+    {
+      "key": "_menutest",
+      "name": "layerport-menutest-1.0.0.jar",
+      "role": "test-helper",
+      "sha256": "b15439a9650b28e988e699a0ef530f4ff7c50efc239c66144fcd07692b7519bb"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "0.7.4",
+      "detected_id": "embedded-3c687ff594a02ea9b323",
+      "detected_kind": "LIBRARY",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "0.7.4",
+      "key": "mezz",
+      "name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "project": "MezzConfig",
+      "release": "EhHegHg5",
+      "role": "original",
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8"
+    }
+  ],
+  "java": 21,
+  "kind": "client-demo-live",
+  "limitations": "仅含指定页面，未验证热量悬停、配方转移、光影或远程登录。显卡探测 GLSL 460、450 报告编译错误。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "verify.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 460,
+      "markers": {},
+      "sha256": "e2aaacf65d443c1722b3018883a86eb76a3d85e169547b0366a81f3eb0ea8881",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.client.main.Main, 55 classpath entries, 608 ms",
+        "[LayerPort] metadata-resolved 1.21.1/client archives=9 active=9 scan=1625 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, mezz_config, jei, ponder, create, layerport_menutest]",
+        "[LayerPort] linked 1.21.1/client archives=9 active=9 scan=1625 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.client.main.Main in 17688 ms",
+        "[LayerPort] mixin audit applications=104 unvisited=0",
+        "[LayerPort] exit after 127448 ms, inspected=11635 modified=733 transform=6248.69 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[16:09:52] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[16:09:52] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[16:09:52] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[16:10:29] [Worker-Main-1/WARN] [minecraft/ModelManager]: Missing textures in model createaddition:small_light_connector#facing=up,mode=none,powered=false,rotation=y_clockwise_90,variant=girder:"
+      ],
+      "warnings": 7
+    }
+  },
+  "observations": {
+    "demo": {
+      "air_inputs": 0,
+      "commands": false,
+      "data_version": 3955,
+      "dimension": "minecraft:overworld",
+      "gl_api_errors": 0,
+      "gl_callers": [],
+      "gl_errors": 2,
+      "glsl_versions": [
+        "460",
+        "450"
+      ],
+      "hidden": true,
+      "integrated": true,
+      "invalid_stack_errors": 0,
+      "level_sha256": "dd381a0fa8b3787dc7cbb1225e01e2f105ad8abab6aca3fd7afc93b2662f52d4",
+      "migrated_legacy_air": 0,
+      "survival": true,
+      "time": 357
+    },
+    "machine": {
+      "depot": [
+        -50,
+        73,
+        77
+      ],
+      "gear_rpm": -128.0,
+      "history": {
+        "entries": [
+          {
+            "bookmarkType": "RECIPE",
+            "recipe": "createaddition:liquid_burning/biofuel",
+            "recipeType": "createaddition:liquid_burning"
+          },
+          {
+            "bookmarkType": "RECIPE",
+            "recipe": "createaddition:liquid_burning/lava",
+            "recipeType": "createaddition:liquid_burning"
+          },
+          {
+            "bookmarkType": "RECIPE",
+            "recipe": "createaddition:charging/copper_block",
+            "recipeType": "createaddition:charging"
+          },
+          {
+            "bookmarkType": "RECIPE",
+            "recipe": "createaddition:rolling/straw",
+            "recipeType": "createaddition:rolling"
+          },
+          {
+            "bookmarkType": "RECIPE",
+            "recipe": "createaddition:rolling/iron_ingot",
+            "recipeType": "createaddition:rolling"
+          }
+        ],
+        "sha256": "cdc8dd4b8580648002a2d7f549252a70b38378407cd630bcbf0f7d66913b58fb"
+      },
+      "press_rpm": 128.0,
+      "region_sha256": "fc1946a28c888a714629e6c5dd5a5c8ed3721d1b884fd8046ba68894c936890a",
+      "sheet": {
+        "count": 1,
+        "id": "create:iron_sheet"
+      }
+    }
+  },
+  "plan": {
+    "archives": 9,
+    "digest": "6e302fa045275bd45777f11cd9c9998f246d475aab0d39b0df717aa62e5b2b68",
+    "discoveryMs": 1625,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-3c687ff594a02ea9b323",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "mezz_config",
+      "jei",
+      "ponder",
+      "create",
+      "layerport_menutest"
+    ],
+    "sha256": "65d57a031008e3cf44c23a69e3623517dfec7794c90261e74ecaa763c6e4285f",
+    "side": "client",
+    "status": "api121-linked",
+    "version_decisions": [
+      "jei FML 4.0.45 VersionSupportMatrix 允许 minecraft [1.21, 1.21.1) 匹配 1.21，当前版本 1.21.1",
+      "embedded-3c687ff594a02ea9b323 FMLModType GAMELIBRARY，按 JarJar 声明发现内嵌模块"
+    ]
+  },
+  "probe": "demo-live",
+  "runtime": "layerport121",
+  "scope": "1.21.1 本机试玩和真实机械压床，检查轧制、充电、燃烧三类共五份 JEI 页面槽位和画面。",
+  "shaders": false,
+  "source_trial_sha256": "a5dc88ab53c3422a2c077b86297f3f90cd6d56590680a75850e01002a7398984",
+  "status": "verified-live",
+  "target": "1.21.1",
+  "verified": [
+    "world",
+    "running",
+    "ingot",
+    "stroke",
+    "sheet",
+    "stopped",
+    "restored"
+  ]
+}

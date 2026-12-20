@@ -1,0 +1,178 @@
+{
+  "id": "chunky-39-key-timeout",
+  "inputs": [
+    {
+      "catalog_games": [
+        "26.4"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.5.120",
+      "detected_id": "chunky",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[26.4,)",
+      "detected_skipped": false,
+      "detected_source": "26.4",
+      "detected_version": "1.5.120",
+      "key": "chunk26",
+      "name": "Chunky-NeoForge-1.5.120.jar",
+      "project": "Chunky",
+      "release": "clZl7fXX",
+      "role": "original",
+      "sha256": "05201daee5eae40567080a52685592aa92b694fb3f3bbe218ac233552049ecdb"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "首次启动时 Mojang 公钥请求超时，保留原始错误记录，未计入通过。",
+  "loader_sha256": "35f67646dbbc358da8d87386ca26d88d62e6421efcc935974b80e66b863ee7f2",
+  "logs": {
+    "boot-0.log": {
+      "chunky_jobs": [
+        [
+          "cancelled",
+          0,
+          1,
+          1
+        ],
+        [
+          "finished",
+          50,
+          25,
+          25
+        ]
+      ],
+      "diagnostics": [
+        "Caused by: java.net.SocketTimeoutException: Read timed out"
+      ],
+      "error_samples": [
+        "[23:13:43] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key"
+      ],
+      "errors": 1,
+      "lines": 121,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "1d349d6a8aaaf9eb592f738d98193ef12785c483ab2f3c120be2b35c14ed9007",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1427 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=164 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=164 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 8890 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 46489 ms, inspected=4662 modified=243 transform=2118.82 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "chunky_jobs": [
+        [
+          "finished",
+          0,
+          0,
+          0
+        ],
+        [
+          "shutdown",
+          1,
+          1,
+          1
+        ]
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 80,
+      "markers": {
+        "LP_LOOPBACK_767": 1,
+        "LP_PREGEN_CHECKED": 1
+      },
+      "sha256": "b534fde167c101794f856e258dafa758d466c0e51412da1a430a77c8c46ee5e8",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 1310 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=1 active=1 scan=165 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge]",
+        "[LayerPort] linked 1.21.1/server archives=1 active=1 scan=165 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 5011 ms",
+        "[LayerPort] mixin audit applications=2 unvisited=0",
+        "[LayerPort] exit after 16469 ms, inspected=4656 modified=243 transform=613.27 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "chunky-0": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 0,
+      "generated": 25
+    },
+    "chunky-1": {
+      "chunks": 25,
+      "coordinates_sha256": "7285db11c09085d3f931d8da5e0d907f7073da6361cecb2c3da06dbd57604ebb",
+      "existing": 25,
+      "generated": 0
+    },
+    "status-0": {
+      "ping_ms": 1.15,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    },
+    "status-1": {
+      "ping_ms": 0.825,
+      "players": 0,
+      "version": {
+        "name": "1.21.1",
+        "protocol": 767
+      }
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "73b56cafd86023bd9ca514d8aa9f6bfe0a01e174a4972843d70ca8aae709055f",
+    "discoveryMs": 165,
+    "errors": [],
+    "order": [
+      "chunky"
+    ],
+    "sha256": "a8207c7212410b8ac6b985ba4300fe16f1c4231e4c2ff66e7459c67c9fcae2ac",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "chunky.probe",
+  "runs": [
+    {
+      "errors": [
+        "[23:13:43] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key"
+      ],
+      "exit": 0,
+      "level_sha256": "9e5312a5910adeacd1cda64678ab8403cec71fa0f201a9c9c3cc1212f3d74413",
+      "ready_s": 41.828,
+      "total_s": 47.125
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "fdd8599aff1e4a1e6f3cffd2f2a0afbd0bf1fd2032127bbc62d0f4cab9abf726",
+      "ready_s": 15.079,
+      "total_s": 17.079
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "两次启动运行区块任务，取消和关服时释放票据。",
+  "source_trial_sha256": "3fde951855f9b22ea243b51b9c6fabb0029d066e59529392d15db3a90a607664",
+  "status": "inspect",
+  "target": "1.21.1"
+}

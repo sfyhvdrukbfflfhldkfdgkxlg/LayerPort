@@ -1,0 +1,209 @@
+{
+  "id": "feedback-20-storage-upgrade-before",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "1.122.0",
+      "detected_id": "computercraft",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1.122.0",
+      "key": "cc",
+      "name": "cc-tweaked-1.21.1-forge-1.122.0.jar",
+      "project": "CC: Tweaked",
+      "release": "2jhB1Ii4",
+      "role": "original",
+      "sha256": "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+    },
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "未完成存档核对与重启测试，保留超时失败。",
+  "loader_sha256": "db101aa4fe943e9c6b5effc1d75ccb08476af120317bc8c04c048ab6d28f9b9c",
+  "logs": {
+    "boot-0.log": {
+      "behind_ms": [
+        26965,
+        3510
+      ],
+      "error_samples": [],
+      "errors": 0,
+      "lines": 284,
+      "markers": {
+        "LP_FEEDBACK_COLLECTED": 1,
+        "LP_FEEDBACK_EMPTY": 1,
+        "LP_FEEDBACK_IDLE": 1,
+        "LP_FEEDBACK_NO_LOSS": 1,
+        "LP_FEEDBACK_SHEET": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "56997b13e24391819172fd67af4b339c4d0e68247f7b7daa9e8cc93465adf490",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2228 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=8 active=8 scan=1708 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, computercraft, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=8 active=8 scan=1708 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 30569 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[17:01:32] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[17:01:32] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[17:01:32] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)",
+        "[17:03:22] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 26965ms or 539 ticks behind"
+      ],
+      "warnings": 7
+    }
+  },
+  "natural": false,
+  "observations": {
+    "feedback-0": {
+      "clock": true,
+      "history": [
+        "online 319 electric_motor digital_adapter",
+        "loaded 32 0 16 60 256",
+        "set 128 32",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "read 128 0 32 240 256",
+        "read 128 -128 32 240 256",
+        "set -64 -48",
+        "read -64 64 -48 120 256"
+      ],
+      "states": [
+        {
+          "command": 128,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "no-input",
+          "output": 32.0,
+          "press": 0.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 5000,
+          "gauge": -128.0,
+          "generator": -256.0,
+          "label": "powered",
+          "output": 32.0,
+          "press": -128.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 0,
+          "gauge": 0.0,
+          "generator": 0.0,
+          "label": "drained",
+          "output": 32.0,
+          "press": 0.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": 128,
+          "energy": 5000,
+          "gauge": -128.0,
+          "generator": -256.0,
+          "label": "recovered",
+          "output": 32.0,
+          "press": -128.0,
+          "rate": 240,
+          "setting": 32
+        },
+        {
+          "command": -64,
+          "energy": 5000,
+          "gauge": 64.0,
+          "generator": -256.0,
+          "label": "reverse",
+          "output": -48.0,
+          "press": 64.0,
+          "rate": 120,
+          "setting": -48
+        }
+      ]
+    }
+  },
+  "plan": {
+    "archives": 8,
+    "digest": "1aa731add7f4460454e771504ea4c34744222c09dca61ecba970b29f80ac5258",
+    "discoveryMs": 1708,
+    "errors": [],
+    "order": [
+      "computercraft",
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "embedded-89b1360f407381bf61fd",
+      "embedded-9e7934b6ce1f5c1a6c1a",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "5c5c369efc002ddff3fc8366d56dd90a4276ac075e7dac6df11555be5ee32649",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "feedback.probe",
+  "reason": "Command '['<local-path> '-Xms256m', '-Xmx1300m', '-XX:ActiveProcessorCount=2', '-Duser.language=en', '-Duser.country=US', '-Dfile.encoding=UTF-8', '-Djava.awt.headless=true', '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8', '-Dlayerport.cache=<local-path> '-jar', '<local-path> 'server', '--target', '1.21.1', '--neo-api', 'auto', '--offline', '--', 'nogui']' timed out after 150 seconds",
+  "runs": [],
+  "runtime": "layerport121",
+  "scope": "可移动盘第一轮测试能执行反转，但关服写入超过等待上限。",
+  "source_trial_sha256": "1e3123de10a7586e4af8743c7a14949669a1cdd4a0a5fb8483c2272514cee11f",
+  "status": "failed",
+  "target": "1.21.1"
+}

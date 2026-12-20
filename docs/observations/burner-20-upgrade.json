@@ -1,0 +1,241 @@
+{
+  "id": "burner-20-upgrade",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "6.0.10+mc1.21.1",
+      "detected_id": "create",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "[1.21.1]",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "6.0.10",
+      "key": "cr21",
+      "name": "create-1.21.1-6.0.10.jar",
+      "project": "Create",
+      "release": "UjX6dr61",
+      "role": "original",
+      "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+    },
+    {
+      "catalog_games": [
+        "1.20.1"
+      ],
+      "catalog_loaders": [
+        "forge"
+      ],
+      "catalog_version": "forge-1.20.1-1.3.3",
+      "detected_id": "createaddition",
+      "detected_kind": "FORGE",
+      "detected_minecraft": "[1.20.1,1.21)",
+      "detected_skipped": false,
+      "detected_source": "1.20.1",
+      "detected_version": "1.20.1-1.3.3",
+      "key": "createadd",
+      "name": "createaddition-1.20.1-1.3.3.jar",
+      "project": "Create Crafts & Additions",
+      "release": "9LgyB6Yb",
+      "role": "original",
+      "sha256": "9bf3ae15d86ec95d128542caf10e4b5498e49ca02f725b9302d6daecd5eae1db"
+    }
+  ],
+  "java": 21,
+  "java_release": "21.0.13.1",
+  "limitations": "Create 6.0.10 / Java 21，独立测试存档。未验证旧世界迁移、远程登录或全部附属功能。",
+  "loader_sha256": "784015606bc6d6228fb30cdda6723e1c19feb4dd14ea0179552c04d62b23deb3",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 261,
+      "markers": {
+        "LP_BRASS_80": 1,
+        "LP_BRASS_90": 1,
+        "LP_COLD_100_COPPER_INGOT": 1,
+        "LP_COLD_100_EMPTY": 1,
+        "LP_COLD_100_ZINC_INGOT": 1,
+        "LP_COLD_80_COPPER_INGOT": 1,
+        "LP_COLD_80_EMPTY": 1,
+        "LP_COLD_80_ZINC_INGOT": 1,
+        "LP_COLD_90_COPPER_INGOT": 1,
+        "LP_COLD_90_EMPTY": 1,
+        "LP_COLD_90_ZINC_INGOT": 1,
+        "LP_HEAT_KINDLED": 1,
+        "LP_HEAT_SEETHING": 1,
+        "LP_HEAT_SMOULDERING": 1,
+        "LP_MIX_NO_DROPS": 1,
+        "LP_NO_WATER_HEAT": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "0f1e084308024c6642a3616d8138e7ba413e152a210e5dcfecb32b81051002ef",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 2649 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=1456 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=1456 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 17721 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 79781 ms, inspected=6535 modified=512 transform=2661.71 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:52:52] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:52:52] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:52:52] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 213,
+      "markers": {
+        "LP_BRASS_80": 1,
+        "LP_BRASS_90": 1,
+        "LP_HEAT_KINDLED": 1,
+        "LP_HEAT_SEETHING": 1,
+        "LP_HEAT_SMOULDERING": 1,
+        "LP_MIX_NO_DROPS": 1,
+        "LP_NO_WATER_HEAT": 1,
+        "LP_PERSISTED": 1
+      },
+      "sha256": "2c6a01e02dcbe0e3a172c9218e09f8c8459008f0e0da4955537258292a042ece",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 1.21.1 net.minecraft.server.Main, 31 classpath entries, 11033 ms",
+        "[LayerPort] metadata-resolved 1.21.1/server archives=5 active=5 scan=5849 ms report=<local-path>",
+        "[LayerPort] LayerPort named host, verified 60 NeoForge API components, game 1.21.1, modules [neoforge, createaddition, flywheel, ponder, create]",
+        "[LayerPort] linked 1.21.1/server archives=5 active=5 scan=5849 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 49631 ms",
+        "[LayerPort] mixin audit applications=47 unvisited=0",
+        "[LayerPort] exit after 119198 ms, inspected=6516 modified=512 transform=3832.86 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [
+        "[15:54:46] [mixin/WARN] Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message",
+        "[15:54:47] [mixin/WARN] Catching java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval",
+        "[15:54:47] [mixin/WARN] Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval)"
+      ],
+      "warnings": 3
+    }
+  },
+  "natural": false,
+  "observations": {
+    "burner-0": {
+      "lines": {
+        "createaddition:bioethanol": {
+          "heat": "seething",
+          "inputs": {},
+          "outputs": {
+            "create:brass_ingot": 2
+          },
+          "source_mb": 0,
+          "tank_mb": 500,
+          "ticks": 11815
+        },
+        "minecraft:lava": {
+          "heat": "kindled",
+          "inputs": {},
+          "outputs": {
+            "create:brass_ingot": 2
+          },
+          "source_mb": 0,
+          "tank_mb": 400,
+          "ticks": 11811
+        },
+        "minecraft:water": {
+          "heat": "smouldering",
+          "inputs": {
+            "create:zinc_ingot": 1,
+            "minecraft:copper_ingot": 1
+          },
+          "outputs": {},
+          "source_mb": 1000,
+          "tank_mb": 0,
+          "ticks": 0
+        }
+      },
+      "region": "305bb823f654bd9af1ccd920bab7a7b44305f8e7f154537f360e296c7a6147e1"
+    },
+    "burner-1": {
+      "lines": {
+        "createaddition:bioethanol": {
+          "heat": "seething",
+          "inputs": {},
+          "outputs": {
+            "create:brass_ingot": 4
+          },
+          "source_mb": 0,
+          "tank_mb": 500,
+          "ticks": 11578
+        },
+        "minecraft:lava": {
+          "heat": "kindled",
+          "inputs": {},
+          "outputs": {
+            "create:brass_ingot": 4
+          },
+          "source_mb": 0,
+          "tank_mb": 400,
+          "ticks": 11574
+        },
+        "minecraft:water": {
+          "heat": "smouldering",
+          "inputs": {
+            "create:zinc_ingot": 1,
+            "minecraft:copper_ingot": 1
+          },
+          "outputs": {},
+          "source_mb": 1000,
+          "tank_mb": 0,
+          "ticks": 0
+        }
+      },
+      "region": "212df12401491f9ac0fd6d894758c05b1dbba23f1093a786f5bf9b0e2f09d181"
+    }
+  },
+  "plan": {
+    "archives": 5,
+    "digest": "d87aded2a6230010a20666e3efda2b3a12b898400af3fb70c0682201655c07e8",
+    "discoveryMs": 5849,
+    "errors": [],
+    "order": [
+      "createaddition",
+      "embedded-510f4041c41739f1d8ea",
+      "flywheel",
+      "ponder",
+      "create"
+    ],
+    "sha256": "bb6d66601037c366aa0231cc6448096cc1c41ecc9bd148106274754b18ab5410",
+    "side": "server",
+    "status": "api121-linked"
+  },
+  "probe": "burner.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "9085a2a62505c1afea62e1f4b8b916fe3bbc34f9eed54cf25c2ab40b10f675e7",
+      "ready_s": 72.485,
+      "total_s": 82.25
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "03ad93a6118c701e927b1a4658ca025246a85059481a045d09786d386f923797",
+      "ready_s": 116.485,
+      "total_s": 121.078
+    }
+  ],
+  "runtime": "layerport121",
+  "scope": "机械泵分别输送岩浆、生物乙醇和水，检查热量状态、储液、燃烧计时及铜锌搅拌，两次关服后读取区块。",
+  "source_trial_sha256": "8b64c2194c6ef9303304de39ee3cb30d8b8f220b0983289d75ab8b0a693d0742",
+  "status": "passed",
+  "target": "1.21.1"
+}

@@ -107,7 +107,7 @@ def live(lab,events):
         if tile["id"]!="createendertransmission:item_transmitter" or tile["NeoForgeData"]["channel"]!=3:
             raise AssertionError("Transmitter channel was not saved")
         saved["transmitter"]={"position":pos,"channel":tile["NeoForgeData"]["channel"]}
-    if "TX_RETURN title" in events and any(s.startswith("JEI ") for s in events):
+    if ("TX_RETURN title" in events or any(s.startswith("JEI createaddition:") for s in events)) and any(s.startswith("JEI ") for s in events):
         path=lab/"config/jei/world/local/Demo_World/lookupHistory.json"
         data=json.loads(path.read_bytes())
         if not data or data[0]!={"version":1}:
@@ -134,16 +134,19 @@ def verify_history(events,saved):
     history=saved["history"]
     expected=sorted(s.split()[1] for s in events if s.startswith("JEI "))
     rows=history["entries"]
-    if len(expected)!=5 or not re.fullmatch(r"[a-f0-9]{64}",history["sha256"]) or \
-            sorted(r["recipe"] for r in rows)!=expected or \
-            any(r["recipeType"]!="create_mechanical_extruder:extruding" or r["bookmarkType"]!="RECIPE" for r in rows):
-        raise AssertionError("Saved JEI history does not match the five rendered recipes")
+    mixed=any(s.startswith("createaddition:") for s in expected) and any(
+        s.startswith("create_mechanical_extruder:") for s in expected)
+    if (len(expected)!=(10 if mixed else 5) or len(set(expected))!=len(expected) or
+            not re.fullmatch(r"[a-f0-9]{64}",history["sha256"]) or sorted(r["recipe"] for r in rows)!=expected or
+            any(r["recipeType"]!=r["recipe"].split("/")[0] or r["bookmarkType"]!="RECIPE" for r in rows)):
+        raise AssertionError("Saved JEI history differs from the rendered recipes")
 
 
 def verify_rejoin(events):
     observed=[s for s in events if s.startswith(("TX_CODEC ","TX_RELEASED ","TX_RETURN ","CLICK menu.playdemo"))]
-    if observed!=["CLICK menu.playdemo","TX_CODEC session=1 recipes=5","TX_RELEASED maps=30","TX_RETURN title",
-                  "CLICK menu.playdemo","TX_CODEC session=2 recipes=5 channel=3","TX_RELEASED maps=30","TX_RETURN title"]:
+    n=10 if any(s.startswith("JEI createaddition:") for s in events) else 5
+    if observed!=["CLICK menu.playdemo",f"TX_CODEC session=1 recipes={n}","TX_RELEASED maps=30","TX_RETURN title",
+                  "CLICK menu.playdemo",f"TX_CODEC session=2 recipes={n} channel=3","TX_RELEASED maps=30","TX_RETURN title"]:
         raise AssertionError("Missing or out-of-order world re-entry checks")
 
 
@@ -165,8 +168,16 @@ def verify_live(events,saved):
         if not all(screens) or [m[1] for m in screens]!=["0","3"] or tx["channel"]!=3 or \
                 len({m[3] for m in screens if int(m[2])>=64})!=2 or not needed.issubset(events):
             raise AssertionError("Incomplete transmitter screen changes")
-    if any(s.startswith("JEI ") for s in events):
+    if any(s.startswith("JEI createaddition:") for s in events):
+        verify_crafts_pages(events)
+        if "history" in saved:
+            verify_history(events,saved)
+    if any(s.startswith("JEI create_mechanical_extruder:") for s in events):
         verify_pages(events)
+    pages=[s for s in events if s.startswith("JEI ")]
+    if any(not s.startswith(("JEI createaddition:","JEI create_mechanical_extruder:")) for s in pages) or (
+            len({s.split("sha256=")[-1] for s in pages})!=len(pages)):
+        raise AssertionError("Unknown or repeated JEI frame")
     if "extruder" in saved:
         line,=[line for line in events if line.startswith("EXTRUDER ")]
         match=re.fullmatch(r"EXTRUDER rpm=128 recipes=6 samples=(\d+) min=(-?[\d.]+) max=(-?[\d.]+) item=minecraft:basalt",line)
@@ -204,9 +215,35 @@ def verify_live(events,saved):
             raise AssertionError("Corrupt buffer state")
 
 
+def verify_power_icons(events):
+    results=[s for s in events if s.startswith("POWER_ICONS ")]
+    atlas="392477d413dab349e211f0c7c5f8afa98ec6e60fccc8cde70a88e142213c4a2b"
+    if len(results)!=1 or not re.fullmatch("POWER_ICONS tiles=3 vertices=12 atlas="+atlas+r" mesh=[a-f0-9]{64}",results[0]):
+        raise AssertionError(("Incomplete Power Loader mesh checks",results))
+    return results[0]
+
+
+def verify_crafts_pages(events):
+    expected={
+        "rolling/iron_ingot":("minecraft:iron_ingot*1","createaddition:iron_rod*2"),
+        "rolling/straw":("minecraft:bamboo*1","createaddition:straw*1"),
+        "charging/copper_block":("minecraft:exposed_copper*1","minecraft:copper_block*1"),
+        "liquid_burning/lava":("createaddition:straw*1,minecraft:lava*1000,minecraft:lava_bucket*1",""),
+        "liquid_burning/biofuel":("createaddition:bioethanol*1000,createaddition:bioethanol_bucket*1,createaddition:straw*1","")}
+    rows=[re.fullmatch(r"JEI createaddition:([a-z_/]+) in=(\S+) out=(\S*) colors=(\d+) sha256=([0-9a-f]{64})",s)
+          for s in events if s.startswith("JEI createaddition:")]
+    if len(rows)!=len(expected) or not all(rows) or len({m[5] for m in rows})!=len(rows):
+        raise AssertionError("Expected five distinct Crafts & Additions JEI frames")
+    if [m[1] for m in rows]!=list(expected):
+        raise AssertionError("Unexpected Crafts & Additions recipe ids")
+    for m in rows:
+        if int(m[4])<64 or (m[2],m[3])!=expected[m[1]]:
+            raise AssertionError("Incorrect JEI slots or blank page "+m[0])
+
+
 def verify_pages(events):
     rows=[re.fullmatch(r"JEI create_mechanical_extruder:extruding/(\w+) in=(\S+) out=(\S+) colors=(\d+) sha256=([0-9a-f]{64})",s)
-          for s in events if s.startswith("JEI ")]
+          for s in events if s.startswith("JEI create_mechanical_extruder:")]
     if len(rows)!=5 or not all(rows) or len({m[5] for m in rows if int(m[4])>=64})!=5:
         raise AssertionError("Expected five rendered JEI extrusion pages")
     expected={"basalt":"minecraft:blue_ice*1","cobblestone":"minecraft:water*1000",

@@ -40,7 +40,7 @@ def assets(cache,root,offline,version="1.21.1"):
     return meta["id"]
 
 
-def fixture(work,cache,loader,cp):
+def fixture(work,cache,loader,cp,*,palette=False):
     source=server.ROOT/"tests/gui"
     libs=graphics.game_api(cache)
     mixin=work/"mixin.jar"
@@ -53,9 +53,12 @@ def fixture(work,cache,loader,cp):
         mixin.write_bytes(blob)
     classes=work/"classes"
     classes.mkdir()
+    sources=sorted((source/"src").rglob("*.java"))
+    if palette:
+        sources.append(source/"diagnostics/PaletteSample.java")
     subprocess.run(["javac","--release","21","-proc:none","-encoding","UTF-8","-cp",
                     os.pathsep.join(map(str,libs+cp[1:]+[mixin])),"-d",str(classes),
-                    *map(str,sorted((source/"src").rglob("*.java")))],check=True)
+                    *map(str,sources)],check=True)
     helper=work/"layerport-menutest-1.0.0.jar"
     with zipfile.ZipFile(helper,"w") as jar:
         for path in sorted(classes.rglob("*.class")):
@@ -65,10 +68,10 @@ def fixture(work,cache,loader,cp):
     return helper
 
 
-def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machine=False,shaders=False,rejoin=False,timeout=420):
+def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machine=False,shaders=False,rejoin=False,timeout=420,*,palette=False):
     lab.mkdir(parents=True,exist_ok=False)
     cp=client.prepare("1.21.1",cache,offline=offline)
-    helper=fixture(lab,cache,loader,cp)
+    helper=fixture(lab,cache,loader,cp,palette=palette)
     index=assets(cache,asset_root,offline)
     (lab/"mods").mkdir()
     (lab/"natives").mkdir()
@@ -93,6 +96,10 @@ def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machin
         command[command.index("-Xmx1600m")]="-Xmx2150m"
         if machine:
             command.insert(1,"-Dlayerport.livePress=true")
+            if any(p.name in {matrix.MODS[k]["filename"] for k in ("power20","power21")} for p in mods):
+                command.insert(1,"-Dlayerport.livePowerIcons=true")
+            if {matrix.MODS[k]["filename"] for k in ("createadd","jei21")} <= {p.name for p in mods}:
+                command.insert(1,"-Dlayerport.liveCrafts20=true")
             if any(p.name==matrix.MODS["ender20"]["filename"] for p in mods):
                 command.insert(1,"-Dlayerport.liveTransmitter20=true")
                 if rejoin:
@@ -114,13 +121,14 @@ def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machin
         command=native_client.command(lab,cache,native,cp,command)
         if str(loader) in " ".join(command):
             raise ValueError("Native comparison included the loader")
+    release=server.java_runtime("1.21.1",command[0])
     with (lab/"verify.log").open("wb") as stream:
         process=subprocess.run(command,cwd=lab,stdout=stream,stderr=subprocess.STDOUT,
                                env={**os.environ,"ALSOFT_DRIVERS":"null"},timeout=timeout)
-    return evaluate(lab,loader,mods,helper,process,ponder,machine,shaders,native,rejoin)
+    return evaluate(lab,loader,mods,helper,process,ponder,machine,shaders,native,rejoin,release=release)
 
 
-def evaluate(lab,loader,mods,helper,process,ponder=False,machine=False,shaders=False,native=None,rejoin=False):
+def evaluate(lab,loader,mods,helper,process,ponder=False,machine=False,shaders=False,native=None,rejoin=False,*,release):
     data=(lab/"verify.log").read_text(encoding="utf-8",errors="replace")
     names=re.findall(r"LP_MENU_FRAME (\S+)",data)
     events=re.findall(r"LP_MENU_([^\r\n]+)",data)
@@ -131,7 +139,7 @@ def evaluate(lab,loader,mods,helper,process,ponder=False,machine=False,shaders=F
     ok=(process.returncode==0 and "Stopping!" in data and names==expected and "WINDOW hidden" in events and
         "CLICK create.menu.configure" in events and "RESULT rendered" in events and
         not any((lab/"saves").glob("*/level.dat")))
-    result={"runtime":"layerport121","target":"1.21.1","kind":"client-demo-menu",
+    result={"runtime":"layerport121","target":"1.21.1","kind":"client-demo-menu","java_release":release,
             "loader_sha256":server.sha(loader),"mods":{p.name:server.sha(p) for p in [*mods,helper]},
             "verified":names,"events":events,"exit":process.returncode,"errors":errors[:8],
             "status":"failed" if not ok else "inspect" if errors else "verified-menus"}
@@ -166,6 +174,10 @@ def evaluate(lab,loader,mods,helper,process,ponder=False,machine=False,shaders=F
             try:
                 result["demo"]=demo.rendering(lab)
                 result["machine"]=demo.live(lab,events)
+                if any(p.name in {matrix.MODS[k]["filename"] for k in ("power20","power21")} for p in mods):
+                    demo.verify_power_icons(events)
+                if {matrix.MODS[k]["filename"] for k in ("createadd","jei21")} <= {p.name for p in mods}:
+                    demo.verify_crafts_pages(events)
                 if any(p.name==matrix.MODS["extruder20"]["filename"] for p in mods) and "extruder" not in result["machine"]:
                     raise AssertionError("No mixed Forge machine observation")
                 if "extruder" in result["machine"] and any(p.name==matrix.MODS["jei21"]["filename"] for p in mods):
@@ -203,7 +215,7 @@ if __name__=="__main__":
     cli.add_argument("--mods",type=Path,default=server.ROOT/".build/originals")
     cli.add_argument("--cache",type=Path,default=server.ROOT/".build/game-cache")
     cli.add_argument("--case",default="create-client",
-                      choices=("create-client","create-jei-client","extruder-20-client","extruder-20-jei-client","transmission-20-client","gearwork-33-client","crafts-20-client","factory-client","factory-client-24",
+                      choices=("create-client","palette-21-client","power-20-client","power-21-client","power-20-mixed-client","create-jei-client","extruder-20-client","extruder-20-jei-client","transmission-20-client","gearwork-33-client","gearwork-34-client","gearwork-39-client","crafts-20-client","electrical-20-client","factory-client","factory-client-24",
                               "create-sodium-client","create-iris-client","create-iris-beta-client",
                               "gearwork-base-client","gearwork-terrain-client","gearwork-28-client",
                               "gearwork-29-client","gearwork-30-client","gearwork-32-client"))
@@ -211,12 +223,15 @@ if __name__=="__main__":
     cli.add_argument("--timeout",type=int,default=420,
                      help="Maximum seconds to wait for the client process, including cold startup")
     activity=cli.add_mutually_exclusive_group()
+    activity.add_argument("--palette",action="store_true",help="Inspect final models for Gearwork 39 color variants in the demo menu")
     activity.add_argument("--ponder",action="store_true",help="Play the built-in Create press tutorial in a new local demo world")
     activity.add_argument("--machine",action="store_true",help="Observe a real press on both sides of a new local demo world")
     cli.add_argument("--shaders",action="store_true",help="Enable and independently verify the test shader pack with --machine and Iris")
     cli.add_argument("--rejoin",action="store_true",help="Return to the title and re-open the local world to check JEI session ownership")
     cli.add_argument("--native",type=Path,help="Use the original backend and verified libraries from a 21.1.268 installation")
     a=cli.parse_args()
+    if a.palette and a.case not in ("gearwork-39-client","palette-21-client"):
+        cli.error("--palette needs the complete Gearwork 39 pack or its six-mod palette control")
     if a.rejoin and (not a.machine or not {"ender20","extruder20","jei21"}.issubset(matrix.CASES[a.case]["mods"])):
         cli.error("--rejoin requires --machine and both Forge machines with JEI")
     if a.shaders and (not a.machine or not any(key.startswith("iris") for key in matrix.CASES[a.case]["mods"])):
@@ -229,5 +244,9 @@ if __name__=="__main__":
         cli.error("--timeout must be positive")
     inputs=[matrix.download(key,a.mods.resolve(),a.offline) for key in matrix.CASES[a.case]["mods"]]
     result=run(a.lab.resolve(),a.cache.resolve(),a.loader.resolve(),inputs,a.cache.resolve()/"test-assets",
-               a.offline,a.ponder,a.native.resolve() if a.native else None,a.machine,a.shaders,a.rejoin,a.timeout)
+               a.offline,a.ponder,a.native.resolve() if a.native else None,a.machine,a.shaders,a.rejoin,a.timeout,
+               palette=a.palette)
+    if a.palette and result["status"]=="verified-menus":
+        import palette
+        palette.report(a.lab.resolve())
     raise SystemExit(0 if result["status"] in ("verified-menus","verified-ponder","verified-live") else 1)
