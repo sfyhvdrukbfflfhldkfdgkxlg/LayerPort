@@ -4,17 +4,20 @@
 
 ## 下载
 
+**[26.1.2 八代远行](expedition-26.1.2)** · [校验清单](expedition-26.1.2/SHA256SUMS.txt) · [安装说明](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/installer/Expedition-26.1.2.md)
+
 Windows x64 任选一种安装器。JAR 安装器可直接用 Java 8 或更高版本启动，推荐使用 64 位 Java 21。安装后使用整合包准备好的运行时。
 
 | 游戏与整合包 | JAR | EXE | 实测范围 |
 | --- | --- | --- | --- |
+| 26.1.2 八代远行 | [下载 JAR](expedition-26.1.2/Expedition-26.1.2-Setup.jar) | [下载 EXE](expedition-26.1.2/Expedition-26.1.2-Setup.exe) | 客户端 15 个原包，服务端 13 个。酒馆、结构、地形、Sodium 和 Iris |
 | 1.21.1 八代工坊 33 | [下载 JAR](Gearwork33-Setup.jar) | [下载 EXE](Gearwork33-Setup.exe) | 客户端 33 包，服务端 31 包。含机械动力 6.0.10、通用机械、AE2 和两个 1.20.1 Forge 附属 |
 | 1.21.1 八代工坊 32 | [下载 JAR](Gearwork32-Setup.jar) | [下载 EXE](Gearwork32-Setup.exe) | 上一版，客户端 32 包，服务端 30 包 |
 | 26.4 八代远行 | [下载 JAR](Expedition-26.4-Setup.jar) | [下载 EXE](Expedition-26.4-Setup.exe) | 两端各 15 包。覆盖地形、村庄、地牢、编辑、区块预生成。未包含机械动力 |
 
 ### 安装与验证
 
-安装器未签名。请核对 [SHA256SUMS.txt](SHA256SUMS.txt)，使用新目录联网安装。双击或执行 `java -jar Gearwork33-Setup.jar`。核验已安装目录请加 `--verify "D:\Games\Gearwork33"`。完整说明见[安装器文档](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/installer/README.md)。
+安装器未签名。26.1.2 请核对[单独清单](expedition-26.1.2/SHA256SUMS.txt)，其余版本请核对[原清单](SHA256SUMS.txt)，使用新目录联网安装。双击或执行 `java -jar Gearwork33-Setup.jar`。核验已安装目录请加 `--verify "D:\Games\Gearwork33"`。完整说明见[安装器文档](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/blob/main/installer/README.md)。
 
 - `1-HMCL.cmd` 用正版账号登录。启动游戏需开启版本隔离。
 - `2-Demo.cmd` 使用游戏自带的限时试玩，禁用多人游戏和聊天。
