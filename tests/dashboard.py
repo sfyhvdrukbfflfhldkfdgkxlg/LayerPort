@@ -65,8 +65,15 @@ def assemble():
         row["errors"]=sum(log["errors"] for log in logs)
         obs=detail["observations"]
         metrics=[]
+        for log in logs:
+            for name,count in sorted(log.get("empty_template_pools",{}).items()):
+                metrics.append(f"空或缺失的拼图池 · {name} · 该日志记录 {count} 次")
         if row["status"]=="passed" and "gametests" in obs:
             metrics.append("Create GameTest 通过 "+str(len(obs["gametests"]))+" 项")
+        if "assembly-0" in obs:
+            output=obs["assembly-0"]["output"]["after"]
+            count=output.get("create:precision_mechanism",0)
+            metrics.append(f'精密构件装配 · 16 张金板产出 {count} 个精密构件和 {sum(output.values())-count} 个副产物')
         if row["status"]=="verified-exploration":
             scene=obs["demo26"]
             metrics.append(f'{row["target"]} 试玩进入世界 · 观察 {scene["end"]-scene["start"]} 刻 · 落盘状态 {scene["status"]}')

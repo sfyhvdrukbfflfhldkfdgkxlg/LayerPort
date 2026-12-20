@@ -1,0 +1,371 @@
+{
+  "target": "26.1.2",
+  "seed": 314159265,
+  "loader_sha256": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
+  "inputs": {
+    "fabric-api-0.155.5+26.1.2.jar": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd",
+    "MoogsStructureLib-fabric-26.1.2-4.1.1.jar": "39f28461f2e8abd3c916c012074780f61b063ebf61cccda1025bfeb9df84ccd6",
+    "MoogsVoyagerStructures-universal-1.21-5.2.1.jar": "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22",
+    "Clumps-neoforge-1.21.1-19.0.0.1.jar": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
+    "worldedit-forge-mc1.7.10-6.1.1-dist.jar": "46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b",
+    "Rex's-AdditionalStructures-1.12.x(v.2.5.0).jar": "e67d245d68db8c8e292f08ee078ad1e5190ae292d014833784142849de499694",
+    "DungeonsArise-1.16.5-2.1.47-release.jar": "3036e82a142899ed123beb91dd4f290b88bc78b444cbcabbe6cd3970cf3c7343",
+    "ctov-2.9.4.jar": "b1a9ad77c1e04a31970ccd65fc441308f374c3d09cf754069fdb7c687a0e5588",
+    "Nullscape_1.19.3_v1.2.2.jar": "255015ab6007ca374003d38d62fd923effa20a7073eacbe6a1a0239d44c38e42",
+    "Terralith_1.20.x_v2.5.4.jar": "8f65f309d8f2723754bf4b60c7b5763d3ab6ed04b01c172109ba6564e981b95f",
+    "dungeons-and-taverns-v4.4.4.jar": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05",
+    "cristellib-neoforge-26.1.2-3.1.13.jar": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf",
+    "t_and_t-fabric-neoforge-1.13.13.jar": "2336815d788efc2dfcd545986cfb507c4a9dc026da1c1aaf646305f58a74155c"
+  },
+  "runs": [
+    {
+      "batches": [
+        {
+          "chunks": 25,
+          "elapsed_s": 46.328,
+          "ticks": 412
+        }
+      ],
+      "elapsed_s": 46.328,
+      "status": {
+        "version": {
+          "name": "26.1.2",
+          "protocol": 775
+        },
+        "players": 0,
+        "ping_ms": 9.411
+      },
+      "ready_s": 124.515,
+      "exit": 0,
+      "log_sha256": "20081e07233fe3e3cedb778478382b772e9c761086651c0a3d76970d3c6f8ae7",
+      "world_sha256": "4bd1abd267e1fea625f45a5e1e79b60d46880bbf7208284ccf3a9fcdba882650",
+      "world": {
+        "full_chunks": 25,
+        "tavern": {
+          "pieces": 12,
+          "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+          "bounds": [
+            -400,
+            96,
+            368,
+            -384,
+            110,
+            386
+          ],
+          "first": "nova_structures:tavern/tavern_house_acacia",
+          "blocks": {
+            "matched": 1199,
+            "materials": [
+              "minecraft:acacia_door",
+              "minecraft:acacia_fence",
+              "minecraft:acacia_log",
+              "minecraft:acacia_planks",
+              "minecraft:acacia_slab",
+              "minecraft:acacia_stairs",
+              "minecraft:acacia_trapdoor",
+              "minecraft:acacia_wood",
+              "minecraft:bell",
+              "minecraft:brown_wall_banner",
+              "minecraft:cartography_table",
+              "minecraft:chest",
+              "minecraft:crafting_table",
+              "minecraft:decorated_pot",
+              "minecraft:glass_pane",
+              "minecraft:melon",
+              "minecraft:orange_candle",
+              "minecraft:orange_terracotta",
+              "minecraft:red_bed",
+              "minecraft:red_terracotta",
+              "minecraft:smoker",
+              "minecraft:stripped_acacia_log",
+              "minecraft:terracotta",
+              "minecraft:torch",
+              "minecraft:wall_torch",
+              "minecraft:yellow_terracotta"
+            ]
+          }
+        },
+        "biome_palette_sha256": "4419e9d27c98e0953683a5eb03542f08985af0a551847643f2a1ed6ce9f5f4bd"
+      },
+      "behind_ms": [
+        3412,
+        25808
+      ],
+      "load_behind_ms": [
+        25808
+      ]
+    },
+    {
+      "batches": [
+        {
+          "chunks": 5,
+          "elapsed_s": 36.938,
+          "ticks": 534
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 0.579,
+          "ticks": 10
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 0.312,
+          "ticks": 7
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 10.547,
+          "ticks": 211
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 3.234,
+          "ticks": 65
+        }
+      ],
+      "elapsed_s": 51.797,
+      "status": {
+        "version": {
+          "name": "26.1.2",
+          "protocol": 775
+        },
+        "players": 0,
+        "ping_ms": 1.274
+      },
+      "ready_s": 120.406,
+      "exit": 0,
+      "log_sha256": "4014524174a7e8fb8f86aa48d4f1a887b2daaaf9a248ca30d877435271691160",
+      "world_sha256": "921d7e703f9388c71ef1685f01d6011ae3ab9ff0caf4d4e3122b4bad61b9f6bd",
+      "world": {
+        "full_chunks": 25,
+        "tavern": {
+          "pieces": 12,
+          "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+          "bounds": [
+            -400,
+            96,
+            368,
+            -384,
+            110,
+            386
+          ],
+          "first": "nova_structures:tavern/tavern_house_acacia",
+          "blocks": {
+            "matched": 1199,
+            "materials": [
+              "minecraft:acacia_door",
+              "minecraft:acacia_fence",
+              "minecraft:acacia_log",
+              "minecraft:acacia_planks",
+              "minecraft:acacia_slab",
+              "minecraft:acacia_stairs",
+              "minecraft:acacia_trapdoor",
+              "minecraft:acacia_wood",
+              "minecraft:bell",
+              "minecraft:brown_wall_banner",
+              "minecraft:cartography_table",
+              "minecraft:chest",
+              "minecraft:crafting_table",
+              "minecraft:decorated_pot",
+              "minecraft:glass_pane",
+              "minecraft:melon",
+              "minecraft:orange_candle",
+              "minecraft:orange_terracotta",
+              "minecraft:red_bed",
+              "minecraft:red_terracotta",
+              "minecraft:smoker",
+              "minecraft:stripped_acacia_log",
+              "minecraft:terracotta",
+              "minecraft:torch",
+              "minecraft:wall_torch",
+              "minecraft:yellow_terracotta"
+            ]
+          }
+        },
+        "biome_palette_sha256": "4419e9d27c98e0953683a5eb03542f08985af0a551847643f2a1ed6ce9f5f4bd"
+      },
+      "behind_ms": [
+        2857,
+        10374
+      ],
+      "load_behind_ms": [
+        10374
+      ]
+    },
+    {
+      "batches": [
+        {
+          "chunks": 5,
+          "elapsed_s": 30.735,
+          "ticks": 415
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 3.312,
+          "ticks": 66
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 3.203,
+          "ticks": 64
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 0.453,
+          "ticks": 9
+        },
+        {
+          "chunks": 5,
+          "elapsed_s": 3.188,
+          "ticks": 64
+        }
+      ],
+      "elapsed_s": 40.985,
+      "status": {
+        "version": {
+          "name": "26.1.2",
+          "protocol": 775
+        },
+        "players": 0,
+        "ping_ms": 3.157
+      },
+      "ready_s": 114.36,
+      "exit": 0,
+      "log_sha256": "80429ecec3ad6a5d79f3db289c902507fa44673722e4b48a8349f25b053efc16",
+      "world_sha256": "1882cf849cf49464a0620e6b8bfad58a50765002f46d9fac4ed39c6c1c25b672",
+      "world": {
+        "full_chunks": 25,
+        "tavern": {
+          "pieces": 12,
+          "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+          "bounds": [
+            -400,
+            96,
+            368,
+            -384,
+            110,
+            386
+          ],
+          "first": "nova_structures:tavern/tavern_house_acacia",
+          "blocks": {
+            "matched": 1199,
+            "materials": [
+              "minecraft:acacia_door",
+              "minecraft:acacia_fence",
+              "minecraft:acacia_log",
+              "minecraft:acacia_planks",
+              "minecraft:acacia_slab",
+              "minecraft:acacia_stairs",
+              "minecraft:acacia_trapdoor",
+              "minecraft:acacia_wood",
+              "minecraft:bell",
+              "minecraft:brown_wall_banner",
+              "minecraft:cartography_table",
+              "minecraft:chest",
+              "minecraft:crafting_table",
+              "minecraft:decorated_pot",
+              "minecraft:glass_pane",
+              "minecraft:melon",
+              "minecraft:orange_candle",
+              "minecraft:orange_terracotta",
+              "minecraft:red_bed",
+              "minecraft:red_terracotta",
+              "minecraft:smoker",
+              "minecraft:stripped_acacia_log",
+              "minecraft:terracotta",
+              "minecraft:torch",
+              "minecraft:wall_torch",
+              "minecraft:yellow_terracotta"
+            ]
+          }
+        },
+        "biome_palette_sha256": "4419e9d27c98e0953683a5eb03542f08985af0a551847643f2a1ed6ce9f5f4bd"
+      },
+      "behind_ms": [
+        2694,
+        10142,
+        4161
+      ],
+      "load_behind_ms": [
+        10142
+      ]
+    },
+    {
+      "batches": [
+        {
+          "chunks": 25,
+          "elapsed_s": 34.453,
+          "ticks": 404
+        }
+      ],
+      "elapsed_s": 34.453,
+      "status": {
+        "version": {
+          "name": "26.1.2",
+          "protocol": 775
+        },
+        "players": 0,
+        "ping_ms": 5.248
+      },
+      "ready_s": 124.078,
+      "exit": 0,
+      "log_sha256": "08bb1d56392e806615a15895876b1356d7050f68726dcec607891510fdf205cf",
+      "world_sha256": "b9f4d92fa96a5963b557c61ecdd49eaee58ecb1eb31411bb83175029a56d0816",
+      "world": {
+        "full_chunks": 25,
+        "tavern": {
+          "pieces": 12,
+          "layout_sha256": "b9f9c63df56c99a67bc488d288cacd045cf3e1d6406eda1c724e3cdd98b04620",
+          "bounds": [
+            -400,
+            96,
+            368,
+            -384,
+            110,
+            386
+          ],
+          "first": "nova_structures:tavern/tavern_house_acacia",
+          "blocks": {
+            "matched": 1199,
+            "materials": [
+              "minecraft:acacia_door",
+              "minecraft:acacia_fence",
+              "minecraft:acacia_log",
+              "minecraft:acacia_planks",
+              "minecraft:acacia_slab",
+              "minecraft:acacia_stairs",
+              "minecraft:acacia_trapdoor",
+              "minecraft:acacia_wood",
+              "minecraft:bell",
+              "minecraft:brown_wall_banner",
+              "minecraft:cartography_table",
+              "minecraft:chest",
+              "minecraft:crafting_table",
+              "minecraft:decorated_pot",
+              "minecraft:glass_pane",
+              "minecraft:melon",
+              "minecraft:orange_candle",
+              "minecraft:orange_terracotta",
+              "minecraft:red_bed",
+              "minecraft:red_terracotta",
+              "minecraft:smoker",
+              "minecraft:stripped_acacia_log",
+              "minecraft:terracotta",
+              "minecraft:torch",
+              "minecraft:wall_torch",
+              "minecraft:yellow_terracotta"
+            ]
+          }
+        },
+        "biome_palette_sha256": "4419e9d27c98e0953683a5eb03542f08985af0a551847643f2a1ed6ce9f5f4bd"
+      },
+      "behind_ms": [
+        3110,
+        14326
+      ],
+      "load_behind_ms": [
+        14326
+      ]
+    }
+  ]
+}

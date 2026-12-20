@@ -290,7 +290,7 @@ public final class RuntimeHost {
         packs.beforeEntrypoints(loader);
         phase("main");
         phase("FMLInitializationEvent");
-        if (!hooks.clientConstructor()) phase(game.client ? "client" : "server");
+        if (!Hooks.defersClient(hooks)) phase(game.client ? "client" : "server");
     }
 
     private synchronized void start() throws Exception {
@@ -334,7 +334,7 @@ public final class RuntimeHost {
     public static void clientStarting() throws Exception {
         RuntimeHost host=instance;
         synchronized (host) {
-            if (!host.hooks.clientConstructor() || !host.ready || host.clientStarted)
+            if (!Hooks.defersClient(host.hooks) || !host.ready || host.clientStarted)
                 throw new IllegalStateException("Invalid client entrypoint phase");
             host.clientStarted=true;
             host.phase("client");

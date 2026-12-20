@@ -141,12 +141,16 @@ def main():
     parser.add_argument("--loader",type=Path,default=server.LOADER)
     parser.add_argument("--mods",type=Path,default=server.ROOT/".build/originals")
     parser.add_argument("--offline",action="store_true")
+    parser.add_argument("--startup-timeout",type=int,default=480,
+                        help="Seconds allowed for the server to report readiness. GameTest tick limits are unchanged.")
     parser.add_argument("--protocol",action="store_true",
                         help="Exercise actual server packet codecs and filter menu instead of GameTests")
     parser.add_argument("--include",choices=("create","create-addition","factory","factory-mixed","factory-24","extensions","gearwork-base","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33"),
                         default="create")
     parser.add_argument("--native",type=Path,help="Optional root of the official 21.1.268 NeoForge dedicated install")
     a = parser.parse_args()
+    if a.startup_timeout<=0:
+        parser.error("--startup-timeout must be positive")
     if a.native and a.include in ("factory-mixed","factory-24","gearwork-28","gearwork-29","gearwork-30","gearwork-32","gearwork-33"):
         parser.error("Mixed source jars cannot be compared directly on a native-only host")
     import matrix
@@ -180,7 +184,7 @@ def main():
         if key=="layerport121":
             row["loader_sha256"]=server.sha(artifact)
         try:
-            with server.Server(base,cmd,"boot-0",480) as s:
+            with server.Server(base,cmd,"boot-0",a.startup_timeout) as s:
                 (packets if a.protocol else probe)(s,"1.21.1",0)
             errors=[line for line in s.lines if re.search(r"/(?:ERROR|FATAL)\]|^Exception in thread",line)]
             row["runs"].append({"exit":s.process.returncode,"ready_s":s.ready,"errors":errors,

@@ -5,14 +5,18 @@
 ## 先核对包与记录
 
 ```powershell
-python tests/installation.py dist/layerport-0.1.0-alpha.4.jar
+python tests/installation.py dist/layerport-0.1.0-alpha.5.jar
 python tests/matrix.py list
 python tests/evidence.py
 python tests/receipt.py
 python tests/expedition_receipt.py
 python tests/dashboard.py --check
 python tests/perfreport.py --check
+python tests/chunk_checks.py
+python tests/receipt_checks.py
 ```
+
+运行 `receipt_checks.py` 会先校验实际记录，再逐项修改内存中的副本，检查数据丢失或被替换时能否报错。默认检查 18 种变化，涉及构建与原包摘要、Fabric 对照、机械动力副产物、渲染标记、菜单状态、网络包、跨版本转换记录、拼接池警告、钥匙和附魔。加上 `--installers 'D:\Downloads\Expedition'` 可对照本版 JAR 和 EXE 再检查 6 项。两组检查均不改动原文件。`release.py` 会在打包前运行不依赖安装器的检查。
 
 `installation.py` 对实际 JAR 做内嵌散列、许可、安装目录、防覆盖、继承参数、九种目标和两种端别的检查。`evidence.py` 核对原包锁、运行摘要、测试数目、退出状态、存档散列与公开索引之间的一致性。两项回执检查分别核对工坊与 26.1.2 远行的安装器、启动器和实机记录。`perfreport.py` 重新计算基准表。重跑实机验证须使用下文的独立试验。
 
@@ -26,10 +30,44 @@ python tests/perfreport.py --check
 python tests/matrix.py fetch tavern-2612-keys expedition-2612-cross expedition-2612-cross-client
 python tests/matrix.py run tavern-2612-keys --lab .build/runs/keys-2612 --accept-eula
 python tests/matrix.py run expedition-2612-cross --lab .build/runs/terrain-2612 --accept-eula
-python tests/explore.py --case expedition-2612-cross-client --lab .build/runs/shaders-2612 --loader dist/layerport-0.1.0-alpha.4.jar --cache .build/game-cache --mods .build/originals --shaders
+python tests/explore.py --case expedition-2612-cross-client --lab .build/runs/shaders-2612 --loader dist/layerport-0.1.0-alpha.5.jar --cache .build/game-cache --mods .build/originals --shaders
 ```
 
 图形检查需要本地可用的 OpenGL 环境。测试光影输出固定标记，观察器读取两个世界帧和可见区块，并在退出后检查试玩存档。安装版的默认光影设置、原包清单与两次服务端启动由独立的[安装回执](installation-2612.json)和[安装器说明](../installer/Expedition-26.1.2.md)关联。首次运行游戏只在本机下载上游数据。
+
+### 26.1.2 的原生 Fabric 对照
+
+使用上面同一份 Java 25 和游戏缓存。缓存的 `game/26.1.2/server.jar` 必须与[原版清单](../src/main/resources/games.json)一致。可先运行上方的服务端试验准备该文件。`fabric_server.py` 按 [Fabric 服务端配置](https://meta.fabricmc.net/v2/versions/loader/26.1.2/0.20.1/server/json)锁定的顺序下载七个库。已有缓存时可以加 `--offline`。只在同意 EULA 后执行 `benchmark.py`。
+
+```powershell
+python tests/matrix.py fetch carpet-2612 --mods .build/originals
+python tests/fabric_server.py --cache .build/game-cache --native .build/native
+python tests/benchmark.py --accept-eula --lab .build/runs/bench-2612 --native .build/native --cache .build/game-cache --loader dist/layerport-0.1.0-alpha.5.jar --mod .build/originals/fabric-api-0.155.5+26.1.2.jar --mod .build/originals/fabric-carpet-26.1+v260402.jar --carpet --boots 3 26.1.2 layerport fabric612
+python tests/perfreport.py --source .build/runs/bench-2612 --write .build/runs/bench-2612/measurements.json
+```
+
+每个环境单独建档。执行顺序逐轮反转。每次测量都读取本机回环状态、复查金块是否存在，记录自然速率和千刻冲刺，再用相同的脚本和方块操作检查 Carpet。报告仅保留统计值和摘要。分享数据前检查命令是否成功，不要公开原始日志或存档。
+
+### 26.1.2 的酒馆区块加载
+
+使用已有的游戏缓存、13 份原包和 Java 25，核对安装版酒馆附近同一区域的加载方式。在同意 EULA 后运行。需要四次独立服务端启动和四个全新的测试世界。
+
+```powershell
+python tests/chunk_batches.py --accept-eula --lab .build/runs/chunks-2612 --loader dist/layerport-0.1.0-alpha.5.jar --cache .build/game-cache --mods .build/originals
+```
+
+每次先在主世界原点执行 `locate structure #nova_structures:taverns`，确认坐标后再计时。脚本逐个查询区块是否加载，每批等待游戏时钟推进，最后保存、关服并读回区域文件。数据保存在本次试验目录的 `results.json`，顺序为整片、分行、分行、整片。`tests/perfreport.py --check` 将交付版记录与安装实测的原包、加载器、酒馆布局及实际方块读数对照。
+
+试验期间请勿在同一目录同时启动两个脚本。每轮通过日志和存档复查后，脚本会原子替换 `results.json`。若电脑重启或某轮失败，请先确认原服务端已经退出，再在原命令末尾加 `--resume`。脚本检查 Java、环境选项摘要、加载器、模组及运行顺序，复读已完成的测试。中断的目录会保留，重试从新世界开始。缺少运行时摘要的早期记录只支持只读复查。
+
+仅检查自己保留的测试目录时使用下面的命令。它会从每份日志提取强制加载坐标、25 处加载应答、每批游戏刻和落后警告，然后重新解析区块、酒馆和群系。缺少任何轮次都会返回非零退出码。墙钟耗时和回环延迟来自运行时测量，无法仅靠日志还原。
+
+```powershell
+python tests/chunk_batches.py --lab .build/runs/chunks-2612 --audit
+python tests/chunk_checks.py --lab .build/runs/chunks-2612
+```
+
+`chunk_checks.py` 不带参数时使用临时测试数据检查中断、重试、输入变化及未授权启动处理。指定 `--lab` 后还会复读四轮实机结果，分别在内存中修改日志摘要、存档摘要、游戏刻数、落后警告和酒馆部件数，验证检查程序能够识别这五种变化。不会修改原始日志和存档。
 
 ## 实例矩阵
 
@@ -111,6 +149,7 @@ python tests/gui.py --case transmission-20-client --machine --lab .build/runs/tx
 python tests/matrix.py fetch gearwork-33 gearwork-33-client natural-hives voyager-26-fabric voyager-26-mixed
 python tests/matrix.py run gearwork-33 --lab .build/runs/gw33 --accept-eula
 python tests/create_suite.py --include gearwork-33 --lab .build/runs/gt33 --accept-eula
+python tests/create_output.py .build/runs/gt33/layerport121
 python tests/create_suite.py --include gearwork-33 --protocol --lab .build/runs/net33 --accept-eula
 python tests/gui.py --case gearwork-33-client --machine --lab .build/runs/gpu33
 python tests/gui.py --case gearwork-33-client --machine --rejoin --lab .build/runs/rejoin33

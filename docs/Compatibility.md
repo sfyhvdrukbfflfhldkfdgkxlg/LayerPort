@@ -6,7 +6,7 @@
 
 ## 先看这一组结果
 
-[26.1.2 八代远行](../installer/Expedition-26.1.2.md)有三份整包实测。独立服务端在[两次启动](observations/setup-expedition-2612-server.json)中复核了八处自然生成点，旧 WorldEdit 编辑、钥匙和村庄配置保存在同一世界。[安装后试玩](observations/setup-expedition-2612-client.json)默认关闭光影，[光影试验](observations/expedition-2612-shader.json)在独立副本中给两个实际世界帧写入识别标记。试验使用游戏自带的试玩模式。另有[酒馆单项](observations/tavern-2612-keys.json)，记录 1.21.1 酒馆的钥匙、守卫者装备与昼夜附魔。
+[26.1.2 八代远行](../installer/Expedition-26.1.2.md)有三份整包实测。独立服务端在[两次启动](observations/setup-expedition-2612-server-alpha5.json)中复核了八处自然生成点，旧 WorldEdit 编辑、钥匙和村庄配置保存在同一世界。[安装后试玩](observations/setup-expedition-2612-client-alpha5.json)默认关闭光影，[光影试验](observations/expedition-2612-shader-alpha5.json)在独立副本中给两个实际世界帧写入识别标记。试验使用游戏自带的试玩模式。另有[酒馆单项](observations/tavern-2612-keys-alpha5.json)，记录 1.21.1 酒馆的钥匙、守卫者装备与昼夜附魔。
 
 当前 [33 包组合](Gearwork.md)在 1.21.1 中混用[两个 1.20.1 Forge 机械附属](Forge-1.20.1.md)、[仅面向 26.3 和 26.4 的大型村庄模组](Towns-26.md)与下界大型扩展 Incendium。[探索包](Expedition-26.md)另外试验以 26.4 作为游戏版本。二者的支持范围和结果分开记录。
 

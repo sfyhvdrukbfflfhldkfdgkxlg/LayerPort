@@ -1,6 +1,6 @@
 # LayerPort
 
-Minecraft Java 版实验性跨版本模组加载器，当前为 **0.1.0-alpha.4**。核心代码用 Java 8 字节码编译，1.21.1 游戏 API 适配器使用 Java 21，26.1.2 和 26.4 的地形和结构适配器使用 Java 25。适合在新的独立实例中复现实验。请保留正式世界的离线备份。
+Minecraft Java 版实验性跨版本模组加载器，当前为 **0.1.0-alpha.5**。核心代码用 Java 8 字节码编译，1.21.1 游戏 API 适配器使用 Java 21，26.1.2 和 26.4 的地形和结构适配器使用 Java 25。适合在新的独立实例中复现实验。请保留正式世界的离线备份。
 
 **26.1.2 的 [八代远行安装说明](installer/Expedition-26.1.2.md)** 介绍了 15 个客户端原包、13 个独立服务端原包和各自的验证范围。两个远行版本需要独立目录和全新存档。
 
@@ -10,7 +10,7 @@ Minecraft Java 版实验性跨版本模组加载器，当前为 **0.1.0-alpha.4*
 
 ## 下载和安装
 
-[工坊和 26.4 预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26) · [备用下载分支](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/downloads) · [JAR 与 EXE 安装方法](installer/README.md) · [探索包实测](installer/Expedition.md)
+[26.1.2 预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/expedition-26.1.2) · [工坊和 26.4 预发行版](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/tag/gearwork-33-expedition-26) · [备用下载分支](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/downloads) · [JAR 与 EXE 安装方法](installer/README.md) · [探索包实测](installer/Expedition.md)
 
 | 整合包 | 游戏 | 客户端 / 服务端原包 | 适合测试的内容 |
 | --- | --- | --- | --- |
@@ -19,11 +19,17 @@ Minecraft Java 版实验性跨版本模组加载器，当前为 **0.1.0-alpha.4*
 | 八代工坊 32 | 1.21.1 | 32 / 30 | 保留 alpha.2 的工坊配方与清单 |
 | 八代远行 | 26.4 | 15 / 15 | 地形、村庄、建筑、区块预生成和编辑。未包含机械动力 |
 
-选择同一行的 `-Setup.jar` 或 `-Setup.exe` 即可。安装器只适用于 Windows x64，需联网下载上游原件。请核对 `SHA256SUMS.txt`。`layerport-0.1.0-alpha.4.jar` 是单独的加载器。安装时选择空目录，并使用新世界。
+选择同一行的 `-Setup.jar` 或 `-Setup.exe` 即可。安装器只适用于 Windows x64，需联网下载上游原件。请核对 `SHA256SUMS.txt`。`layerport-0.1.0-alpha.5.jar` 是单独的加载器。安装时选择空目录，并使用新世界。
 
 **[下载 26.1.2 远行的 JAR、EXE、源码和校验值](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/downloads/expedition-26.1.2)**。在安装前请核对同目录的 `SHA256SUMS.txt`。安装器在用户电脑上从上游下载文件，完整游戏实例仅保存在本机。
 
-仓库主分支提供源码快照。`LayerPort-0.1.0-alpha.4.bundle` 包含这次交付的本地开发历史。在空的父目录中运行 `git clone -b expedition-2612 LayerPort-0.1.0-alpha.4.bundle LayerPort-history`，即可按源码包里 `REVISION.txt` 标注的本地提交复核。GitHub 主分支通过插件独立创建提交，两处的提交编号不同。
+alpha.5 修复了候选版 alpha.4 在 1.21.1 游戏 API 模式下注册失败的问题。使用相同的加载器复测了[工坊 33 的生产线、试玩、网络与原包测试](docs/Create-1.21.1.md)。如果已经使用工坊 33 随包的 alpha.3，请保留原安装目录和配套加载器。要试用新版，请另建实例。
+
+仓库主分支提供源码快照。`LayerPort-0.1.0-alpha.5.bundle` 包含这次交付的本地开发历史。在空的父目录中运行 `git clone -b expedition-2612 LayerPort-0.1.0-alpha.5.bundle LayerPort-history`，即可按源码包里 `REVISION.txt` 标注的本地提交复核。GitHub 主分支通过插件独立创建提交，两处的提交编号不同。
+
+### 核对原包
+
+[原包规模与发行页](docs/Pack-inventory.md)列出每个文件中的类、内嵌 JAR、结构模板、世界生成资源等数量。具体验证过哪些功能，请按[运行记录](docs/Compatibility.md)查看。
 
 ## 选择运行环境
 
@@ -47,8 +53,8 @@ Minecraft Java 版实验性跨版本模组加载器，当前为 **0.1.0-alpha.4*
 
 ```powershell
 java -version
-java -jar .\layerport-0.1.0-alpha.4.jar versions
-java -jar .\layerport-0.1.0-alpha.4.jar install-server --target 1.21.1 --dir .\lp-create --neo-api auto
+java -jar .\layerport-0.1.0-alpha.5.jar versions
+java -jar .\layerport-0.1.0-alpha.5.jar install-server --target 1.21.1 --dir .\lp-create --neo-api auto
 ```
 
 1. 把来源可信、版本正确的原始模组和必需依赖放入 `lp-create\mods`。首测建议只放 `create-1.21.1-6.0.10.jar`。保留文件名和原内容。
@@ -59,9 +65,9 @@ java -jar .\layerport-0.1.0-alpha.4.jar install-server --target 1.21.1 --dir .\l
 若需原版核心路径，安装到另一个空目录并省去 `--neo-api auto`。在已创建的实例目录可以直接执行以下命令，其中最后一行也需要先同意 EULA。
 
 ```powershell
-java -jar .\layerport-0.1.0-alpha.4.jar scan --target 1.21.1 --mods .\mods --report .\inventory.json
-java -jar .\layerport-0.1.0-alpha.4.jar check --target 1.21.1 --mods .\mods --report .\core-links.json
-java -jar .\layerport-0.1.0-alpha.4.jar server --target 1.21.1 --neo-api auto -- nogui
+java -jar .\layerport-0.1.0-alpha.5.jar scan --target 1.21.1 --mods .\mods --report .\inventory.json
+java -jar .\layerport-0.1.0-alpha.5.jar check --target 1.21.1 --mods .\mods --report .\core-links.json
+java -jar .\layerport-0.1.0-alpha.5.jar server --target 1.21.1 --neo-api auto -- nogui
 ```
 
 `scan` 读取发布物和依赖图。`check` 专门检查**核心路径**的符号转换，Create 在此路径会报告缺失调用。实际 API 路径以启动报告和行为测试为准。`--offline` 只要求加载器使用已有缓存，第三方模组自己可能检查更新。默认缓存是工作目录下的 `.layerport/cache`，可在 `-jar` 前传入 `-Dlayerport.cache=绝对路径`。
@@ -78,11 +84,11 @@ java -jar .\layerport-0.1.0-alpha.4.jar server --target 1.21.1 --neo-api auto --
 
 ```powershell
 python build.py --test
-& "$env:JAVA21_HOME\bin\java.exe" -jar dist/layerport-0.1.0-alpha.4.jar prepare-api --target 1.21.1
-java -jar dist/layerport-0.1.0-alpha.4.jar prepare --target 26.1.2
-java -jar dist/layerport-0.1.0-alpha.4.jar prepare --target 26.4
+& "$env:JAVA21_HOME\bin\java.exe" -jar dist/layerport-0.1.0-alpha.5.jar prepare-api --target 1.21.1
+java -jar dist/layerport-0.1.0-alpha.5.jar prepare --target 26.1.2
+java -jar dist/layerport-0.1.0-alpha.5.jar prepare --target 26.4
 python build.py --offline --neo-api .layerport/cache/profiles/neo-21.1.268 --game26 .layerport/cache --game2612 .layerport/cache --test
-python tests/installation.py dist/layerport-0.1.0-alpha.4.jar
+python tests/installation.py dist/layerport-0.1.0-alpha.5.jar
 python tests/matrix.py list
 ```
 

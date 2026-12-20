@@ -73,6 +73,10 @@ def log_summary(path):
         result["diagnostics"]=pick(re.compile(r"\[LayerPort\] (?:FAILED|  (?:ERR|BLOCK))|Caused by: |^Exception in thread|Error loading.*recipe|^java\.[\w.]+(?:Exception|Error): "),12)
     if delay:=[int(m[1]) for line in lines if (m:=re.search(r"Can't keep up! .*Running (\d+)ms",line))]:
         result["behind_ms"]=delay
+    pools=collections.Counter(m[1] for line in lines
+        if (m:=re.search(r"Empty or non-existent pool: ([a-z0-9_.-]+:[a-z0-9_./-]+)",line)))
+    if pools:
+        result["empty_template_pools"]=pools
     counts=collections.Counter()
     for line in lines:
         if m:=re.search(r"\[LayerPort\] migrated (\d+) Forge entity gravity attributes in ([\w.-]+)",line):
@@ -148,7 +152,7 @@ def export_trial(base, name, scope, limitations, runtime=None, probe=None):
     public["logs"]={log.name:log_summary(log) for log in sorted(base.glob("*.log"))
                     if re.fullmatch(r"boot-\d+\.log|verify\.log",log.name)}
     public["observations"]={f.stem:scrub(json.loads(f.read_bytes())) for f in sorted(base.glob("*.json"))
-                            if MEASUREMENTS.fullmatch(f.name) or re.fullmatch(r"(?:wire-order|extrusion|recipe-packet|forced|transmitter-packet)-\d+\.json",f.name)}
+                            if MEASUREMENTS.fullmatch(f.name) or re.fullmatch(r"(?:assembly|wire-order|extrusion|recipe-packet|forced|transmitter-packet)-\d+\.json",f.name)}
     if public.get("kind")=="demo26" and public["status"]=="verified-exploration":
         info=scrub(original["world"])
         world=base/"saves/Demo_World"
@@ -268,6 +272,10 @@ def validate(record):
             require(not world["gl_api_errors"] and world["gl_errors"]==len(world["glsl_versions"]),
                     name+" unresolved graphics errors")
             require(world["invalid_stack_errors"]==0 and world["air_inputs"]==0,name+" invalid optional slots")
+    if "assembly-0" in record["observations"]:
+        import create_output
+        require(record.get("probe")=="create_suite.probe",name+" not an assembly test")
+        create_output.verify(record["observations"]["assembly-0"],record["observations"]["gametests"])
     if status not in GOOD:
         return
     require(not any(log["errors"] for log in record["logs"].values()),name+" unreviewed log errors")
@@ -576,13 +584,14 @@ def validate_terrain(record):
             require(record["logs"][f"boot-{i}.log"]["markers"].get("LP_TOWNS_26_VERIFIED")==1,
                     name+" missing barrel check")
         if record["target"]=="1.21.1":
-            adapters=record["plan"]["backports"]
-            require({"tt26","crl26"}<=keys and adapters["cristellib"]["bytecode"]==69 and
-                    adapters["t_and_t"]["source"]=="26.4" and adapters["cristellib"]["source"]=="26.4",
+            adapters=record["plan"].get("backports",{})
+            crl=adapters.get("cristellib",{})
+            require({"tt26","crl26"}<=keys and crl.get("bytecode")==69 and
+                    adapters.get("t_and_t",{}).get("source")=="26.4" and crl.get("source")=="26.4",
                     name+" missing original 26.4 pair")
         if record["target"]=="26.1.2" and "tt26" in keys:
-            port=record["plan"]["backports"]["t_and_t"]
-            require(port["source"]=="26.4" and port["method"]=="structures2612" and "crl612" in keys,
+            port=record["plan"].get("backports",{}).get("t_and_t",{})
+            require(port.get("source")=="26.4" and port.get("method")=="structures2612" and "crl612" in keys,
                     name+" missing structure conversion")
         if record["target"] in ("26.1.2","1.21.1"):
             if "anchors-0" in obs or probe=="gearwork.probe" or record["target"]=="26.1.2":

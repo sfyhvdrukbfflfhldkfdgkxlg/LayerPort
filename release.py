@@ -71,6 +71,8 @@ def package(binary,out):
     subprocess.run([sys.executable,"tests/expedition_receipt.py"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/dashboard.py","--check"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"tests/perfreport.py","--check"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"tests/chunk_checks.py"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"tests/receipt_checks.py"],cwd=ROOT,check=True)
     artifact=binary.read_bytes()
     version=validate_artifact(artifact)
     if digest(artifact)!=json.loads((ROOT/"docs/installation-2612.json").read_bytes())["instance"]["loader_sha256"]:

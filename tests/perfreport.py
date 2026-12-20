@@ -65,6 +65,32 @@ def format_report(data):
     return "\n".join(lines)+"\n\n### LayerPort 内部计数\n\n"+"\n".join(perf)+"\n"
 
 
+def check_carpet(data):
+    """Bind the release comparison to both real hosts and the post-timing checks."""
+    releases=json.loads((ROOT/"tests/mods.lock.json").read_bytes())
+    outputs=json.loads((ROOT/"docs/installation-2612.json").read_bytes())
+    if set(data)!={"layerport","fabric612"}:
+        raise ValueError("Expected a LayerPort / Fabric pair")
+    if data["layerport"]["loader_sha256"]!=outputs["instance"]["loader_sha256"]:
+        raise ValueError("Different loader from the installed release")
+    if data["fabric612"]["profile_sha256"]!=sha(ROOT/"tests/fabric-2612.lock.json"):
+        raise ValueError("Different Fabric control")
+    expected={releases[k]["filename"]:releases[k]["sha256"] for k in ("api612","carpet612")}
+    behavior={"arithmetic":358023,"notified":True,"suppressed":True,"piston_x":[5,6,5,6,5,5]}
+    unique=set()
+    for key,record in data.items():
+        if record["runtime"]!=key or record["target"]!="26.1.2" or record["mods"]!=expected:
+            raise ValueError("Wrong benchmark inputs for "+key)
+        for run in record["runs"]:
+            if run["scarpet"]!=behavior or run["sprint_1000_s"]<=0 or run["observed_tps"]<=0:
+                raise ValueError("Invalid Carpet measurement "+key)
+            if not re.fullmatch("[0-9a-f]{64}",run["world_sha256"]) or "26.1.2" not in run["status"]["version"]["name"]:
+                raise ValueError("Missing world or wrong server "+key)
+            unique.add(run["log_sha256"])
+    if len(unique)!=6:
+        raise ValueError("Expected six distinct server logs")
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source",type=Path,help="Directory containing results.json and benchmark logs")
@@ -79,9 +105,22 @@ def main():
     if args.write:
         args.write.write_text(json.dumps(data,indent=2,ensure_ascii=False)+"\n",encoding="utf-8",newline="\n")
     if args.check:
-        if tables not in (ROOT/"docs/Performance.md").read_text(encoding="utf-8"):
+        report=(ROOT/"docs/Performance.md").read_text(encoding="utf-8")
+        if tables not in report:
             raise ValueError("Benchmark summary must be regenerated")
         print("Verified",len(data),"benchmark cases")
+        if not args.source:
+            paired=json.loads((ROOT/"docs/benchmark-2612.json").read_bytes())
+            check_carpet(paired)
+            if format_report(paired) not in report:
+                raise ValueError("Regenerate the 26.1.2 benchmark summary")
+            print("Verified 26.1.2 against the native Fabric control")
+            from chunk_batches import means,summary
+            data=json.loads((ROOT/"docs/chunk-batches-2612.json").read_bytes())
+            reference=json.loads((ROOT/"docs/observations/setup-expedition-2612-server-alpha5.json").read_bytes())
+            if summary(data,reference) not in report or means(data) not in report:
+                raise ValueError("Regenerate the chunk loading table")
+            print("Verified all four chunk runs and the installed tavern")
     else:
         print(tables)
 

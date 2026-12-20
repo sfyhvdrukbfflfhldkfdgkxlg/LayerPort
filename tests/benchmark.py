@@ -61,6 +61,11 @@ def prepare(base, v, native, key, jar, cache, mods, accept, natural=False):
         if mods:
             raise ValueError("A vanilla control must have no mods")
         return port, args + ["-jar", str(cache / "game" / v / "server.jar"), "nogui"]
+    if key == "fabric612":
+        from fabric_server import native_args, LOCK
+        if v != LOCK["game"]:
+            raise ValueError("Wrong target for fabric612")
+        return port, args + native_args(native, cache) + ["nogui"]
     if key.startswith("fabric"):
         # The classpath and main class come from Fabric's official server JSON.
         return port, args + json.loads((native/"args.json").read_bytes()) + ["nogui"]
@@ -70,7 +75,7 @@ def prepare(base, v, native, key, jar, cache, mods, accept, natural=False):
     return port, args + ["@" + arg.relative_to(native).as_posix(), "nogui"]
 
 
-def run_instance(base, v, port, args, index):
+def run_instance(base, v, port, args, index, *, carpet=False):
     with server.Server(base, args, f"boot-{index}", 360) as s:
         record = {"ready_s": s.ready, "at_ready": process_metrics(s.process)}
         server.write_marker(s, v, index)
@@ -86,7 +91,7 @@ def run_instance(base, v, port, args, index):
         time.sleep(5)
         b = gametime()
         record["observed_tps"] = round((b-a)/(time.perf_counter()-start), 3)
-        if v in ("1.21.1", "26.4"):
+        if v in ("1.21.1", "26.1.2", "26.4"):
             start = time.perf_counter()
             sprint = s.command("tick sprint 1000", r"Sprint completed|sprinting is over|Stopped sprinting", 100)
             record["sprint_1000_s"] = round(time.perf_counter()-start, 4)
@@ -94,6 +99,11 @@ def run_instance(base, v, port, args, index):
             if match:
                 record["sprint_ms_per_tick"] = float(match[1])
         record["after_ticks"] = process_metrics(s.process)
+        if carpet:
+            # Exercise the same injections on both hosts after the timed section.
+            import fabric_rules
+            fabric_rules.exercise(s, v, index)
+            record["scarpet"] = json.loads((base/f"scarpet-{index}.json").read_bytes())
     record["total_s"] = round(time.monotonic()-s.start, 3)
     record["exit"] = s.process.returncode
     record["errors"] = [s for s in s.lines if re.search(r"/(?:ERROR|FATAL)\]|^Exception in thread",s)]
@@ -101,7 +111,7 @@ def run_instance(base, v, port, args, index):
     return record
 
 
-def compare(lab, cache, jar, runtimes, boots, accept):
+def compare(lab, cache, jar, runtimes, boots, accept, *, carpet=False):
     contexts, reports = {}, {}
     for case, (v, key, native, mods) in runtimes.items():
         path = lab / case
@@ -110,6 +120,8 @@ def compare(lab, cache, jar, runtimes, boots, accept):
             reports[case] = dict(target=v, runtime=key, mods={p.name:server.sha(p) for p in mods}, runs=[])
             if key in ("layerport","layerport121"):
                 reports[case]["loader_sha256"] = server.sha(jar)
+            if key == "fabric612":
+                reports[case]["profile_sha256"] = server.sha(Path(__file__).with_name("fabric-2612.lock.json"))
         except Exception as e:
             reports[case] = {"target":v, "runtime":key, "failure":str(e)}
     for index in range(boots):
@@ -122,7 +134,7 @@ def compare(lab, cache, jar, runtimes, boots, accept):
                 continue
             path = lab / case
             try:
-                run = run_instance(path, report["target"], *contexts[case], index)
+                run = run_instance(path, report["target"], *contexts[case], index, carpet=carpet)
                 report["runs"].append(run)
                 print(case, index, run["ready_s"], run["at_ready"], run["observed_tps"], len(run["errors"]), flush=True)
             except Exception as e:
@@ -142,12 +154,15 @@ if __name__ == "__main__":
     p.add_argument("--boots", type=int, default=3)
     p.add_argument("--native", type=Path, required=True, help="Local install root with one subfolder per runtime key")
     p.add_argument("--mod", type=Path, action="append", default=[])
-    p.add_argument("version", choices=("1.20.1","1.21.1","26.4"))
+    p.add_argument("--carpet", action="store_true",
+                   help="After timing, check Scarpet, fillUpdates and chainStone every boot")
+    p.add_argument("version", choices=("1.20.1","1.21.1","26.1.2","26.4"))
     p.add_argument("keys", nargs="+")
     a = p.parse_args()
     if a.boots < 1:
         p.error("--boots must be positive")
     a.lab.mkdir(parents=True, exist_ok=False)
     profiles = {key: (a.version, key, (a.native / key).resolve(), a.mod) for key in a.keys}
-    result = compare(a.lab.resolve(), a.cache.resolve(), a.loader.resolve(), profiles, a.boots, a.accept_eula)
+    result = compare(a.lab.resolve(), a.cache.resolve(), a.loader.resolve(), profiles, a.boots,
+                     a.accept_eula, carpet=a.carpet)
     raise SystemExit(1 if any(x.get("failure") or any(y["errors"] for y in x["runs"]) for x in result.values()) else 0)

@@ -132,7 +132,7 @@ const filters={'所有记录':r=>true,...Object.fromEntries(packs.map(p=>[p.labe
 const fields=['search','source','loader','target','engine'];
 let active='所有记录',choice=null,selected=location.hash.slice(1);
 const gear=packs.find(p=>p.target==='1.21.1');
-const priority=['setup-expedition-2612-server','setup-expedition-2612-client','expedition-2612-shader','tavern-2612-keys',gear.name,'setup-dedicated-'+gear.client.length,'setup-demo-press-'+gear.client.length,gear.name+'-tests',gear.name+'-protocol','shader-'+gear.name,'hour-'+gear.client.length];
+const priority=['setup-expedition-2612-server-alpha5','setup-expedition-2612-client-alpha5','expedition-2612-shader-alpha5','tavern-2612-keys-alpha5','gearwork-33-gametests-alpha5','gearwork-33-packets-alpha5','gearwork-33-transfer-alpha5','expedition-26-towns-alpha5',gear.name,'setup-dedicated-'+gear.client.length,'setup-demo-press-'+gear.client.length,gear.name+'-tests',gear.name+'-protocol','shader-'+gear.name,'hour-'+gear.client.length];
 function rank(r){const i=priority.indexOf(r.id);return i>=0?i:packs.some(p=>packMatches(r,p))?20:r.status==='passed'?30:isProblem(r)?50:40}
 records.sort((a,b)=>rank(a)-rank(b)||a.id.localeCompare(b.id,'en'));
 for(const [v,k] of [[records.length,'场景记录'],[new Set(records.map(r=>r.target)).size,'目标版本'],[Object.keys(mods).length,'原包版本'],[records.filter(isProblem).length,'失败或待核查']]){

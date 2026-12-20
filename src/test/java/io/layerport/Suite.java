@@ -55,8 +55,18 @@ public final class Suite {
         is(PackSet.covers(obj("pack",obj("min_format",101,"max_format",101)),101,1),"major covers minors");
         is(!PackSet.covers(obj("pack",obj("min_format",101,"max_format",list(101,0))),101,1),"minor excluded");
         is(PackSet.covers(obj("pack",obj("min_format",list(101,1),"max_format",list(101,1))),101,1),"exact pair");
+        is(!Hooks.defersClient(null),"API image must run side entrypoints during registration");
         for (String id : Game.versions()) {
             Game g = new Game(id,root,false);
+            for (boolean clientSide:new boolean[]{false,true}) {
+                Game side=clientSide ? new Game(id,root,true) : g;
+                try (GameLoader loader=new GameLoader(Collections.emptyList())) {
+                    Hooks hooks=new Hooks(side,loader);
+                    boolean late=clientSide && "26.1.2".equals(id);
+                    equal(late,Hooks.defersClient(hooks));
+                    equal(late,loader.transform.contains("net.minecraft.client.Minecraft"));
+                }
+            }
             for (String key : Arrays.asList("client.jar","server.jar")) {
                 JsonObject a = g.artifact(key);
                 is(a.get("sha256").getAsString().matches("[0-9a-f]{64}"),"No digest " + id + " " + key);

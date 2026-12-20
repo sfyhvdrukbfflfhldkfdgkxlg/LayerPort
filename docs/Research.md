@@ -16,6 +16,18 @@
 
 本文记录实现用到的上游接口、交叉检查与保守取舍。网页会持续修订，运行可重复性由 [游戏输入](../src/main/resources/games.json)、[第三方库](../libraries.lock.json)、[API 清单](../src/main/resources/neo-api-1.21.1.json) 和 [测试模组锁](../tests/mods.lock.json) 固定。源码分支与文档用于理解行为，发行件中的元数据和实际类签名决定能否链接。许可证与发布范围见 [第三方声明](../THIRD-PARTY-NOTICES.md)。
 
+### 从生成警告回查原始模板
+
+读取[安装版两次运行](observations/setup-expedition-2612-server-alpha5.json)记录的缺失或空拼接池，再检查经过摘要核对的 13 个服务端原包。在这些原包的标准数据目录中，没有找到对应的 `worldgen/template_pool` 文件。下表只列出池所属命名空间内的模板，解析 NBT 后核对每个连接点确为 `minecraft:jigsaw`。坐标相对模板原点。运行警告按池累计，同一模板可以多次放置。
+
+| 拼接池 | 运行警告 | 原包模板 | 模板内坐标 X Y Z | 目标 |
+| --- | ---: | --- | --- | --- |
+| `dungeons_arise:underworld/foundry/foundry_corridor_gears` | 4 | `arise16` · `foundry/foundry_corridor_crossing_2` | `15 27 6` | `dungeons_arise:foundry_corridor_gear` |
+| 同上 | 同上 | `arise16` · `foundry/foundry_corridor_crossing_2` | `15 27 13` | `dungeons_arise:foundry_corridor_gear` |
+| `kaisyn:village/exclusives/mediterranean/villager_bishop` | 1 | `tt26` · `village/exclusives/mediterranean/town_centers/med_meeting_point_1` | `12 1 14` | `minecraft:bottom` |
+
+`arise16` 对应 When Dungeons Arise 2.1.47，`tt26` 对应 Towns and Towers 1.13.13。地中海村庄的 `villagers/bishop.nbt` 存在，但缺失的池没有给出部件权重和放置规则。本版保留原引用。此检查不覆盖模组代码动态注册的池。可在源码根目录运行 `python tests/pool_sources.py --mods "D:\Games\Expedition-26.1.2\server\mods" --check` 复核。
+
 ## 版本、映射与类加载
 
 - [Mojang 版本清单](https://piston-meta.mojang.com/mc/game/version_manifest_v2.json) 给出各版本描述文件。构建清单时核对官方游戏、服务端布局、启动参数和映射，再记录 SHA-256。对旧运行时另核对 [Java 版日志问题说明](https://www.minecraft.net/en-us/article/important-message--security-vulnerability-java-edition)。旧版测试限于隔离本机，不主张仅靠一项日志修正就可安全对外服务。

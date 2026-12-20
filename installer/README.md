@@ -46,7 +46,7 @@ if ($LASTEXITCODE -ne 0) { throw '安装未完成' }
 python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/layerport-0.1.0-alpha.3.jar --out dist/Gearwork33-Setup.jar
 ```
 
-上面的工坊 33 示例使用[上一版源码](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/gearwork-33-expedition-26)。工坊 32 使用 alpha.2，工坊 33 与远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于上一版源码的全新副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。26.1.2 使用 alpha.4，完整命令见[远行 26.1.2](Expedition-26.1.2.md)。
+上面的工坊 33 示例使用[上一版源码](https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/tree/gearwork-33-expedition-26)。工坊 32 使用 alpha.2，工坊 33 与远行 26.4 使用 alpha.3。首发的 26.4 JAR 在工坊的 `cpw/mods` 路径识别修复前构建，26.4 清单不含该依赖路径。仅在需要逐字节复现首发 **26.4** 安装器时，于上一版源码的全新副本运行 `git apply installer/first-26.4.diff`，再用上面的命令替换文件名后重建。不要对工坊使用该历史补丁。26.1.2 使用 alpha.5，完整命令见[远行 26.1.2](Expedition-26.1.2.md)。
 
 ## 文件组成与来源
 
@@ -64,7 +64,7 @@ python installer/setup_jar.py --setup dist/Gearwork33-Setup.exe --loader dist/la
 ```powershell
 python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --check
 python installer/build.py --expedition 26.1.2 --instance 'D:\Games\Expedition-26.1.2' --jar
-python tests/installation.py dist/layerport-0.1.0-alpha.4.jar
+python tests/installation.py dist/layerport-0.1.0-alpha.5.jar
 ```
 
 复核上一版的安装包时，请在对应版本的源码和实例上执行下面的命令。

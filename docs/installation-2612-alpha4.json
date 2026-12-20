@@ -1,0 +1,34 @@
+{
+  "bytes": 1436601716,
+  "catalog_sha256": "1156471168c6e63c776c83cfbb1100105faa1112d6de167a658fc73a765e472d",
+  "clean": {
+    "files": 5717,
+    "manifest_sha256": "72ef9713ea613c02ccc1edf108dbd62a437c169a812d4882eafba6344be824d6"
+  },
+  "exe_sha256": "9ab28e6f74758f78f72611c2221f3d6554e4a3644ec9080258dfc5117d730029",
+  "files": 5611,
+  "instance": {
+    "client": 15,
+    "id": "26.1.2-LayerPort-0.1.0-alpha.4",
+    "loader_sha256": "ec0d26c9dea97d8416f6d41db709426613e925adb85f304b1a7fb40e4e8b7794",
+    "pack": "expedition-2612-cross",
+    "server": 13,
+    "target": "26.1.2"
+  },
+  "jar_sha256": "b2dbefe7c36a856ca27ed0415c202337521c29f100ec456678898de4f7d9738e",
+  "launcher": {
+    "hmcl": "81bbcb6004f751c139cffbef0eb3d641f5e82b4c402b07da3eb3e806fbe58a4a",
+    "loader": "ec0d26c9dea97d8416f6d41db709426613e925adb85f304b1a7fb40e4e8b7794",
+    "result": "LP_HMCL_RESOLVED versions=2 entry=io.layerport.boot.Boot game=26.1.2 libraries=108 layerport=1"
+  },
+  "rejected": [
+    "overwrite",
+    "extra-mod",
+    "altered-demo-args"
+  ],
+  "source": "offline",
+  "verified": [
+    "jar",
+    "exe"
+  ]
+}

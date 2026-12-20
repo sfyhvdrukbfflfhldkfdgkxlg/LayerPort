@@ -65,7 +65,7 @@ def fixture(work,cache,loader,cp):
     return helper
 
 
-def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machine=False,shaders=False,rejoin=False):
+def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machine=False,shaders=False,rejoin=False,timeout=420):
     lab.mkdir(parents=True,exist_ok=False)
     cp=client.prepare("1.21.1",cache,offline=offline)
     helper=fixture(lab,cache,loader,cp)
@@ -116,7 +116,7 @@ def run(lab,cache,loader,mods,asset_root,offline,ponder=False,native=None,machin
             raise ValueError("Native comparison included the loader")
     with (lab/"verify.log").open("wb") as stream:
         process=subprocess.run(command,cwd=lab,stdout=stream,stderr=subprocess.STDOUT,
-                               env={**os.environ,"ALSOFT_DRIVERS":"null"},timeout=420)
+                               env={**os.environ,"ALSOFT_DRIVERS":"null"},timeout=timeout)
     return evaluate(lab,loader,mods,helper,process,ponder,machine,shaders,native,rejoin)
 
 
@@ -208,6 +208,8 @@ if __name__=="__main__":
                               "gearwork-base-client","gearwork-terrain-client","gearwork-28-client",
                               "gearwork-29-client","gearwork-30-client","gearwork-32-client"))
     cli.add_argument("--offline",action="store_true")
+    cli.add_argument("--timeout",type=int,default=420,
+                     help="Maximum seconds to wait for the client process, including cold startup")
     activity=cli.add_mutually_exclusive_group()
     activity.add_argument("--ponder",action="store_true",help="Play the built-in Create press tutorial in a new local demo world")
     activity.add_argument("--machine",action="store_true",help="Observe a real press on both sides of a new local demo world")
@@ -223,7 +225,9 @@ if __name__=="__main__":
     if a.native and any("neoforge" not in matrix.MODS[k]["loaders"] or "1.21.1" not in matrix.MODS[k]["game_versions"]
                         for k in matrix.CASES[a.case]["mods"]):
         cli.error("The mixed profile contains mods outside the native control's ecosystem")
+    if a.timeout<=0:
+        cli.error("--timeout must be positive")
     inputs=[matrix.download(key,a.mods.resolve(),a.offline) for key in matrix.CASES[a.case]["mods"]]
     result=run(a.lab.resolve(),a.cache.resolve(),a.loader.resolve(),inputs,a.cache.resolve()/"test-assets",
-               a.offline,a.ponder,a.native.resolve() if a.native else None,a.machine,a.shaders,a.rejoin)
+               a.offline,a.ponder,a.native.resolve() if a.native else None,a.machine,a.shaders,a.rejoin,a.timeout)
     raise SystemExit(0 if result["status"] in ("verified-menus","verified-ponder","verified-live") else 1)

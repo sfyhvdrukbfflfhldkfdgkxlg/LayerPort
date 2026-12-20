@@ -1,0 +1,288 @@
+{
+  "layerport": {
+    "target": "26.1.2",
+    "runtime": "layerport",
+    "mods": {
+      "fabric-api-0.155.5+26.1.2.jar": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd",
+      "fabric-carpet-26.1+v260402.jar": "59bd225d12423a7d7a635ca0c94fa786f97ccebb116922b16d76072da4ee67e7"
+    },
+    "runs": [
+      {
+        "ready_s": 22.172,
+        "at_ready": {
+          "rss_mib": 500.4,
+          "peak_rss_mib": 502.1,
+          "cpu_s": 41.188
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 1.771
+        },
+        "observed_tps": 20.011,
+        "sprint_1000_s": 0.2211,
+        "sprint_ms_per_tick": 0.12,
+        "after_ticks": {
+          "rss_mib": 512.9,
+          "peak_rss_mib": 530.1,
+          "cpu_s": 44.078
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 33.532,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "e8e375724594bb22a8c3a8da143ab6529af02eac49eadb6235a0945950ece913",
+        "log_sha256": "68f41d1d081cf2d882bd765a7f8f7f5651b61f36f1d73fd997b371edaee25036",
+        "scan_ms": 417,
+        "inspected": 5649,
+        "modified": 1202,
+        "transform_ms": 2769.8
+      },
+      {
+        "ready_s": 20.766,
+        "at_ready": {
+          "rss_mib": 569.9,
+          "peak_rss_mib": 572.1,
+          "cpu_s": 39.906
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 1.187
+        },
+        "observed_tps": 19.995,
+        "sprint_1000_s": 0.3988,
+        "sprint_ms_per_tick": 0.3,
+        "after_ticks": {
+          "rss_mib": 542.9,
+          "peak_rss_mib": 590.5,
+          "cpu_s": 42.469
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 29.719,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "5838b210e0c6c3418186cd75cb8704dbce9dcf9afb2729107894051f135b7bd1",
+        "log_sha256": "848cf48c3f956e430a6ebcb90282ffb9441ec78593fc17bee752859e96efaeed",
+        "scan_ms": 408,
+        "inspected": 5632,
+        "modified": 1203,
+        "transform_ms": 2438.69
+      },
+      {
+        "ready_s": 22.484,
+        "at_ready": {
+          "rss_mib": 543.9,
+          "peak_rss_mib": 543.9,
+          "cpu_s": 42.266
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 1.609
+        },
+        "observed_tps": 20.004,
+        "sprint_1000_s": 0.5221,
+        "sprint_ms_per_tick": 0.41,
+        "after_ticks": {
+          "rss_mib": 545.7,
+          "peak_rss_mib": 553.0,
+          "cpu_s": 44.609
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 32.125,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "8b5cb3c2d672b7b64095db5db060da2387150c1885a37da43dcb6f0638e9f4d3",
+        "log_sha256": "087f85abfb7a71f1e92a2b8548f10d694cf09a21729e4f6696f53bc1a6c40881",
+        "scan_ms": 407,
+        "inspected": 5632,
+        "modified": 1203,
+        "transform_ms": 2839.35
+      }
+    ],
+    "loader_sha256": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7"
+  },
+  "fabric612": {
+    "target": "26.1.2",
+    "runtime": "fabric612",
+    "mods": {
+      "fabric-api-0.155.5+26.1.2.jar": "3cc16f548efd65e5adfd3e842f46ae927ee87cd01e702fad890c3975209395bd",
+      "fabric-carpet-26.1+v260402.jar": "59bd225d12423a7d7a635ca0c94fa786f97ccebb116922b16d76072da4ee67e7"
+    },
+    "runs": [
+      {
+        "ready_s": 20.609,
+        "at_ready": {
+          "rss_mib": 536.3,
+          "peak_rss_mib": 538.3,
+          "cpu_s": 39.094
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 1.596
+        },
+        "observed_tps": 20.005,
+        "sprint_1000_s": 0.2417,
+        "sprint_ms_per_tick": 0.13,
+        "after_ticks": {
+          "rss_mib": 543.0,
+          "peak_rss_mib": 561.6,
+          "cpu_s": 42.5
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 32.156,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "b90d055a3885bf0dc10d657ab950362b3ea9c561b6abdc15da240cf287310279",
+        "log_sha256": "ffb05fb7a043b6e437a67d0293f4a76a1375999a4de11f740cc7adc393032f9e"
+      },
+      {
+        "ready_s": 20.157,
+        "at_ready": {
+          "rss_mib": 532.3,
+          "peak_rss_mib": 544.0,
+          "cpu_s": 38.531
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 4.372
+        },
+        "observed_tps": 19.999,
+        "sprint_1000_s": 0.3827,
+        "sprint_ms_per_tick": 0.28,
+        "after_ticks": {
+          "rss_mib": 538.8,
+          "peak_rss_mib": 544.0,
+          "cpu_s": 40.312
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 29.563,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "b4c6b0f91eb292c5952fa3c1c8e0ce5fdc1f5c57f386d5a50f15997f426b931a",
+        "log_sha256": "e4789a58861085cb872e0bee458fef08b41c88c67e6a4b7a9744b2f7f93cad57"
+      },
+      {
+        "ready_s": 18.703,
+        "at_ready": {
+          "rss_mib": 619.3,
+          "peak_rss_mib": 635.6,
+          "cpu_s": 35.953
+        },
+        "status": {
+          "version": {
+            "name": "26.1.2",
+            "protocol": 775
+          },
+          "players": 0,
+          "ping_ms": 1.47
+        },
+        "observed_tps": 20.077,
+        "sprint_1000_s": 0.5413,
+        "sprint_ms_per_tick": 0.41,
+        "after_ticks": {
+          "rss_mib": 602.5,
+          "peak_rss_mib": 635.6,
+          "cpu_s": 39.297
+        },
+        "scarpet": {
+          "arithmetic": 358023,
+          "suppressed": true,
+          "notified": true,
+          "piston_x": [
+            5,
+            6,
+            5,
+            6,
+            5,
+            5
+          ]
+        },
+        "total_s": 28.234,
+        "exit": 0,
+        "errors": [],
+        "world_sha256": "6559279352a9672a3a1e8d8e3698889abae91c11282e12badf78dbfb0ec6e5ca",
+        "log_sha256": "17bfd085c7619c61989a69ff463e24d40a7416c26ab60c025602cfcbed230789"
+      }
+    ],
+    "profile_sha256": "5e4e10617beeaefe6da9dce74f4f3b6d1c626ec315138df17850a29c7bcff964"
+  }
+}

@@ -1,5 +1,31 @@
 # 机械动力 1.21.1 实测
 
+## 远行版本的加载器复测
+
+工坊 33 的首发安装器仍锁定 alpha.3。为检查新客户端入口对旧游戏的影响，另用相同的 31 个服务端原包和新的隔离世界复测。下列运行没有改动 Create 6.0.10 的模板、配方、随机数、测试限制或判定。
+
+| 构建及场景 | 观测 |
+| --- | --- |
+| [alpha.4 注册失败](observations/api121-entrypoint-alpha4-failure.json) | API 模式下核心引导钩子为空。在进入单端阶段时读取该对象，服务端未就绪。 |
+| [alpha.5 首次完整运行](observations/gearwork-33-assembly-alpha5-failure.json) | 63 项通过，精密构件装配一项失败。输入箱从 16 张金板变为空箱，输出有 16 个精密构件，副产物为空。 |
+| [alpha.5 新世界重跑](observations/gearwork-33-gametests-alpha5.json) | 64 项通过。输入箱清空，输出有 11 个精密构件、2 张金板、1 个安山合金、1 个金粒和 1 个齿轮。 |
+
+[原包测试代码](https://github.com/Creators-of-Create/Create/blob/ac0c444d9828da3453ae8cc65338e8de063286fb/src/main/java/com/simibubi/create/infrastructure/gametest/tests/TestProcessing.java#L77-L97)检查同一容器里同时存在主产物和至少一种其他结果。[抽取逻辑](https://github.com/Creators-of-Create/Create/blob/ac0c444d9828da3453ae8cc65338e8de063286fb/src/main/java/com/simibubi/create/content/processing/sequenced/SequencedAssemblyRecipe.java)按权重选择输出。当前原包的主产物权重为 120，总权重为 150。若各次抽取独立，16 次全为主产物的概率约为 2.81%。这只解释这一次断言与存档读数的关系，其他失败仍需单独调查。
+
+[只读检查](../tests/create_output.py)从原始 JAR 的结构模板与配方提取输入、容器坐标和权重，再定位实际世界中的结构方块，复核两个箱子的区块数据。原始判定保留在 `observations.gametests`，实际物品清单和区域文件的 SHA-256 保留在 `observations.assembly-0`。`--startup-timeout` 仅设置等待服务端就绪的时间，精密构件原测试仍限制 400 刻和一次尝试。
+
+### 存档和界面
+
+[客户端的实际试玩](observations/gearwork-33-demo-alpha5.json)加载 33 个原包。齿轮转速为 −128 RPM，压床转速为 128 RPM。存档中有一张铁板和挤出的 11 个玄武岩。JEI 留下五条配方记录，传输器从频道 0 切到 3 后重新打开仍显示 3。世界以生存模式保存，未开启命令。测试时关闭光影。驱动在探测 GLSL 460 和 450 时各报告一次编译失败，没有 OpenGL API 错误。
+
+[独立服务端](observations/gearwork-33-transfer-alpha5.json)使用 31 个原包。频道 4 的接收箱与发送端相距 128 格，累计圆石数依次为 15、30 和重启后的 45。水量为 6,000 mB，AE 能量读数为 1,600。通用机械能量立方的运行读数依次为 551,000、906,950 和重启后的 1,305,650 J。随后读取的存档分别为 551,900、907,850 和 1,307,000 J。此轮检验短时生产和重启，另有旧版的[一小时记录](observations/hour-33.json)。
+
+### 网络复核
+
+[工坊 33 在 alpha.5 上的网络测量](observations/gearwork-33-packets-alpha5.json)与[原生 NeoForge 对照](observations/protocol-runtime-native.json)的 `network-0` 数据相同。覆盖 5 个通道和 6 组载荷。列车移除、列车提示、轨道图请求、工具箱装备和过滤器配置的方向、字节数与 SHA-256 均一致。白名单接受铁并拒绝铜，切换到黑名单后反转。此项检查服务端收发与菜单逻辑，未使用真人账号跨机器联机。
+
+## 之前的对照
+
 在 Windows 上使用 Java 21、MC 1.21.1 和未改动的 Create 6.0.10。独立服务端经过实际机器测试和存档重启。**原模组内的 64 个自动 GameTest** 在下列三个环境中均有 64 条独立通过记录。
 
 | 环境 | 原始 JAR 数 | 通过 | 失败 | 服务端退出码 |

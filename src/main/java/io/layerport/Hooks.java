@@ -48,7 +48,9 @@ final class Hooks implements GameLoader.Pass, Opcodes {
         return new MethodInsnNode(INVOKESTATIC, TARGET, name, descriptor, false);
     }
 
-    boolean clientConstructor() { return client!=null; }
+    // An upstream API image owns its bootstrap and installs no core Hooks.
+    // Only a registered constructor injection may defer an entrypoint.
+    static boolean defersClient(Hooks hooks) { return hooks!=null && hooks.client!=null; }
 
     // The static bootstrap runs before the user, game directory and the
     // client singleton exist. Client configuration must run before Options.

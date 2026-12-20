@@ -1,0 +1,560 @@
+{
+  "id": "tavern-2612-keys-alpha5",
+  "inputs": [
+    {
+      "catalog_games": [
+        "1.21",
+        "1.21.1"
+      ],
+      "catalog_loaders": [
+        "neoforge"
+      ],
+      "catalog_version": "v4.4.4+mod",
+      "detected_id": "mr_dungeons_andtaverns",
+      "detected_kind": "NEOFORGE",
+      "detected_minecraft": "*",
+      "detected_skipped": false,
+      "detected_source": "1.21.1",
+      "detected_version": "1-v4.4.4",
+      "key": "dnt",
+      "name": "dungeons-and-taverns-v4.4.4.jar",
+      "project": "Dungeons and Taverns",
+      "release": "BYUUUeZA",
+      "role": "original",
+      "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05"
+    }
+  ],
+  "java": 25,
+  "limitations": "未测试全部附魔或玩家交易，流浪商人奖励函数缺失。",
+  "loader_sha256": "e6dc6010929eb008121cd23e0057aeb70dd616e9e560440a00b3f0cec9b088b7",
+  "logs": {
+    "boot-0.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 122,
+      "markers": {
+        "LP_GUARDIAN_GEAR": 1,
+        "LP_SUN_REPAIRED": 1
+      },
+      "sha256": "a65c604fb76fba628ef188aeb4a06e49bfd9c2dc7ac5b1b1cec150370ade368f",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 636 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=1 active=1 scan=286 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=1 active=1 scan=286 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2665 ms",
+        "[LayerPort] exit after 44094 ms, inspected=5 modified=5 transform=27.29 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    },
+    "boot-1.log": {
+      "error_samples": [],
+      "errors": 0,
+      "lines": 99,
+      "markers": {},
+      "sha256": "d754d209c53abb77254946ec4d5cd4a6ad9230e79d0776e9c7b3e888ddf27d9d",
+      "shutdown": true,
+      "startup": [
+        "[LayerPort] verified 26.1.2 net.minecraft.server.Main, 40 classpath entries, 590 ms",
+        "[LayerPort] metadata-resolved 26.1.2/server archives=1 active=1 scan=266 ms report=<local-path>",
+        "[LayerPort] linked 26.1.2/server archives=1 active=1 scan=266 ms report=<local-path>",
+        "[LayerPort] launch net.minecraft.server.Main in 2744 ms",
+        "[LayerPort] exit after 33541 ms, inspected=5 modified=5 transform=30.09 ms"
+      ],
+      "test_reports": {},
+      "warning_samples": [],
+      "warnings": 0
+    }
+  },
+  "natural": false,
+  "observations": {
+    "keys-0": [
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Ominous Shrine Key",
+          "translate": "item.dnt.ominous_shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Ominous Toxic Key",
+          "translate": "item.dnt.ominous_toxic_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 714,
+        "name": {
+          "fallback": "Citadel Boss Key",
+          "translate": "item.dnt.citadel_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 716,
+        "name": {
+          "fallback": "Trident Trial Boss Key",
+          "translate": "item.dnt.trident_trial_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 720,
+        "name": {
+          "fallback": "End Ship Key",
+          "translate": "item.dnt.end_ship_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 723,
+        "name": {
+          "fallback": "Toxic Boss Key",
+          "translate": "item.dnt.toxic_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Shrine Key",
+          "translate": "item.dnt.shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Creeping Key",
+          "translate": "item.dnt.creeper_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 713,
+        "name": {
+          "fallback": "Citadel Key",
+          "translate": "item.dnt.citadel_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 715,
+        "name": {
+          "fallback": "Trident Trial Key",
+          "translate": "item.dnt.trident_trial_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 717,
+        "name": {
+          "fallback": "Piglin Donjon Key",
+          "translate": "item.dnt.piglin_donjon_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 718,
+        "name": {
+          "fallback": "Piglin Outstation Key",
+          "translate": "item.dnt.piglin_outstation_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 719,
+        "name": {
+          "fallback": "Nether Keep Key",
+          "translate": "item.dnt.nether_keep_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 721,
+        "name": {
+          "fallback": "End Castle Key",
+          "translate": "item.dnt.end_castle_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 722,
+        "name": {
+          "fallback": "Toxic Key",
+          "translate": "item.dnt.toxic_key"
+        }
+      }
+    ],
+    "keys-1": [
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Ominous Shrine Key",
+          "translate": "item.dnt.ominous_shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Ominous Toxic Key",
+          "translate": "item.dnt.ominous_toxic_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 714,
+        "name": {
+          "fallback": "Citadel Boss Key",
+          "translate": "item.dnt.citadel_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 716,
+        "name": {
+          "fallback": "Trident Trial Boss Key",
+          "translate": "item.dnt.trident_trial_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 720,
+        "name": {
+          "fallback": "End Ship Key",
+          "translate": "item.dnt.end_ship_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 723,
+        "name": {
+          "fallback": "Toxic Boss Key",
+          "translate": "item.dnt.toxic_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Shrine Key",
+          "translate": "item.dnt.shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Creeping Key",
+          "translate": "item.dnt.creeper_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 713,
+        "name": {
+          "fallback": "Citadel Key",
+          "translate": "item.dnt.citadel_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 715,
+        "name": {
+          "fallback": "Trident Trial Key",
+          "translate": "item.dnt.trident_trial_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 717,
+        "name": {
+          "fallback": "Piglin Donjon Key",
+          "translate": "item.dnt.piglin_donjon_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 718,
+        "name": {
+          "fallback": "Piglin Outstation Key",
+          "translate": "item.dnt.piglin_outstation_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 719,
+        "name": {
+          "fallback": "Nether Keep Key",
+          "translate": "item.dnt.nether_keep_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 721,
+        "name": {
+          "fallback": "End Castle Key",
+          "translate": "item.dnt.end_castle_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 722,
+        "name": {
+          "fallback": "Toxic Key",
+          "translate": "item.dnt.toxic_key"
+        }
+      }
+    ],
+    "keys-disk": [
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Ominous Shrine Key",
+          "translate": "item.dnt.ominous_shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Ominous Toxic Key",
+          "translate": "item.dnt.ominous_toxic_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 714,
+        "name": {
+          "fallback": "Citadel Boss Key",
+          "translate": "item.dnt.citadel_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 716,
+        "name": {
+          "fallback": "Trident Trial Boss Key",
+          "translate": "item.dnt.trident_trial_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 720,
+        "name": {
+          "fallback": "End Ship Key",
+          "translate": "item.dnt.end_ship_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:ominous_trial_key",
+        "model": 723,
+        "name": {
+          "fallback": "Toxic Boss Key",
+          "translate": "item.dnt.toxic_boss_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 0,
+        "name": null
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 711,
+        "name": {
+          "fallback": "Shrine Key",
+          "translate": "item.dnt.shrine_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 712,
+        "name": {
+          "fallback": "Creeping Key",
+          "translate": "item.dnt.creeper_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 713,
+        "name": {
+          "fallback": "Citadel Key",
+          "translate": "item.dnt.citadel_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 715,
+        "name": {
+          "fallback": "Trident Trial Key",
+          "translate": "item.dnt.trident_trial_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 717,
+        "name": {
+          "fallback": "Piglin Donjon Key",
+          "translate": "item.dnt.piglin_donjon_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 718,
+        "name": {
+          "fallback": "Piglin Outstation Key",
+          "translate": "item.dnt.piglin_outstation_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 719,
+        "name": {
+          "fallback": "Nether Keep Key",
+          "translate": "item.dnt.nether_keep_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 721,
+        "name": {
+          "fallback": "End Castle Key",
+          "translate": "item.dnt.end_castle_key"
+        }
+      },
+      {
+        "count": 1,
+        "id": "minecraft:trial_key",
+        "model": 722,
+        "name": {
+          "fallback": "Toxic Key",
+          "translate": "item.dnt.toxic_key"
+        }
+      }
+    ],
+    "sunlight-0": {
+      "day": 99,
+      "night": 100,
+      "ticks": 35
+    }
+  },
+  "plan": {
+    "archives": 1,
+    "digest": "361b6de552e80ae0b5133f6cd8fe81f3f97210a8f7d1d296717c3cf05abe37f3",
+    "discoveryMs": 266,
+    "errors": [],
+    "order": [
+      "mr_dungeons_andtaverns"
+    ],
+    "sha256": "289edcd5e3458fc1eac235513ab1a2e3cb2e6a3543b7364e5fa368ee2468d5a4",
+    "side": "server",
+    "status": "linked"
+  },
+  "probe": "tavern.probe",
+  "runs": [
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "649e17aeccf37b830a89a72f95c16e34cf640846331dd5e47533c81e87bb2177",
+      "ready_s": 22.156,
+      "total_s": 44.703
+    },
+    {
+      "errors": [],
+      "exit": 0,
+      "level_sha256": "f45fd70e79966432178caa0160ad970b5d74010352515fc0387189e28f9c1709",
+      "ready_s": 29.391,
+      "total_s": 34.172
+    }
+  ],
+  "runtime": "layerport",
+  "scope": "在 26.1.2 生成酒馆 17 把钥匙，召唤守卫者，校验装备属性、附魔与夜间和白天耐久，重启后复核存盘内容。",
+  "source_trial_sha256": "1025b45e381e74ca3d93ccea7c5e92594fe6b53d27423a61d63e98402ea922f9",
+  "status": "passed",
+  "target": "26.1.2"
+}
