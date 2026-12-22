@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "repository": "sfyhvdrukbfflfhldkfdgkxlg/LayerPort",
+  "tag": "gearwork-39",
+  "assets": [
+    {
+      "name": "Gearwork39-Setup.exe",
+      "size": 6422016,
+      "sha256": "40798f29ac9a9f74a950a607615fb7c9457810440574444d9a6aa1bc3f264ebc",
+      "url": "https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/download/gearwork-39/Gearwork39-Setup.exe"
+    },
+    {
+      "name": "Gearwork39-Setup.jar",
+      "size": 6697394,
+      "sha256": "65dd54d5d51e17f8a038754fb59b16b9e750fbed3c6cc1f2edeac98b2d4a1861",
+      "url": "https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/download/gearwork-39/Gearwork39-Setup.jar"
+    },
+    {
+      "name": "layerport-0.1.0-alpha.6.jar",
+      "size": 5982047,
+      "sha256": "085799b7650d115cf399249ddd1f001779e5ca1ee542285da988f077024b8c38",
+      "url": "https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/download/gearwork-39/layerport-0.1.0-alpha.6.jar"
+    }
+  ],
+  "loader": {
+    "name": "layerport-0.1.0-alpha.6.jar",
+    "size": 5982047,
+    "sha256": "085799b7650d115cf399249ddd1f001779e5ca1ee542285da988f077024b8c38",
+    "url": "https://github.com/sfyhvdrukbfflfhldkfdgkxlg/LayerPort/releases/download/gearwork-39/layerport-0.1.0-alpha.6.jar"
+  }
+}
+

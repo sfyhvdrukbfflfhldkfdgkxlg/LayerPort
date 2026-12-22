@@ -1,0 +1,28 @@
+name: Publish Gearwork 39 release assets
+on:
+  push:
+    branches:
+      - release-gearwork-39
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out release payload
+        uses: actions/checkout@v4
+      - name: Upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view gearwork-39 --repo "${GITHUB_REPOSITORY}" >/dev/null
+          gh release upload gearwork-39 \
+            release-assets/gearwork-39/Gearwork39-Setup.exe \
+            release-assets/gearwork-39/Gearwork39-Setup.jar \
+            release-assets/gearwork-39/layerport-0.1.0-alpha.6.jar \
+            release-assets/gearwork-39/Gearwork39-Setup.exe.sha256 \
+            release-assets/gearwork-39/Gearwork39-Setup.jar.sha256 \
+            release-assets/gearwork-39/SHA256SUMS.txt \
+            release-assets/gearwork-39/layerport-release.json \
+            --repo "${GITHUB_REPOSITORY}" --clobber
