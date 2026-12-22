@@ -11,18 +11,30 @@ jobs:
     steps:
       - name: Check out release payload
         uses: actions/checkout@v4
-      - name: Upload release assets
+      - name: Reassemble and upload release assets
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          work="$(mktemp -d)"
+          for asset in Gearwork39-Setup.exe Gearwork39-Setup.jar layerport-0.1.0-alpha.6.jar; do
+            cat release-parts/gearwork-39/"${asset}".part-* > "${work}/${asset}"
+          done
+          sha256sum "${work}/Gearwork39-Setup.exe" "${work}/Gearwork39-Setup.jar" "${work}/layerport-0.1.0-alpha.6.jar"
+          test "$(stat -c%s "${work}/Gearwork39-Setup.exe")" = 6422016
+          test "$(stat -c%s "${work}/Gearwork39-Setup.jar")" = 6697394
+          test "$(stat -c%s "${work}/layerport-0.1.0-alpha.6.jar")" = 5982047
+          cp release-assets/gearwork-39/Gearwork39-Setup.exe.sha256 "${work}/"
+          cp release-assets/gearwork-39/Gearwork39-Setup.jar.sha256 "${work}/"
+          cp release-assets/gearwork-39/SHA256SUMS.txt "${work}/"
+          cp release-assets/gearwork-39/layerport-release.json "${work}/"
           gh release view gearwork-39 --repo "${GITHUB_REPOSITORY}" >/dev/null
           gh release upload gearwork-39 \
-            release-assets/gearwork-39/Gearwork39-Setup.exe \
-            release-assets/gearwork-39/Gearwork39-Setup.jar \
-            release-assets/gearwork-39/layerport-0.1.0-alpha.6.jar \
-            release-assets/gearwork-39/Gearwork39-Setup.exe.sha256 \
-            release-assets/gearwork-39/Gearwork39-Setup.jar.sha256 \
-            release-assets/gearwork-39/SHA256SUMS.txt \
-            release-assets/gearwork-39/layerport-release.json \
+            "${work}/Gearwork39-Setup.exe" \
+            "${work}/Gearwork39-Setup.jar" \
+            "${work}/layerport-0.1.0-alpha.6.jar" \
+            "${work}/Gearwork39-Setup.exe.sha256" \
+            "${work}/Gearwork39-Setup.jar.sha256" \
+            "${work}/SHA256SUMS.txt" \
+            "${work}/layerport-release.json" \
             --repo "${GITHUB_REPOSITORY}" --clobber
